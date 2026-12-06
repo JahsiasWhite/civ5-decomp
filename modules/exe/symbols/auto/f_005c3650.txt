@@ -1,0 +1,2 @@
+0x005c3650 ?IsFileNameEmpty@PathRef_005c3650@@QBEHXZ
+0x00939644 __imp__strrchr

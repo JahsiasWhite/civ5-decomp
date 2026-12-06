@@ -1,0 +1,2 @@
+0x007973d0 ?CopyBackward_007973d0@@YAPAUNamedEntry_007973d0@@PAU1@00@Z
+0x00939600 __imp__strcpy_s

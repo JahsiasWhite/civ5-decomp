@@ -1,0 +1,2 @@
+0x00886210 ?GetSampleHandle@SoundSystem_00886210@@QAEPAXHH@Z
+0x00939ddc __imp__AIL_stream_sample_handle@4

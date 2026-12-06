@@ -1,4 +1,5 @@
 #pragma once
+#include <string>
 
 // src: GUESS (confidence: low) [0x006c7f30]
 class GameObject_0042c640
@@ -136,15 +137,20 @@ public:
     virtual void __stdcall v06();
     virtual void __stdcall v07();
     virtual void __stdcall v08();
-    virtual void __stdcall v09();
+    // src: GUESS (confidence: low) [0x00772b10]
+    virtual std::string __stdcall GetString09(int iIndex);
     virtual void __stdcall v0a();
-    virtual void __stdcall v0b();
+    // src: GUESS (confidence: low) [0x00772930]
+    virtual std::string __stdcall GetString0B(int iIndex);
     virtual void __stdcall v0c();
     virtual void __stdcall v0d();
-    virtual void __stdcall v0e();
-    virtual void __stdcall v0f();
+    // src: GUESS (confidence: low) [0x00772c60]
+    virtual std::string __stdcall GetString0E(int iIndex);
+    // src: GUESS (confidence: low) [0x00772a20]
+    virtual std::string __stdcall GetString0F(int iIndex);
     virtual void __stdcall v10();
-    virtual void __stdcall v11();
+    // src: GUESS (confidence: low) [0x00771b90]
+    virtual std::string __stdcall GetString11(int iIndex);
     virtual void __stdcall v12();
     virtual void __stdcall v13();
     virtual void __stdcall v14();
@@ -191,9 +197,11 @@ public:
     virtual void __stdcall v3b();
     virtual void __stdcall v3c();
     virtual void __stdcall v3d();
-    virtual void __stdcall v3e();
+    // src: GUESS (confidence: low) [0x007724a0]
+    virtual std::string __stdcall GetString3E(int iIndex);
     virtual void __stdcall v3f();
-    virtual void __stdcall v40();
+    // src: GUESS (confidence: low) [0x00772610]
+    virtual std::string __stdcall GetString40(int iIndex);
     virtual void __stdcall v41();
     virtual void __stdcall v42();
     virtual void __stdcall v43();
@@ -209,7 +217,8 @@ public:
     virtual void __stdcall v4d();
     virtual void __stdcall v4e();
     virtual void __stdcall v4f();
-    virtual void __stdcall v50();
+    // src: GUESS (confidence: low) [0x007723b0]
+    virtual std::string __stdcall GetString50(int iIndex);
     virtual void __stdcall v51();
     virtual void __stdcall v52();
     virtual void __stdcall v53();
@@ -241,11 +250,15 @@ public:
     virtual void __stdcall v6d();
     virtual void __stdcall v6e();
     virtual void __stdcall v6f();
-    virtual void __stdcall v70();
-    virtual void __stdcall v71();
+    // src: GUESS (confidence: low) [0x00772b80]
+    virtual void __stdcall SetString70(int iIndex, const std::string& str);
+    // src: GUESS (confidence: low) [0x007729a0]
+    virtual void __stdcall SetString71(int iIndex, const std::string& str);
     virtual void __stdcall v72();
-    virtual void __stdcall v73();
-    virtual void __stdcall v74();
+    // src: GUESS (confidence: low) [0x00772a90]
+    virtual void __stdcall SetString73(int iIndex, const std::string& str);
+    // src: GUESS (confidence: low) [0x00771b10]
+    virtual void __stdcall SetString74(int iIndex, const std::string& str);
     virtual void __stdcall v75();
     virtual void __stdcall v76();
     virtual void __stdcall v77();
@@ -273,8 +286,10 @@ public:
     virtual void __stdcall v8d();
     virtual void __stdcall v8e();
     virtual void __stdcall v8f();
-    virtual void __stdcall v90();
-    virtual void __stdcall v91();
+    // src: GUESS (confidence: low) [0x00772510]
+    virtual void __stdcall SetString90(int iIndex, const std::string& str);
+    // src: GUESS (confidence: low) [0x00772590]
+    virtual void __stdcall SetString91(int iIndex, const std::string& str);
     virtual void __stdcall v92();
     virtual void __stdcall v93();
     virtual void __stdcall v94();
@@ -289,7 +304,8 @@ public:
     virtual void __stdcall v9d();
     virtual void __stdcall v9e();
     virtual void __stdcall v9f();
-    virtual void __stdcall va0();
+    // src: GUESS (confidence: low) [0x00772420]
+    virtual void __stdcall SetStringA0(int iIndex, const std::string& str);
     virtual void __stdcall va1();
     virtual void __stdcall va2();
     virtual void __stdcall va3();

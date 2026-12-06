@@ -1,0 +1,5 @@
+0x00771660 ?l_HasExtension_00771660@@YAHPAUlua_State@@@Z
+0x004d66f0 ?FindExtension_004d66f0@@YAPBDPBDIPAI@Z
+0x008895fa _luaL_checklstring
+0x0088953a _lua_pushboolean
+0x00939670 __imp___strnicmp

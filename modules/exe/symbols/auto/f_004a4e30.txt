@@ -1,0 +1,5 @@
+0x004a4e30 ?IsFileCached_004a4e30@@YA_NAAVResults@Database@@AAVPathW_004a4e30@@@Z
+0x005cc5b0 ?c_str@PathW_004a4e30@@QAEPB_WXZ
+0x009393b8 __imp__GetFileAttributesExW@12
+0x00939040 __imp_?Bind@Results@Database@@QAE_NHPB_W_N@Z
+0x0093903c __imp_?GetInt64@Results@Database@@QAE_JH@Z

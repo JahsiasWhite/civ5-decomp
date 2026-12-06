@@ -1,0 +1,3 @@
+0x00885680 ?SetVolume@Sound_00885680@@QAE_NM@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A
+0x009d3320 ?kfMaxVolume_009d3320@@3MB
