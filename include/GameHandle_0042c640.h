@@ -121,6 +121,30 @@ public:
     virtual void __stdcall RefreshAC();
     // src: GUESS (confidence: low) [0x007d2b90]
     virtual void __stdcall SetValueB0(int value);
+    virtual void __stdcall v2d();
+    virtual void __stdcall v2e();
+    virtual void __stdcall v2f();
+    virtual void __stdcall v30();
+    virtual void __stdcall v31();
+    virtual void __stdcall v32();
+    virtual void __stdcall v33();
+    virtual void __stdcall v34();
+    virtual void __stdcall v35();
+    // src: GUESS (confidence: low) [0x0075e5d0]
+    virtual class LeaderObject_0075e5d0* __stdcall GetLeader();
+};
+
+// src: GUESS (confidence: low) [0x0075e5d0]
+class LeaderObject_0075e5d0
+{
+public:
+    virtual void __stdcall v00();
+    // src: GUESS (confidence: low) [0x0075e5d0]
+    virtual void __stdcall Release();
+    virtual void __stdcall v02();
+    virtual void __stdcall v03();
+    // src: GUESS (confidence: low) [0x0075e5d0]
+    virtual void __stdcall SendMessage(int toPlayer, int message, int data);
 };
 
 // src: GUESS (confidence: low) [0x006c7ec0]

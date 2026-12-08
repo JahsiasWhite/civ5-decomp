@@ -1,0 +1,10 @@
+0x00767140 ?lGetModFile_00767140@@YAHPAUlua_State@@@Z
+0x0099b1d0 ??_C@_0FM@IGAODFNF@SELECT?5md5?0EvaluatedPath?5FROM?5Mo@
+0x0099b234 ??_C@_07NGFJPNPN@Version?$AA@
+0x00939124 __imp_?GetText@Results@Database@@QAEPBDPBD@Z
+0x0099b1cc ??_C@_03PKBIKOHH@md5?$AA@
+0x0099b244 ??_C@_04FLBPNIJD@md5?5?$AA@
+0x0099b248 ??_C@_0O@GEKKIMLE@EvaluatedPath?$AA@
+0x0099b258 ??_C@_0P@FJOMPJLL@EvaluatedPath?5?$AA@
+0x0099b22c ?g_szModID_0099b22c@@3QBDB
+0x0099b23c ?g_szPath_0099b23c@@3QBDB

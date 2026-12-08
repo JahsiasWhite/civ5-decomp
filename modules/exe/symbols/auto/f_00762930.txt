@@ -1,0 +1,5 @@
+0x00762930 ?l_GetSupportedSpokenLanguages_0074b3b0@@YAHPAUlua_State@@@Z
+0x009998ac ??_C@_0M@MLHPPPJP@DisplayName?$AA@
+0x009998c0 ??_C@_04HMIIHGGM@Path?$AA@
+0x009998c8 ??_C@_0EB@KBBHLCLN@Select?5Type?0?5DisplayName?0?5Path?5f@
+0x009998b8 ?g_szType_009998b8@@3QBDB

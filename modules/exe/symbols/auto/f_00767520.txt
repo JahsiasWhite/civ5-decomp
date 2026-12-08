@@ -1,0 +1,6 @@
+0x00767520 ?lGetInstalledModProperties_00767520@@YAHPAUlua_State@@@Z
+0x0099b440 ?g_szVersion_0099b440@@3QBDB
+0x0099b434 ??_C@_02OLOABKKD@ID?$AA@
+0x0099b438 ??_C@_07DOAOMMKG@Enabled?$AA@
+0x0099b448 ??_C@_0JC@BGAKBLHG@SELECT?5ModID?0?5?5Mods?4Version?0?5Nam@
+0x009395d0 __imp_??$?9DU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA_NABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@PBD@Z
