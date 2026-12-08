@@ -132,6 +132,12 @@ public:
     virtual void __stdcall v35();
     // src: GUESS (confidence: low) [0x0075e5d0]
     virtual class LeaderObject_0075e5d0* __stdcall GetLeader();
+    virtual void __stdcall v37();
+    virtual void __stdcall v38();
+    virtual void __stdcall v39();
+    virtual void __stdcall v3a();
+    // src: GUESS (confidence: low) [0x00667670]
+    virtual void __stdcall SetValueEC(int value);
 };
 
 // src: GUESS (confidence: low) [0x0075e5d0]
@@ -178,13 +184,15 @@ public:
     virtual void __stdcall v12();
     virtual void __stdcall v13();
     virtual void __stdcall v14();
-    virtual void __stdcall v15();
+    // src: GUESS (confidence: medium) [0x007c5720]
+    virtual int __stdcall GetClimate();
     virtual void __stdcall v16();
     virtual void __stdcall v17();
     virtual void __stdcall v18();
     virtual void __stdcall v19();
     virtual void __stdcall v1a();
-    virtual void __stdcall v1b();
+    // src: GUESS (confidence: medium) [0x007c5720]
+    virtual int __stdcall GetEra();
     virtual void __stdcall v1c();
     virtual void __stdcall v1d();
     virtual void __stdcall v1e();
@@ -261,7 +269,8 @@ public:
     virtual void __stdcall v60();
     virtual void __stdcall v61();
     virtual void __stdcall v62();
-    virtual void __stdcall v63();
+    // src: GUESS (confidence: medium) [0x007c5720]
+    virtual int __stdcall GetSeaLevel();
     virtual void __stdcall v64();
     virtual void __stdcall v65();
     virtual void __stdcall v66();
@@ -362,6 +371,13 @@ public:
     virtual void __stdcall vbe();
     // src: GUESS (confidence: low) [0x007d1420]
     virtual int __stdcall GetSlotState2FC(int slot);
+    virtual void __stdcall vc0();
+    virtual void __stdcall vc1();
+    virtual void __stdcall vc2();
+    virtual void __stdcall vc3();
+    virtual void __stdcall vc4();
+    // src: GUESS (confidence: medium) [0x007c5720]
+    virtual int __stdcall GetWorldSize();
 };
 
 // Owning handle returned by CreateHandle_0042c640.
