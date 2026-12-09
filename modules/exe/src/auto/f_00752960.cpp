@@ -1,0 +1,56 @@
+#include "LuaApi.h"
+
+// src: GUESS (confidence: medium) [0x007306d0]
+int l_Add_007306d0(lua_State* L);
+// src: EXE [0x0098fb2c]
+extern const char g_szAdd_0098fb2c[];
+// src: GUESS (confidence: medium) [0x00747250]
+int l_Call_00747250(lua_State* L);
+// src: EXE [0x0098fb30]
+extern const char g_szCall_0098fb30[];
+// src: GUESS (confidence: medium) [0x00706b90]
+int l_CallImmediate_00706b90(lua_State* L);
+// src: EXE [0x0098fb38]
+extern const char g_szCallImmediate_0098fb38[];
+// src: GUESS (confidence: medium) [0x006e7300]
+int l_UpvalueLen_006e7300(lua_State* L);
+// src: EXE [0x0098fb48]
+extern const char g_szCount_0098fb48[];
+// src: GUESS (confidence: medium) [0x006e7960]
+int l_Dispatch_00558a90(lua_State* L);
+// src: EXE [0x0098fb50]
+extern const char g_szDispatch_0098fb50[];
+// src: GUESS (confidence: medium) [0x0071c2c0]
+int l_Remove_0071c2c0(lua_State* L);
+// src: EXE [0x0098fb5c]
+extern const char g_szRemove_0098fb5c[];
+// src: GUESS (confidence: medium) [0x006ec0e0]
+int l_RemoveAll_005c2ec0(lua_State* L);
+// src: EXE [0x0098fb64]
+extern const char g_szRemoveAll_0098fb64[];
+
+// src: GUESS (confidence: medium) [0x00752960]
+void RegisterMethods_00752960(lua_State* L)
+{
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_Add_007306d0, 1);
+    lua_setfield(L, -3, g_szAdd_0098fb2c);
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_Call_00747250, 1);
+    lua_setfield(L, -3, g_szCall_0098fb30);
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_CallImmediate_00706b90, 1);
+    lua_setfield(L, -3, g_szCallImmediate_0098fb38);
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_UpvalueLen_006e7300, 1);
+    lua_setfield(L, -3, g_szCount_0098fb48);
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_Dispatch_00558a90, 1);
+    lua_setfield(L, -3, g_szDispatch_0098fb50);
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_Remove_0071c2c0, 1);
+    lua_setfield(L, -3, g_szRemove_0098fb5c);
+    lua_pushvalue(L, -1);
+    lua_pushcclosure(L, l_RemoveAll_005c2ec0, 1);
+    lua_setfield(L, -3, g_szRemoveAll_0098fb64);
+}
