@@ -1,0 +1,4 @@
+0x006e9520 ?PushEventTable_006e9520@@YAXPAUlua_State@@H@Z
+0x00993f58 ?g_szEvent_00993f58@@3QBDB
+0x00993f60 ?g_szindex_00993f60@@3QBDB
+0x00993f68 ?g_sznewindex_00993f68@@3QBDB

@@ -1,0 +1,25 @@
+#include "LuaApi.h"
+
+// src: EXE [0x00995434]
+extern const char g_szEvent_00995434[];
+// src: EXE [0x0099543c]
+extern const char g_szindex_0099543c[];
+// src: EXE [0x00995444]
+extern const char g_sznewindex_00995444[];
+
+// src: GUESS (confidence: medium) [0x006ec7e0]
+void PushEventTable_006ec7e0(lua_State* L, int idx)
+{
+    lua_createtable(L, 0, 1);
+    lua_pushstring(L, g_szEvent_00995434);
+    lua_pushvalue(L, idx);
+    lua_rawset(L, -3);
+    lua_createtable(L, 0, 2);
+    lua_pushstring(L, g_szindex_0099543c);
+    lua_pushvalue(L, LUA_GLOBALSINDEX);
+    lua_rawset(L, -3);
+    lua_pushstring(L, g_sznewindex_00995444);
+    lua_pushvalue(L, LUA_GLOBALSINDEX);
+    lua_rawset(L, -3);
+    lua_setmetatable(L, -2);
+}
