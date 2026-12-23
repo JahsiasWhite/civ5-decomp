@@ -1,3 +1,4 @@
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 #define CVLOCALIZATION_API __declspec(dllexport)
 #include "Localization/SharedString.h"
 

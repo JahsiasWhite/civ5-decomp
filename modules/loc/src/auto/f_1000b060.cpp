@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc +/GS-
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 #include <windows.h>
 #include <string>
 #include <vector>

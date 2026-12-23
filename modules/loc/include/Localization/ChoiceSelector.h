@@ -36,9 +36,4 @@ public:
     virtual bool Matches(const char* szKey, unsigned int uiLength) const;
 };
 
-// Appends the value of the first choice whose key the selector matches ("other"
-// matches always).
-// src: GUESS (confidence: low) [0x10001040]
-bool __stdcall ChoiceFormat(const ChoiceSelector& kSelector, std::string& strOut);
-
 }  // namespace Localization

@@ -1,5 +1,4 @@
-// c5d-cflags: -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
-// c5d-review: ChoiceFormat declared __stdcall to stand in for its LTCG callee-pop convention.
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 #define CVLOCALIZATION_API __declspec(dllexport)
 #include "Localization/ParameterTransforms.h"
 #include "Localization/String.h"
