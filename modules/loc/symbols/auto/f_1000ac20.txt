@@ -125,5 +125,4 @@
 0x10008560 ??$_Copy_backward_opt@PAVSharedString@Localization@@PAV12@Urandom_access_iterator_tag@std@@@std@@YAPAVSharedString@Localization@@PAV12@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x10008270 ??$_Fill@PAVSharedString@Localization@@V12@@std@@YAXPAVSharedString@Localization@@0ABV12@@Z
 0x10008160 ??$_Umove@PAUParameter@String@Localization@@@?$vector@UParameter@String@Localization@@V?$allocator@UParameter@String@Localization@@@std@@@std@@IAEPAUParameter@String@Localization@@PAU234@00@Z
-0x100041a0 ?_Xlen@?$vector@VLanguage@Localization@@V?$allocator@VLanguage@Localization@@@std@@@std@@KAXXZ
 0x1008b998 ??_C@_0EJ@KGFKPBIJ@Could?5not?5set?5language?5to?5?$CFs?4?5?5N@

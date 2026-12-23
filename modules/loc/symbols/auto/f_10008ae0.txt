@@ -38,12 +38,10 @@
 0x10008160 ??$_Ucopy@PAUParameter@String@Localization@@@?$vector@UParameter@String@Localization@@V?$allocator@UParameter@String@Localization@@@std@@@std@@IAEPAUParameter@String@Localization@@PAU234@00@Z
 0x10008190 ??$_Allocate@UParameter@String@Localization@@@std@@YAPAUParameter@String@Localization@@IPAU123@@Z
 0x100081e0 ??$_Uninit_fill_n@PAVSharedString@Localization@@IV12@V?$allocator@VSharedString@Localization@@@std@@@std@@YAXPAVSharedString@Localization@@IABV12@AAV?$allocator@VSharedString@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
-0x10008270 ??$fill@PAVSharedString@Localization@@V12@@std@@YAXPAVSharedString@Localization@@0ABV12@@Z
 0x10008300 ??4Parameter@String@Localization@@QAEAAU012@ABU012@@Z
 0x100083b0 ??$_Uninit_copy@V?$_Vector_const_iterator@UParameter@String@Localization@@V?$allocator@UParameter@String@Localization@@@std@@@std@@PAUParameter@String@Localization@@V?$allocator@UParameter@String@Localization@@@2@@std@@YAPAUParameter@String@Localization@@V?$_Vector_const_iterator@UParameter@String@Localization@@V?$allocator@UParameter@String@Localization@@@std@@@0@0PAU123@AAV?$allocator@UParameter@String@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x10008440 ??$_Uninit_copy@PAUParameter@String@Localization@@PAU123@V?$allocator@UParameter@String@Localization@@@std@@@std@@YAPAUParameter@String@Localization@@PAU123@00AAV?$allocator@UParameter@String@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x100084d0 ??$_Uninit_copy@V?$_Vector_const_iterator@VSharedString@Localization@@V?$allocator@VSharedString@Localization@@@std@@@std@@PAVSharedString@Localization@@V?$allocator@VSharedString@Localization@@@2@@std@@YAPAVSharedString@Localization@@V?$_Vector_const_iterator@VSharedString@Localization@@V?$allocator@VSharedString@Localization@@@std@@@0@0PAV12@AAV?$allocator@VSharedString@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
-0x10008560 ??$_Move_backward_opt@PAVSharedString@Localization@@PAV12@Urandom_access_iterator_tag@std@@U_Undefined_move_tag@4@@std@@YAPAVSharedString@Localization@@PAV12@00Urandom_access_iterator_tag@0@U_Undefined_move_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x100085f0 ??1Parameter@String@Localization@@QAE@XZ
 0x100087d0 ??0String@Localization@@QAE@PBD@Z
 0x10008920 ??0String@Localization@@QAE@PBDI@Z
