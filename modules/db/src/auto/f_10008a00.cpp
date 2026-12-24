@@ -1,3 +1,4 @@
+// c5d-cflags: -/GL
 // src: GUESS (confidence: low)
 extern "C" unsigned char g_tolower_10078b60[256];
 

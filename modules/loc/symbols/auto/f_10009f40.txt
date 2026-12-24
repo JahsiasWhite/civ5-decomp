@@ -1,0 +1,2 @@
+0x10009f40 ?PushArgument@String@Localization@@QAE_NABV12@@Z
+0x10003d50 ?push_back@?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@QAEXABVParameterArgument@Localization@@@Z

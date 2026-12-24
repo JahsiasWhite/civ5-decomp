@@ -1,3 +1,4 @@
+// c5d-cflags: -/GL
 // src: GUESS (confidence: low) [0x10008a00]
 bool CompareBytes_10008a00(const unsigned char* a, unsigned int lenA, const unsigned char* b, unsigned int lenB, bool caseSensitive);
 

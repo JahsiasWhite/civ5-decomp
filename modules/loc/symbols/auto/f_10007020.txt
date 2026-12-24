@@ -1,0 +1,3 @@
+0x10007020 ??0SharedString@Localization@@QAE@PBDI@Z
+0x10007080 ??0SharedString@Localization@@QAE@ABV01@@Z
+0x100070c0 ??4SharedString@Localization@@QAEAAV01@ABV01@@Z

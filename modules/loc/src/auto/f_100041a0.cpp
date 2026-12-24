@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 #include <vector>
 
 // The linker folded every vector's _Xlen built under /GL into this one copy, so the
