@@ -1641,6 +1641,8 @@ def require_setup(cmd, args=None):
         if not CFG.get("msvc_bin"):
             sys.exit("msvc_bin not set: run `python tools/c5d.py setup` (or set it in config.local.json)")
         return                              # fingerprint mode needs only the compiler
+    if cmd == "lib" and args.action == "build":
+        return                              # needs only its compiler (libbuild checks); CI has no game
     missing = config.missing_machine_keys(CFG)
     if missing:
         sys.exit(f"not set up yet ({', '.join(missing)} missing): run `python tools/c5d.py setup`")
