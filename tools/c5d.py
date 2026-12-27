@@ -608,7 +608,10 @@ def library_objects(quiet=False):
         return out
     for spec in sorted((M.root / "libs").glob("*/lib.json")):
         name = spec.parent.name
-        comp = json.loads(spec.read_text())["compiler"]
+        about = json.loads(spec.read_text())
+        if about.get("link_only"):
+            continue                    # see linked_libraries
+        comp = about["compiler"]
         key = CFG.get("compilers", {}).get(comp, {}).get("local_key", f"{comp}_bin")
         if not CFG.get(key):
             if not quiet:
@@ -617,6 +620,28 @@ def library_objects(quiet=False):
         import libbuild
         lib, objs = libbuild.build(M, CFG, name)
         out += [(lib.source / f, CoffObject(o), o) for f, o in zip(lib.spec["files"], objs)]
+    return out
+
+
+def linked_libraries():
+    """The .lib files of the module's link-only libraries (ICU in the localization DLL; see
+    tools/libbuild.py) and the import libraries those need. Unlike library_objects this
+    never builds anything, since that needs a download: one that isn't built is left out
+    with a note. Functions that depend on it can't match then."""
+    out = []
+    if M.legacy:
+        return out
+    for spec in sorted((M.root / "libs").glob("*/lib.json")):
+        if not json.loads(spec.read_text()).get("link_only"):
+            continue
+        import libbuild
+        name = spec.parent.name
+        paths = libbuild.linked_archives(M, CFG, name)
+        if paths is None:
+            print(f"library {name}: not in the link, so functions that depend on it won't match "
+                  f"(build it once: `python tools/c5d.py --module {M.id} lib build {name}`)")
+            continue
+        out += paths
     return out
 
 
@@ -636,8 +661,9 @@ def _lib_context(libs, src, cache):
     return Path(libs[src]).name.lower(), {**lib_wide, **per_obj.get(stem, {})}
 
 
-def ltcg_link(image, syms, sources, per_file, flags, extra_objs=()):
-    """/GL + /LTCG link of `sources` (plus prebuilt `extra_objs`) into a throwaway DLL.
+def ltcg_link(image, syms, sources, per_file, flags, extra_objs=(), archives=()):
+    """/GL + /LTCG link of `sources` (plus prebuilt `extra_objs`, and the .lib files in
+    `archives`, see linked_libraries) into a throwaway DLL.
     Returns (test_img, lmap)."""
     import fingerprint
     import ltcg
@@ -652,7 +678,7 @@ def ltcg_link(image, syms, sources, per_file, flags, extra_objs=()):
                   if n in exports or (n.startswith("_") and n[1:] in exports))
     ctx = LinkCtx(flags)
     try:
-        dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms)
+        dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms, archives)
         lmap = ltcg.LinkMap(mapf)
         # /OPT:REF drops what no export reaches. Re-link forcing just those; the rest keep
         # their LTCG conventions. /INCLUDE pins the standard convention, so functions that
@@ -663,7 +689,7 @@ def ltcg_link(image, syms, sources, per_file, flags, extra_objs=()):
                              and n not in keep and syms[n] not in skip)
             if orphans:
                 keep += orphans
-                dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms)
+                dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms, archives)
                 lmap = ltcg.LinkMap(mapf)
     except RuntimeError as e:
         sys.exit(str(e))
@@ -732,13 +758,15 @@ def cmd_match(args):
     linked = {}                         # index in per_file -> (test_img, lmap) of its link
     if not args.obj:
         import ltcg
+        # these join every link, also of named sources: they decide how the code comes out
+        archives = [] if getattr(args, "no_libs", False) else linked_libraries()
         groups = link_groups(per_file, syms)
         for k, g in enumerate(groups):
             if len(groups) > 1:
                 print(f"link {k + 1} of {len(groups)}: {len(g)} files")
             pf = [per_file[i] for i in g]
             res = ltcg_link(image, syms, [s for s, _o in pf if s not in libs], pf,
-                            args.flag or (), [libs[s] for s, _o in pf if s in libs])
+                            args.flag or (), [libs[s] for s, _o in pf if s in libs], archives)
             linked.update(dict.fromkeys(g, res))
 
     lib_local = {}
@@ -1538,7 +1566,8 @@ def cmd_build(args):
     from binfmt import CoffObject
     libs = {src: obj_path for src, _co, obj_path in library_objects()}
     per_file += [(src, CoffObject(o)) for src, o in libs.items()]
-    test_img, lmap = ltcg_link(image, syms, sources, per_file, (), list(libs.values()))
+    test_img, lmap = ltcg_link(image, syms, sources, per_file, (), list(libs.values()),
+                               linked_libraries())
     convs = {}
     if (BUILD / "queue.csv").exists():
         with open(BUILD / "queue.csv", newline="") as fh:

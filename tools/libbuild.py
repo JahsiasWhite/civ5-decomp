@@ -25,13 +25,35 @@ A library is described by modules/<module>/libs/<name>/lib.json:
 Each file is compiled with the source folder's copy (under build/) as the working
 directory and a relative `.\\dir\\file.c` path, as the vendor makefile does, because
 __FILE__ strings end up in the binary.
+
+A library with "link_only": true is one the game linked in as whole-program (/GL) code
+(ICU in the localization DLL). Its objects hold no machine code, so its functions aren't
+compared; it only has to be in the link, because the linker's code generation for the
+game's functions depends on it. Its source isn't in the repo: `lib build` downloads the
+official archive and checks it. It has these keys instead of source, copy and files:
+
+    upstream             also "mirrors" (more URLs of the same file) and "folder": the
+                         source folder inside the archive
+    archives             [{"name", "cflags", "files"}]: the .lib files to make, in link
+                         order; cflags are added to the common ones
+    edits                [{"file", "old", "new", "why"}]: `old` has to be there exactly once
+    system_libs          Windows import libraries it needs
+
+    python tools/c5d.py --module loc lib build icu
+
+Only the .lib files are kept (build/<module>/linklibs/<name>/). `match` links them when
+they are there and up to date, and says how to build them when they aren't.
 """
 import hashlib
+import http.client
 import json
 import os
 import shutil
 import struct
 import subprocess
+import tarfile
+import time
+import urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -54,6 +76,12 @@ class Library:
             raise SystemExit(f"no library {name!r}: {module.rel(spec_path)} doesn't exist")
         self.spec = json.loads(spec_path.read_text())
         self.name = self.spec["name"]
+        self.link_only = bool(self.spec.get("link_only"))
+        if self.link_only:
+            # not in build/<module>/libs: CI saves that with every run's object cache
+            self.out = module.build / "linklibs" / self.name
+            self.archives = [self.out / (a["name"] + ".lib") for a in self.spec["archives"]]
+            return
         self.source = config.ROOT / self.spec["source"]
         self.lo, self.hi = (int(x, 16) for x in self.spec["range"])
         self.out = module.build / "libs" / self.name
@@ -112,6 +140,8 @@ def build(module, cfg, name, force=False):
     """Compile library `name`. Returns (lib, [obj paths]). Rebuilds only when the compiler,
     the spec or a vendored file changed."""
     lib = Library(module, name)
+    if lib.link_only:
+        return build_link_only(module, cfg, lib, force)
     bin_dir, comp = compiler_bin(cfg, lib.spec["compiler"])
     env = compiler_env(bin_dir, comp, cfg)
     banner = _banner(bin_dir, env)
@@ -151,6 +181,152 @@ def build(module, cfg, name, force=False):
     print(f"{lib.name}: built {len(objs)} objects with {banner.split('Compiler ')[-1]} "
           f"into {module.rel(lib.objdir)}")
     return lib, objs
+
+
+# ---------------------------------------------------------------- link-only libraries
+
+DOWNLOAD_TRIES = 3
+
+
+def fetch(upstream, dest):
+    """Download the official archive to `dest`, from the first URL that has the file with
+    the right SHA-256. Kept: a later call finds it there."""
+    def digest():
+        return hashlib.sha256(dest.read_bytes()).hexdigest() if dest.exists() else None
+
+    if digest() == upstream["sha256"]:
+        return
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    part = dest.with_name(dest.name + ".part")
+    for attempt in range(DOWNLOAD_TRIES):
+        for url in [upstream["url"], *upstream.get("mirrors", ())]:
+            try:
+                with urllib.request.urlopen(url, timeout=60) as r, open(part, "wb") as fh:
+                    shutil.copyfileobj(r, fh)
+            except (OSError, http.client.HTTPException) as e:   # refused, timed out, cut off
+                print(f"  {url}: {e}")
+                continue
+            got = hashlib.sha256(part.read_bytes()).hexdigest()
+            if got == upstream["sha256"]:
+                part.replace(dest)
+                print(f"  downloaded and verified: {url}")
+                return
+            print(f"  {url}: not the expected file (SHA-256 {got})")
+        if attempt + 1 < DOWNLOAD_TRIES:
+            time.sleep(10 * (attempt + 1))
+    part.unlink(missing_ok=True)
+    raise SystemExit(f"could not download a verified {dest.name} (SHA-256 {upstream['sha256']}). "
+                     f"If you have it, put it at {dest}")
+
+
+def unpack(archive, folder, dest, subfolders):
+    """The regular files of `subfolders` in the archive's `folder`, written below `dest`."""
+    n = 0
+    with tarfile.open(archive) as tar:
+        for m in tar:
+            if not m.isfile() or not m.name.startswith(folder + "/"):
+                continue
+            rel = m.name[len(folder) + 1:]
+            parts = rel.split("/")
+            if parts[0] not in subfolders or ".." in parts or "\\" in rel or ":" in rel:
+                continue
+            p = dest / rel
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(tar.extractfile(m).read())
+            n += 1
+    return n
+
+
+def apply_edits(tree, edits):
+    for e in edits:
+        p = tree / e["file"]
+        data = p.read_bytes()
+        old = e["old"].encode()
+        if data.count(old) != 1:
+            raise SystemExit(f"{e['file']}: {e['old']!r} is there {data.count(old)} times, expected once")
+        p.write_bytes(data.replace(old, e["new"].encode()))
+
+
+def _link_only_digest(lib, banner):
+    """Everything that decides the archives. The source is covered by the spec, which has
+    its SHA-256, so a cached build is recognised without downloading it."""
+    return hashlib.sha256(banner.encode() + b"\0" + json.dumps(lib.spec, sort_keys=True).encode()).hexdigest()
+
+
+def _link_only_state(module, cfg, lib):
+    """(up to date, digest, compiler folder, environment)."""
+    bin_dir, comp = compiler_bin(cfg, lib.spec["compiler"])
+    env = compiler_env(bin_dir, comp, cfg)
+    banner = _banner(bin_dir, env)
+    if f"Version {comp['version']} " not in banner:
+        raise SystemExit(f"{bin_dir}: expected cl {comp['version']}, got: {banner}")
+    digest = _link_only_digest(lib, banner)
+    stamp = lib.out / "built.sha256"
+    ok = stamp.exists() and stamp.read_text().strip() == digest and all(a.exists() for a in lib.archives)
+    return ok, digest, bin_dir, env
+
+
+def linked_archives(module, cfg, name):
+    """The link-only library's .lib files and the import libraries it needs, or None if it
+    isn't built (or not with this spec and compiler)."""
+    lib = Library(module, name)
+    ok, *_ = _link_only_state(module, cfg, lib)
+    return [*lib.archives, *lib.spec.get("system_libs", ())] if ok else None
+
+
+def build_link_only(module, cfg, lib, force=False):
+    """Download, compile and archive a link-only library. Returns (lib, [.lib paths])."""
+    ok, digest, bin_dir, env = _link_only_state(module, cfg, lib)
+    if ok and not force:
+        print(f"{lib.name}: up to date ({module.rel(lib.out)})")
+        return lib, lib.archives
+    t = time.time()
+    stamp = lib.out / "built.sha256"
+    stamp.unlink(missing_ok=True)
+    up = lib.spec["upstream"]
+    source = lib.out / up["url"].rsplit("/", 1)[-1]
+    fetch(up, source)
+    tree, objdir = lib.out / "tree", lib.out / "obj"
+    for d in (tree, objdir):
+        if d.exists():
+            shutil.rmtree(d)
+        d.mkdir(parents=True)
+    unpack(source, up["folder"], tree, {f.split("/")[0] for a in lib.spec["archives"] for f in a["files"]})
+    apply_edits(tree, lib.spec.get("edits", ()))
+    cl = config.tool_cmd(Path(bin_dir) / "cl.exe")
+
+    def obj(src):
+        return objdir / (Path(src).stem + ".obj")
+
+    def one(job):
+        flags, src = job
+        cmd = [*cl, *lib.spec["cflags"], *flags, "/c", f"/Fo{config.winpath(obj(src))}",
+               ".\\" + src.replace("/", "\\")]
+        r = subprocess.run(cmd, cwd=tree, capture_output=True, text=True, errors="replace", env=env)
+        return src, r.returncode, (r.stdout + r.stderr).strip()
+
+    jobs = [(a.get("cflags", []), f) for a in lib.spec["archives"] for f in a["files"]]
+    with ThreadPoolExecutor(max_workers=os.cpu_count() or 1) as pool:
+        failed = [(s, out) for s, rc, out in pool.map(one, jobs) if rc]
+    if failed:
+        for s, out in failed[:5]:
+            print(f"FAIL {s}\n{out[-800:]}")
+        raise SystemExit(f"{lib.name}: {len(failed)} of {len(jobs)} files failed to compile")
+    for a, path in zip(lib.spec["archives"], lib.archives):
+        rsp = lib.out / (a["name"] + ".rsp")
+        rsp.write_text("\n".join(f'"{config.winpath(obj(f))}"' for f in a["files"]) + "\n")
+        r = subprocess.run([*config.tool_cmd(Path(bin_dir) / "lib.exe"), "/nologo", "/LTCG",
+                            f"/OUT:{config.winpath(path)}", f"@{config.winpath(rsp)}"],
+                           capture_output=True, text=True, errors="replace", env=env)
+        if r.returncode:
+            raise SystemExit(f"{path.name}: lib.exe failed\n{(r.stdout + r.stderr)[-800:]}")
+        rsp.unlink()
+    shutil.rmtree(tree)
+    shutil.rmtree(objdir)
+    stamp.write_text(digest + "\n")
+    print(f"{lib.name}: built {', '.join(a.name for a in lib.archives)} from {len(jobs)} files "
+          f"into {module.rel(lib.out)} ({time.time() - t:.0f} s)")
+    return lib, lib.archives
 
 
 # ---------------------------------------------------------------- identify
@@ -267,6 +443,8 @@ def identify(module, cfg, name, image_path):
     """Name each function in the library's range from the build. Returns a report dict and
     writes the symbol file."""
     lib = Library(module, name)
+    if lib.link_only:
+        raise SystemExit(f"{lib.name} is only linked in (link_only): its /GL objects hold no code to compare")
     objs = [lib.obj_of(f) for f in lib.spec["files"]]
     missing = [o for o in objs if not o.exists()]
     if missing:

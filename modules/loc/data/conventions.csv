@@ -27,6 +27,7 @@ address,regs
 0x100047c0,edi
 0x10004880,ecx+esi
 0x100048e0,eax+edx
+0x10004a50,ecx+edx
 0x10004ca0,edx
 0x10004cc0,edx
 0x10004d10,ecx+edx

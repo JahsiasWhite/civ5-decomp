@@ -11,7 +11,9 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
-SPECS = sorted(ROOT.glob("modules/*/libs/*/lib.json"))
+ALL_SPECS = sorted(ROOT.glob("modules/*/libs/*/lib.json"))
+LINK_ONLY = [p for p in ALL_SPECS if json.loads(p.read_text()).get("link_only")]
+SPECS = [p for p in ALL_SPECS if p not in LINK_ONLY]        # source vendored in the repo
 
 
 @pytest.mark.parametrize("spec_path", SPECS, ids=lambda p: f"{p.parts[-4]}/{p.parts[-2]}")
@@ -46,6 +48,93 @@ def test_vendored_source_is_unaltered(spec_path):
     assert not changed, f"differ from the vendor's file (or its recorded generated version): {changed[:5]}"
     for p, g in up["generated"].items():
         assert g["by"] and g["from"], f"{p}: say what generated it"
+
+
+@pytest.mark.parametrize("spec_path", LINK_ONLY, ids=lambda p: f"{p.parts[-4]}/{p.parts[-2]}")
+def test_link_only_spec_is_complete(spec_path):
+    spec = json.loads(spec_path.read_text())
+    cfg = json.loads((ROOT / "config.json").read_text())
+    assert spec["compiler"] in cfg["compilers"]
+    up = spec["upstream"]
+    assert len(up["sha256"]) == 64 and up["folder"]
+    assert all(u.startswith("https://") for u in [up["url"], *up.get("mirrors", ())])
+    files = [f for a in spec["archives"] for f in a["files"]]
+    stems = [Path(f).stem for f in files]
+    assert files and len(stems) == len(set(stems)), "two files share an object name"
+    assert all(e["why"] for e in spec.get("edits", ()))
+    lo, hi = (int(x, 16) for x in spec["range"])
+    assert lo < hi
+
+
+def test_fetch_takes_only_the_right_file(tmp_path, monkeypatch):
+    import io
+    import libbuild
+    good = b"the archive"
+    served = {"https://a/x.tgz": b"<html>moved</html>", "https://b/x.tgz": good}
+    asked = []
+
+    def urlopen(url, timeout=None):
+        asked.append(url)
+        return io.BytesIO(served[url])
+
+    monkeypatch.setattr(libbuild.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(libbuild.time, "sleep", lambda s: None)
+    up = {"url": "https://a/x.tgz", "mirrors": ["https://b/x.tgz"], "sha256": hashlib.sha256(good).hexdigest()}
+    dest = tmp_path / "x.tgz"
+    libbuild.fetch(up, dest)
+    assert dest.read_bytes() == good and asked == ["https://a/x.tgz", "https://b/x.tgz"]
+    libbuild.fetch(up, dest)
+    assert len(asked) == 2                        # already there: no download
+    served["https://b/x.tgz"] = b"tampered"
+    other = tmp_path / "y.tgz"
+    with pytest.raises(SystemExit):
+        libbuild.fetch(up, other)
+    assert not other.exists()
+
+
+def test_unpack_stays_inside_and_edits_apply_once(tmp_path):
+    import io
+    import tarfile
+    import libbuild
+    archive = tmp_path / "a.tgz"
+    with tarfile.open(archive, "w:gz") as tar:
+        for name in ("lib/source/common/a.c", "lib/source/common/../../../evil.c", "lib/source/data/big.txt",
+                     "lib/readme.html"):
+            data = b"one two two"
+            info = tarfile.TarInfo(name)
+            info.size = len(data)
+            tar.addfile(info, io.BytesIO(data))
+    tree = tmp_path / "tree"
+    assert libbuild.unpack(archive, "lib/source", tree, {"common"}) == 1
+    assert [p.relative_to(tmp_path).as_posix() for p in tmp_path.rglob("*.c")] == ["tree/common/a.c"]
+    libbuild.apply_edits(tree, [{"file": "common/a.c", "old": "one ", "new": ""}])
+    assert (tree / "common/a.c").read_bytes() == b"two two"
+    for old in ("two", "three"):
+        with pytest.raises(SystemExit):
+            libbuild.apply_edits(tree, [{"file": "common/a.c", "old": old, "new": ""}])
+
+
+def test_our_extent_reads_past_own_catch_blocks():
+    import bisect
+    import ltcg
+
+    class Image:
+        image_base = 0x10000000
+        sections = [(".text", 0x1000, 0x1000, 0, 0x1000)]
+
+    class Map:
+        syms = [(0x10001000, "f"), (0x10001040, "__catch$f$0"), (0x10001080, "g")]
+
+        def lookup(self, va):
+            i = bisect.bisect_right([a for a, _ in self.syms], va) - 1
+            return self.syms[i][1], va - self.syms[i][0]
+
+        def next_after(self, va):
+            return next((a for a, _ in self.syms if a > va), None)
+
+    assert ltcg.our_extent(Image(), Map(), 0x10001000, 0x80) == 0x80
+    assert ltcg.our_extent(Image(), Map(), 0x10001000, 0x60) == 0x80      # too long: still a DIFF
+    assert ltcg.our_extent(Image(), Map(), 0x10001000, 0x40) == 0x40      # the original ends there
 
 
 def test_target_of_relocated_fields():
