@@ -103,6 +103,13 @@ python tools/c5d.py match --addr db:0x10007f50 -v # the module comes from the ad
 Both DLLs load at `0x10000000`, so the same address can be a different function in each:
 always say which module you mean. Task bundles for a DLL already write their commands that way.
 
+The localization DLL was linked together with ICU 4.4, and its functions only match with ICU in the
+link. Before working on `loc`, build it once (it downloads 16 MB of source and checks it):
+
+```bash
+python tools/c5d.py --module loc lib build icu
+```
+
 A fourth module, `mac`, covers the macOS build in `modules/mac/`. Its
 [README](modules/mac/README.md) explains how it differs from the Windows modules.
 

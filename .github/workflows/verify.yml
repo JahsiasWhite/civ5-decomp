@@ -164,6 +164,46 @@ jobs:
           else
             echo "mode=full" >> "$GITHUB_OUTPUT"
           fi
+          # does this run match the localization DLL (and so need ICU)?
+          if [ "${{ github.event_name }}" != "pull_request" ] || [ ! -f build/around.txt ] ||
+             grep -q '^modules/loc/' build/around.txt; then
+            echo "loc=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # ICU 4.4 is linked into the localization DLL as /GL code, so its functions only match
+      # with it in the link (modules/loc/libs/icu/lib.json, tools/libbuild.py). The official
+      # source is downloaded and checked against its SHA-256. The key changes only with the
+      # files that decide the build, and the .lib files are saved right after it, so a run
+      # that finds them here neither downloads nor compiles anything.
+      - name: Restore ICU
+        id: icu-cache
+        if: steps.plan.outputs.loc == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            build/loc/linklibs/icu/*.lib
+            build/loc/linklibs/icu/built.sha256
+          key: icu-v1-${{ hashFiles('modules/loc/libs/icu/lib.json', 'tools/libbuild.py', 'config.json') }}
+
+      - name: Build ICU
+        id: icu
+        if: steps.plan.outputs.loc == 'true'
+        timeout-minutes: 30
+        run: |
+          python tools/c5d.py --module loc lib build icu || {
+            echo "::warning::could not build ICU; localization functions that depend on it won't match in this run"
+            exit 0
+          }
+          echo "built=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save ICU
+        if: steps.icu.outputs.built == 'true' && steps.icu-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            build/loc/linklibs/icu/*.lib
+            build/loc/linklibs/icu/built.sha256
+          key: ${{ steps.icu-cache.outputs.cache-primary-key }}
 
       # each module with fingerprints; DIFFs are normal, a run that never got to its summary
       # (compile/link failure) fails the step

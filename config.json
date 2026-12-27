@@ -39,6 +39,12 @@
       "local_key": "msvc8_bin",
       "include": "INCLUDE",
       "about": "VS2005 SP1, for statically linked libraries built with it (modules/<id>/libs/*/lib.json). From Microsoft's Windows SDK for Vista Feb 2007 Update ISO: Setup/WinSDKCompiler-x86.msi"
+    },
+    "vc9": {
+      "version": "15.00.30729.01",
+      "local_key": "msvc_bin",
+      "include": "include",
+      "about": "VS2008 SP1, the compiler the game's own code uses (c5d setup)"
     }
   },
   "cflags": [

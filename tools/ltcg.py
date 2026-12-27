@@ -80,11 +80,12 @@ class LinkMap:
         return self._vas[i] if i < len(self._vas) else None
 
 
-def build(ctx, sources, include_syms, extra_objs=(), syms=None):
+def build(ctx, sources, include_syms, extra_objs=(), syms=None, archives=()):
     """Compile with /GL and link with /LTCG. Returns (dll_path, map_path). `extra_objs` are
     linked as they are: objects built elsewhere, such as a library compiled from its own
     source with its own compiler (tools/libbuild.py). `syms` ({name: original address})
-    lays out the placeholders for missing globals (see make_stubs)."""
+    lays out the placeholders for missing globals (see make_stubs). `archives` are .lib
+    files (paths or names) that go last on the command line."""
     out = ctx.build / "ltcg"
     out.mkdir(parents=True, exist_ok=True)
     import objcache
@@ -112,7 +113,8 @@ def build(ctx, sources, include_syms, extra_objs=(), syms=None):
     missing_prev = []
     rsp = out / "link.rsp"                      # thousands of objects overflow a command line
     for _attempt in range(3):
-        args = base[len(ctx.tool(ctx.link)):] + [ctx.wp(o) for o in objs] + extra
+        args = base[len(ctx.tool(ctx.link)):] + [ctx.wp(o) for o in objs] + extra + \
+            [ctx.wp(a) if isinstance(a, Path) else a for a in archives]
         rsp.write_text("\n".join(f'"{a}"' for a in args) + "\n")
         r = subprocess.run([*ctx.tool(ctx.link), f"@{ctx.wp(rsp)}"],
                            capture_output=True, text=True, env=ctx.env)
@@ -193,8 +195,12 @@ def our_extent(test_img, lmap, our_va, orig_size):
     end of its section minus the zero/int3 padding there (else switch tables after the code
     would be cut off). Never less than orig_size, so code ending in 00 bytes is kept.
     The next symbol only counts when it's in the same section: for the last function in
-    .text it's in another one, and reading that far would fail and lose the tables."""
+    .text it's in another one, and reading that far would fail and lose the tables.
+    The map also lists a function's own catch blocks (`__catch$<function>$0`), which sit
+    inside it: while the original goes on past one, so does ours."""
     nxt = lmap.next_after(our_va)
+    while nxt and nxt - our_va < orig_size and lmap.lookup(nxt)[0].startswith("__catch$"):
+        nxt = lmap.next_after(nxt)
     rva = our_va - test_img.image_base
     for _n, srva, vsize, _rawptr, rawsize in test_img.sections:
         if srva <= rva < srva + max(vsize, rawsize):
