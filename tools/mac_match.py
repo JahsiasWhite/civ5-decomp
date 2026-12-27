@@ -56,11 +56,33 @@ def sdk_names(module, image):
     return names
 
 
+def add_linux_names(module, rows, names):
+    path = module.names / "linux_vtables.csv"
+    if not path.is_file():
+        return
+    # scope_rows derives the RTTI owner, address point and slot from the verified Mac image.
+    slots = {int(r["entry"], 16): r["detail"] for r in rows
+             if r["evidence"] == "vtable" and not r["symbol"]}
+    with path.open(newline="") as f:
+        for row in csv.DictReader(f):
+            addr = int(row["address"], 16)
+            if addr not in slots or slots[addr] != row["detail"]:
+                raise ValueError(f"{path}: wrong Mac vtable for {addr:#x}")
+            export = row["linux_export"]
+            if row["linux_manifest"] != "5267780777055206315" or not re.fullmatch(r"_ZN[A-Za-z0-9_]+", export or ""):
+                raise ValueError(f"{path}: invalid Linux export evidence for {addr:#x}")
+            linkage = "_" + export  # Mach-O prefixes the reviewed Itanium name.
+            if addr in names and names[addr] != linkage:
+                raise ValueError(f"{path}: ambiguous identity for {addr:#x}")
+            names[addr] = linkage
+
+
 def game_references(module, exe, build, addresses):
     image = mac_scope.verified_image(exe, build)
     names = sdk_names(module, image)
     md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_64)
     rows = mac_scope.scope_rows(image, load_overrides(module.scope_overrides), md)
+    add_linux_names(module, rows, names)
     const = image.get_section("__TEXT", "__const")
     pool = bytes(const.content) if const is not None else b""
     md.detail = True

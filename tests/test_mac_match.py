@@ -145,3 +145,22 @@ def test_game_and_game_free_cli_agree(tmp_path):
     assert "Cannot read Mac executable" in run("match", "--addr", hex(addr), ok=False)
     source.write_text(code.replace("field + 3", "field + 4"))
     assert "DIFF " in run("match", "--fingerprints", ok=False)
+
+
+def test_reviewed_linux_names_require_the_mac_vtable():
+    root = ROOT / "modules/mac"
+    module = SimpleNamespace(names=root / "names")
+    with (root / "data/in-scope.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    names = {}
+    mac.add_linux_names(module, rows, names)
+    assert names[0x100454bb0] == "__ZN10ScrollAnim10UpdateAnimEf"
+    assert names[0x100aa6870] == "__ZN17FAudioSystemMiles21GetSpeakerConfigValueEi"
+    assert names[0x100acb2c0] == "__ZNK14FNetLobbySteam10IsBrowsingEv"
+
+    with pytest.raises(ValueError, match="ambiguous identity"):
+        mac.add_linux_names(module, rows, {0x100454bb0: "_other"})
+    scroll = next(r for r in rows if r["entry"] == "0x100454bb0")
+    scroll["detail"] = scroll["detail"].replace("slot 48", "slot 47")
+    with pytest.raises(ValueError, match="wrong Mac vtable"):
+        mac.add_linux_names(module, rows, {})
