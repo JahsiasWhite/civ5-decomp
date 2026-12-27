@@ -53,7 +53,7 @@ extern StringDictionary* g_pkStringDictionary_100c5144;
 extern int g_CurrentLangIdx_10009880;
 // The languages used so far.
 // src: GUESS (confidence: medium) [0x100c5ba0]
-extern std::vector<Language> g_kLanguages_100c5ba0;
+std::vector<Language> g_kLanguages_100c5ba0;
 // The data file handed to ICU.
 // src: GUESS (confidence: medium) [0x100c5140]
 extern char* g_pcICUData_100c5140;
