@@ -46,3 +46,6 @@
 0x10012470 ?setToUTF8@UnicodeString@icu_44@@AAEAAV12@ABVStringPiece@2@@Z
 0x10011f80 ?toUTF8@UnicodeString@icu_44@@QBEXAAVByteSink@2@@Z
 0x100118d0 ?copyFrom@UnicodeString@icu_44@@AAEAAV12@ABV12@C@Z
+0x100c3730 _pContext
+0x100c3734 _gHeapInUse
+0x100c3738 _pAlloc

@@ -17,6 +17,24 @@
    "old": "const int32_t StringPiece::npos;",
    "new": "",
    "why": "VC9 already defines it from the in-class initializer (LNK2005 otherwise)"
+  },
+  {
+   "file": "common/cmemory.c",
+   "old": "static const void     *pContext;",
+   "new": "const void     *pContext;",
+   "why": "the linker's map leaves out static variables, and the game's functions use this one directly"
+  },
+  {
+   "file": "common/cmemory.c",
+   "old": "static UMemAllocFn    *pAlloc;",
+   "new": "UMemAllocFn    *pAlloc;",
+   "why": "the linker's map leaves out static variables, and the game's functions use this one directly"
+  },
+  {
+   "file": "common/cmemory.c",
+   "old": "static UBool   gHeapInUse;",
+   "new": "UBool   gHeapInUse;",
+   "why": "the linker's map leaves out static variables, and the game's functions use this one directly"
   }
  ],
  "compiler": "vc9",

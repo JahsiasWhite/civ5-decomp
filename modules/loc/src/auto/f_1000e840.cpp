@@ -6,6 +6,18 @@
 #include <stdarg.h>
 #include <stdio.h>
 
+// c5d-review: the linker shares one _Xlen between all vectors. The copy for Language has only one
+// caller here, and the compiler then leaves out the stack alignment the shared one has, so this
+// goes to the copy for SharedString (the same code).
+// src: GUESS (confidence: low)
+struct SharedStrings_100041a0 : std::vector<Localization::SharedString> {
+    // src: GUESS (confidence: low)
+    static void ThrowTooLong() { _Xlen(); }
+};
+
+// src: LIB [0x100041a0]
+template <> inline void std::vector<Localization::Language>::_Xlen() { SharedStrings_100041a0::ThrowTooLong(); }
+
 namespace Localization {
 
 // src: EXE [0x100021d0]
