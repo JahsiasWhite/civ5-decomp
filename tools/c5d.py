@@ -769,6 +769,7 @@ def cmd_match(args):
                             args.flag or (), [libs[s] for s, _o in pf if s in libs], archives)
             linked.update(dict.fromkeys(g, res))
 
+    sizes = {n: size for _src, obj in per_file for n, size in obj.data_sizes().items()} if linked else {}
     lib_local = {}
     for idx, (src, obj) in enumerate(per_file):
         test_img, lmap = linked.get(idx, (None, None))
@@ -777,7 +778,7 @@ def cmd_match(args):
         if in_lib and not any(s.name in syms or s.name in local for s, *_ in obj.functions()):
             continue                     # a library file the binary links nothing from
         if lmap is not None:
-            lmap.by_name.prefer, lmap.local = prefer, local
+            lmap.by_name.prefer, lmap.local, lmap.sizes = prefer, local, sizes
         try:
             print(src.resolve().relative_to(ROOT))
         except ValueError:

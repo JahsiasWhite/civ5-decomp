@@ -142,6 +142,7 @@ class Section:
     data: bytes
     characteristics: int
     relocs: list = field(default_factory=list)
+    size: int = 0         # also for uninitialised data, which has no bytes in the file
 
 
 class CoffObject:
@@ -183,11 +184,26 @@ class CoffObject:
                 name = cstr(int(name[1:]))
             (_vs, _va, rawsize, rawptr, relptr, _lnptr,
              nrel, _nln, chars) = struct.unpack_from("<IIIIIIHHI", d, o + 8)
-            sec = Section(s + 1, name, d[rawptr:rawptr + rawsize] if rawptr else b"", chars)
+            sec = Section(s + 1, name, d[rawptr:rawptr + rawsize] if rawptr else b"", chars, size=rawsize)
             for r in range(nrel):
                 roff, rsym, rtype = struct.unpack_from("<IIH", d, relptr + 10 * r)
                 sec.relocs.append(Reloc(roff, self.symbols[rsym], rtype))
             self.sections[s + 1] = sec
+
+    def data_sizes(self):
+        """{name: size} of the global variables defined here: up to the next symbol in the
+        section, or its end (so it can include a few bytes of padding)."""
+        by_sec = {}
+        for s in self.symbols.values():
+            if s.section > 0 and not self.sections[s.section].characteristics & 0x20:   # not code
+                by_sec.setdefault(s.section, []).append(s)
+        out = {}
+        for secnum, syms in by_sec.items():
+            ends = sorted({s.value for s in syms} | {self.sections[secnum].size})
+            for s in syms:
+                if s.storage == 2:      # external; statics aren't in the linker's map
+                    out[s.name] = next((e for e in ends if e > s.value), s.value) - s.value
+        return out
 
     def functions(self):
         """Yield (symbol, section, start, end) for each function defined here."""
