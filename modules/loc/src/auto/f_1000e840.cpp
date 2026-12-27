@@ -93,7 +93,8 @@ CVLOCALIZATION_API bool Initialize(const wchar_t* wszICUData, Database::Connecti
             if (g_pcICUData_100c5140 != 0) {
                 DWORD dwRead = 0;
                 if (ReadFile(hFile, g_pcICUData_100c5140, kSize.LowPart, &dwRead, 0) == TRUE) {
-                    udata_setCommonData_44(g_pcICUData_100c5140, &eError);
+                    const void* pvData = g_pcICUData_100c5140;
+                    udata_setCommonData_44(pvData, &eError);
                     if (eError == U_ZERO_ERROR) {
                         bLoaded = true;
                     }
