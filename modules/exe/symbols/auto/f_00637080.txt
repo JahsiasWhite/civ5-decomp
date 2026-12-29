@@ -1,0 +1,7 @@
+0x00637080 ?GetCount@Effects_00637080@@QAEHPBUEmitter_00637080@@PBURequest_00637080@@PBURange_00637080@@@Z
+0x0048ca00 ?Range@Random_0048ca00@@QAEMMM@Z
+0x00889ed0 __ftol2_sse
+0x00939630 __imp__ceil
+0x00a1bc68 __real@00000000
+0x00a1bc50 __real@3f800000
+0x00a1bd88 __real@3c23d70a

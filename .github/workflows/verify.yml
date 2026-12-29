@@ -6,7 +6,7 @@
 # - pull requests: a check that fails if a function in the PR's files doesn't MATCH, or
 #   one in a file including a changed header stops matching
 # - main: fails if anything that matched before the push doesn't any more
-# - main (push, twice daily, or by hand): also sends the results to civ5decomp.com, which
+# - main (push, by hand, or twice daily if the commit hasn't passed yet): also sends the results to civ5decomp.com, which
 #   is what marks reported matches as verified. Needs the C5D_ADMIN_TOKEN secret.
 name: verify
 
@@ -35,12 +35,39 @@ on:
 permissions:
   contents: read
 
+# Scheduled runs have their own group, so they never cancel a merge's run.
 concurrency:
-  group: verify-${{ github.ref }}
+  group: verify-${{ github.ref }}${{ github.event_name == 'schedule' && '-scheduled' || '' }}
   cancel-in-progress: true
 
 jobs:
+  # Scheduled runs only: has this commit already passed here? If the lookup fails, match runs.
+  check:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      passed: ${{ steps.passed.outputs.passed }}
+    steps:
+      - name: Look for an earlier pass of this commit
+        id: passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # a pull request's run is partial, so it doesn't count
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/verify.yml/runs?head_sha=$GITHUB_SHA&branch=main&status=success" \
+            --jq '[.workflow_runs[] | select(.event != "pull_request")] | length') || n=0
+          if [ "$n" -gt 0 ]; then
+            echo "passed=true" >> "$GITHUB_OUTPUT"
+            echo "$GITHUB_SHA already passed; nothing to verify." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
   match:
+    needs: check
+    # check is skipped for every other event; that must not skip this job
+    if: ${{ !cancelled() && needs.check.outputs.passed != 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:

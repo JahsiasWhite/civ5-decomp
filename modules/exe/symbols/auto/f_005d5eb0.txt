@@ -1,0 +1,4 @@
+0x005d5eb0 ?GetWorldPlace@Context_005d5eb0@@QAEXABUVec2_005d5eb0@@AAU2@@Z
+0x0044d6f0 ?ScreenToWorld@StateUser_005d5eb0@@QAEXABUVec2_005d5eb0@@AAU2@@Z
+0x02ea142c ?g_uiWidth_005d5eb0@@3IA
+0x02ea1428 ?g_uiHeight_005d5eb0@@3IA

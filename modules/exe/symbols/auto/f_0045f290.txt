@@ -1,0 +1,3 @@
+0x0045f290 ?TrimRight@FStringA@@QAEXPBD@Z
+0x00460580 ?SetLength@FStringA@@IAEXI@Z
+0x009396b0 __imp__strchr

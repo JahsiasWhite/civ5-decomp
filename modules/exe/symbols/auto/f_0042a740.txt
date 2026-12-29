@@ -1,0 +1,2 @@
+0x0042a740 ?CancelAll@Base_0042a740@@QAGXXZ
+0x004391c0 ?Clear@List_004391c0@@SGXPAV1@@Z

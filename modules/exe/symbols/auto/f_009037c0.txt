@@ -1,0 +1,8 @@
+0x009037c0 ?CreateWriter_009037c0@@YAPAUWriter_00907510@@PBD_N@Z
+0x008f64c0 ?LogLastError_008f64c0@@YAXPBDH0@Z
+0x00b447c4 ?g_pfnAlloc_00b447c4@@3P6APAXPBDHHI@ZA
+0x00939240 __imp__CreateFileA@28
+0x00939248 __imp__CloseHandle@4
+0x00a03540 ?g_szFile_00a03540@@3QBDB
+0x00a0356c ?g_szFile_00a0356c@@3QBDB
+0x00a03560 ??_C@_0L@KLBPNCIB@CreateFile?$AA@

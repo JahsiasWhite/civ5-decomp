@@ -1,0 +1,9 @@
+0x00900790 ?GetReaderSize_00900790@@YA_NPAUFileReader_00900790@@PAH@Z
+0x00915270 ?Report_0091fae0@@YAXHHPBDH0ZZ
+0x00a01468 ?g_szNotNull_00a01468@@3QBDB
+0x00a014e8 ?g_szFile_00a014e8@@3QBDB
+0x00a01460 ??_C@_07BOELOBAC@SizeVar?$AA@
+0x00a01488 ??_C@_0CA@NDCIOOFC@?4?4?2win32_granny_file_reader?4cpp?$AA@
+0x00a014a8 ??_C@_08IKLPCCPI@?$CKSizeVar?$AA@
+0x00a014b4 ??_C@_08BHIEONMC@FileSize?$AA@
+0x00a014c0 ??_C@_0CG@PLLHIPBL@?$CFs?5?$CFI64d?5is?5out?5of?5range?5for?5int@
