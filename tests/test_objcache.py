@@ -115,3 +115,18 @@ def test_prune_keeps_what_other_modules_used_since_the_last_runs(tmp_path):
         os.utime(p, (now - hours * 3600,) * 2)
     assert objcache.prune(tmp_path) == (1, 1)
     assert [p.name for p in tmp_path.iterdir()] == ["other_module.obj"]
+
+
+def test_frozen_keys_are_the_same_and_only_cached_inside(tmp_path):
+    root = tree(tmp_path, {
+        "include/A.h": "struct A {};\n",
+        "src/auto/a.cpp": '#include "A.h"\n#include <windows.h>\n',
+        "src/auto/b.cpp": '#include "A.h"\n',
+    })
+    plain = [key(root, f"src/auto/{f}.cpp") for f in "ab"]
+    with objcache.frozen():
+        assert [key(root, f"src/auto/{f}.cpp") for f in "ab"] == plain
+        assert key(root, "src/auto/a.cpp", ["/c"]) != plain[0]
+        assert key(root, "src/auto/a.cpp") == plain[0]
+    touch(root / "include/A.h", "struct A { int x; };\n")
+    assert key(root, "src/auto/a.cpp") != plain[0]

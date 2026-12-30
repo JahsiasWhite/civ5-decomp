@@ -22,6 +22,7 @@ import subprocess
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
 from functools import lru_cache
 from pathlib import Path
 
@@ -36,7 +37,30 @@ HEADER_EXTS = {".h", ".hpp", ".hh", ".inl", ".inc"}
 INCLUDE_LINE = re.compile(rb"^[ \t]*#[ \t]*include\b(.*)$", re.M)
 INCLUDE_NAME = re.compile(rb'^[ \t]*(?:"([^"]+)"|<([^>]+)>)')
 SEARCH_FLAGS = ("/I", "-I", "/FI", "-FI")
+_compiling = threading.BoundedSemaphore(os.cpu_count() or 1)   # compiles at once, over all threads
+_memo = None                # inside frozen(): keys, include digests and header lookups done so far
 _pch_files = {}             # /Fp argument -> the PCH's local files (.pch, .obj)
+
+
+@contextmanager
+def frozen():
+    """Work each key out once inside this block. Only for a run during which the sources
+    and headers don't change (a match)."""
+    global _memo
+    outer, _memo = _memo, {}
+    try:
+        yield
+    finally:
+        _memo = outer
+
+
+def _once(what, fn):
+    memo = _memo
+    if memo is None:
+        return fn()
+    if what not in memo:
+        memo[what] = fn()
+    return memo[what]
 
 
 def register_pch(fp_arg, files):
@@ -71,7 +95,17 @@ def _read(path, _mtime, _size):
     return hashlib.sha256(data).digest(), data
 
 
+def _header(p, root):
+    """`p` resolved, or None when it isn't a file of the project."""
+    p = p.resolve()
+    return p if p.is_file() and root in p.parents else None
+
+
 def includes_digest(root, src):
+    return _once(("includes", str(root), str(src)), lambda: _includes_digest(root, src))
+
+
+def _includes_digest(root, src):
     """Digest of the project headers `src` reaches through #include, or None when they
     can't be worked out statically (a computed #include)."""
     root = Path(root).resolve()
@@ -96,8 +130,8 @@ def includes_digest(root, src):
             # that exists counts, not just the first, so a header found by another
             # route can't be missed (worst case: a few extra rebuilds).
             dirs = ([f.parent, src.parent] if quoted else []) + [inc_dir] + mod_inc
-            for p in {(d / name).resolve() for d in dirs}:
-                if not p.is_file() or root not in p.parents or p in seen:
+            for p in {_once(("header", d, name), lambda: _header(d / name, root)) for d in dirs}:
+                if p is None or p in seen:
                     continue                    # absent, toolchain header, or done
                 seen[p] = _file(p)[0]
                 todo.append(p)
@@ -108,6 +142,11 @@ def includes_digest(root, src):
 
 
 def key(root, compiler, flags, src):
+    return _once(("key", str(root), str(compiler), tuple(flags), str(src)),
+                 lambda: _key(root, compiler, flags, src))
+
+
+def _key(root, compiler, flags, src):
     h = hashlib.sha256()
     h.update(str(compiler).encode() + b"\0")
     h.update("\0".join(flags).encode() + b"\0")
@@ -143,7 +182,8 @@ def compile(cache_dir, root, tool_cmd, compiler, flags, src, env, winpath):
         return _mark(obj)
     tmp = cache_dir / f"{obj.stem}.{os.getpid()}.{threading.get_ident()}.tmp.obj"
     cmd = [*tool_cmd(compiler), *flags, f"/Fo{winpath(tmp)}", winpath(src)]
-    r = subprocess.run(cmd, capture_output=True, text=True, env=env)
+    with _compiling:
+        r = subprocess.run(cmd, capture_output=True, text=True, env=env)
     if r.returncode != 0:
         tmp.unlink(missing_ok=True)
         raise RuntimeError(r.stdout + r.stderr)

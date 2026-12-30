@@ -85,8 +85,9 @@ def build(ctx, sources, include_syms, extra_objs=(), syms=None, archives=()):
     linked as they are: objects built elsewhere, such as a library compiled from its own
     source with its own compiler (tools/libbuild.py). `syms` ({name: original address})
     lays out the placeholders for missing globals (see make_stubs). `archives` are .lib
-    files (paths or names) that go last on the command line."""
-    out = ctx.build / "ltcg"
+    files (paths or names) that go last on the command line. ctx.missing carries the
+    missing names over to the next build with this ctx, which saves it a failing link."""
+    out = ctx.build / "ltcg" / ctx.subdir
     out.mkdir(parents=True, exist_ok=True)
     import objcache
     jobs, pch_objs = [], []
@@ -110,7 +111,10 @@ def build(ctx, sources, include_syms, extra_objs=(), syms=None, archives=()):
 
     stub_obj = out / "stubs.obj"
     extra = []
-    missing_prev = []
+    missing_prev = ctx.missing
+    if missing_prev:
+        make_stubs(ctx, missing_prev, out / "stubs.asm", stub_obj, syms)
+        extra = [ctx.wp(stub_obj)]
     rsp = out / "link.rsp"                      # thousands of objects overflow a command line
     for _attempt in range(3):
         args = base[len(ctx.tool(ctx.link)):] + [ctx.wp(o) for o in objs] + extra + \
@@ -122,9 +126,9 @@ def build(ctx, sources, include_syms, extra_objs=(), syms=None, archives=()):
             return dll, mapf
         missing = sorted({a or b for a, b in UNRESOLVED_RE.findall(r.stdout)} - set(missing_prev))
         missing = sorted(set(missing) | set(missing_prev))
-        missing_prev = missing
-        if not missing:
+        if missing == missing_prev:         # nothing new to stub: another error
             raise RuntimeError(f"link failed:\n{r.stdout}{r.stderr}")
+        ctx.missing = missing_prev = missing
         make_stubs(ctx, missing, out / "stubs.asm", stub_obj, syms)
         extra = [ctx.wp(stub_obj)]
     raise RuntimeError(f"link still failing after stubbing:\n{r.stdout}")
