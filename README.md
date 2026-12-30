@@ -321,10 +321,11 @@ the first 40 lines of a source file to change its flags:
 // c5d-cflags: -/arch:SSE2 -/fp:fast      (remove flags)
 // c5d-cflags: +/Od                       (add flags)
 // c5d-cflags: -/GL                       (no link-time code generation for this file)
+// c5d-cflags: +/GL                       (link-time code generation, whatever gl_files.txt says)
 ```
 
-**`-/GL`: files the original compiled without `/GL`.** The match build compiles every file
-with `/GL` and links with `/LTCG`, but much of the original wasn't built that way. The
+**`-/GL`: files the original compiled without `/GL`.** The match build compiles files with
+`/GL` and links with `/LTCG`, but much of the original wasn't built that way. The
 binaries' Rich headers count the objects by compiler: the exe has 324 LTCG C++ objects
 against 444 plain ones (plus 349 built with VS2005), and the db DLL has no LTCG objects
 at all. In a plain object the code is final at compile time, so LTCG can't realign its
@@ -336,6 +337,16 @@ LTCG diff shows one of those effects: an extra `and esp, -8`, a callee's argumen
 into a register, or a call into another file inlined. In the db module, try it first.
 Checked on `db:0x10004510` (`SetSavePoint`) and exe `0x007680b0`: both match with it and
 didn't without it, and the full builds lose no other match.
+
+**`gl_files.txt`: which exe files use `/GL`.** Once the `/GL` code in a link passes a fixed
+total size, LTCG stops inlining some small library functions (`_Hashval`, the tree
+iterators' `_Inc`, ...) and about a hundred unrelated functions stop matching. So files that
+don't need `/GL` are kept out of it: from `0x00493000` up, where nearly all functions match
+without it, only the files listed in `modules/exe/data/gl_files.txt` are compiled with
+`/GL`; below that, all are. If a function above the border matches only with `/GL` (it takes
+or passes an argument in a register, or realigns the stack for no reason of its own), add its
+file to the list or give it `+/GL`, together with the files of the helpers it calls, and
+theirs: `/GL` code only adapts to functions that are `/GL` code too.
 
 **`// c5d-pch:`: files compiled through a precompiled header.** In the original, most calls
 to the C++ library's small members (`std::string::c_str` and `size`, the streams' `rdbuf`

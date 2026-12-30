@@ -5,6 +5,7 @@
                                   then export build/functions.csv
 """
 import argparse
+import functools
 import json
 import os
 import re
@@ -344,21 +345,48 @@ def flags_for(src, base):
             for tok in line.split("c5d-cflags:", 1)[1].split():
                 if tok.startswith("-") and tok[1:] in flags:
                     flags.remove(tok[1:])
-                elif tok.startswith("+"):
+                elif tok.startswith("+") and tok != "+/GL":     # /GL: see uses_gl
                     flags.append(tok[1:])
     return flags
 
 
 def uses_gl(src):
-    """False when the file's `// c5d-cflags:` line has `-/GL`: the LTCG build then
-    compiles it without /GL, so its code is fixed at compile time, as for the
-    original's objects that were not built with /GL (the Rich header counts them:
-    most of the exe's C++ objects and all of the db DLL's)."""
+    """False when the LTCG build compiles this file without /GL, so its code is fixed at
+    compile time, as for the original's objects that were not built with /GL (the Rich
+    header counts them: most of the exe's C++ objects and all of the db DLL's). The file's
+    `// c5d-cflags:` line decides with `-/GL` or `+/GL`; otherwise the module's
+    data/gl_files.txt does (see gl_rule)."""
     import pch
     for line in pch.directives(src):
-        if "c5d-cflags:" in line and "-/GL" in line.split("c5d-cflags:", 1)[1].split():
-            return False
-    return True
+        if "c5d-cflags:" in line:
+            toks = line.split("c5d-cflags:", 1)[1].split()
+            if "-/GL" in toks:
+                return False
+            if "+/GL" in toks:
+                return True
+    border, listed = gl_rule(M.data / "gl_files.txt")
+    named = re.fullmatch(r"f_([0-9a-f]{8})", Path(src).stem)
+    return border is None or not named or int(named[1], 16) < border or named[0] in listed
+
+
+@functools.lru_cache(maxsize=None)
+def gl_rule(path):
+    """(border, file names) from a module's data/gl_files.txt: f_<address> files from the
+    border up are compiled without /GL unless they're listed. LTCG stops inlining some
+    small library functions once a link has too much /GL code in all, so files that don't
+    need /GL are kept out of it. (None, ()) without the file: everything uses /GL."""
+    if not path.exists():
+        return None, frozenset()
+    border, listed = None, set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line.startswith("border "):
+            border = int(line.split()[1], 16)
+        elif line:
+            listed.add(line)
+    if border is None:
+        sys.exit(f"{path}: no `border 0x...` line")
+    return border, frozenset(listed)
 
 
 OBJ_CACHE = config.BUILD_ROOT / "objcache"   # shared by all workers and modules; see tools/objcache.py
