@@ -1,0 +1,2 @@
+0x10003ee0 ?_Destroy@?$vector@VSharedString@Localization@@V?$allocator@VSharedString@Localization@@@std@@@std@@IAEXPAVSharedString@Localization@@0@Z
+0x10004f60 ??$_Destroy_range@V?$allocator@VSharedString@Localization@@@std@@@std@@YAXPAVSharedString@Localization@@0AAV?$allocator@VSharedString@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z

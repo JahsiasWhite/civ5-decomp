@@ -1,0 +1,7 @@
+0x10006920 ??0PluralityChoiceSelector@Localization@@QAE@ABVParameterArgument@1@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@PBDI@Z
+0x100069f0 ?Matches@PluralityChoiceSelector@Localization@@UBE_NPBDI@Z
+0x10006a10 ?FormatBuf32_10006a10@Localization@@YAHAAY0CA@DPBDZZ
+0x1008929c ??_C@_05BGEKGIIP@other?$AA@
+0x10089270 ??_C@_0CK@NADGAGMC@conditional?5transform?5requires?5a@
+0x1008b164 ??_C@_0DF@FOHDFKOE@FormatTextkey?3?5Unsupported?5argum@
+0x100892a4 ??_C@_0DO@CHNLADOO@conditional?5transform?3?5End?5of?5st@

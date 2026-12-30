@@ -100,3 +100,16 @@ def test_shared_files_read_in_legacy_order(tmp_path, monkeypatch):
     monkeypatch.setattr(c5d, "M", m)
     # legacy order: f_00403000 (from 0x402000) then f_00405000 (from 0x401000): last wins
     assert c5d.load_symbols()["s"] == 0xa00000
+
+
+def test_lib_build_needs_no_game(monkeypatch):
+    # CI builds ICU with only the compiler in config.local.json
+    import c5d
+    monkeypatch.setattr(c5d, "CFG", {"msvc_bin": "cl"})
+
+    class Args:
+        action = "build"
+    c5d.require_setup("lib", Args())
+    Args.action = "identify"
+    with pytest.raises(SystemExit):
+        c5d.require_setup("lib", Args())

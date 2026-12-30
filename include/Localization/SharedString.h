@@ -11,12 +11,10 @@ class CVLOCALIZATION_API SharedString {
 public:
     // src: EXE [0x10007000]
     SharedString();
-    // user-written in the DLL (they copy the shared buffer pointer); declared here so
-    // the exported class doesn't get compiler-generated ones
-    SharedString(const SharedString& copy);
-    SharedString& operator=(const SharedString& other);
-    // src: EXE [0x10001000]
-    ~SharedString();
+    // src: EXE [0x10007020]
+    SharedString(const char* szText, unsigned int uiLength);
+    // The copy constructor [0x10007080], assignment [0x100070c0] and destructor [0x10001000]
+    // are the compiler's own.
 
     // src: EXE [0x10007130]
     const char* GetBuffer(unsigned int& ruiBufferLength) const;

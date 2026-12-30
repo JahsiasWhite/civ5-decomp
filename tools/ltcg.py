@@ -52,6 +52,7 @@ class LinkMap:
 
     def __init__(self, path):
         self.local = {}             # name -> original address, for the code being compared only
+        self.sizes = {}             # name -> size of the global variable, where known
         self.by_name = _Names()
         self.obj_of = {}
         items = set()
@@ -248,6 +249,10 @@ def make_resolver(name, our_va, extent, orig_va, test_img, orig_img, lmap, syms,
             if hint in local or hint in syms:
                 return hint if not addend else f"{hint}+0x{addend:x}", local.get(hint, syms.get(hint)) + addend
             return hint, None
+        # a member of a global object that the whole-program build addresses directly: the
+        # neighbour is right if the object reaches that far
+        if unreliable and delta < getattr(lmap, "sizes", {}).get(n, 0):
+            unreliable = False
         if unreliable:
             return f"0x{value:08x}", None
         if n in local or n in syms:

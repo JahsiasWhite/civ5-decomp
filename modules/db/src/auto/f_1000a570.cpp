@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc +/GS-
+// c5d-cflags: -/GL -/EHsc +/GS-
 // src: GUESS (confidence: low)
 struct XmlNode_100097c0
 {

@@ -18,6 +18,7 @@ public:
         TYPE_DOUBLE = 4,
         TYPE_STRING = 5
     };
+    ParameterArgument() : m_spString(), m_uiCount(1), m_eType((Type)0) {}
     ParameterArgument(int value) : m_spString(), m_uiCount(1), m_eType(TYPE_INT) { m_value.i = value; }
     ParameterArgument(__int64 value) : m_spString(), m_uiCount(1), m_eType(TYPE_INT64) { m_value.i64 = value; }
     ParameterArgument(float value) : m_spString(), m_uiCount(1), m_eType(TYPE_FLOAT) { m_value.f = value; }
@@ -30,6 +31,19 @@ public:
         m_value = other.m_value;
         m_uiCount = other.m_uiCount;
         return *this;
+    }
+
+    // The value as a whole number; 0 for text.
+    // src: GUESS (confidence: low)
+    int ToInteger() const {
+        int iValue = 0;
+        switch (m_eType) {
+        case TYPE_INT: iValue = m_value.i; break;
+        case TYPE_INT64: iValue = (int)m_value.i64; break;
+        case TYPE_FLOAT: iValue = (int)m_value.f; break;
+        case TYPE_DOUBLE: iValue = (int)m_value.d; break;
+        }
+        return iValue;
     }
 
     // src: GUESS (confidence: medium)

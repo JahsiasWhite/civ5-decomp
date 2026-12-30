@@ -24,3 +24,15 @@
 0x1000e3d0 0x1000e6c9  # auto (c5d boundaries): entries inside it: 0x1000e6a3
 0x1000f590 0x1000f8bd  # auto (c5d boundaries): entries inside it: 0x1000f890
 0x10004a50 0x10004c94  # list _Insert_n (vector of list iterators): its catch handler at 0x10004b9d is inside it, more of it follows
+0x10003860 0x1000388e new  # handler of the "currency" parameter style: only its address is used, in the style table
+0x100038c0 0x100038ee new  # handler of the "percent" parameter style: only its address is used, in the style table
+0x100038f0 0x1000391e new  # handler of the "roman" parameter style: only its address is used, in the style table
+0x10003920 0x1000394e new  # handler of the "spellout" parameter style: only its address is used, in the style table
+0x10003950 0x1000397e new  # handler of the "ordinal" parameter style: only its address is used, in the style table
+0x10003980 0x100039ae new  # handler of the "upper" parameter style: only its address is used, in the style table
+0x100039b0 0x100039de new  # handler of the "lower" parameter style: only its address is used, in the style table
+0x100039e0 0x10003a0e new  # handler of the "title" parameter style: only its address is used, in the style table
+0x10003a10 0x10003a3e new  # handler of the "textkey" parameter style: only its address is used, in the style table
+0x10003a40 0x10003a70 new  # handler of the "gender" parameter style: only its address is used, in the style table
+0x10003a70 0x10003ab0 new  # handler of the "plural" parameter style: only its address is used, in the style table
+0x100069f0 0x10006a0f new  # PluralityChoiceSelector::Matches: only reached through its virtual table

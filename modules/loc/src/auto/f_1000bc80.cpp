@@ -1,3 +1,4 @@
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 // src: GUESS (confidence: high) [0x1000bc80]
 #include <string>
 

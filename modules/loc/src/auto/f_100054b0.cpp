@@ -1,3 +1,4 @@
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 #include <string>
 
 // The localization DLL's copy of the string-keyed hash maps' traits: FNV-1 over a

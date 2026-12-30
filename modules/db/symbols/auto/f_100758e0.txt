@@ -1,0 +1,9 @@
+0x100758e0 ?ReadDelete@XMLSerializer@Database@@AAE_NPAVXmlElement_10076390@@AAVResultsCache@2@PBDI@Z
+0x100799f4 ??_C@_04JKMOGLEG@?5?$DN?5?$DP?$AA@
+0x1007e638 ??_C@_05LFNOAECD@?5AND?5?$AA@
+0x10082404 ??_C@_01ICJEACDI@?$DL?$AA@
+0x1008246c ??_C@_07HEBAGGGB@?5WHERE?5?$AA@
+0x10082500 ??_C@_0FB@FMKHIBKP@There?5was?5an?5error?5executing?5the@
+0x10082554 ??_C@_0N@LFKDCHID@DELETE?5FROM?5?$AA@
+0x10082564 ??_C@_0DO@EPFDCECD@There?5is?5a?5size?5mismatch?5between@
+0x100825a8 ??_C@_0ED@PCKMMGCB@Duplicate?5column?5names?5detected?5@

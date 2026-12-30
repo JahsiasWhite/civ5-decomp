@@ -816,6 +816,7 @@ def _match(args):
             linked = link()
         lap("link")
 
+    sizes = {n: size for _src, obj in per_file for n, size in obj.data_sizes().items()} if linked else {}
     lib_local = {}
     for idx, (src, obj) in enumerate(per_file):
         test_img, lmap = linked.get(idx, (None, None))
@@ -824,7 +825,7 @@ def _match(args):
         if in_lib and not any(s.name in syms or s.name in local for s, *_ in obj.functions()):
             continue                     # a library file the binary links nothing from
         if lmap is not None:
-            lmap.by_name.prefer, lmap.local = prefer, local
+            lmap.by_name.prefer, lmap.local, lmap.sizes = prefer, local, sizes
         try:
             print(src.resolve().relative_to(ROOT))
         except ValueError:
@@ -1694,6 +1695,8 @@ def require_setup(cmd, args=None):
         if not CFG.get("msvc_bin"):
             sys.exit("msvc_bin not set: run `python tools/c5d.py setup` (or set it in config.local.json)")
         return                              # fingerprint mode needs only the compiler
+    if cmd == "lib" and args.action == "build":
+        return                              # needs only its compiler (libbuild checks); CI has no game
     missing = config.missing_machine_keys(CFG)
     if missing:
         sys.exit(f"not set up yet ({', '.join(missing)} missing): run `python tools/c5d.py setup`")

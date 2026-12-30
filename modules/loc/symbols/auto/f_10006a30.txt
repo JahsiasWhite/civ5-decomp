@@ -1,0 +1,17 @@
+0x1008b324 ??_7PluralityRule0_1008b324@Localization@@6B@
+0x1008b32c ??_7PluralityRule1_1008b32c@Localization@@6B@
+0x1008b334 ??_7PluralityRule2_1008b334@Localization@@6B@
+0x1008b33c ??_7PluralityRule3_1008b33c@Localization@@6B@
+0x1008b344 ??_7PluralityRule4_1008b344@Localization@@6B@
+0x1008b34c ??_7PluralityRule5_1008b34c@Localization@@6B@
+0x1008b354 ??_7PluralityRule6_1008b354@Localization@@6B@
+0x1008b35c ??_7PluralityRule7_1008b35c@Localization@@6B@
+0x1008b364 ??_7PluralityRule8_1008b364@Localization@@6B@
+0x1008b36c ??_7PluralityRule9_1008b36c@Localization@@6B@
+0x1008b374 ??_7PluralityRule10_1008b374@Localization@@6B@
+0x1008b37c ??_7PluralityRule11_1008b37c@Localization@@6B@
+0x1008b384 ??_7PluralityRule12_1008b384@Localization@@6B@
+0x1008b38c ??_7PluralityRule13_1008b38c@Localization@@6B@
+0x1008b394 ??_7PluralityRule14_1008b394@Localization@@6B@
+0x1008b39c ??_7PluralityRule15_1008b39c@Localization@@6B@
+0x10006a30 ?CreatePluralityRule_10006a30@Localization@@YAPAVIPluralityRule@1@H@Z

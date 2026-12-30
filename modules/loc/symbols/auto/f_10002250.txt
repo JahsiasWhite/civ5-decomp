@@ -1,0 +1,3 @@
+0x10002250 ??0ParameterArgument@Localization@@QAE@ABVString@1@@Z
+0x10008ae0 ??0String@Localization@@QAE@ABV01@@Z
+0x1008799c ??2@YAPAXI@Z

@@ -137,6 +137,35 @@ def test_our_extent_reads_past_own_catch_blocks():
     assert ltcg.our_extent(Image(), Map(), 0x10001000, 0x40) == 0x40      # the original ends there
 
 
+def test_reference_into_a_global_object():
+    from types import SimpleNamespace
+    import ltcg
+    img = SimpleNamespace(imports=lambda: {})
+    names = {0x5000: "g_table", 0x5040: "g_next"}
+
+    def lookup(va):
+        base = max(a for a in names if a <= va)
+        return names[base], va - base
+    lmap = SimpleNamespace(lookup=lookup, local={}, sizes={"g_table": 0x2c})
+    resolve = ltcg.make_resolver("f", 0x1000, 0x10, 0x9000, img, img, lmap, {"g_table": 0x7000}, {})
+    assert resolve(0x5000) == ("g_table", 0x7000)
+    assert resolve(0x5008) == ("g_table+0x8", 0x7008)
+    assert resolve(0x502c)[1] is None                 # past its end: could be a file static
+    lmap.sizes = {}
+    assert resolve(0x5008)[1] is None                 # size unknown
+
+
+def test_sizes_of_global_variables():
+    import binfmt
+    S = binfmt.Symbol
+    obj = object.__new__(binfmt.CoffObject)
+    obj.sections = {1: binfmt.Section(1, ".text", b"", 0x60000020, size=9),
+                    2: binfmt.Section(2, ".bss", b"", 0xc0000080, size=0x40)}
+    obj.symbols = dict(enumerate([S(0, "f", 0, 1, 0x20, 2), S(1, ".bss", 0, 2, 0, 3), S(2, "g_a", 0, 2, 0, 2),
+                                  S(3, "s_b", 0x2c, 2, 0, 3), S(4, "g_c", 0x30, 2, 0, 2), S(5, "ext", 0, 0, 0, 2)]))
+    assert obj.data_sizes() == {"g_a": 0x2c, "g_c": 0x10}
+
+
 def test_target_of_relocated_fields():
     import libbuild
 

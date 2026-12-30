@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
+// c5d-cflags: -/Ob1 -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
 // std::vector<String::Argument>::insert, instantiated by the String::PushArgument
 // overloads. An explicit instantiation here changes LTCG's codegen, so none.
 #define CVLOCALIZATION_API __declspec(dllexport)

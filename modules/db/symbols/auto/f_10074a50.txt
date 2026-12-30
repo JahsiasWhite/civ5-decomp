@@ -1,0 +1,17 @@
+0x10074a50 ?ReadUpdate@XMLSerializer@Database@@AAE_NPAVXmlElement_10076390@@AAVResultsCache@2@PBDI@Z
+0x1007e638 ??_C@_05LFNOAECD@?5AND?5?$AA@
+0x10082340 ??_C@_0DB@JNJOIEJL@?$DMUpdate?$DO?5element?5requires?5a?5chil@
+0x10082374 ??_C@_0DL@DNJDKJDG@Could?5not?5determine?5data?5type?5fo@
+0x100823b0 ??_C@_0FB@JBEGFOHN@There?5was?5an?5error?5executing?5the@
+0x10082404 ??_C@_01ICJEACDI@?$DL?$AA@
+0x10082408 ??_C@_0DH@LOFDHEM@?$DMWhere?$DO?5needs?5at?5least?5one?5attri@
+0x10082440 ??_C@_0CM@OPKIINOA@Duplicate?5?$DMWhere?$DO?5elements?5are?5n@
+0x1008246c ??_C@_07HEBAGGGB@?5WHERE?5?$AA@
+0x10082474 ??_C@_05LFPDHOHC@Where?$AA@
+0x1008247c ??_C@_0DF@BKINNEHA@?$DMSet?$DO?5Needs?5at?5least?5one?5attribu@
+0x100824b4 ??_C@_0CK@HHEJAJI@Duplicate?5?$DMSet?$DO?5elements?5are?5not@
+0x100824e0 ??_C@_01BJJEKLCA@?$CC?$AA@
+0x100824e4 ??_C@_05KHEKJJMF@?$CC?5?$DN?5?$DP?$AA@
+0x100824ec ??_C@_03CEMDFJG@Set?$AA@
+0x100824f0 ??_C@_07PCCOPOHM@UPDATE?5?$AA@
+0x100824f8 ??_C@_05GENJOELA@?5SET?5?$AA@
