@@ -1,0 +1,10 @@
+0x00603010 ?OnEvent_00603010@HandlerSet_00603e40@@QAEXH@Z
+0x004e0910 ?Close@Owner_004e1fe0@@QAEXABIABH@Z
+0x005fd8c0 ?AtHex@CellGrid_005fae90@@QAEAAUCell_005fae90@@ABUHexVector_004c0190@@@Z
+0x005fae90 ?At@CellGrid_005fae90@@QAEAAUCell_005fae90@@UCoord_004b68e0@@@Z
+0x005faa50 ?RemoveAt@SlotList_005faa50@@QAEXI@Z
+0x005fe070 ?Mark@TripleMarks_005fe070@@QAEXABUTriple_005fe070@@E@Z
+0x0064b6d0 ?Add@Commands_0064b6d0@@QAEXPBUBlock_0064b6d0@@0H@Z
+0x005553e0 ?IsHexInside@Grid_005553e0@@QBE_NABUHexVector_004c0190@@@Z
+0x005fc750 ?AtHex@Grid_005fc750@@QAEAAFABUHexVector_004c0190@@@Z
+0x00b562f8 ?g_kObject_00b562f8@@3VOwner_004e1fe0@@A

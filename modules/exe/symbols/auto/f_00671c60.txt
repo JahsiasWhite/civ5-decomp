@@ -1,0 +1,5 @@
+0x00671c60 ?IsReady@Slot_00672ef0@@QAE_NH@Z
+0x0049a900 ?_Insert_n@?$vector@DV?$Al_0049b5f0@D@@@std@@IAEXV?$_Vector_const_iterator@DV?$Al_0049b5f0@D@@@2@IABD@Z
+0x0049b440 ?Begin@Records_0049b590@@QAEPAURecord_0049b590@@XZ
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

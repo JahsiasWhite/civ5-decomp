@@ -1,0 +1,5 @@
+0x005c8250 ?RefreshLayer@Stepper_005ca080@@QAEXH@Z
+0x007e1340 ?SetAndGet160_007e1340@Unk_008cfd50@@QAEHH@Z
+0x0084d8c0 ?Unmap_0084d8c0@Unk_008cfd50@@QAEXH@Z
+0x04daec48 ?g_akStates_007e1df0@@3QBUResource_007e1df0@@B
+0x0080e73c _D3DXMatrixMultiply@12

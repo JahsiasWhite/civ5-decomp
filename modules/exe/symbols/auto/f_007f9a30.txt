@@ -1,0 +1,6 @@
+0x007f9a30 ?StepExtra_007f9a30@@YAXPAUItem_007fa6d0@@@Z
+0x007fdcc0 ?GetOffset_00897c30@@YAPADPAD@Z
+0x007fbb10 ?Copy124To12c_007fbb10@@YAXPAUUnk_007fbb10@@@Z
+0x007fbb70 ?UnkStateHolder_GetField12C@@YAHPAUUnkStateHolder@@@Z
+0x007fbb40 ?Pop12c_007fbb40@@YAXPAUUnk_007fbb40@@@Z
+0x00889ce8 _memcpy

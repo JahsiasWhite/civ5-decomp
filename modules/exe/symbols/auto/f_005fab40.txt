@@ -1,0 +1,3 @@
+0x005fab40 ??0Noise_005fab40@@QAE@XZ
+0x00967458 __real@3ab78034
+0x00939624 __imp__rand

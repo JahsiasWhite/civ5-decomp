@@ -1,0 +1,5 @@
+0x004d7860 ?CacheGlyph@GdiFont_004d7860@@QAEHG@Z
+0x0093920c __imp__GetCharABCWidthsI@20
+0x00939210 __imp__GetCharWidthI@20
+0x0093920c __imp__GetCharABCWidthsI@20
+0x00939210 __imp__GetCharWidthI@20

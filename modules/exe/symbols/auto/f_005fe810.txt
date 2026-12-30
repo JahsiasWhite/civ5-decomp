@@ -1,0 +1,9 @@
+0x005fe810 ?UpdateMarkers@World_005fe770@@QAEXH@Z
+0x0080e76c _D3DXMatrixTranslation@16
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x00c16574 ?g_pkGround_00c16574@@3PAVGround_00637530@@A
+0x0050d520 ?GetHeight@Ground_00637530@@QAEMPBUVec2_006416a0@@@Z
+0x00a1bc50 __real@3f800000
+0x00939624 __imp__rand
+0x00939414 __imp__InterlockedExchangeAdd@8

@@ -1,0 +1,7 @@
+0x0057e1f0 ?DrawRange@Drawer_0057e1f0@@QAEXPBURange_0057df80@@PAUPackage_0057df80@@PBDHPBII_NF@Z
+0x0082ca90 ?CopyRecord@Renderer_0057e1f0@@QAEXPAPAURecord_0057e1f0@@PAII@Z
+0x0082a0e0 ?ReleaseHandle@Renderer_0057e1f0@@QAEHI@Z
+0x02ea1430 ?g_pkRenderer_0057e1f0@@3PAVRenderer_0057e1f0@@A
+0x00832e00 ?Push@Queue_0057e1f0@@QAEXIHH@Z
+0x0057df80 ?Upload@Drawer_0057e1f0@@QAEXPAUPackage_0057df80@@PBURange_0057df80@@PBD@Z
+0x0057e140 ?Bind@Drawer_0057e1f0@@QAEXPAUPackage_0057df80@@PBURange_0057df80@@PBDM@Z

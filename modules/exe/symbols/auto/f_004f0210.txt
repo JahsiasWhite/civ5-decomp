@@ -1,0 +1,4 @@
+0x004f0210 ?MakeHexCorners_004f0210@@YAXM@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x00b75e18 ?g_akCorners_00b75e18@@3PAUVertex_004f2e30@@A

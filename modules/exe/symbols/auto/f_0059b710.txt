@@ -1,0 +1,9 @@
+0x0059b710 ?Start_0059b710@Object_00599de0@@QAEXXZ
+0x00823180 ?CreateBuffers@Renderer_004dd3c0@@QAEPAUBuffers_004dd3c0@@HHHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVRenderer_004dd3c0@@A
+0x00599d70 ?Init@Pool_00599d70@@QAEXXZ
+0x00596410 ?ReadSettings@Forests_00596410@@QAEXXZ
+0x00595910 ?SetDefaultFileNames@FeatureArt_00595910@@QAEXXZ
+0x0059b3b0 ?LoadModels_0059b710@Object_00599de0@@SAXXZ
+0x00599080 ?MakeMeshes_00599080@Layout_00599ee0@@QAEXXZ
+0x00597d00 ?LoadTiles@Forest_00597d00@@QAEXXZ

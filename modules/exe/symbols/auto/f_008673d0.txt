@@ -1,0 +1,15 @@
+0x008673d0 ?_Insert_n@?$vector@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@std@@IAEXV?$_Vector_const_iterator@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@2@IABQBUKey_00867e90@@@Z
+0x004da4f0 ?_Xlen@?$vector@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@std@@KAXXZ
+0x00851b20 ?_Ufill@?$vector@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@std@@IAEPAPBUKey_00867e90@@PAPBU3@IABQBU3@@Z
+0x00783030 ??$_Umove@PAPBUKey_00867e90@@@?$vector@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@std@@IAEPAPBUKey_00867e90@@PAPBU2@00@Z
+0x0040e6f0 ??$fill@PAPBUKey_00867e90@@PBU1@@std@@YAXPAPBUKey_00867e90@@0ABQBU1@@Z
+0x0040e710 ??$_Unchecked_move_backward@PAPBUKey_00867e90@@PAPBU1@@stdext@@YAPAPBUKey_00867e90@@PAPBU1@00@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00939800 __imp__memmove_s

@@ -1,0 +1,5 @@
+0x00685a30 ?OnCursorChanged@CursorOwner_00686250@@QAEXXZ
+0x006c4dc0 ?SetTextures@Scaler_006c38e0@@QAEXPAUTexture_006871e0@@0@Z
+0x00684650 ?MakeFlipAnim_00684650@Control_006855a0@@SAPAV1@XZ
+0x0069b830 ?ReleaseChild@ControlBase@@QAEXPAV1@@Z
+0x00699fd0 ?SetOffsetVal@ControlBase@@QAEXMM@Z

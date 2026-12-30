@@ -1,0 +1,11 @@
+0x00625f80 ?GetCityName@Effects_006265e0@@AAEPBDPBM@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00c165a0 ?g_kScreenMatrix_0050d010@@3UD3DXMATRIX@@A
+0x004c0200 ?RoundHexes_004c0200@@YAPAUHexPoint_004c0200@@PAU1@PBU1@I@Z
+0x00c16574 ?g_pkMapper_00c16574@@3PAVScreenMapper_00625f80@@A
+0x00c166e0 ?g_kMap_00c166e0@@3UHexMatrix_004c0190@@A
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x00a1bc50 __real@3f800000
+0x00968e6c ??_C@_04MDFNIDFC@DIRT?$AA@

@@ -1,0 +1,7 @@
+0x0079ccf0 ??1Pool_0079cbe0@@QAE@XZ
+0x00a1744c ??_7Channel_00782640@@6B@
+0x00a1742c ??_7StreamSocket_0042e500@@6B@
+0x00421f40 ?Clear@Table_00421f40@@QAEXXZ
+0x0042e050 ?Close@StreamSocket_0042e500@@QAEXXZ
+0x00420c70 ??1Owner_00420cd0@@QAE@XZ
+0x00420cd0 ?CloseAll@Owner_00420cd0@@QAEXXZ

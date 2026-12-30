@@ -1,0 +1,7 @@
+0x00567a60 ?PlaceTree@InstanceDrawer_005030b0@@QAEXHPAUMesh_004f5b80@@H@Z
+0x004dadf0 ?FindNext@NodeIter_0043e7d0@@QAEHXZ
+0x004dad90 ?NextValid@Host_0043e7d0@@QAE?AUNodeIter_0043e7d0@@H@Z
+0x00566fb0 ?Place@InstanceDrawer_005030b0@@QAEXPAUSceneInstance_005030b0@@0H@Z
+0x00567010 ?PlaceRoot@InstanceDrawer_005030b0@@QAEXPAUSceneInstance_005030b0@@H@Z
+0x0084b570 ?Draw_0084b570@InstanceDrawer_005030b0@@QAEXPAUSceneInstance_005030b0@@0H@Z
+0x0080e73c _D3DXMatrixMultiply@12

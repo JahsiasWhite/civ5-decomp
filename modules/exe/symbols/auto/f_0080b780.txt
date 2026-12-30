@@ -1,0 +1,4 @@
+0x0080b780 ?PoolCallback_0080b780@@YAXPAUEventOwner_0080daa0@@M@Z
+0x0080ddb0 ?AdvanceAnim_008a7d00@@YAXPAUAnimPlayer_008a7d00@@M@Z
+0x0080daa0 ?FireTimedEvents_0080daa0@@YAXPAUEventOwner_0080daa0@@@Z
+0x009c7c70 __real@c008000000000000

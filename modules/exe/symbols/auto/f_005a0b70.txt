@@ -1,0 +1,4 @@
+0x005a0b70 ?Method_005a0b70@Inner_0059c960@@QAEXH@Z
+0x005a0740 ?SetConstants@Ground_005a0740@@QAEXH@Z
+0x0085c750 ?SetFrame_005a0b70@Owner_0085c400@@QAEXH@Z
+0x00a1bd44 __real@42800000

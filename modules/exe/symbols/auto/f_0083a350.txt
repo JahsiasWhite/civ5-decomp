@@ -1,0 +1,5 @@
+0x0083a350 ?Test@Frustum_00581a10@@QAEHPBXH@Z
+0x0083a130 ?GetCorners@Volume_0083a130@@QBEXPAUVec3_00835350@@@Z
+0x0080e7a2 _D3DXPlaneFromPoints@16
+0x008e6c02 _D3DXPlaneFromPointNormal@12
+0x009c8d20 ?g_akEdges_009c8d20@@3QBUEdge_0083a350@@B

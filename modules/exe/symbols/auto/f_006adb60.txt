@@ -1,0 +1,5 @@
+0x006adb60 ?CalculateInternals@PullDownControl@@QAEXXZ
+0x00699ac0 ?ReprocessAnchoring@ControlBase@@QAEXXZ
+0x006b75c0 ?CalculateSize@StackControl@@QAEXXZ
+0x006b4380 ?CalculateInternalSize@ScrollPanelControl@@QAEXXZ
+0x006a8180 ?UpdateGrid@GridControl@@QAEXXZ

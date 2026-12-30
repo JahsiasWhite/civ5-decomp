@@ -1,0 +1,11 @@
+0x00688560 ?SetUp@Cursors_006867f0@@QAEXXZ
+0x00684590 ?Acquire@PoolObject_00b243e0@@SAPAV1@XZ
+0x00679750 ?FindLabel@Menu_004bb630@@QAEPAVLabel_004bb630@@PBD@Z
+0x00492c90 ?Find@Registry_006654e0@@QAEPAUScreen_006654e0@@H@Z
+0x00b49338 ?g_pEngineOwner_00b49338@@3PAVRegistry_006654e0@@A
+0x02ea20f8 ?g_iHardwareCursor_0067cca0@@3HA
+0x0067c9e0 ?OnCursorMessage_0067c9e0@@YAXXZ
+0x006873f0 ?PostNetSession_006873f0@@YAXH@Z
+0x00685a30 ?OnCursorChanged@Cursors_006867f0@@QAEXXZ
+0x00971c1c ??_C@_0BB@MMPAKFMH@YieldIconManager?$AA@
+0x00a2b690 __real@c1c80000

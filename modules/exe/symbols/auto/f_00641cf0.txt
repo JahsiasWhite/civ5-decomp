@@ -1,0 +1,6 @@
+0x00641cf0 ?PostUnit@Battle_00643920@@QAEXPBUUnit_00641cf0@@@Z
+0x0063abe0 ?Post@Players_0063abe0@@QAEXABUKey_0063abe0@@HM@Z
+0x0061b520 ?IsValid@Handle_0061b520@@QBEHXZ
+0x00640e90 ?Post@Handle_00640e90@@QBEXABUArguments_00640e90@@H@Z
+0x0063a0b0 ?Post@Handle_0063a0b0@@QBEXABUArguments_0063a0b0@@H@Z
+0x00635fe0 ?GetEntry@EntryTable_00722720@@QAEPAUEntry_00722720@@H@Z

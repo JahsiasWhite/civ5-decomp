@@ -1,0 +1,8 @@
+0x005fc360 ?GetCornerPlace@Grids_005fc010@@QBE?AUCornerPlace_005fc360@@ABUHexCorner_005fc360@@@Z
+0x005fa7d0 ?GetCell@Map_006122e0@@QAE?AUCell_006122e0@@UVec2_006122e0@@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0096721c ?g_akCornerPairs_005fe110@@3QBUCornerPair_005fe110@@B
+0x00a2ed60 ?g_kTable_00a2ed60@@3USharedTable_004c9ef0@@A
+0x009516d0 __real@3eaaaaab
+0x009516dc __real@3f5db22d
+0x00a1bcd0 __mask@@NegFloat@

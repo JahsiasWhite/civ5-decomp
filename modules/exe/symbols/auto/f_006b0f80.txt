@@ -1,0 +1,10 @@
+0x006b0f80 ?UpdateLayout_006b0f80@GridControl_006b0f80@@QAEXXZ
+0x005e8970 ??0Layout_005e87e0@@QAE@ABUSize_005e8690@@00@Z
+0x005e9b10 ?Init@Grid_005e9b10@@QAEXABUSize_005e9b10@@ABUFill_005e9b10@@@Z
+0x005e8770 ??0ZeroValue_0057b700@@QAE@XZ
+0x00a2e3a4 ?g_kHexSize_00a2e3a4@@3USize_005e8690@@B
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x005e97a0 ?Open@Pictures_005e97a0@@QAEXPAVConnection@Database@@@Z
+0x005e8690 ?Create@ReplayRenderer_005e8690@@QAEXABUSize_005e8690@@@Z
+0x006c3890 ?SetSource@Image_006c3890@@QAEXH@Z
+0x0069a930 ?UpdateLayout@LuaContext@@QAEXXZ

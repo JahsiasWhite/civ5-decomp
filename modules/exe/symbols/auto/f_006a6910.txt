@@ -1,0 +1,5 @@
+0x006a6910 ?SetCorners@Meter_006a8390@@QAEXPBUPoint2_0069b1b0@@PBM1HPBUVec4_006a8390@@@Z
+0x007e1510 ?Lock@ConstantsUser_006a6910@@QAEHPAUCmdBuf_008cfdc0@@@Z
+0x02c5e040 ?g_pTexture_02c5e040@@3PAVTextureRef_00580e70@@A
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x0085b020 ?Unlock@ConstantsUser_006a6910@@QAEXXZ

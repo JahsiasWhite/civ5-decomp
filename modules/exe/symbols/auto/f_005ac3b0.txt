@@ -1,0 +1,5 @@
+0x005ac3b0 ?Update@Clouds_005ac3b0@@QAEXM@Z
+0x00c271f0 ?g_iA_00c271f0@@3HA
+0x00c271f4 ?g_iB_00c271f4@@3HA
+0x00c271f8 ?g_iC_00c271f8@@3HA
+0x00c271fc ?g_iD_00c271fc@@3HA

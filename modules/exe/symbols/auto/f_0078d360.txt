@@ -1,0 +1,13 @@
+0x0078d360 ?DrawNearMouse@View_0078b490@@QAEXXZ
+0x0078cff0 ?FindMainKind@View_0078b490@@QAEHPBURect_0078b490@@H@Z
+0x0078b490 ?DrawKind@View_0078b490@@QAEXHPBURect_0078b490@@PA_N@Z
+0x00786d90 ?GetKind@View_0078b490@@QAEHPAVSource_00786d90@@HH_N@Z
+0x0078abb0 ?DrawOne@View_0078b490@@QAEXHHHH@Z
+0x006c7f00 ?CreateHandle_00423c50@@YA?AUHandle_00423c50@@XZ
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x007907f0 ?Set@Table_007898b0@@QAEXPBHPBM@Z
+0x00790810 ?SetParams@Table_007898b0@@QAEXPBHPBUParams_00790810@@@Z
+0x00790830 ?SetHover@Table_007898b0@@QAEXPBHPB_N@Z
+0x02c63570 ?g_kTable_007898b0@@3VTable_007898b0@@A
+0x007883a0 ?erase@?$_Tree@V?$_Tmap_traits@HUV788770@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUV788770@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x00a1bc50 __real@3f800000

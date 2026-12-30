@@ -1,0 +1,10 @@
+0x004c4f80 ?StartView_004c4f80@Mode_004cf080@@QAEXXZ
+0x004c2890 ??0Object_004c2890@@QAE@XZ
+0x00c165a0 ?g_kScreenMatrix_0050d010@@3UD3DXMATRIX@@A
+0x00c165e0 ?g_kFromWorld_007ae230@@3UD3DXMATRIX@@A
+0x00c1657c ?g_kMapMin_007ae230@@3URange_007ae230@@A
+0x00c16588 ?g_kMapMax_007ae230@@3URange_007ae230@@A
+0x00c16594 ?g_kMapSize_007ae230@@3URange_007ae230@@A
+0x00a2b694 ?g_kExtra_00a2b694@@3URange_007ae230@@A
+0x00c166e0 ?g_kPlaced_007ae230@@3VPlaced_004c18a0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A

@@ -1,0 +1,3 @@
+0x0057ac70 ?FillLights_0057ac70@@YGXPAUConstants_0057ac70@@PAVBuilder_0056dcc0@@H@Z
+0x0056dcc0 ?Build@Builder_0056dcc0@@QAEXPAUResult_0056dcc0@@_N1@Z
+0x00889ce2 _memset

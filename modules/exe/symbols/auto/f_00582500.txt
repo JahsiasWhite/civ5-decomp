@@ -1,0 +1,6 @@
+0x00582500 ?PrepareLights_00582500@Renderer_00589370@@QAEXPAUScene_00582500@@PBVCamera_00582500@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x00595010 ?Sort@Scene_00593460@@QAEXPBUD3DXMATRIX@@PAVHandleLists_00580bd0@@@Z
+0x00591ba0 ?GrowSize@?$FFastVector@UEntry_00580d90@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UEntry_00580d90@@$00@@@@QAEXI@Z
+0x00564980 ?GrowSize@?$FFastVector@UElem_00564980@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00564980@@$00@@@@QAEXI@Z
+0x00580d90 ?AddEntries_00582500@Renderer_00589370@@QAEXABUEntries_00582500@@AAUElems_00582500@@@Z

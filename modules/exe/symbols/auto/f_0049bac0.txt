@@ -1,0 +1,13 @@
+0x0049bac0 ??1Object_0049cd90@@UAE@XZ
+0x00465de0 ??1First_0049cc90@@QAE@XZ
+0x00465cd0 ??1Handle_0049cc90@@QAE@XZ
+0x0049b1e0 ??1Value_0049cc90@@QAE@XZ
+0x00493f80 ??1Root_0049cc90@@QAE@XZ
+0x0040a5f0 ??1Last_0049cc90@@QAE@XZ
+0x0046a430 ?Quit@Vtbl_0093e4cc@@QAEXH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00499c00 ?erase@Set_0049bac0@@QAE?AUIterator_0049bac0@@U2@0@Z
+0x00465eb0 ?Close@Owner_0049cc90@@AAEXXZ
+0x0049cc90 ??_GOwner_0049cc90@@UAEPAXI@Z
+0x0093e49c ??_7Owner_0049cc90@@6B@
+0x0093e4cc ??_7Object_0049cd90@@6B@

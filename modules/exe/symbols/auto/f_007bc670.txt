@@ -1,0 +1,9 @@
+0x007bc670 ?DrawChildren@Panel_007bc670@@UAEXPAVGraphics_007bab70@@@Z
+0x009391d0 __imp__CreateRectRgn@16
+0x009391d4 __imp__SelectClipRgn@8
+0x009391d8 __imp__SetViewportOrgEx@16
+0x009391dc __imp__OffsetViewportOrgEx@16
+0x009391c8 __imp__CreateSolidBrush@4
+0x009391f4 __imp__SelectObject@8
+0x009391cc __imp__Rectangle@20
+0x00939204 __imp__DeleteObject@4

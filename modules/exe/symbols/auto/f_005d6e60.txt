@@ -1,0 +1,10 @@
+0x005d6e60 ?GetPlace@View_005d6e60@@QAEXPBUVec2_005d6e60@@PAUVec3_005d6e60@@@Z
+0x0050d520 ?GetHeight@Ground_00637530@@QAEMPBUVec2_006416a0@@@Z
+0x00c16574 ?g_pkGround_00c16574@@3PAVGround_00637530@@A
+0x02ea142c ?g_uiWidth_0051c970@@3IA
+0x02ea1428 ?g_uiHeight_0051c970@@3IA
+0x0094b9a0 __real@3f000000
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000
+0x00a1bc88 __real@bf000000
+0x00a1bcd0 __mask@@NegFloat@

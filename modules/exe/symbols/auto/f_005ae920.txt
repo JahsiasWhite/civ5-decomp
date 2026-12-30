@@ -1,0 +1,2 @@
+0x005ae920 ?WrapEdges@Grid_005ae920@@QAEXABUPoint_005ae920@@0@Z
+0x005ae850 ?OffsetQuads@Grid_005ae920@@AAEXPAUQuad_005ae920@@PAIPBU2@IMM@Z

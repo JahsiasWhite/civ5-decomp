@@ -1,0 +1,5 @@
+0x005ca110 ?ReleaseModels@World_005ca2f0@@QAEXXZ
+0x005c78f0 ?Release@Object_005c79f0@@QAEXXZ
+0x005c9bc0 ?DrawOverlay_005c9bc0@@YAXPAVClass_0066d1d0@@PBUModel_005c9690@@PBUD3DXMATRIX@@@Z
+0x005c8070 ?Erase@PooledList_005c8070@@QAEXII@Z
+0x0077d5c0 ?Erase@PooledList_0077d5c0@@QAEXII@Z

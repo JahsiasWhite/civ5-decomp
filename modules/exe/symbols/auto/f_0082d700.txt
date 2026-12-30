@@ -1,0 +1,12 @@
+0x0082d700 ?Load@Shaders_0082df00@@QAEXXZ
+0x0082bbf0 ?Allocate@HandlePool_0082bbf0@@QAEHXZ
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x00823df0 ?Allocate@BufferMemory_00823df0@@QAEPAXI_N@Z
+0x02ea2108 ?g_kBufferMemory_02ea2108@@3VBufferMemory_00823df0@@A
+0x02eb1700 ?g_akVertexBuffers_02eb1700@@3PAUVertexBuffer_0082c280@@A
+0x02f05cc0 ?g_akIndexBuffers_02f05cc0@@3PAUIndexBuffer_0082c280@@A
+0x0082c180 ?CreateVertexBuffer@Game_00669660@@QAEHHHHH@Z
+0x00824dc0 ?UnlockVertexBuffer@Game_00669660@@QAEXHHH@Z
+0x00824f60 ?UnlockIndexBuffer@Game_00669660@@QAEXHHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x05de5d40 ?g_bHasSquare_05de5d40@@3_NA

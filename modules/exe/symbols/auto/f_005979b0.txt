@@ -1,0 +1,7 @@
+0x005979b0 ?Fill@Scatter_005979b0@@QAEXAAV?$FFastVector@UElem_00596ae0@@$0A@$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00596ae0@@$0A@@@@@H@Z
+0x0095fc30 __real@3c2aaaab
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x00c165a0 ?g_kScreenMatrix_0050d010@@3UD3DXMATRIX@@A
+0x00596ae0 ?GrowSize@?$FFastVector@UElem_00596ae0@@$0A@$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00596ae0@@$0A@@@@@QAEXI@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00939624 __imp__rand

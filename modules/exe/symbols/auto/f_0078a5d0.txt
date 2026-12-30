@@ -1,0 +1,3 @@
+0x0078a5d0 ?insert@?$_Tree@UTraits_0078a5d0@@@std@@QAE?AU?$pair@Viterator@?$_Tree@UTraits_0078a5d0@@@std@@_N@2@ABU?$pair@$$CBHURecord_00788840@@@2@@Z
+0x00789ec0 ?_Insert@?$_Tree@UTraits_0078a5d0@@@std@@IAE?AViterator@12@_NPAU_Node@?$_Tree_nod@UTraits_0078a5d0@@@2@ABU?$pair@$$CBHURecord_00788840@@@2@@Z
+0x007859b0 ?_Dec@const_iterator@?$_Tree@UTraits_0078a5d0@@@std@@QAEXXZ

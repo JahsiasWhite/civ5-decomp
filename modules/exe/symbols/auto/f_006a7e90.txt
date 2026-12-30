@@ -1,0 +1,3 @@
+0x006a7e90 ?SetLines@Control_006a7e00@@QAEXI@Z
+0x00a1bc70 __real@4f800000
+0x006a60c0 ?Refresh@Control_006a7e00@@AAEXXZ

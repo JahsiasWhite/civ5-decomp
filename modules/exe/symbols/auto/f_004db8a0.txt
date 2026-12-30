@@ -1,0 +1,1 @@
+0x004db8a0 ?GetNormalised@Vec2_004db8a0@@QBE?AU1@XZ

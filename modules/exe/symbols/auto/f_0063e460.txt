@@ -1,0 +1,7 @@
+0x0063e460 ?EndMove@Combat_00641bb0@@QAEXPBUCoord_00641bb0@@@Z
+0x00b1f6e4 ?g_kNoOwner_0063e460@@3TOwnerId_006361f0@@A
+0x006363a0 ?GetEntry@Combat_00641bb0@@QAEPAHPAUSide_00641bb0@@@Z
+0x006361f0 ?SetOwner@OwnerTable_006361f0@@QAEXPAUOwnedObject_006361f0@@TOwnerId_006361f0@@@Z
+0x0063d550 ?SetItemState@Owner_006363c0@@QAEXPAUItem_00648510@@HM@Z
+0x00636ba0 ?GetOpponent@Combat_00641bb0@@QAEPAUSide_00641bb0@@H@Z
+0x00636540 ?GetCell@Combat_00641bb0@@QAEPAUCell_00641bb0@@PBUCoord_00641bb0@@@Z

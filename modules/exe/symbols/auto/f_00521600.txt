@@ -1,0 +1,2 @@
+0x00521600 ?InsertRange@Points_005203d0@@QAEXUHandle_0051dcf0@@UPlace_00521600@@1@Z
+0x00520e70 ?Insert@Points_005203d0@@QAE?AUHandle_0051dcf0@@U2@ABUPair8_0060ead0@@@Z

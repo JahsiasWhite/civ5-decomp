@@ -1,0 +1,2 @@
+0x005312b0 ?SetWeights@Terrain_005345f0@@QAEXXZ
+0x00957e60 __real@3f22d491

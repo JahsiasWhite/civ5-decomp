@@ -1,0 +1,8 @@
+0x005e6dd0 ?AddCorner_005e6dd0@@YAXABUHexVector_0060a330@@HIPAUPoints_005e6dd0@@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x00964f48 ?g_aiSideBefore_00964f48@@3QBHB
+0x00964f60 ?g_aiSideAfter_00964f60@@3QBHB
+0x00635200 ?Add@Table_00635200@@QAEXABUKey_00635200@@H@Z
+0x00a34b88 ?g_kObject_00a34b88@@3VTable_005dc3b0@@A
+0x0050d0a0 ?Apply@Transform_0050d0a0@@QAE?AUVec2_0050d0a0@@ABU2@@Z
+0x00c16574 ?g_pkTransform_00c16574@@3PAVTransform_0050d0a0@@A

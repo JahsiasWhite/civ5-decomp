@@ -1,0 +1,11 @@
+0x00651f40 ?Update@Camera_006520b0@@QAEXXZ
+0x00651980 ?Draw@Shapes_00651980@@QAEXPAVQueue_004fc290@@PBUMatrix_00532a60@@@Z
+0x004ef700 ?Draw@Grid_004fc290@@QAEXPAVQueue_004fc290@@I@Z
+0x004f8a20 ?Draw@Highlights_004fc290@@QAEXPAVQueue_004fc290@@I@Z
+0x00833720 ?BeginBatch@Queue_004fc290@@QAEIHHIIPBDUColour_004fc290@@MEEI@Z
+0x00833ba0 ?Commit@Queue_004fc290@@QAEHXZ
+0x008334e0 ?EnqueueAll@Queue_004fc290@@QAEXXZ
+0x00c26c40 ?g_akProjections_00532a60@@3PAUMatrix_00532a60@@A
+0x00c26854 ?g_iHandleA_004fc590@@3HA
+0x0096c32c ??_C@_0BN@JHBLOJNG@Terrain?5Overlay?3?5Primer?5Pass?$AA@
+0x0096c214 ??_C@_0BM@OOKMOMHG@Terrain?5Overlay?3?5Blend?5Pass?$AA@

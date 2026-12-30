@@ -1,0 +1,3 @@
+0x0050b2f0 ?Add@Blends_0050b620@@QAEXURecord_00509600@@@Z
+0x005091a0 ??0View_005091a0@@QAE@XZ
+0x00509dc0 ?GrowSize@?$FFastVector@UElem_00508550@@$00$0CL@$0BAG@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z

@@ -1,0 +1,9 @@
+0x004fb4e0 ?UpdateA@PartA_004fbd40@@QAEXM@Z
+0x00952ecc __real@40c8f5c3
+0x00795000 ?IsSet@Flag_004ee0f0@@QBE_NXZ
+0x00795040 ?Reset@Flag_004ee0f0@@QAEXXZ
+0x004fb180 ?LoadSettings@Lines_004fbe20@@QAEXXZ
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e736 _D3DXMatrixRotationZ@8
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e76c _D3DXMatrixTranslation@16

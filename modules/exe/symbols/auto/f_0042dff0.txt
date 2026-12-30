@@ -1,0 +1,15 @@
+0x0042dff0 ??0Socket_0042e410@@QAE@XZ
+0x0042e410 ??0ListenSocket_0042dff0@@QAE@ABVBase_004224e0@@GH@Z
+0x0042e090 ?Close@Socket_0042dff0@@QAEXXZ
+0x00939a94 __imp__select@20
+0x00939a68 __imp__setsockopt@20
+0x00939a38 __imp__htons@4
+0x00939a3c __imp__socket@12
+0x00939a74 __imp__bind@12
+0x00939a7c __imp__listen@8
+0x0088a09e __CxxThrowException@8
+0x00a1d2c0 __TI1J
+0x00a1865c ??_7Socket_0042e410@@6B@
+0x00a18678 ??_7ListenSocket_0042dff0@@6B@
+0x0042df90 ??1Socket_0042e410@@UAE@XZ
+0x0042e160 ?GetLocalAddress@Socket_0042e410@@UAE?AVBase_004224e0@@PAG@Z

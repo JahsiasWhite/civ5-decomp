@@ -1,0 +1,2 @@
+0x0064f350 ?Restart@EffectState_0064f350@@QAEPAV1@M@Z
+0x05de5df8 ?g_unk_05f54f38@@3PAUUnk_05f54f38@@A

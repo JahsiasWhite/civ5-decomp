@@ -1,0 +1,10 @@
+0x004ce7e0 ?LuaPublishRecordCommandStreams_004ce7e0@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError_004c1810@@YAXPBDZZ
+0x0094e514 ?kRequires1Arg_0094e514@@3QBDB
+0x004ca900 ?PushMessage07@MessageQueue_005d9d50@@QAEPAUMessageBody07_004ca900@@XZ
+0x004ca960 ?PushMessage08@MessageQueue_005d9d50@@QAEPAUMessageBody08_004ca960@@XZ
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x0088952e _lua_gettop
+0x00889546 _lua_toboolean
+0x0094e168 ??_C@_0BM@KNFKLPEI@PublishRecordCommandStreams?$AA@

@@ -1,0 +1,14 @@
+0x0077fb90 ?WriteHelp_0077fb90@Connection_00781fa0@@QAEXPAUlua_State@@PBD@Z
+0x0086b230 ??1LuaObject_0077e9b0@@QAE@XZ
+0x0086a060 ?RunObject_0086a060@@YAXXZ
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x009a27ac ?g_szTable_009a27ac@@3QBDB
+0x009a27b4 ?g_szTable_009a27b4@@3QBDB
+0x0077e9b0 ?AddNames@NameCollector_0077e9b0@@QAEXVLuaObject_0077e9b0@@H@Z
+0x0077ed00 ?AddIndices@NameCollector_0077e9b0@@QAEXVLuaObject_0077e9b0@@H@Z
+0x0086ad10 ??0LuaObject_0077e9b0@@QAE@PAUlua_State@@H@Z
+0x0086ad70 ??0LuaObject_0077e9b0@@QAE@PAUlua_State@@PBD@Z
+0x0086ac70 ??0LuaObject_0077e9b0@@QAE@ABV0@@Z
+0x009a27bc ?g_szFunction_009a27bc@@3QBDB
+0x009a27c8 ?g_szString_009a27c8@@3QBDB
+0x009396b0 __imp__strchr

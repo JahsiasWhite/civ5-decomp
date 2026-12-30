@@ -1,0 +1,12 @@
+0x004b39d0 ?RefreshModes_004b39d0@@YAXXZ
+0x02cd2d8c ?g_uiModes_00492e90@@3IA
+0x02cd2d90 ?g_akModes_00492e90@@3PAUMode_00492e90@@A
+0x02cd2d88 ?g_enabledMask_02cd2d88@@3IA
+0x004b38f0 ?CompareModes_004b38f0@@YAHPBX0@Z
+0x004b3930 ?UpdateListedEntry_004b3930@@YA_NPBUUnkEntry32_00543260@@@Z
+0x00823b30 ?GetQualityLevels@Textures_004b39d0@@QAEIII@Z
+0x02ea1430 ?g_pkTextures_004b39d0@@3PAVTextures_004b39d0@@A
+0x00889db0 __chkstk
+0x00939614 __imp__qsort
+0x00889ce8 _memcpy
+0x00889ce2 _memset

@@ -1,0 +1,16 @@
+0x0051ccc0 ?UpdateTerrain@Terrain_0079dd50@@QAEXXZ
+0x00957224 __real@459c4000
+0x0095721c __real@46ea6000
+0x00957220 __real@c6ea6000
+0x00c27140 ?g_kFourth_00c27140@@3URows_004c4c60@@A
+0x00c27110 ?g_kThird_00c27110@@3URows_004c4c60@@A
+0x00c16554 ?g_uiViews_00532a60@@3IA
+0x00c268c0 ?g_akViews_00532a60@@3PAUMatrix_00532a60@@A
+0x00c269c0 ?g_akInverses_00532a60@@3PAUMatrix_00532a60@@A
+0x00c26d40 ?g_kScreens_00c26d40@@3UMatrices_004c4c60@@A
+0x00c26e40 ?g_kScreenInverses_00c26e40@@3UMatrices_004c4c60@@A
+0x00c26f40 ?g_akShadowViews_00c26f40@@3PAUMatrix_00532a60@@A
+0x00c27040 ?g_kShadowCamera_00c27040@@3UMatrix_00532a60@@A
+0x0080e790 _D3DXMatrixLookAtRH@16
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e784 _D3DXMatrixOrthoOffCenterRH@28

@@ -1,0 +1,17 @@
+0x0078dcc0 ??0Player_0078dcc0@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0078f5a0 ??0Sounds_0078f5a0@@QAE@XZ
+0x004b9d30 ??0Der_004b9d30@@QAE@XZ
+0x0078a390 ??0?$deque@UElem_0078a390@@V?$FSTL_Tagged_Allocator@UElem_0078a390@@$0A@$0M@$03@@@std@@QAE@XZ
+0x00787440 ?_Init@?$_Tree@V?$_Tset_traits@UElem_00787440@@U?$less@UElem_00787440@@@std@@V?$FSTL_Tagged_Allocator@UElem_00787440@@$0A@$0M@$03@@$0A@@std@@@std@@IAEXXZ
+0x00788930 ?_Init@?$_Tree@V?$_Tset_traits@UElem_00788930@@U?$less@UElem_00788930@@@std@@V?$allocator@UElem_00788930@@@3@$0A@@std@@@std@@IAEXXZ
+0x0086d690 ?_Init@?$_Tree@V?$_Tset_traits@UElem_0086d690@@U?$less@UElem_0086d690@@@std@@V?$FSTL_Tagged_Allocator@UElem_0086d690@@$0A@$0M@$03@@$0A@@std@@@std@@IAEXXZ
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x009a3a24 ??_C@_0BP@NLPMMBFM@AS2D_IF_MILITARY_ADVISOR_STING?$AA@
+0x009a3a44 ??_C@_0BO@DEJIPJOI@AS2D_IF_SCIENCE_ADVISOR_STING?$AA@
+0x009a3a64 ??_C@_0BP@MDAPJJHD@AS2D_IF_ECONOMIC_ADVISOR_STING?$AA@
+0x009a3a84 ??_C@_0BO@PLKEHPOP@AS2D_IF_FOREIGN_ADVISOR_STING?$AA@

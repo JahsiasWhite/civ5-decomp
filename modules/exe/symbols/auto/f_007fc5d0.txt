@@ -1,0 +1,4 @@
+0x007fc5d0 ?DestroyItem_007fc5d0@@YAXPAUItem_00800460@@@Z
+0x007fc020 ?FlushRemoved_007fc020@@YAXPAUScene_007fc020@@P6AX0@Z@Z
+0x007fc470 ?Start_007fc470@@YAXPAUAnimation_00803f00@@@Z
+0x00889eae _rand

@@ -1,0 +1,7 @@
+0x00786b60 ?AddVolumes@View_00786b60@@QAE_NPAUSound_00786b60@@ABUVector3_00786b60@@@Z
+0x009542e8 __real@43b40000
+0x00b30fdc ?g_forward_00b30fdc@@3UVec3_00786b60@@B
+0x00b30fe8 ?g_kUp_00b30fe8@@3UVec3_00786b60@@B
+0x009a4c30 ?g_fQuiet_009a4c30@@3MB
+0x0086cde0 ?GetC@Groups_0086cd20@@QAEPAUEntry_0086cd20@@I@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A

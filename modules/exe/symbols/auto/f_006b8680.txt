@@ -1,0 +1,5 @@
+0x006b8680 ?UpdateLayout_006b8680@StackControl_006b6a30@@QAEXXZ
+0x00b23c94 ?g_akDirections_00b23c94@@3QBUPair_006b8680@@B
+0x0069a930 ?UpdateLayout@Control_0069b1b0@@QAEXXZ
+0x006b75c0 ?CalculateSize@StackControl@@QAEXXZ
+0x00699ac0 ?ReprocessAnchoring@ControlBase@@QAEXXZ

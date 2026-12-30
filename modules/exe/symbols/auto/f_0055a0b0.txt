@@ -1,0 +1,15 @@
+0x0055a0b0 ?Draw@Drawer_00559610@@QAEXH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x008514a0 ?FindPart@Drawer_004fa4c0@@QAEXPBUPart_004fa4c0@@PAI1@Z
+0x008510e0 ?Send@Drawer_004fa4c0@@QAE_NPAUPart_004fa4c0@@@Z
+0x00561d90 ?Next@Stepper_006d4750@@QAEXH@Z
+0x00559610 ?SetPart@Drawer_00559610@@QAEXPAUPart_00559610@@@Z
+0x00559d70 ?DrawPart@Drawer_00559610@@QAEIPAUPart_00559610@@H@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00939800 __imp__memmove_s

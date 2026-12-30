@@ -1,0 +1,4 @@
+0x0067c870 ?GetGroupedDisplays_0067c870@@YAHHPAUGroupInfo_007f81f0@@PAHPAPAUDisplayInfo_007f81f0@@@Z
+0x007f81f0 ?GetDisplayGroup_007f81f0@@YAHHPAUGroupInfo_007f81f0@@PAHPAPAUDisplayInfo_007f81f0@@@Z
+0x0093967c __imp__malloc
+0x00889ce2 _memset

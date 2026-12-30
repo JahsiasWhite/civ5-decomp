@@ -1,0 +1,10 @@
+0x006de7d0 ?PushLog_006de7d0@@YAXPAUlua_State@@ABULog_006de7d0@@@Z
+0x0086b730 ?CreateTable_0086b730@@YA?AVLuaObject@@PAUlua_State@@HH@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b090 ?PushTable@LuaObject@@QBE_NXZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x006dcf10 ?SetString_006dcf10@LuaObject@@QAEXABV1@PBD@Z
+0x008895b2 _lua_checkstack
+0x00889558 _lua_pushnumber
+0x00889576 _lua_settop

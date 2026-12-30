@@ -1,0 +1,5 @@
+0x004e0910 ?CloseItem@Owner_004e0910@@QAEXABI0@Z
+0x004e8dd0 ?Free@Holder_004e8dd0@@QAEXXZ
+0x004dc8d0 ?UnLink@List_004e0910@@QAEXII@Z
+0x004dcb70 ?Erase@PooledList_004dcb70@@QAEXII@Z
+0x004df740 ?UpdateTexts@WonderMenu_004df740@@QAEXXZ

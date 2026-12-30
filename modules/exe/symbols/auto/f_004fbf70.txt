@@ -1,0 +1,10 @@
+0x004fbf70 ?UpdateLights@Lights_0079dd50@@QAEXXZ
+0x00835350 ?Intersect_00835350@@YA_NPAUVec3_00835350@@PBUPlane_00835350@@11@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e784 _D3DXMatrixOrthoOffCenterRH@28
+0x00c26ac0 ?g_kFrustums_0079dd50@@3UFrustums_0079dd50@@A
+0x00c16554 ?g_uiViews_00532a60@@3IA
+0x00c268c0 ?g_akViews_00532a60@@3PAUMatrix_00532a60@@A
+0x00c269c0 ?g_akInverses_00532a60@@3PAUMatrix_00532a60@@A
+0x00c26c40 ?g_akProjections_00532a60@@3PAUMatrix_00532a60@@A
+0x0094e7d8 __real@c2ff0000

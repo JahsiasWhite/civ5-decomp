@@ -1,0 +1,1 @@
+0x004c0f00 ?Normalise@Vec2_004c0f00@@QAEAAU1@XZ
