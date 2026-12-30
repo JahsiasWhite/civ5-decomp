@@ -1,0 +1,3 @@
+0x0053ac30 ?GetWeights@Blender_0053ac30@@QAEXPAMHABUCoord_00548980@@@Z
+0x0052a2e0 ?GetByte@MapGrid_00548980@@QBEEABUCoord_00548980@@@Z
+0x00889ce2 _memset

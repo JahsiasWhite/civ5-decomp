@@ -1,0 +1,8 @@
+0x007e0750 ?AddRecipient_007e0750@Mail_007e0280@@QAEXPBD0@Z
+0x007e07f0 ?AddHiddenRecipient_007e07f0@Mail_007e0280@@QAEXPBD0@Z
+0x007e06c0 ?insert@?$vector@UElem_007e06c0@@V?$allocator@UElem_007e06c0@@@std@@@std@@QAE?AV?$_Vector_iterator@UElem_007e06c0@@V?$allocator@UElem_007e06c0@@@std@@@2@V?$_Vector_const_iterator@UElem_007e06c0@@V?$allocator@UElem_007e06c0@@@std@@@2@ABUElem_007e06c0@@@Z
+0x0088a09e __CxxThrowException@8
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009395c4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@PBD@Z
+0x00939524 __imp_?empty@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBE_NXZ

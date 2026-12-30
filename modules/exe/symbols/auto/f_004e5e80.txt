@@ -1,0 +1,4 @@
+0x004e5e80 ?Add@StringPool_004c61e0@@QAEXPBDH@Z
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x004e58b0 ??A?$map@HHUPooledStringLess_004c19a0@@V?$allocator@U?$pair@$$CBHH@std@@@std@@@std@@QAEAAHABH@Z
+0x004c59a0 ?push_back_copy@?$FFastVector@UElem_004c3c90@@$00$0DI@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004c3c90@@$00@@@@QAEXABUElem_004c3c90@@I@Z

@@ -1,0 +1,13 @@
+0x004d9cf0 ?OnPartsAdded@Unit_004df540@@QAEXXZ
+0x008362c0 ??0Record_008362c0@@QAE@XZ
+0x004d9b30 ?SortParts_004d9cf0@@YAXPAUPart_004d9cf0@@0UPartOrder_004d9cf0@@@Z
+0x004d9a90 ?reserve@?$vector@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@std@@QAEXI@Z
+0x0084e4e0 ?clear@?$vector@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@std@@QAEXXZ
+0x0086e220 ?erase@?$vector@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@std@@QAE?AV?$_Vector_iterator@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@2@V?$_Vector_const_iterator@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@2@0@Z
+0x004d9540 ?_Insert_n@?$vector@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@std@@IAEXV?$_Vector_const_iterator@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@2@IABQAVBone_004d9cf0@@@Z
+0x004d9730 ?_Insert_n@?$vector@UPart_004d9cf0@@V?$Pool_004d9cf0@UPart_004d9cf0@@@@@std@@IAEXV?$_Vector_const_iterator@UPart_004d9cf0@@V?$Pool_004d9cf0@UPart_004d9cf0@@@@@2@IABUPart_004d9cf0@@@Z
+0x004d8da0 ?SetSize@?$FFastVector@USlot_004d9cf0@@$00$0DH@$0A@UFDefaultFastVectorAllocator@?$BaseVector@USlot_004d9cf0@@$00@@@@QAEXI@Z
+0x004d9010 ?GrowSize@?$FFastVector@USlot_004d9cf0@@$00$0DH@$0A@UFDefaultFastVectorAllocator@?$BaseVector@USlot_004d9cf0@@$00@@@@QAEXI@Z
+0x00b562d0 ?g_kBones_004d9cf0@@3V?$vector@PAVBone_004d9cf0@@V?$Pool_004d9cf0@PAVBone_004d9cf0@@@@@std@@A
+0x00b562e0 ?g_kSlots_004d9cf0@@3V?$FFastVector@USlot_004d9cf0@@$00$0DH@$0A@UFDefaultFastVectorAllocator@?$BaseVector@USlot_004d9cf0@@$00@@@@A
+0x00889ce8 _memcpy

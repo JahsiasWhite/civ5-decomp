@@ -1,0 +1,7 @@
+0x0061ec90 ?OnEvent_0061ec90@HandlerSet_00620b60@@QAEXH@Z
+0x0061dcf0 ?Add@CallQueue_0061dcf0@@QAEXPAVMessage_00601f70@@ABUCall_00601f70@@H@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@AAE?AUHandle_0061ec90@@HH@Z
+0x0061add0 ?SetFormation@HandlerSet_00620b60@@AAEXUHandle_0061ec90@@ABUChange_0061ec90@@@Z
+0x00615d30 ?GetKey@Registry_007ad790@@QAEIPBD@Z
+0x00a33f80 ?g_kFormations_007ad790@@3VRegistry_007ad790@@A

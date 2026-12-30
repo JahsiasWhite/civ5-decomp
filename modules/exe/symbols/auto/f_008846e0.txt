@@ -1,0 +1,8 @@
+0x008846e0 ?Read@Sound_008849f0@@QAE_NHABVString_008849f0@@H@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@Text_004892e0@@SAPAXXZ
+0x004892e0 ??0FixedBuffer_004892e0@@QAE@AAVText_004892e0@@@Z
+0x0045ecf0 ?GetExtension@FStringRef_0045ecf0@@QBEXPAV1@D@Z
+0x05efc9b0 ?g_pEngine_008846e0@@3PAUEngine_008846e0@@A
+0x00422eb0 ?AssertMsg_008863b0@@YA_NHPBDZZ
+0x009d2ec4 ??_C@_0CD@DDFGFGDH@Could?5not?5initialize?5sound?5handl@

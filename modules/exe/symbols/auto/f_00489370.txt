@@ -1,0 +1,11 @@
+0x00489370 ?GetListed@Values_007cd270@@QAE?AUValueList_007cd270@@AAVStream_007cd270@@@Z
+0x00489440 ?_Insert_n@?$vector@PAVValue_007cd270@@V?$allocator@PAVValue_007cd270@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAVValue_007cd270@@V?$allocator@PAVValue_007cd270@@@std@@@2@IABQAVValue_007cd270@@@Z
+0x00475740 ?_Xlen@?$vector@PAVValue_007cd270@@V?$allocator@PAVValue_007cd270@@@std@@@std@@KAXXZ
+0x00421570 ?deallocate@?$allocator@PAVValue_007cd270@@@std@@QAEXPAPAVValue_007cd270@@I@Z
+0x00489600 ??$AllocateArray_00489370@PAVValue_007cd270@@@@YAPAPAVValue_007cd270@@IPAPAV0@@Z
+0x0048c5b0 ??$_Umove@PAPAVValue_007cd270@@@?$vector@PAVValue_007cd270@@V?$allocator@PAVValue_007cd270@@@std@@@std@@IAEPAPAVValue_007cd270@@PAPAV2@00@Z
+0x00939800 __imp__memmove_s
+0x0045e0a0 ??2@YAPAXI@Z
+0x004795d0 ?ReadUInt@Stream_007cd270@@QAEXPAI@Z
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

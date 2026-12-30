@@ -1,0 +1,4 @@
+0x00688ce0 ?AddLine@Batch_00688ce0@@QAEXHABUPoint_00688ce0@@0ME@Z
+0x00688ab0 ?ProjectRect@Projection_00688ab0@@QBEXPAUScreenRect_00688ab0@@PBURect_00688ab0@@@Z
+0x00688850 ?AddOpaque@Batch_00688850@@QAEXABUKey_00688850@@HE@Z
+0x00b21f30 ?g_kScreen_00b21f30@@3UScreenRect_00688ab0@@B

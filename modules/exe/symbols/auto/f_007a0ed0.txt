@@ -1,0 +1,9 @@
+0x007a0ed0 ?SendResources@Metrics_007a0ed0@@QAEXXZ
+0x006c7ea0 ?CreateHandle_007a0ed0@@YA?AVHandle_007a0ed0@@XZ
+0x004d7320 ?Grow@Flags_007a0ed0@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ
+0x007a0070 ?WriteBuffer_007a0ed0@@YA_NABVFlags_007a0ed0@@AAVPacketWriter_007d9a10@@@Z
+0x00939600 __imp__strcpy_s
+0x009a87f8 ??_C@_0BF@HDBMIKMC@ResourceRestrictions?$AA@

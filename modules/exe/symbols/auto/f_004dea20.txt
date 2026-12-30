@@ -1,0 +1,8 @@
+0x004dea20 ?Draw@Host_004dc5a0@@QAEXXZ
+0x005c8d80 ?Begin@Frame_005c8d80@@QAEXH@Z
+0x004daca0 ?SubmitJob@ModelJobs_004daca0@@QAEXXZ
+0x004dac40 ?SubmitJob@ModelJobs_004dac40@@QAEXXZ
+0x00b562f0 ?g_pkGroundJobs_00b562f0@@3PAVModelJobs_004daca0@@A
+0x00b562f4 ?g_pkBuildingJobs_00b562f4@@3PAVModelJobs_004dac40@@A
+0x0095091c ?g_szCityRender_0095091c@@3QBDB
+0x00950928 ?g_szCityRender_00950928@@3QBDB

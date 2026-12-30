@@ -1,0 +1,7 @@
+0x00634b80 ?AddPoints@Table_00634b80@@QAE_NPBUHexEdge_00634b80@@PAV?$FStaticVector@UElem_004e9b00@@$03$0A@$0DL@$0A@@@@Z
+0x00b20ac8 ?g_akDirections_004f4900@@3PAUHex_004f3560@@A
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x004d0cf0 ?WrapHex_004f4900@@YAXPAUHex_004f3560@@@Z
+0x00634aa0 ?AtHex@Grid_00634aa0@@QAEAAUCell_00634b80@@ABUHex_004f3560@@@Z
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x004e9b00 ?GrowSize@?$FStaticVector@UElem_004e9b00@@$03$0A@$0DL@$0A@@@QAEXI@Z

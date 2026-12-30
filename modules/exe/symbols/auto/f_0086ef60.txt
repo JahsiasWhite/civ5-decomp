@@ -1,0 +1,4 @@
+0x0086ef60 ?HandleRequests_0086ef60@Engine_00841ca0@@QAEXXZ
+0x00881ef0 ?Stop@Sounds_00881ef0@@QAE_NABURequest_00881ef0@@@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

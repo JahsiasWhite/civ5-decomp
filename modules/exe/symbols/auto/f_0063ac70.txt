@@ -1,0 +1,5 @@
+0x0063ac70 ?StartMove@Battle_0063ac70@@QAEXPAUMove_0063ac70@@HHH@Z
+0x0048ca00 ?Range@Random_0048ca00@@QAEMMM@Z
+0x0063a010 ?Post@Handle_0063a010@@QBEXABUArguments_0063a010@@H@Z
+0x0063abe0 ?Post@Players_0063abe0@@QAEXABUKey_0063abe0@@HM@Z
+0x02bf5390 ?g_akTimes_02bf5390@@3QBUTimes_0063ac70@@B
