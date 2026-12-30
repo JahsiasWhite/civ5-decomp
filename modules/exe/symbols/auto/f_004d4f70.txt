@@ -1,0 +1,15 @@
+0x004d4f70 ?RenderStreams_004d4f70@VideoWindow_004d5280@@QAEJPAUSource_004d4f70@@0@Z
+0x009c7d58 ?IID_FilterGraph2_004d4f70@@3U_GUID@@B
+0x009c7cd8 ?CLSID_VideoRenderer_004d4f70@@3U_GUID@@B
+0x009c7cb8 ?CLSID_AudioRenderer_004d4f70@@3U_GUID@@B
+0x004d4c50 ?AddFilterByClsid_004d4f70@@YAJPAUFilterGraph_004d4c50@@ABU_GUID@@PAPAUFilter_004d4c50@@PB_W@Z
+0x004d4ce0 ?ConfigureSource_004d4f70@@YAJPAUComObject_004d4ce0@@IPAPAU1@@Z
+0x004d4f00 ?RemoveUnconnected_004d4f00@@YAJPAUFilterGraph_004d4c50@@PAUFilter_004d4c50@@PAH@Z
+0x009c7d28 ?IID_Filter_004d4c50@@3U_GUID@@B
+0x009c7d78 ?g_iidConfigA_009c7d78@@3U_GUID@@B
+0x009c7d68 ?g_iidConfigB_009c7d68@@3U_GUID@@B
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x0094f56c ??_C@_1M@PNOFGICH@?$AAV?$AAM?$AAR?$AA?9?$AA7?$AA?$AA@
+0x0094f578 ??_C@_1BO@MONDIJE@?$AAA?$AAu?$AAd?$AAi?$AAo?$AA?5?$AAR?$AAe?$AAn?$AAd?$AAe?$AAr?$AAe?$AAr?$AA?$AA@
+0x0094f598 ??_C@_1BI@OMLLGBAJ@?$AAR?$AAa?$AAw?$AA?5?$AAA?$AAu?$AAd?$AAi?$AAo?$AA?5?$AA0?$AA?$AA@
+0x00939dec __imp__CoCreateInstance@20

@@ -1,0 +1,4 @@
+0x004ef320 ?SetText@Overlay_004eea30@@QAEXABUText_004ef320@@@Z
+0x004eeb70 ?Alloc@Pool_004eeb70@@QAEIABUNode_004eeb70@@@Z
+0x004ee910 ?Insert@Tree_004ee910@@QAEXI@Z
+0x004eea30 ?RemoveAt@Overlay_004eea30@@QAEXHABUPoint_004eea30@@@Z

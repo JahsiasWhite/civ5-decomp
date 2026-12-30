@@ -1,0 +1,8 @@
+0x00438b80 ?Ask@Files_00438d00@@QAEXABUFileName_00438d00@@HH@Z
+0x00438c40 ?Ask@Files_00438d00@@QAEXHIH@Z
+0x00438d00 ?Receive@Files_00438d00@@QAGHIABUFileName_00438d00@@@Z
+0x00438e00 ?Receive@Files_00438d00@@QAEHII@Z
+0x060273e8 ?g_pkHost_0042d3d0@@3PAVHost_0042d3d0@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAVItem_0042d3d0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAVItem_0042d3d0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAVItem_0042d3d0@@@std@@V?$allocator@U?$pair@$$CBHPAVItem_0042d3d0@@@std@@@2@@std@@ABH@Z
+0x00a17e8c ??_7Mode_00438b80@@6B@
+0x00939648 __imp__ldiv

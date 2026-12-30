@@ -1,0 +1,8 @@
+0x004e84c0 ?RemoveFromScene@Holder_004e8dd0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x00514390 ?Free@Pool_0059b890@@QAEXH@Z
+0x00b9bb90 ?g_kPool_0059b890@@3VPool_0059b890@@A
+0x004e81e0 ?DrawMeshOverlay_004e81e0@@YAXPBUModel_004e81e0@@HPBUD3DXMATRIX@@EAAV?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@@Z
+0x004769c0 _GetTempHeap

@@ -1,0 +1,14 @@
+0x005d4010 ?OnEvent_005d4010@Target_005d50d0@@QAEXH@Z
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004e8e50 ?Contains@Grid_0062f0d0@@QBE_NPBUPoint_0062f0d0@@@Z
+0x005cc450 ?GetCell@Grid_005fbd30@@QAEPAUCell_005fbd30@@PBUCoord_005fbd30@@@Z
+0x004c05a0 ??0TripleTable_004c05a0@@QAE@XZ
+0x005cc5c0 ?GetPosition@UnitMove_005cc5c0@@QBEXAAUCoord_004b68e0@@0AAM@Z
+0x005ccc50 ??0Owner_005ccc50@@QAE@XZ
+0x005d3270 ??AMap_005d3270@@QAEAAUValue_005d3270@@ABH@Z
+0x005cce00 ?Erase@PooledList_005cce00@@QAEXII@Z
+0x005d1740 ?AddTail@NodeList_005ccf10@@QAEIABUItem_005d1740@@@Z
+0x005d3650 ?Remove@Cells_005d3650@@QAEXPBUPosition_005d3650@@H@Z
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x00c166e0 ?g_kHexGrid_00c166e0@@3UMapGrid_004b68e0@@A

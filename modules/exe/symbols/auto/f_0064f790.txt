@@ -1,0 +1,7 @@
+0x0064f790 ?Trace@Decal_0064f2e0@@QAEXXZ
+0x0064f730 ?AllocTrace_0064f730@@YAPAXXZ
+0x0064f470 ?AllocTrace_0064f470@@YAPAXXZ
+0x00c2e9e0 ?g_iEnabled_00641640@@3HA
+0x005a60e0 ?Find@OwnerList_0064f2e0@@QAEPAUOwner_0064f2e0@@H@Z
+0x0059ca40 ?GetOwners@Scene_0064f2e0@@QBEPAVOwnerList_0064f2e0@@XZ
+0x00c2e918 ?g_kScene_00c2e918@@3VScene_0064f2e0@@A

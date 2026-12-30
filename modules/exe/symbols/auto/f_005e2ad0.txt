@@ -1,0 +1,13 @@
+0x005e2ad0 ?Get@Lists_005e4040@@QAEPAUEntries_005e4040@@H@Z
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004d7290 ??0Placed_004d7290@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x005e1920 ??0Entries_005e2ad0@@QAE@ABU0@@Z
+0x005e1660 ?_Incsize@?$list@UListItem_005e2ad0@@V?$allocator@UListItem_005e2ad0@@@std@@@std@@IAEXI@Z
+0x00889db0 __chkstk
+0x0045e0a0 ??2@YAPAXI@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

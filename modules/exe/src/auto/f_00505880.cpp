@@ -140,7 +140,7 @@ public:
     class iterator : public LIST_TYPE::iterator
     {
     public:
-        __forceinline iterator(const typename LIST_TYPE::iterator& it, unsigned int uiList) : LIST_TYPE::iterator(it),
+        __forceinline iterator(const typename LIST_TYPE::iterator& it, const unsigned int& uiList) : LIST_TYPE::iterator(it),
             m_uiList(uiList) {}
         __forceinline iterator() {}
         __forceinline ~iterator() {}
@@ -185,6 +185,10 @@ public:
     float m_fTime;
 };
 
+// 0.005
+// src: GUESS (confidence: low) [0x00954d0c]
+extern const float g_fStep_00954d0c;
+
 // src: GUESS (confidence: low) [0x00505880]
 void Screen_00505880::Blink(float fTime)
 {
@@ -199,7 +203,7 @@ void Screen_00505880::Blink(float fTime)
     {
         for (unsigned int ui = 0; ui < (*it).data.m_uiParts; ++ui)
             ((Buffer_00502740*)(*it).data.m_aiBuffer)->SetByte(g_ucFlash_00a2a3f8, ui);
-        ((UnkTimeline_00502180*)&*it)->ActivateAt(m_fTime + 0.005f);
+        ((UnkTimeline_00502180*)&*it)->ActivateAt(m_fTime + g_fStep_00954d0c);
         ((View_005022b0*)&*it)->Update();
     }
 }

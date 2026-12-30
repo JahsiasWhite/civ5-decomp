@@ -1,0 +1,9 @@
+0x004689c0 ?_Insert_n@?$vector@PAVItem_004689c0@@V?$AlignedAllocator_004689c0@PAVItem_004689c0@@@@@std@@IAEXV?$_Vector_const_iterator@PAVItem_004689c0@@V?$AlignedAllocator_004689c0@PAVItem_004689c0@@@@@2@IABQAVItem_004689c0@@@Z
+0x0046fc10 ??$AllocateArray_004689c0@PAVItem_004689c0@@@@YAPAPAVItem_004689c0@@I@Z
+0x0048c5b0 ??$_Umove@PAPAVItem_004689c0@@@?$vector@PAVItem_004689c0@@V?$AlignedAllocator_004689c0@PAVItem_004689c0@@@@@std@@IAEPAPAVItem_004689c0@@PAPAV2@00@Z
+0x00475740 ?_Xlen@?$vector@PAVItem_004689c0@@V?$AlignedAllocator_004689c0@PAVItem_004689c0@@@@@std@@KAXXZ
+0x00939800 __imp__memmove_s
+0x0093975c __imp___aligned_malloc
+0x00939764 __imp___aligned_free
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045dbe0 _FSBAAllocate

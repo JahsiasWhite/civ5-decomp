@@ -1,0 +1,4 @@
+0x00586910 ??$_Adjust_heap@PAURecordEntry_005852a0@@HU1@@std@@YAXPAURecordEntry_005852a0@@HHU1@@Z
+0x00822900 ?GetRecord_00822900@Game_00669660@@QAEPAURecordView_005852a0@@I@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A
+0x005852a0 ??$_Push_heap@PAURecordEntry_005852a0@@HU1@@std@@YAXPAURecordEntry_005852a0@@HHU1@@Z

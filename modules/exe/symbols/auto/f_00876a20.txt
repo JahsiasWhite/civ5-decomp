@@ -1,0 +1,9 @@
+0x00876a20 ?Write_00876a20@@YA_NPAUInput_00879360@@PBVRecords_00879360@@PAUOutput_00879360@@@Z
+0x008769b0 ?RemoveTable_008769b0@@YAXAAV?$map@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@@std@@H@Z
+0x00788c50 ?insert@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@_N@2@ABU?$pair@$$CBIH@2@@Z
+0x00680680 ?erase@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x0086cba0 ?FindTable@Input_00879360@@QAEPAUTable_00876a20@@I@Z
+0x00873d40 ?GetTable@Input_00879360@@QAEPAUTable_00876a20@@H@Z
+0x0086c9e0 ?Clear@Table_00876a20@@QAEXXZ
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x009d0604 ?g_szFile_009d0604@@3QBDB

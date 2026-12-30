@@ -1,0 +1,3 @@
+0x004df980 ?Run@Runner_004df980@@QAEHABUTriggers_004df980@@IIHMMM_N@Z
+0x004ddd40 ?Start@Triggerer_004ddd40@@QAEXABUHit_004ddd40@@@Z
+0x004dde10 ?Report@Effects_004dde10@@QAEXABUPosition_004dde10@@@Z

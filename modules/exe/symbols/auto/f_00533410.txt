@@ -1,0 +1,16 @@
+0x00533410 ?BuildNextPictures@Terrain_005345f0@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIIPBDIII@Z
+0x00957e3c ?g_szFile_00957e3c@@3QBDB
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x004769c0 _GetTempHeap
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x0050cf00 ?WrapCoord@MapGrid_00548980@@QBE?AUCoord_00548980@@HH@Z
+0x00c16574 ?g_pkMap_00533410@@3PAUMap_00533410@@A
+0x0082f020 ??0TextureData_00533410@@QAE@HHHHHHHPAXH@Z
+0x0082f4f0 ??1TextureData_00533410@@QAE@XZ
+0x0082c4f0 ?CreateTexture@Renderer_00533410@@QAEHPAVTextureData_00533410@@@Z
+0x008250d0 ?UpdateTexture@Renderer_00533410@@QAEXHPAVTextureData_00533410@@H@Z
+0x02ea1430 ?g_pkRenderer_00533410@@3PAVRenderer_00533410@@A
+0x00c164cc ?g_iWire_00c164cc@@3HA
+0x00c164d4 ?g_iTerrainBlending_00c164d4@@3HA
+0x00889db0 __chkstk

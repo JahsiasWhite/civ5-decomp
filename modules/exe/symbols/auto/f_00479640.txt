@@ -1,0 +1,2 @@
+0x00479640 ?Read64@Stream_00479640@@QAEXPAX@Z
+0x00b41a84 ?g_byteOrder_00cb0ae4@@3HA

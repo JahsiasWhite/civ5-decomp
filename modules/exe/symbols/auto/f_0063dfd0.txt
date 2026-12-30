@@ -1,0 +1,15 @@
+0x0063dfd0 ?Start@Player_00642fe0@@AAEXXZ
+0x0061bcc0 ?Run_0061bcc0@@YAXXZ
+0x0061ad40 ?Run_0061ad40@@YAXXZ
+0x0064ac70 ?AddClose@Queue_0063dfd0@@QAEXUHandle_0063dfd0@@ABUCloseArguments_0063dfd0@@ABUTarget_0063dfd0@@HH@Z
+0x0064abf0 ?Add@Queue_0063dfd0@@QAEXUHandle_0063dfd0@@ABUArguments_0063dfd0@@ABUTarget_0063dfd0@@HH@Z
+0x0061b8e0 ?Post@Handle_0061b8e0@@QBEXABUArguments_0061b8e0@@H@Z
+0x0063b310 ?RemoveUnit@Owner_006363c0@@QAEXPAUUnit_0063b310@@@Z
+0x0063ae40 ?UpdateItem@Owner_006363c0@@QAEXPAUItem_00648510@@@Z
+0x00644960 ?Remove@Table_00644960@@QAEXPBUOwner_00644960@@@Z
+0x02bf5728 ?g_kObject_0063dfd0@@3VTable_00644960@@A
+0x00617980 ?Find@Queue_00617980@@QAEPAHH@Z
+0x02896388 ?g_akQueues_0061f7a0@@3PAVQueue_00617980@@A
+0x02895780 ?g_iContext_00617a80@@3HA
+0x0085b020 ?DestroyPart_0063dfd0@@YAXPAX@Z
+0x009393dc __imp__InterlockedDecrement@4

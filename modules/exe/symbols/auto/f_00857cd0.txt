@@ -1,0 +1,12 @@
+0x00857cd0 ?_Insert_n@?$vector@URec_00857cd0@@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@std@@IAEXV?$_Vector_const_iterator@URec_00857cd0@@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@2@IABURec_00857cd0@@@Z
+0x008535b0 ??0Rec_00857cd0@@QAE@ABU0@@Z
+0x00857930 ??$_Umove@PAURec_00857cd0@@@?$vector@URec_00857cd0@@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@std@@IAEPAURec_00857cd0@@PAU2@00@Z
+0x008568a0 ?_Ufill@?$vector@URec_00857cd0@@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@std@@IAEPAURec_00857cd0@@PAU3@IABU3@@Z
+0x00854ef0 ??$_Uninit_copy@PAURec_00857cd0@@PAU1@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@std@@YAPAURec_00857cd0@@PAU1@00AAV?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00853e80 ??$fill@PAURec_00857cd0@@U1@@std@@YAXPAURec_00857cd0@@0ABU1@@Z
+0x00853eb0 ??$_Unchecked_move_backward@PAURec_00857cd0@@PAU1@@stdext@@YAPAURec_00857cd0@@PAU1@00@Z
+0x004da4f0 ?_Xlen@?$vector@URec_00857cd0@@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@std@@KAXXZ
+0x00855790 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@@std@@YAXPAURec_00857cd0@@0AAV?$FSTL_Tagged_Allocator@URec_00857cd0@@$0A@$0BL@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

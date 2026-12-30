@@ -1,0 +1,9 @@
+0x0060c300 ?PaintBetween@Map_004c0b50@@AAE_NUHexVector_004c0190@@HH@Z
+0x004c0190 ?Transform@HexMatrix_0060c300@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004c1930 ?At@CellGrid_0060c300@@QAEAAUCell_004c1930@@UCoord_004b68e0@@@Z
+0x004c0480 ?WrapCoord@CellGrid_0060c300@@QBE?AUCoord_004b68e0@@HH@Z
+0x0060bb70 ?GrowSize@?$FFastVector@UElem_0060bb70@@$00$0CP@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0060bb70@@$00@@@@QAEXI@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x00c165e0 ?g_kFromWorld_007ae230@@3UD3DXMATRIX@@A
+0x0080e742 _D3DXVec4Transform@12
+0x00a1bdb8 __real@3b800000

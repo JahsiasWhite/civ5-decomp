@@ -1,0 +1,2 @@
+0x00845370 ?LoadInto@Manager_004e53a0@@QAE_NPAXHPBDHH@Z
+0x00844ff0 ?Load@Manager_004e53a0@@QAE?AVResourcePtr_004e53a0@@HPBDHH@Z

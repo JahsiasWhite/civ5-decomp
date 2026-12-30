@@ -1,0 +1,9 @@
+0x005d30b0 ?Reset@Picker_00c4fed0@@QAEXXZ
+0x00c4fcd0 ?g_apfnReset_005d30b0@@3PAP6AXPAVPicker_00c4fed0@@@ZA
+0x01890304 ?g_uiReset_005d30b0@@3IA
+0x008483e0 ?GetFeatures_0055c5f0@@YAHXZ
+0x005cce00 ?Erase@PooledList_005cce00@@QAEXII@Z
+0x0077d5c0 ?Erase@PooledList_0077d5c0@@QAEXII@Z
+0x005d9250 ?clear@Table_005d9350@@QAEXXZ
+0x005114a0 ?_Erase@?$_Tree@V?$_Tset_traits@IU?$less@I@std@@V?$FSTL_Tagged_Allocator@I$0A@$0A@$03@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tset_traits@IU?$less@I@std@@V?$FSTL_Tagged_Allocator@I$0A@$0A@$03@@$0A@@std@@@2@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

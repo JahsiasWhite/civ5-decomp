@@ -1,0 +1,9 @@
+0x007a87b0 ?ShowPiece_007a87b0@Terrain_007a8d70@@AAEX_N@Z
+0x00c16720 ?g_kFromGrid_00c16720@@3UHexMatrix_004c0190@@A
+0x00a2a630 ?g_auiTypeColors_00a2a630@@3QBIB
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x00939414 __imp__InterlockedExchangeAdd@8
+0x009a965c ??_C@_0BA@HCIINCGP@EditorHexStyle3?$AA@
+0x009a964c ??_C@_0BA@GLJDODCO@EditorHexStyle2?$AA@
+0x009a963c ??_C@_0BA@EALOLAON@EditorHexStyle1?$AA@

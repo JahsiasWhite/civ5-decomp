@@ -1,0 +1,8 @@
+0x0062dcc0 ?FindStart@Edges_0062c740@@QAE_NABUEdge_0062dcc0@@AAU2@ABUEdgeList_0062dcc0@@@Z
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x0062c740 ?IsMarked@Edges_0062c740@@QBE_NABUEdge_0062c830@@@Z
+0x004d0cf0 ?WrapHex_0062dcc0@@YAXPAUHex_0062dcc0@@@Z
+0x004c0190 ?Transform@HexMatrix_0062dcc0@@QBE?AUHex_0062dcc0@@ABU2@@Z
+0x00c166e0 ?g_kMap_0062dcc0@@3UMapGrid_0062dcc0@@A
+0x00b20ac8 ?g_akDirections_0062dcc0@@3PAUHex_0062dcc0@@A
+0x0062da80 ?GetNextEdge_0062dcc0@@YA_NUEdge_0062dcc0@@PAU1@PAVWalker_0062c830@@@Z
