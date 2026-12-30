@@ -19,10 +19,8 @@ const char* String::toUTF8()
 // src: EXE [0x10008e50]
 const char* String::toUTF8(unsigned int& ruiLength, int iForm)
 {
-    if ((unsigned int)(iForm - 1) < m_forms.size()) {
-        if (m_forms[iForm - 1].Compose(m_arguments)) {
-            return m_forms[iForm - 1].m_kComposed.GetString(ruiLength);
-        }
+    if (Compose(iForm)) {
+        return m_forms[iForm - 1].m_kComposed.GetString(ruiLength);
     }
     ruiLength = 0;
     return "";
