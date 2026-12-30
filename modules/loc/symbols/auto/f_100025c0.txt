@@ -1,4 +1,4 @@
-0x100023b0 ??0ParameterEvaluator_100023b0@Localization@@QAE@PBVForm@String@1@PBUParameter@31@PBV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@@Z
+0x100023b0 ??0ParameterEvaluator_100023b0@Localization@@QAE@PBUParameter@String@1@PBVForm@31@PBV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@@Z
 0x100025c0 ?Evaluate@ParameterEvaluator_100023b0@Localization@@QAE_NAAVForm@String@2@@Z
 0x100028a0 ?ApplyForm@ParameterEvaluator_100023b0@Localization@@AAE_NABVParameterArgument@2@AAVForm@String@2@V?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@@Z
 0x10002ae0 ?Apply@ParameterEvaluator_100023b0@Localization@@AAE_NABVParameterArgument@2@AAVForm@String@2@V?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@@Z
@@ -52,3 +52,14 @@
 0x10008a60 ??0String@Localization@@QAE@ABVForm@01@@Z
 0x10007560 ?Parse@Form@String@Localization@@QAE_NXZ
 0x100048e0 ?_Assign_n@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@P6A_NABVParameterArgument@Localization@@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@2@ABV12@AAV12@@Z@std@@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@P6A_NABVParameterArgument@Localization@@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@2@ABV12@AAV12@@Z@std@@@2@@std@@V?$allocator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@P6A_NABVParameterArgument@Localization@@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@2@ABV12@AAV12@@Z@std@@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@P6A_NABVParameterArgument@Localization@@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@2@ABV12@AAV12@@Z@std@@@2@@std@@@3@@std@@IAEXIABV?$_Iterator@$0A@@?$list@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@P6A_NABVParameterArgument@Localization@@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@2@ABV12@AAV12@@Z@std@@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@P6A_NABVParameterArgument@Localization@@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@2@ABV12@AAV12@@Z@std@@@2@@2@@Z
+0x1008abd0 ??_C@_0DF@LEPOICBI@Could?5not?5deduce?5form?5based?5on?5g@
+0x1008ac08 ??_C@_0CK@HMIIOGCO@Could?5not?5deduce?5form?5based?5on?5p@
+0x1008ac34 ??_C@_0CH@NHOIKOMJ@Could?5not?5deduce?5form?5based?5on?5g@
+0x1008ad7c ??_C@_0CB@PCLHIOGC@Form?5specifier?5must?5not?5be?5NULL?4@
+0x1008ada0 ??_C@_0DB@HHIIOHAJ@Failed?5to?5evaluate?5plurality?5spe@
+0x1008add8 ??_C@_0EG@LEDIJFEK@Plurality?5form?5parameter?5specifi@
+0x1008ae20 ??_C@_0EC@NKJKNHLH@Lookup?5parameters?5are?5not?5suppor@
+0x1008ae64 ??_C@_0DB@FJMNCIBD@Form?5Specifier?5must?5evaluate?5to?5@
+0x1008ae98 ??_C@_0CD@JIJBBJAF@Failed?5to?5parse?5gender?5and?5trait@
+0x1008aebc ??_C@_0CO@IKNMPPBK@Failed?5to?5evaluate?5gender?5specif@
+0x10003f00 ??1?$vector@VSharedString@Localization@@V?$allocator@VSharedString@Localization@@@std@@@std@@QAE@XZ

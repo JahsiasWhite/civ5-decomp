@@ -101,7 +101,7 @@ int FormatBuf1024_10004cc0(char (&szBuffer)[1024], const char* szFormat, ...)
 class ParameterEvaluator_100023b0 {
 public:
     // src: GUESS (confidence: low) [0x100023b0]
-    ParameterEvaluator_100023b0(const String::Form* pForm, const String::Parameter* pParameter,
+    ParameterEvaluator_100023b0(const String::Parameter* pParameter, const String::Form* pForm,
                                 const std::vector<ParameterArgument>* pArguments);
     // src: GUESS (confidence: low) [0x100025c0]
     bool Evaluate(String::Form& kResult);
@@ -130,7 +130,7 @@ private:
     const std::vector<ParameterArgument>* m_pArguments;     // +0x08
 };
 
-ParameterEvaluator_100023b0::ParameterEvaluator_100023b0(const String::Form* pForm, const String::Parameter* pParameter,
+ParameterEvaluator_100023b0::ParameterEvaluator_100023b0(const String::Parameter* pParameter, const String::Form* pForm,
                                                          const std::vector<ParameterArgument>* pArguments)
     : m_pForm(pForm), m_pParameter(pParameter), m_pArguments(pArguments)
 {
@@ -273,7 +273,7 @@ bool ParameterEvaluator_100023b0::GetInjectedArguments(std::vector<ParameterArgu
             !it->m_spPlurality && !it->m_spPluralityParameter) {
             kArguments.push_back((*m_pArguments)[it->m_iIndex - 1]);
         } else {
-            ParameterEvaluator_100023b0 kEvaluator(m_pForm, &*it, m_pArguments);
+            ParameterEvaluator_100023b0 kEvaluator(&*it, m_pForm, m_pArguments);
             String::Form kForm;
             if (!kEvaluator.Evaluate(kForm)) {
                 LogError("Failed to evaluated injected parameter.");
@@ -349,7 +349,7 @@ int ParameterEvaluator_100023b0::GetPlurality(int& riPlurality, const Language* 
                     return -1;
                 }
                 if (kArgument.m_eType == ParameterArgument::TYPE_STRING) {
-                    ParameterEvaluator_100023b0 kEvaluator(m_pForm, m_pParameter->m_spPluralityParameter.get(), m_pArguments);
+                    ParameterEvaluator_100023b0 kEvaluator(m_pParameter->m_spPluralityParameter.get(), m_pForm, m_pArguments);
                     String::Form kForm;
                     if (!kEvaluator.Evaluate(kForm)) {
                         LogError("Failed to evaluate plurality specifier parameter");
@@ -394,7 +394,7 @@ int ParameterEvaluator_100023b0::GetGender(int& riGender, std::vector<SharedStri
         return -1;
     }
     if (m_pParameter->m_spGenderParameter) {
-        ParameterEvaluator_100023b0 kEvaluator(m_pForm, m_pParameter->m_spGenderParameter.get(), m_pArguments);
+        ParameterEvaluator_100023b0 kEvaluator(m_pParameter->m_spGenderParameter.get(), m_pForm, m_pArguments);
         String::Form kForm;
         if (!kEvaluator.Evaluate(kForm)) {
             LogError("Failed to evaluate gender specifier parameter");

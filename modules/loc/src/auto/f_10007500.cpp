@@ -25,7 +25,7 @@ int FormatBuf512_10004ca0(char (&szBuffer)[512], const char* szFormat, ...);
 class ParameterEvaluator_100023b0 {
 public:
     // src: GUESS (confidence: low) [0x100023b0]
-    ParameterEvaluator_100023b0(const String::Form* pForm, const String::Parameter* pParameter,
+    ParameterEvaluator_100023b0(const String::Parameter* pParameter, const String::Form* pForm,
                                 const std::vector<ParameterArgument>* pArguments);
     // src: GUESS (confidence: low) [0x100025c0]
     bool Evaluate(String::Form& kResult);
@@ -111,7 +111,7 @@ bool String::Form::Compose(const std::vector<ParameterArgument>& kArguments)
     int iParameter = 1;
     for (std::vector<Parameter>::const_iterator it = m_parameters.begin(); it != m_parameters.end(); ++it) {
         ss.write(szText + uiPosition, it->m_uiStart - uiPosition);
-        ParameterEvaluator_100023b0 kEvaluator(this, &*it, &kArguments);
+        ParameterEvaluator_100023b0 kEvaluator(&*it, this, &kArguments);
         Form kResult;
         if (!kEvaluator.Evaluate(kResult)) {
             char szMessage[512];
