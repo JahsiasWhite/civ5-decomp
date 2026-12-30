@@ -1,0 +1,2 @@
+0x007971f0 ??0Record_007971f0@@QAE@UGuid_007971f0@@HPBD@Z
+0x00939600 __imp__strcpy_s

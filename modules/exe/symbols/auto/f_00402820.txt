@@ -1,0 +1,2 @@
+0x00402820 ?Release@CriticalLock_00402820@@QAEXXZ
+0x00939310 __imp__LeaveCriticalSection@4

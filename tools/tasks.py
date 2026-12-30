@@ -57,6 +57,7 @@ RULES = """\
 - Allocation: use `FMalloc`/`FNEW` from `include/FMemory.h` where the code shows
   the small-object allocator pattern.
 - Check with: `python tools/c5d.py --worker {worker} match --addr {addr} -v`
+  (add `--quick` while trying drafts: much faster, but only a check without it counts)
   (always pass `--worker {worker}`; it isolates your build from other workers)
   (LTCG mode). `MATCH` = done. `DIFF` shows a side-by-side; iterate.
   Calls to functions that use custom register conventions (marked below) only

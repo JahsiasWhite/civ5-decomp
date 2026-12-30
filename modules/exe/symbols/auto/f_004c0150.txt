@@ -1,0 +1,1 @@
+0x004c0150 ?ToInt@FloatPoint_004c0150@@QBE?AUIntPoint_004c0150@@XZ

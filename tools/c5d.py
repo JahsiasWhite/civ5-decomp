@@ -15,6 +15,7 @@ import time
 from pathlib import Path
 
 import config
+import fileindex
 
 ROOT = config.ROOT
 if __name__ == "__main__":
@@ -191,21 +192,29 @@ def load_symbols():
     return syms
 
 
+def _symbol_lines(f):
+    out = []
+    for line in f.read_text().splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            addr, name = line.split(None, 1)
+            out.append((name.strip(), int(addr, 16)))
+    return out
+
+
 def read_symbol_files(files, clashes=None):
     """clashes, if given, collects {name: {address: [file, ...]}} for names given two addresses."""
     syms = {}
     seen = {}
     for f in files:
-        if not f.exists():
+        try:
+            pairs = fileindex.of(f, "symbols", lambda: _symbol_lines(f))
+        except FileNotFoundError:
             continue
-        for line in f.read_text().splitlines():
-            line = line.split("#", 1)[0].strip()
-            if line:
-                addr, name = line.split(None, 1)
-                name, va = name.strip(), int(addr, 16)
-                if clashes is not None:
-                    seen.setdefault(name, {}).setdefault(va, []).append(f)
-                syms[name] = va
+        for name, va in pairs:
+            if clashes is not None:
+                seen.setdefault(name, {}).setdefault(va, []).append(f)
+            syms[name] = va
     if clashes is not None:
         clashes.update({n: by for n, by in seen.items() if len(by) > 1})
     return syms
@@ -328,12 +337,9 @@ def flags_for(src, base):
     """Apply per-file overrides: a line `// c5d-cflags: -/arch:SSE2 +/Od` in the
     first 40 lines removes (-) or adds (+) flags. The exe was built with
     different settings per source file (e.g. some without /arch:SSE2)."""
+    import pch
     flags = list(base)
-    try:
-        head = Path(src).read_text(errors="replace").splitlines()[:40]
-    except OSError:
-        return flags
-    for line in head:
+    for line in pch.directives(src):
         if "c5d-cflags:" in line:
             for tok in line.split("c5d-cflags:", 1)[1].split():
                 if tok.startswith("-") and tok[1:] in flags:
@@ -348,11 +354,8 @@ def uses_gl(src):
     compiles it without /GL, so its code is fixed at compile time, as for the
     original's objects that were not built with /GL (the Rich header counts them:
     most of the exe's C++ objects and all of the db DLL's)."""
-    try:
-        head = Path(src).read_text(errors="replace").splitlines()[:40]
-    except OSError:
-        return True
-    for line in head:
+    import pch
+    for line in pch.directives(src):
         if "c5d-cflags:" in line and "-/GL" in line.split("c5d-cflags:", 1)[1].split():
             return False
     return True
@@ -487,7 +490,7 @@ def compile_all(sources, flags):
     """Compile each file normally once: gives the list of functions it defines
     (and is the whole comparison in --obj mode)."""
     import objcache
-    from binfmt import CoffObject
+    from binfmt import LazyCoffObject
     sources = list(sources)
     try:
         objs = objcache.compile_many(OBJ_CACHE, ROOT, config.tool_cmd, MSVC_CL,
@@ -496,17 +499,18 @@ def compile_all(sources, flags):
                                      msvc_env(), config.winpath)
     except RuntimeError as e:
         sys.exit(str(e))
-    return [(src, CoffObject(obj)) for src, obj in zip(sources, objs)]
+    return [(src, LazyCoffObject(obj)) for src, obj in zip(sources, objs)]
 
 
-def connected_files(per_file, syms, addrs, seeds=()):
+def connected_files(per_file, syms, addrs, seeds=(), hops=None):
     """The files the LTCG result for `addrs` can depend on: the files defining them plus
     everything connected to those through game symbols (a name in the symbol files) that
     one file references and another defines. Callers count as well as callees, because
     LTCG picks a function's calling convention from all of its call sites. Files that
     share no game symbol with the target can't change its code, so they're left out of
     the build. Compiler constants and library code don't connect files (they aren't
-    game symbols). Falls back to every file when no file defines an address."""
+    game symbols). Falls back to every file when no file defines an address.
+    `hops` stops that many steps out (1: only direct callers and callees)."""
     by_addr = {}
     for n, a in syms.items():
         by_addr.setdefault(a, set()).add(n)
@@ -514,22 +518,27 @@ def connected_files(per_file, syms, addrs, seeds=()):
     defines, refs, users = _symbol_graph(per_file, syms)
     seeds = {Path(s).resolve() for s in seeds}  # files to start from, as well as addrs
     todo = [i for i, d in enumerate(defines)
-            if d & wanted or (d and per_file[i][0].resolve() in seeds)]
+            if d & wanted or (d and seeds and per_file[i][0].resolve() in seeds)]
     if not todo:
+        if hops is not None:
+            sys.exit("--quick: no file defines this address (is it claimed by another --worker?)")
         return per_file
     keep = set(todo)
-    while todo:
-        i = todo.pop()
+    while todo and hops != 0:
         nbrs = set()
-        for n in defines[i]:                    # its callers and other copies (COMDATs)
-            nbrs |= users[n]
-        for n in refs[i]:                       # the files defining what it uses
-            nbrs |= {j for j in users[n] if n in defines[j]}
-        for j in nbrs - keep:
-            keep.add(j)
-            todo.append(j)
-    print(f"building {len(keep)} of {len(per_file)} files (the ones connected to the target; "
-          "--all-files builds everything)")
+        for i in todo:
+            for n in defines[i]:                # its callers and other copies (COMDATs)
+                nbrs |= users[n]
+            for n in refs[i]:                   # the files defining what it uses
+                nbrs |= {j for j in users[n] if n in defines[j]}
+        todo = nbrs - keep
+        keep |= todo
+        hops = None if hops is None else hops - 1
+    if hops is None:
+        print(f"building {len(keep)} of {len(per_file)} files (the ones connected to the target; "
+              "--all-files builds everything)")
+    else:
+        print(f"quick: building {len(keep)} of {len(per_file)} files (the target, its callers and callees)")
     return [pf for i, pf in enumerate(per_file) if i in keep]
 
 
@@ -580,14 +589,7 @@ def _symbol_graph(per_file, syms):
     {name: files that define or reference it}."""
     defines, refs = [], []
     for _src, obj in per_file:
-        d, r = set(), set()
-        for s in obj.symbols.values():
-            if s.name in syms:
-                (d if s.section > 0 else r).add(s.name)
-        for sec in obj.sections.values():
-            for rel in sec.relocs:
-                if rel.symbol.name in syms:
-                    r.add(rel.symbol.name)
+        d, r = ({n for n in names if n in syms} for names in obj.graph_names())
         defines.append(d)
         refs.append(r - d)
     users = {}                                  # name -> files that define or reference it
@@ -713,7 +715,7 @@ def fingerprint_mode(args):
 
 def cmd_match(args):
     import objcache
-    with objcache.frozen():
+    with objcache.frozen(), fileindex.using(BUILD / "fileindex.pkl"):
         return _match(args)
 
 
@@ -765,6 +767,9 @@ def _match(args):
     around = [ROOT / a for a in around]
     if around and (args.sources or args.addr or args.obj or args.all_files):
         sys.exit("--around/--around-from can't be combined with sources, --addr, --obj or --all-files")
+    quick = getattr(args, "quick", False)
+    if quick and (not args.addr or args.sources or args.obj or args.all_files):
+        sys.exit("--quick needs --addr, and can't be combined with sources, --obj or --all-files")
     sources = [Path(s) for s in args.sources] or default_sources()
     totals = {"MATCH": 0, "MATCH?": 0, "DIFF": 0, "ERROR": 0, "UNVERIFIED": 0}
     results = {}
@@ -786,7 +791,8 @@ def _match(args):
         libs = {src: obj_path for src, _co, obj_path in library_objects()}
     per_file += [(src, CoffObject(o)) for src, o in libs.items()]
     if args.addr and not args.sources and not args.obj and not getattr(args, "all_files", False):
-        per_file = connected_files(per_file, syms, set(args.addr))
+        everything = per_file
+        per_file = connected_files(per_file, syms, set(args.addr), hops=1 if quick else None)
     elif around:
         # every function in the files connected to these (not only theirs) is compared
         per_file = connected_files(per_file, syms, set(), seeds=around)
@@ -795,8 +801,19 @@ def _match(args):
         import ltcg
         # these join every link, also of named sources: they decide how the code comes out
         archives = [] if getattr(args, "no_libs", False) else linked_libraries()
-        linked = link_all(image, syms, per_file, link_groups(per_file, syms), libs,
-                          args.flag or (), archives)
+
+        def link():
+            return link_all(image, syms, per_file, link_groups(per_file, syms), libs,
+                            args.flag or (), archives)
+        try:
+            linked = link()
+        except SystemExit:
+            if not quick:
+                raise
+            print("quick: the small link failed, so this is the full one")
+            quick = False
+            per_file = connected_files(everything, syms, set(args.addr))
+            linked = link()
         lap("link")
 
     lib_local = {}
@@ -869,7 +886,9 @@ def _match(args):
             print(f"pruned {n} stale object(s) from build/objcache ({freed / 1e6:.1f} MB)")
     lap("compare")
     print("time: " + ", ".join(took))
-    print(f"\n[{'obj' if args.obj else 'ltcg'}{' fingerprint' if fp_mode else ''} mode]  "
+    if quick:
+        print("quick: not final either way; check again without --quick")
+    print(f"\n[{'obj' if args.obj else 'ltcg'}{' quick' if quick else ''}{' fingerprint' if fp_mode else ''} mode]  "
           + "  ".join(f"{k}: {v}" for k, v in totals.items()))
     return 0 if totals["DIFF"] == 0 and totals["ERROR"] == 0 else 1
 
@@ -1729,6 +1748,9 @@ def main():
     m.add_argument("--only", action="append", help="only functions whose name contains this")
     m.add_argument("--all-files", action="store_true",
                    help="with --addr: build all of src/, not just the files connected to it")
+    m.add_argument("--quick", action="store_true",
+                   help="with --addr: link only the function's direct callers and callees. Fast, for "
+                        "trying drafts; the result can differ from the full link, which decides")
     m.add_argument("--addr", action="append", type=addr_arg,
                    help="only the function at this address, e.g. 0x00401000 or db:0x10001000 (repeatable)")
     m.add_argument("--flag", action="append", help="extra cl.exe flag for this run (repeatable)")
