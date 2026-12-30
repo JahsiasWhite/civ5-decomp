@@ -67,6 +67,9 @@ RULES = """\
   callee's argument in a register, a call inlined from another file), the
   original was compiled without /GL: add `-/GL` to the `c5d-cflags` line.
   Much of the exe and all of the db DLL was built that way.
+- Exe files from 0x00493000 up are compiled without /GL already, unless they're
+  in modules/exe/data/gl_files.txt. If such a function takes or passes arguments
+  in registers, try `+/GL`, for the files of the helpers it calls too.
 - If the original calls a small C++ library member through its msvcp90 import
   (`c_str`, `size`, `rdbuf`, `fail`, ...) where we inline it, the file was
   compiled through a precompiled header: add a line `// c5d-pch: string` (the

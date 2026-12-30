@@ -179,6 +179,9 @@ Tips:
 - If a function matches with `--obj` but not in the default (LTCG) mode, it was probably
   compiled without `/GL` in the original: add `-/GL` to its `c5d-cflags` line. In the db
   module, which has no LTCG objects at all, try this first (see README, Per-file compiler flags).
+- Exe files from `0x00493000` up are compiled without `/GL` already. If a function there takes
+  or passes arguments in registers, try `+/GL`, for the files of the helpers it calls too, or
+  add them to `modules/exe/data/gl_files.txt` (see README).
 - If the original calls a small C++ library member through msvcp90 (`c_str`, `size`, `rdbuf`,
   `fail`, ...) and our build inlines it, the file was compiled through a precompiled header:
   add `// c5d-pch: string` (or whichever library headers it uses) together with `-/GL`.
