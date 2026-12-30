@@ -1,0 +1,3 @@
+0x004075c0 ?Destroy@LockedHandle_004075c0@@QAEXXZ
+0x00939248 __imp__CloseHandle@4
+0x00939304 __imp__DeleteCriticalSection@4

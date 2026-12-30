@@ -1,0 +1,2 @@
+0x004a4d90 ?WriteEnum_004a4d90@@YAAAUStream_004a4d90@@AAU1@ABW4StreamEnum_004a4d90@@@Z
+0x00478f20 ?Write@Stream_004a4d90@@QAEXPBI@Z

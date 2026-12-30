@@ -205,6 +205,13 @@ class CoffObject:
                     out[s.name] = next((e for e in ends if e > s.value), s.value) - s.value
         return out
 
+    def graph_names(self):
+        """(names defined here, names used here), as c5d._symbol_graph needs them."""
+        d = {s.name for s in self.symbols.values() if s.section > 0}
+        r = {s.name for s in self.symbols.values() if s.section <= 0}
+        r.update(rel.symbol.name for sec in self.sections.values() for rel in sec.relocs)
+        return d, r
+
     def functions(self):
         """Yield (symbol, section, start, end) for each function defined here."""
         funcs = [s for s in self.symbols.values() if s.is_function]
@@ -217,3 +224,24 @@ class CoffObject:
             for j, f in enumerate(fs):
                 end = fs[j + 1].value if j + 1 < len(fs) else len(sec.data)
                 yield f, sec, f.value, end
+
+
+class LazyCoffObject(CoffObject):
+    """A CoffObject that is only parsed when something beyond graph_names() is asked for."""
+
+    def __init__(self, path):
+        self.path = path
+
+    def __getattr__(self, name):        # only called for what isn't set yet
+        if name not in ("symbols", "sections"):
+            raise AttributeError(name)
+        CoffObject.__init__(self, self.path)
+        return self.__dict__[name]
+
+    def graph_names(self):
+        import fileindex
+        return fileindex.of(self.path, "graph", super().graph_names)
+
+    def data_sizes(self):
+        import fileindex
+        return fileindex.of(self.path, "sizes", super().data_sizes)

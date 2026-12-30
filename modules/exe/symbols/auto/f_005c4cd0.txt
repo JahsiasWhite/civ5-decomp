@@ -1,0 +1,3 @@
+0x005c4cd0 ?Find@Finder_005c4e00@@QAEHHHHHPAUUnkBitset256_005c3c90@@PAUList_005c4e00@@@Z
+0x005c3650 ?IsFileNameEmpty@PathRef_005c3650@@QBE_NXZ
+0x005c4610 ?CheckId@Owner_005c4610@@QAEHPAUUnkBitset256_005c3c90@@@Z

@@ -143,8 +143,10 @@ python tools/c5d.py --worker w1 match --addr 0x00540240 -v
 
 With `--addr`, match builds only the files connected to that function (the ones defining
 what it calls, its callers, and so on outward), and unchanged files come from a shared
-object cache in `build/objcache/`, so a check takes a second or two. `--all-files` builds
-all of the module's `src/` instead.
+object cache in `build/objcache/`. About half of the exe's functions are connected to thousands
+of files, and their check takes a minute. While you try drafts, add `--quick`: it links only the
+direct callers and callees, in seconds. It is usually right but not always, so finish without it.
+`--all-files` builds all of the module's `src/` instead.
 
 - `MATCH`: identical, and every call and global points where the original's does. Done.
 - `MATCH?`: identical bytes, but some references aren't named yet. Add them to the symbols file.

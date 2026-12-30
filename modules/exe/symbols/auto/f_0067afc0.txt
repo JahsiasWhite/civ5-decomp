@@ -1,0 +1,1 @@
+0x0067afc0 ?DeleteAll@ItemList_0067afc0@@QAEXXZ

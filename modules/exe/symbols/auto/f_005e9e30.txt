@@ -1,0 +1,3 @@
+0x005e9e30 ?AddPart_005e9e30@@YAXPAUDrawList_005e9e30@@HHH@Z
+0x01891d1c ?g_iFirstKind_005eca50@@3HA
+0x01891d18 ?g_iSecondKind_005eca50@@3HA

@@ -1,0 +1,4 @@
+0x0090f960 ?AreTypesEqual_0090f960@@YA_NPBUMember_0090f960@@0P6AHPBD1@Z0PBUPair_0090f960@@@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00a0bb4c ??_C@_0DE@OOJFOHGI@Switchable?5types?5no?5longer?5suppo@
+0x00a0bb80 ??_C@_0CD@GGLHKBMD@?4?4?2granny_data_type_definition?4c@

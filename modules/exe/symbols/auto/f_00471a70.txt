@@ -1,0 +1,3 @@
+0x00471a70 ?DumpTo_00471a70@FMemTracker@@QAEXHHH@Z
+0x00471aa0 ?Dump@FMemTracker@@QAEXPAVWriter_00471a70@@HH@Z
+0x00a1a828 ??_7Writer_00471a70@@6B@

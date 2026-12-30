@@ -131,8 +131,18 @@ python tools/c5d.py --module mac --worker w1 remote report <address> --model <mo
 The checked profile uses stock LLVM 7.0.0, its libc++ headers, the x86-64
 macOS 10.11.6 target, `-O3 -march=nehalem -fno-omit-frame-pointer`. It reproduced
 the submitted functions using a single configuration. Partial class declarations
-describe the members used by those functions. The SDK slot and exact linkage
-name identify a stripped method; return types also need ABI review.
+describe the members used by those functions. For stripped methods, the matcher
+accepts exact linkage from a reviewed SDK slot or a reviewed Linux export.
+Return types still need ABI review.
+
+[Linux mappings](names/linux_vtables.csv) use `src: EXE` evidence from Civ5XP
+(Steam app 8930, depot 282301, manifest 5267780777055206315). For each entry,
+check the export and Linux slot against that build, then compare the class,
+vtable layout and behavior on Mac. [Issue #110](https://github.com/JahsiasWhite/civ5-decomp/issues/110)
+documents the two-slot shifts for combat and audio and the inherited lobby methods.
+The matcher checks the Mac address and full vtable detail against the verified
+image and adds the Mach-O underscore to the reviewed export. This establishes
+a name only. The usual profile and relocation checks still apply.
 
 Local comparison checks the complete body against the pinned executable. The
 matcher resolves supported RIP-relative references to mapped original symbols.

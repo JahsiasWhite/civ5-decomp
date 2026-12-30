@@ -1,0 +1,4 @@
+0x00758380 ?DeletingDestructor@Owner_00758380@@QAEPAXI@Z
+0x00987014 ??_7Owner_00758380@@6B@
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

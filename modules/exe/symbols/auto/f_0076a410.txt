@@ -1,0 +1,15 @@
+0x0076a410 ?GetDownloads_0076a410@@YAHPAUlua_State@@@Z
+0x0045e060 ?FStringFree_0045e060@@YAXPAX@Z
+0x00413e50 ?GetDownloads@Workshop_0076a410@@QAE?AUDownloads_0076a410@@XZ
+0x00b49338 ?g_pkEngine_0076a410@@3PAUEngine_0076a410@@A
+0x00889534 _lua_createtable
+0x00889522 _lua_rawseti
+0x00889630 _lua_newuserdata
+0x00889528 _lua_setfield
+0x0088951c _lua_pushstring
+0x0099af84 ?g_szDisplayName_0099af84@@3QBDB
+0x0099af38 ??_C@_0EJ@JDFBBKI@SELECT?5Title?5from?5SteamWorkshopS@
+0x0099af90 ??_C@_0BA@GDKCOHMN@PublishedFileId?$AA@
+0x0099afa0 ??_C@_0P@KONAJPII@DownloadHandle?$AA@
+0x0099afb0 ??_C@_0M@IPCMDEHP@Downloading?$AA@
+0x0099afbc ??_C@_05JNKNAC@State?$AA@

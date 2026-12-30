@@ -1,0 +1,9 @@
+0x005cdf50 ?OnResource@Object_005cdf50@@QAEXABUCoord_004b68e0@@@Z
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x005cdca0 ?TryGetValue@Owner_005cdca0@@QAE_NHPAH@Z
+0x00a2daac ?g_kResourceNames_00a2daac@@3VStringPool_004c61e0@@A
+0x00c4fc9c ?g_kResourceIcons_00c4fc9c@@3VOwner_005cdca0@@A
+0x006c7ea0 ?CreateGame_005cdf50@@YA?AUGameHandle_005cdf50@@XZ
+0x006c7f60 ?CreateMap_005cdf50@@YA?AUMapHandle_005cdf50@@XZ

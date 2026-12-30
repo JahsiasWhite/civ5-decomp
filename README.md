@@ -526,6 +526,7 @@ tools/addrmap.py   reads legacy/<build>/addrmap.csv for `--build` runs
 tools/hybrid.py    `c5d build`: relocate our code into a copy of the exe
 tools/binfmt.py    PE / COFF readers (exports, imports, base relocations)
 tools/ltcg.py      /GL + /LTCG build, placeholders, linked comparison
+tools/fileindex.py what `match` remembers about unchanged files between runs
 tools/xrefs.py     find callers of an address in the exe
 tools/ghidra/      Ghidra headless scripts
 build/<module>/    generated output per module; build/objcache/ is shared (git-ignored)

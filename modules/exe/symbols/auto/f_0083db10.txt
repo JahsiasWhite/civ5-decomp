@@ -1,0 +1,4 @@
+0x0083db10 ?IsModelExtension_0083db10@@YAHPAPBD@Z
+0x0093982c __imp___stricmp
+0x009c8e38 ?g_szGr2_0083db10@@3QBDB
+0x009c8e40 ?g_szDge_0083db10@@3QBDB

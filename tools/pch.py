@@ -21,18 +21,27 @@ import subprocess
 import threading
 from pathlib import Path
 
+import fileindex
+
 DIRECTIVE = "c5d-pch:"
 HEADER = "c5dpch.h"
 _lock = threading.Lock()
 
 
-def headers_for(src):
-    """The header list from the file's `// c5d-pch:` line, or [] when it has none."""
+def directives(src):
+    """The `// c5d-...` lines among the file's first 40."""
+    def read():
+        return [line for line in Path(src).read_text(errors="replace").splitlines()[:40]
+                if "c5d-" in line]
     try:
-        head = Path(src).read_text(errors="replace").splitlines()[:40]
+        return fileindex.of(src, "directives", read)
     except OSError:
         return []
-    for line in head:
+
+
+def headers_for(src):
+    """The header list from the file's `// c5d-pch:` line, or [] when it has none."""
+    for line in directives(src):
         if DIRECTIVE in line:
             return line.split(DIRECTIVE, 1)[1].split()
     return []

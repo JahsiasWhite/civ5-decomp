@@ -1,0 +1,6 @@
+0x00537210 ?CreateGridIndices_00537210@@YAHHHHPAH@Z
+0x00537050 ?MakeTriangles_00537050@@YAXPAGHHHPAH@Z
+0x02ea1430 ?g_pRenderer_004edef0@@3PAVRenderer_004edef0@@A
+0x0082c320 ?CreateIndexBuffer@Renderer_004edef0@@QAEHHIHH@Z
+0x00824f20 ?LockIndexBuffer@Renderer_004edef0@@QAEPAGHH@Z
+0x00824f60 ?UnlockIndexBuffer@Renderer_004edef0@@QAEXHHH@Z

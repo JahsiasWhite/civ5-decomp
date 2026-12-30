@@ -1,0 +1,4 @@
+0x005310f0 ?IsVisible_005310f0@@YA_NPAVBounds_00538b90@@@Z
+0x00538b90 ?TestFrustum@Bounds_00538b90@@QAE_NPAUPlane_00538b90@@@Z
+0x00c16554 ?g_uiViews_005310f0@@3IA
+0x00c26ac0 ?g_akFrustums_005310f0@@3PAUFrustum_005310f0@@A

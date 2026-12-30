@@ -1,0 +1,3 @@
+0x00404e60 ?cancel_group_execution@task_group_context@tbb@@QAE_NXZ
+0x00403830 ?propagate_cancellation@GenericScheduler@internal@tbb@@QAGXXZ
+0x00402bc0 ?local_scheduler@internal@tbb@@YAPAVGenericScheduler@12@XZ

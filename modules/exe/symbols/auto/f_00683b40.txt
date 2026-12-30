@@ -1,0 +1,4 @@
+0x00683b40 ?Allocate_00683b40@@YAPADII@Z
+0x00682090 ?AddBlock_00682090@@YAPAUElem_0067ebf0@@I@Z
+0x00b21d88 ?g_kBlocks_00b21d88@@3V?$FStaticVector@UElem_0067ebf0@@$03$0A@$0BD@$00@@A
+0x02c59424 ?g_uiUsed_02c59424@@3IA

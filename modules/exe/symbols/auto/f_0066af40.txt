@@ -1,0 +1,4 @@
+0x0066af40 ?AddCommand_0066af40@@YGX_N@Z
+0x00668ec0 ?Allocate@FrameAllocator_0066af40@@QAEPAUCommand_0066af40@@XZ
+0x01893980 ?g_iFrame_0066af40@@3HA
+0x01894600 ?g_akFrames_0066af40@@3PAVFrameAllocator_0066af40@@A
