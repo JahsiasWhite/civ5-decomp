@@ -1,0 +1,3 @@
+0x0047fad0 ?FindFolder@FileSystem_0047fad0@@SGHPB_W@Z
+0x0602750c ?g_uiFolders_0602750c@@3IA
+0x06013120 ?g_aszFolders_06013120@@3PAPB_WA

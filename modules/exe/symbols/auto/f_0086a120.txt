@@ -1,0 +1,3 @@
+0x0086a120 ?LogError@@YAXPBDZZ
+0x00776b30 ?GetPrinter_0086a120@@YAPAUPrinter_0086a120@@XZ
+0x00939610 __imp__vsprintf_s

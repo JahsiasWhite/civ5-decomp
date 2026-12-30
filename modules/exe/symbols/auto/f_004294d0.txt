@@ -1,0 +1,3 @@
+0x004294d0 ?GetPlayer@Owned_004294d0@@QBEPAUPlayer_004294d0@@XZ
+0x060273e8 ?g_pkHost_004294d0@@3PAUHost_004294d0@@A
+0x0043b770 ?find@?$_Tree@V?$_Tmap_traits@HPAUPlayer_004294d0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAUPlayer_004294d0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABH@Z

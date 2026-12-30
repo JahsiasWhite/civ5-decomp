@@ -1,0 +1,3 @@
+0x006239f0 ?AreInstalled_006239f0@@YA_NAAV?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@PAV12@@Z
+0x006218c0 ?FindEntry_006218c0@@YAHABU_GUID@@_N@Z
+0x00622fa0 ?_Insert@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABU_GUID@@@Z

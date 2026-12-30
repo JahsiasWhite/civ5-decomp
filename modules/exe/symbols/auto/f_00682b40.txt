@@ -1,0 +1,2 @@
+0x00682b40 ?Remove@Owner_00682b40@@QAEXPAX@Z
+0x007af800 ?Erase@PooledList_007af800@@QAEXII@Z

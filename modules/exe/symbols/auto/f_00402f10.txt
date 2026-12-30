@@ -1,0 +1,5 @@
+0x00402f10 ?Run_00402f10@@YGXPAX0@Z
+0x05f01ce0 ?g_dwTlsIndex_05f01ce0@@3KA
+0x004030c0 ?InitScheduler_004030c0@@YAPAVScheduler_005f01ce0@@HI@Z
+0x0093925c __imp__TlsGetValue@4
+0x00403da0 ?Run_00403da0@Scheduler_005f01ce0@@QAEXPAX0@Z

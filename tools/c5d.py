@@ -11,6 +11,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import config
@@ -532,6 +533,7 @@ def connected_files(per_file, syms, addrs, seeds=()):
     return [pf for i, pf in enumerate(per_file) if i in keep]
 
 
+MAX_LINKS = 8            # LTCG links run at once (at most one per core)
 GROUP_FILES = 100       # small connected groups are packed into links of up to this many files
 
 
@@ -661,9 +663,9 @@ def _lib_context(libs, src, cache):
     return Path(libs[src]).name.lower(), {**lib_wide, **per_obj.get(stem, {})}
 
 
-def ltcg_link(image, syms, sources, per_file, flags, extra_objs=(), archives=()):
+def ltcg_link(image, syms, sources, per_file, flags, extra_objs=(), archives=(), subdir=""):
     """/GL + /LTCG link of `sources` (plus prebuilt `extra_objs`, and the .lib files in
-    `archives`, see linked_libraries) into a throwaway DLL.
+    `archives`, see linked_libraries) into a throwaway DLL. Links that run at the same time each need their own `subdir`.
     Returns (test_img, lmap)."""
     import fingerprint
     import ltcg
@@ -676,7 +678,7 @@ def ltcg_link(image, syms, sources, per_file, flags, extra_objs=(), archives=())
     defined = {s.name for _src, o in per_file for s, *_ in o.functions() if s.storage != 3}
     keep = sorted(n for n in defined
                   if n in exports or (n.startswith("_") and n[1:] in exports))
-    ctx = LinkCtx(flags)
+    ctx = LinkCtx(flags, subdir)
     try:
         dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms, archives)
         lmap = ltcg.LinkMap(mapf)
@@ -710,6 +712,31 @@ def fingerprint_mode(args):
 
 
 def cmd_match(args):
+    import objcache
+    with objcache.frozen():
+        return _match(args)
+
+
+def link_all(image, syms, per_file, groups, libs, flags, archives):
+    """ltcg_link each group, several at a time. Returns {index in per_file: (test_img, lmap)}."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(k):
+        pf = [per_file[i] for i in groups[k]]
+        return ltcg_link(image, syms, [s for s, _o in pf if s not in libs], pf, flags,
+                         [libs[s] for s, _o in pf if s in libs], archives,
+                         f"g{k + 1}" if len(groups) > 1 else "")
+
+    if len(groups) > 1:
+        print(f"{len(groups)} links: " + " ".join(str(len(g)) for g in groups) + " files")
+    linked = {}
+    with ThreadPoolExecutor(min(os.cpu_count() or 1, MAX_LINKS)) as pool:
+        for g, res in zip(groups, pool.map(one, range(len(groups)))):
+            linked.update(dict.fromkeys(g, res))
+    return linked
+
+
+def _match(args):
     if M.format == "macho":
         import mac_match
         try:
@@ -742,7 +769,15 @@ def cmd_match(args):
     totals = {"MATCH": 0, "MATCH?": 0, "DIFF": 0, "ERROR": 0, "UNVERIFIED": 0}
     results = {}
 
+    clock = [time.monotonic()]
+    took = []
+
+    def lap(stage):
+        clock.append(time.monotonic())
+        took.append(f"{stage} {clock[-1] - clock[-2]:.0f}s")
+
     per_file = compile_all(sources, args.flag or ())
+    lap("compile")
     # libraries built from their own source (c5d lib) join every LTCG run that isn't limited
     # to named sources; they come last, so where a hand-written file still defines the same
     # address, the library's result is the one recorded
@@ -760,14 +795,9 @@ def cmd_match(args):
         import ltcg
         # these join every link, also of named sources: they decide how the code comes out
         archives = [] if getattr(args, "no_libs", False) else linked_libraries()
-        groups = link_groups(per_file, syms)
-        for k, g in enumerate(groups):
-            if len(groups) > 1:
-                print(f"link {k + 1} of {len(groups)}: {len(g)} files")
-            pf = [per_file[i] for i in g]
-            res = ltcg_link(image, syms, [s for s, _o in pf if s not in libs], pf,
-                            args.flag or (), [libs[s] for s, _o in pf if s in libs], archives)
-            linked.update(dict.fromkeys(g, res))
+        linked = link_all(image, syms, per_file, link_groups(per_file, syms), libs,
+                          args.flag or (), archives)
+        lap("link")
 
     lib_local = {}
     for idx, (src, obj) in enumerate(per_file):
@@ -837,6 +867,8 @@ def cmd_match(args):
         n, freed = objcache.prune(OBJ_CACHE)
         if n:
             print(f"pruned {n} stale object(s) from build/objcache ({freed / 1e6:.1f} MB)")
+    lap("compare")
+    print("time: " + ", ".join(took))
     print(f"\n[{'obj' if args.obj else 'ltcg'}{' fingerprint' if fp_mode else ''} mode]  "
           + "  ".join(f"{k}: {v}" for k, v in totals.items()))
     return 0 if totals["DIFF"] == 0 and totals["ERROR"] == 0 else 1
@@ -1513,7 +1545,7 @@ def cmd_boundaries(args):
 class LinkCtx:
     """Tool paths and flags for the LTCG build."""
 
-    def __init__(self, extra_flags=()):
+    def __init__(self, extra_flags=(), subdir=""):
         vc = Path(CFG["msvc_bin"]).parent
         self.cl = MSVC_CL
         self.lib = vc / "bin" / "lib.exe"
@@ -1523,6 +1555,8 @@ class LinkCtx:
         self.env = msvc_env()
         self.libpaths = [vc / "lib", winsdk_dir() / "Lib"]
         self.build = work_dir()
+        self.subdir = subdir                 # under build/ltcg
+        self.missing = []                    # placeholders so far; see ltcg.build
         self.root = ROOT
         self.objcache = OBJ_CACHE
         self.tool = config.tool_cmd          # [exe] on Windows, [wine, Z:\\...] elsewhere

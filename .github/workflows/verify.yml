@@ -3,10 +3,12 @@
 # tools/fingerprint.py). A module takes part once its fingerprints are committed; the loops
 # are in .github/ci/*_modules.sh, which also run locally.
 #
+# The match runs as parallel jobs (build), and the `match` job reports on them together.
+#
 # - pull requests: a check that fails if a function in the PR's files doesn't MATCH, or
 #   one in a file including a changed header stops matching
 # - main: fails if anything that matched before the push doesn't any more
-# - main (push, twice daily, or by hand): also sends the results to civ5decomp.com, which
+# - main (push, by hand, or twice daily if the commit hasn't passed yet): also sends the results to civ5decomp.com, which
 #   is what marks reported matches as verified. Needs the C5D_ADMIN_TOKEN secret.
 name: verify
 
@@ -35,14 +37,52 @@ on:
 permissions:
   contents: read
 
+# Scheduled runs have their own group, so they never cancel a merge's run.
 concurrency:
-  group: verify-${{ github.ref }}
+  group: verify-${{ github.ref }}${{ github.event_name == 'schedule' && '-scheduled' || '' }}
   cancel-in-progress: true
 
 jobs:
-  match:
+  # Scheduled runs only: has this commit already passed here? If the lookup fails, match runs.
+  check:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      passed: ${{ steps.passed.outputs.passed }}
+    steps:
+      - name: Look for an earlier pass of this commit
+        id: passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # a pull request's run is partial, so it doesn't count
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/verify.yml/runs?head_sha=$GITHUB_SHA&branch=main&status=success" \
+            --jq '[.workflow_runs[] | select(.event != "pull_request")] | length') || n=0
+          if [ "$n" -gt 0 ]; then
+            echo "passed=true" >> "$GITHUB_OUTPUT"
+            echo "$GITHUB_SHA already passed; nothing to verify." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  build:
+    needs: check
+    # check is skipped for every other event; that must not skip this job
+    if: ${{ !cancelled() && needs.check.outputs.passed != 'true' }}
+    name: build (${{ matrix.part }})
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: exe
+            modules: "exe"
+          - part: exe-2014
+            modules: "exe-2014"
+          - part: others            # the DLLs, and any module added later
+            modules: "!exe,exe-2014"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -142,15 +182,17 @@ jobs:
       # unused; a full match prunes those before the cache is saved again (a partial
       # pull-request run doesn't, and only adds the objects it compiled).
       # Cache entries are immutable, so each run saves under a new key and restores the
-      # newest one (this branch's, else main's).
+      # newest one (this branch's, else main's). Each part keeps its own.
       - name: Restore the object cache
         uses: actions/cache/restore@v4
         with:
           path: |
             build/objcache
             build/*/libs
-          key: objcache-v1-${{ github.run_id }}
-          restore-keys: objcache-v1-
+          key: objcache-v2-${{ matrix.part }}-${{ github.run_id }}
+          restore-keys: |
+            objcache-v2-${{ matrix.part }}-
+            objcache-v1-
 
       # Pull requests build only the sources they're judged on and the files connected
       # to them (tools/ci_plan.py says when that isn't enough); main builds everything.
@@ -165,8 +207,9 @@ jobs:
             echo "mode=full" >> "$GITHUB_OUTPUT"
           fi
           # does this run match the localization DLL (and so need ICU)?
-          if [ "${{ github.event_name }}" != "pull_request" ] || [ ! -f build/around.txt ] ||
-             grep -q '^modules/loc/' build/around.txt; then
+          if [ "${{ matrix.part }}" = "others" ] && {
+             [ "${{ github.event_name }}" != "pull_request" ] || [ ! -f build/around.txt ] ||
+             grep -q '^modules/loc/' build/around.txt; }; then
             echo "loc=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -209,7 +252,7 @@ jobs:
       # (compile/link failure) fails the step
       - name: Match against the fingerprints
         id: match
-        run: bash .github/ci/match_modules.sh "${{ steps.plan.outputs.mode }}" build/around.txt
+        run: bash .github/ci/match_modules.sh "${{ steps.plan.outputs.mode }}" build/around.txt "${{ matrix.modules }}"
 
       # saved even when Report fails on a regression: the objects are still good
       - name: Save the object cache
@@ -219,7 +262,51 @@ jobs:
           path: |
             build/objcache
             build/*/libs
-          key: objcache-v1-${{ github.run_id }}
+          key: objcache-v2-${{ matrix.part }}-${{ github.run_id }}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: match-part-${{ matrix.part }}
+          path: |
+            build/*/match.txt
+            build/*/status.csv
+            build/*/around.txt
+            build/around.txt
+            build/modules_ran.txt
+
+  match:
+    needs: build
+    # skipped only when build was (nothing to verify); a failed part must fail this job
+    if: ${{ !cancelled() && needs.build.result != 'skipped' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Every part finished
+        run: '[ "${{ needs.build.result }}" = "success" ]'
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - run: python -m pip install -q capstone
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: match-part-*
+          path: parts
+
+      - name: Combine the parts
+        id: combine
+        run: |
+          mkdir -p build
+          for p in parts/*/; do cp -r "$p." build/; done
+          cat parts/*/modules_ran.txt > build/modules_ran.txt
+          cat build/modules_ran.txt
 
       - name: Report
         run: |
@@ -249,7 +336,7 @@ jobs:
       # matches in the same run still get counted
       - name: Send results to civ5decomp.com
         if: >-
-          !cancelled() && steps.match.outcome == 'success'
+          !cancelled() && steps.combine.outcome == 'success'
           && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
           C5D_ADMIN_TOKEN: ${{ secrets.C5D_ADMIN_TOKEN }}

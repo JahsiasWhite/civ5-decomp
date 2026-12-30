@@ -1,0 +1,2 @@
+0x00848f40 ?DescribeVertex_00848f40@@YA_NPBUComponent_00848f40@@IPAUMember_00848f40@@@Z
+0x00848ea0 ?GetVertexComponentName_00848ea0@@YAPBDH@Z

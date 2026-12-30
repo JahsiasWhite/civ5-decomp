@@ -1,0 +1,7 @@
+0x0047fa50 ?FindFolder@FileSystem_0047fa50@@QAEHPBD@Z
+0x0047fad0 ?FindFolder@FileSystem_0047fa50@@SGHPB_W@Z
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x004615b0 ?CopySystemLocale@FStringW@@QAEXPBD@Z
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z
+0x060274cc _s_FStringWInitData

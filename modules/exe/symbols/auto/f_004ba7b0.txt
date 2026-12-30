@@ -1,0 +1,7 @@
+0x004ba7b0 ?Enter@Screen_004ba590@@QAEXXZ
+0x0094b21a ?g_szEmpty_0094b21a@@3QBDB
+0x006be5d0 ?SetText@Label_006be5d0@@QAEXPBD@Z
+0x00682a90 ?AddScreen@Screens_00799bd0@@QAEXPAVLabel_006be5d0@@@Z
+0x02c5941c ?g_pkScreens_00799bd0@@3PAVScreens_00799bd0@@A
+0x004b9b40 ?OpenLog@Screen_004ba590@@AAEXPAVPath_004b9b40@@_N1@Z
+0x004ba6b0 ?Load@Screen_004ba590@@AAEXH@Z

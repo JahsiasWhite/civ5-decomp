@@ -1,0 +1,7 @@
+0x00402a00 ??0__TBB_InitOnce@internal@tbb@@QAE@XZ
+0x0602757c ?__TBB_InitOnceHiddenInstance@internal@tbb@@3V__TBB_InitOnce@12@A
+0x05f01ce0 ?g_dwTlsIndex_05f01ce0@@3KA
+0x05f01ce8 ?count@__TBB_InitOnce@internal@tbb@@2JC
+0x004063c0 ?handle_perror@@YAXHPBD@Z
+0x00939264 __imp__TlsAlloc@0
+0x00a13f50 ??_C@_0CG@EICLJBGO@TBB?5failed?5to?5initialize?5TLS?5sto@

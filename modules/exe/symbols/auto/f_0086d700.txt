@@ -1,0 +1,2 @@
+0x0086d700 ??$_Random_shuffle@PAHH@std@@YAXPAH00@Z
+0x00939624 __imp__rand
