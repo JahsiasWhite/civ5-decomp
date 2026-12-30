@@ -105,9 +105,9 @@ bool String::Form::Compose(const std::vector<ParameterArgument>& kArguments)
     }
 
     std::stringstream ss;
+    unsigned int uiPosition = 0;
     unsigned int uiLength;
     const char* szText = m_kText.GetString(uiLength);
-    unsigned int uiPosition = 0;
     int iParameter = 1;
     for (std::vector<Parameter>::const_iterator it = m_parameters.begin(); it != m_parameters.end(); ++it) {
         ss.write(szText + uiPosition, it->m_uiStart - uiPosition);
