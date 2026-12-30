@@ -1,0 +1,7 @@
+0x0064ecf0 ?Unmark@Overlay_0064ecf0@@QAEXABURequest_0064ecf0@@@Z
+0x0085b5c0 ?UnLink@Marks_0064ecf0@@QAEXII@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00a1bc50 __real@3f800000
+0x00c165e0 ?g_kViewProjection_0064ec00@@3UMatrix_0064ec00@@A
+0x00511470 ?Blend_007b3f80@@YAIII@Z
+0x0064eb60 ?Draw@Overlay_0064ecf0@@QAEXABUSquare_0064ecf0@@I@Z

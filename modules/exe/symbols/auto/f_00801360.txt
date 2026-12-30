@@ -1,0 +1,10 @@
+0x00801360 ?Advance_00801360@@YAXPAUActor_007fc380@@M@Z
+0x00b2fc5c ?g_00b2fc5c@@3MA
+0x00b2fc60 ?g_00b2fc60@@3MA
+0x00b2fc64 ?g_00b2fc64@@3MA
+0x00b2fc78 ?g_00b2fc78@@3HA
+0x00801ae0 ?UpdateSmoothing_0089ba50@@YAXPAUUnk_0089ba50@@@Z
+0x009c7c40 __real@3f91111120000000
+0x00889ed0 __ftol2_sse
+0x00889eae _rand
+0x0088a432 _sqrt

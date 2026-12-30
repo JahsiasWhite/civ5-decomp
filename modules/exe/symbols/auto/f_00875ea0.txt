@@ -1,0 +1,13 @@
+0x00875ea0 ?UpdateFade@Sound_00880400@@QAEXXZ
+0x004603a0 ?NextScaled@Random_00875ea0@@QAEII@Z
+0x00885550 ?GetRandom_00875ea0@@YAPAVRandom_00875ea0@@XZ
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x05efc9b0 ?g_pkEngine_00875ea0@@3PAUEngine_00875ea0@@A
+0x008842b0 ?Unload@Child_00875ea0@@QAE_NXZ
+0x00885090 ?PlayScript@Child_00875ea0@@QAE_NIHHPBX_NH0@Z
+0x00884510 ?Clear@Child_00875ea0@@QAEXXZ
+0x00884340 ?Reset@Child_00875ea0@@QAEXXZ
+0x00884470 ?Start@Child_00875ea0@@QAEXH@Z
+0x008708d0 ?Free@Pool_00875ea0@@QAEXPAVChild_00875ea0@@@Z
+0x05efca24 ?g_kPool_00875ea0@@3VPool_00875ea0@@A
+0x009cff00 ??_C@_0DO@DCAFEPCP@ApplyScriptUpdate?$CI?$CJ?3?5Stream?5coul@

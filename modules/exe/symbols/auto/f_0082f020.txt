@@ -1,0 +1,8 @@
+0x0082f020 ??0TextureData_0082f020@@QAE@HHIIIIIPAEH@Z
+0x009c84f8 ?g_szFile_009c84f8@@3QBDB
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x009c84e4 ?g_szUnnamed_009c84e4@@3QBDB
+0x009c84ec ?g_szTypeless_009c84ec@@3QBDB
+0x0082ee30 ?GetFlag82ee30@@YAHI@Z
+0x0082ef30 ?GetMessageClass_0082ef30@@YAHI@Z
+0x00889ce2 _memset

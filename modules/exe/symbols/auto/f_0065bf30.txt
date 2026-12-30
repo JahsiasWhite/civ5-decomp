@@ -1,0 +1,3 @@
+0x0065bf30 ?OnEvent_0065bf30@HandlerSet_0065c0d0@@QAEXH@Z
+0x0065a660 ?PostUpdate@Player_0065a4b0@@QAEXXZ
+0x0064b6d0 ?Add@Commands_0064b6d0@@QAEXPBUBlock_0064b6d0@@0H@Z

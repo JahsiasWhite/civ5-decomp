@@ -1,0 +1,4 @@
+0x0086ec10 ?FreeMemory@Owner_0086ca90@@QAE_NI@Z
+0x00422eb0 ?AudioLog_00422eb0@@YA_NHPBDZZ
+0x0086e630 ?RemoveAt@Owner_0086ca90@@QAEHI@Z
+0x009cea50 ??_C@_0HM@KDCFLCKK@Could?5not?5find?5any?5data?5to?5remov@

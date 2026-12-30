@@ -1,0 +1,9 @@
+0x0044c3f0 ?Receive@DataHolder_0044c3f0@@QAEXHHPBD@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0044c3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0044c3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0044c3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0044c3f0@@@std@@@2@@std@@ABH@Z
+0x0047e320 ??0Derived_0047e320@@QAE@PBDH@Z
+0x060273e8 ?g_pkHost_0042d3d0@@3PAVHost_0042d3d0@@A
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00a1a928 ?g_vtable_00b88c18@@3QBQBXB
+0x00a1b438 ?g_vtable_00a1b438@@3QBQBXB
+0x00939678 __imp__free
+0x00939648 __imp__ldiv

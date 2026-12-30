@@ -1,0 +1,3 @@
+0x006929d0 ?SetNumber@Picture_006929d0@@UAEXI@Z
+0x00693d50 ?SetVal@Class_0049e4b0@@QAEXH@Z
+0x006c38e0 ?UpdateScales@Scaler_006c38e0@@QAEXXZ

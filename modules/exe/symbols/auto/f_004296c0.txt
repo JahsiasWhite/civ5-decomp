@@ -1,0 +1,5 @@
+0x004296c0 ??0Url_004296c0@@QAE@PBDI@Z
+0x00429740 ?Parse@Url_004296c0@@AAEXXZ
+0x009396b0 __imp__strchr
+0x00939878 __imp__strncpy
+0x00939828 __imp__atoi

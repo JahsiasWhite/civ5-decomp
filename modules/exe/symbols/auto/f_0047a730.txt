@@ -1,0 +1,2 @@
+0x0047a730 ?CountDescendants@Tree_0047a730@@QAEHH@Z
+0x0047aa50 ?CountDescendants_0047aa50@@YAHPAUTreeItem_0047aa50@@H@Z

@@ -1,0 +1,84 @@
+// c5d-cflags: -/EHsc -/GL -/arch:SSE2 +/arch:SSE
+// Takes new values for the current frame of the particle ground.
+
+// src: GUESS (confidence: low)
+struct Vec3_005a0c80
+{
+    float x, y, z;
+};
+// What is known of the view in one frame.
+// src: GUESS (confidence: low)
+struct Frame_005a0c80
+{
+    char m_ac000[0x730];
+    Vec3_005a0c80 m_akLowest[4];   // +0x730, src: GUESS (confidence: low)
+    Vec3_005a0c80 m_akHighest[4];  // +0x760, src: GUESS (confidence: low)
+    char m_ac790[0xbc];
+};
+// src: GUESS (confidence: low)
+struct FrameSlot_005a0c80
+{
+    Frame_005a0c80 m_kFrame;  // src: GUESS (confidence: low)
+    char m_ac84c[0xb0];
+};
+// The ground that is seen in the two halves of the map, with a little room around it.
+// src: GUESS (confidence: low)
+struct Rect_005a0c80
+{
+    float m_fLeft;    // src: GUESS (confidence: low)
+    float m_fTop;     // src: GUESS (confidence: low)
+    float m_fRight;   // src: GUESS (confidence: low)
+    float m_fBottom;  // src: GUESS (confidence: low)
+};
+// src: GUESS (confidence: low)
+struct Seen_005a0c80
+{
+    // src: GUESS (confidence: low)
+    __forceinline Seen_005a0c80(const Frame_005a0c80& kFrame)
+    {
+        for (int i = 0; i < 2; ++i)
+        {
+            m_akRects[i].m_fLeft = kFrame.m_akLowest[i].x - 64.0f;
+            m_akRects[i].m_fTop = kFrame.m_akLowest[i].y - 64.0f;
+            m_akRects[i].m_fRight = kFrame.m_akHighest[i].x + 64.0f;
+            m_akRects[i].m_fBottom = kFrame.m_akHighest[i].y + 64.0f;
+        }
+    }
+
+    Rect_005a0c80 m_akRects[2];  // src: GUESS (confidence: low)
+};
+// src: GUESS (confidence: low)
+class Ground_005a0740
+{
+public:
+    // src: GUESS (confidence: low) [0x005a0740]
+    void SetConstants(int iView);
+};
+// src: GUESS (confidence: low)
+class Owner_0085c400;
+// src: GUESS (confidence: low)
+class Inner_0059c990 : public Ground_005a0740
+{
+public:
+    // src: GUESS (confidence: low) [0x005a0c80]
+    void Method_005a0c80(int iFrame);
+
+private:
+    int m_ai00[2];
+    Owner_0085c400* m_pkLater;                  // +0x08, src: GUESS (confidence: low)
+    FrameSlot_005a0c80* m_akFrames;      // +0x0c, src: GUESS (confidence: low)
+    char m_ac00010[0x17d00];
+    Seen_005a0c80 m_kSeen;               // +0x17d10, src: GUESS (confidence: low)
+    char m_ac17d30[0xb4];
+    int m_iFrame;                       // +0x17de4, src: GUESS (confidence: low)
+    unsigned int m_uiFrames;            // +0x17de8, src: GUESS (confidence: low)
+};
+
+void Inner_0059c990::Method_005a0c80(int iFrame)
+{
+    const Frame_005a0c80& kFrame = *(const Frame_005a0c80*)iFrame;
+    m_akFrames[m_iFrame].m_kFrame = kFrame;
+    m_kSeen = Seen_005a0c80(kFrame);
+    SetConstants(0);
+    SetConstants(1);
+}

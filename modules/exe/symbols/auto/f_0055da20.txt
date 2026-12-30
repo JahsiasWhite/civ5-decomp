@@ -1,0 +1,7 @@
+0x0055da20 ?Wrap@Camera_0055da20@@QAEXXZ
+0x00c1656c ?g_wrapMode_00d90fbc@@3HA
+0x00c1657c ?g_fDefaultLeft_0055bbf0@@3MA
+0x00c16588 ?g_fDefaultTop_0055bbf0@@3MA
+0x0084a9f0 ?GetPoint@PointSet_0055da20@@QBEXAAUVec3_0055da20@@H@Z
+0x0084a950 ?SetPoint@PointSet_0055da20@@QAEXABUVec3_0055da20@@@Z
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A

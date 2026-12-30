@@ -1,0 +1,6 @@
+0x007fbb90 ?UnkFn_00895b00@@YAXPAUPart6_007fbb90@@@Z
+0x00889e9c _qsort
+0x02c72cb4 ?g_02c72cb4@@3HA
+0x007fd7f0 ?GetCategory_007fd7f0@@YAHPAUClassifiedObject_007fd7f0@@@Z
+0x00801a20 ?CompareKeyDescending_00801a20@@YAHPBX0@Z
+0x00801a80 ?CompareKeyAscending_00801a80@@YAHPBX0@Z

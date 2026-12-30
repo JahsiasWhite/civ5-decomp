@@ -1,0 +1,9 @@
+0x007faa00 ?UnkFn_00894970@@YAXPAUPart7_007faa00@@@Z
+0x00b2fc7c ?g_00b2fc7c@@3PAP6AXPAUPart7_007faa00@@PAM1@ZA
+0x00809ee0 ?PoolTake_00809ee0@@YAHPAPAXPAUBlockPool_00809ee0@@H@Z
+0x0080afb0 ?InsertNode_0080afb0@@YAXPAUList_0080afb0@@PAUListNode_0080afb0@@H@Z
+0x00889ed0 __ftol2_sse
+0x0088a438 _cos
+0x00889eae _rand
+0x0088a43e _sin
+0x0088a432 _sqrt

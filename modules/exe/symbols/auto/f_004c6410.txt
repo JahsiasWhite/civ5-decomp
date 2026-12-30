@@ -1,0 +1,11 @@
+0x004c6410 ?Fill_004c6410@State_004ce980@@QAEXH@Z
+0x0094e900 __real@3d83126f
+0x0094e848 __real@4005851ea7ae1480
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0094e7e0 ?g_szFile_004c2810@@3QBDB
+0x0060b2e0 ?LoadShapes@Layout_0060b2e0@@QAEXXZ
+0x0060b170 ?AddCityLayouts@Layouts_0060b170@@QAEXXZ
+0x00a2ed60 ?g_kTable_00a2ed60@@3USharedTable_004c9ef0@@A
+0x00a32dc8 ?g_fAngle_004c6410@@3MA
+0x004c3d20 ?GrowSize@?$FStaticVector@UElem_004c3d20@@$0DC@$00$0CP@$0A@@@QAEXI@Z
+0x00939624 __imp__rand

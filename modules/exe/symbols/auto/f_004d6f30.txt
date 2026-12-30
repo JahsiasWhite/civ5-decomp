@@ -1,0 +1,6 @@
+0x004d6f30 ?Clear@User_004d7080@@AAEXXZ
+0x00468360 ?GetLogFileMgr_0042f320@@YAPAVLogFileMgr_0042f320@@XZ
+0x00b54ed8 ?g_kFrequency_004d6fc0@@3T_LARGE_INTEGER@@A
+0x009393fc __imp__QueryPerformanceCounter@4
+0x0095007c ??_C@_0O@CJLLEALO@stopwatch?4log?$AA@
+0x0095008c ??_C@_08DNFELEPF@?0?5?$CFs?0?5?$CFf?$AA@

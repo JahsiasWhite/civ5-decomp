@@ -1,0 +1,2 @@
+0x004d4db0 ?FindPin_004d4db0@@YAJPAUFilter_004d4c50@@UPinMatch_004d4db0@@PAPAUPin_004d4f70@@@Z
+0x004d4f00 ?RemoveUnconnected_004d4f00@@YAJPAUFilterGraph_004d4c50@@PAUFilter_004d4c50@@PAH@Z

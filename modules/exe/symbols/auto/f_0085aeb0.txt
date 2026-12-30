@@ -1,0 +1,4 @@
+0x0085aeb0 ?SetWeight@Object_0085aeb0@@QAEXHM@Z
+0x00863500 ?Find@Animations_0085aeb0@@QAEPAUAnimation_0085aeb0@@H@Z
+0x0085aca0 ??AWeights_0085aeb0@@QAEAAMABH@Z
+0x008678b0 ?Find_0085aeb0@@YA?AV?$_Vector_const_iterator@PAUModel_0085aeb0@@V?$allocator@PAUModel_0085aeb0@@@std@@@std@@V12@0UHasId_0085aeb0@@@Z

@@ -1,0 +1,10 @@
+0x0079ce60 ?_Insert@?$_Hash@VTraits_0079ce60@@@stdext@@IAE?AU?$pair@V?$_Iterator@$0A@@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@std@@_N@std@@ABUElem_0079cc70@@V?$_Iterator@$0A@@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@4@@Z
+0x00842390 ?_Splice@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@std@@QAEXV?$_Const_iterator@$0A@@12@AAV12@00I_N@Z
+0x00622a90 ?_Incsize@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@std@@IAEXI@Z
+0x0079cc10 ?_Buynode@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@std@@IAEPAU_Node@?$_List_nod@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@2@PAU342@0ABUElem_0079cc70@@@Z
+0x0079cc70 ?erase@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@std@@QAE?AV?$_Iterator@$0A@@12@V?$_Const_iterator@$0A@@12@@Z
+0x0079d0a0 ?Clear@Table_0079d0a0@@QAEXXZ
+0x004218a0 ??Rkey_compare@Traits_0079ce60@@QBE_NABVSaveString_007975e0@@0@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x004215e0 ?_Insert_n@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEXV?$_Vector_const_iterator@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@2@IABUPlace_004215e0@@@Z

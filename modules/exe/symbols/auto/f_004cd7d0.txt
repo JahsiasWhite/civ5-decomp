@@ -1,0 +1,17 @@
+0x004cd7d0 ?OnImprovements@GameView_004cea00@@QAEXHH@Z
+0x006c7f30 ?CreateGame_004cd7d0@@YA?AU?$Lent_004cd7d0@VGame_004cd7d0@@@@XZ
+0x006c7fd0 ?CreatePlayer_004cd7d0@@YA?AU?$Lent_004cd7d0@VPlayer_004cd7d0@@@@H@Z
+0x006c7f60 ?CreateMap_004cd7d0@@YA?AU?$Lent_004cd7d0@VMap_004cd7d0@@@@XZ
+0x00c16720 ?g_kHexMatrix_00c16720@@3UHexMatrix_004cd7d0@@A
+0x00c16574 ?g_iUnk_004c5090@@3HA
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x004c61e0 ?Find@NamePool_004cd7d0@@QAEHPBD@Z
+0x00a34418 ?g_kBuildNames_00a34418@@3VNamePool_004cd7d0@@A
+0x004c0570 ?GetTier_004cd7d0@@YAHH@Z
+0x004ca490 ?AddImprovement@Queue_004cd7d0@@QAEPAUMessage_004cd7d0@@XZ
+0x02895780 ?g_iCurrent_02895780@@3HA
+0x02896388 ?g_akQueues_02896388@@3PAVQueue_004cd7d0@@A
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x0094dda0 ?g_szFarm_0094dda0@@3QBDB
+0x00939624 __imp__rand

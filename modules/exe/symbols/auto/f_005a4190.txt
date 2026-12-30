@@ -1,0 +1,8 @@
+0x005a4190 ?Update@Child_0059c8c0@@QAEXM@Z
+0x0059e3f0 ?IsRunning_0059e3f0@Item_0059fea0@@QBE_NXZ
+0x005a3ba0 ?UpdateShown_005a3ba0@Child_0059c8c0@@AAEXXZ
+0x005a2fe0 ?Stop@Host_0059f5e0@@QAEXPAUItem_0059fea0@@@Z
+0x0059fea0 ?UnLink@?$FCustomList_Core@U?$MultiListNodePolicy@UItem_0059fea0@@@@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_0059fea0@@@@$0A@@@V?$FCustomList_Tail_Pointer@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_0059fea0@@@@$0A@@@@@@@IAEXII@Z
+0x0085b090 ?CopyData@Host_008f5960@@QAEXPBUDataBlock_008f5960@@@Z
+0x0085b080 ?SetRecord@RecordOwner_0085b080@@QAEXHPBUUnkRecord40_008f8b60@@@Z
+0x0085c6e0 ?Update_0085c6e0@Library_0085c220@@QAEXM@Z

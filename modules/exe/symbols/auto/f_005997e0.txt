@@ -1,0 +1,2 @@
+0x005997e0 ?Prepare@Layout_00599ee0@@AAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

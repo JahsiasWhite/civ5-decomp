@@ -1,0 +1,6 @@
+0x0086b150 ?ClearIndex@LuaRef_009052f0@@QAEXH@Z
+0x0086b090 ?PushTable@LuaRef_009052f0@@QBE_NXZ
+0x008895b2 _lua_checkstack
+0x008895b8 _lua_pushnil
+0x00889522 _lua_rawseti
+0x00889576 _lua_settop

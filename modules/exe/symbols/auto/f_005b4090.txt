@@ -1,0 +1,6 @@
+0x005b4090 ?CountRun@Paths_005b4090@@QAEIPBUPath_005b4090@@I@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x0062c830 ?GetNext@Layer_0062c830@@QAE_NABUEdge_0062c830@@AAU2@@Z
+0x0062c8a0 ?GetNext@Layer_0062c8a0@@QAE_NABUEdge_0062c8a0@@AAU2@@Z
+0x00b9c09c ?g_kLayer_00b9c09c@@3VLayer_0062c830@@A

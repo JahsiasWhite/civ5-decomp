@@ -1,0 +1,5 @@
+0x00661e30 ?Build@Roads_00661e30@@QAEXIPBUVector3_00661e30@@I@Z
+0x00660b60 ?BuildHigh@Roads_00661e30@@QAEXPAUShape_00661e30@@HPBUVector3_00661e30@@IM@Z
+0x00661190 ?BuildFlat@Roads_00661e30@@QAEXPAUShape_00661e30@@HPBUVector2_00661e30@@IM@Z
+0x00889fb0 __alloca_probe_16
+0x0088a423 @__security_check_cookie@4

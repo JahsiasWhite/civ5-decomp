@@ -1,0 +1,14 @@
+0x00534a30 ?BuildPictures@Ground_00534a30@@QAEXH@Z
+0x005324b0 ?SetView@Overlay_00532a60@@QAEXPBUMatrix_00532a60@@0000MPAVQueue_00532a60@@@Z
+0x00531e70 ?WriteConstants@Text_00531e70@@QAEXXZ
+0x00530f00 ?Refresh@Unk_00530f00@@QAEXXZ
+0x00530f80 ?Unlock@Batch_00530f80@@QAEXXZ
+0x00468fc0 ?Wait@FJobSetImpl@@QAEXXZ
+0x00468f70 ??0IntValue_0049ce50@@QAE@XZ
+0x00468f80 ??1IntValue_0049ce50@@QAE@XZ
+0x00536b00 ?GetPictures@Shadow_00536b00@@QAE_NXZ
+0x005390b0 ?StartBuild@TerrainCell_005390b0@@QAEXPAVFJobSetImpl@@@Z
+0x0053bbf0 ?ApplyState@Banner_0053bbf0@@QAEXHH@Z
+0x02ea1430 ?g_pkTextures_00534a30@@3PAUTextures_00534a30@@A
+0x00533a90 ?AllocTrace_00533a90@@YAPAXXZ
+0x00a1bc50 ?g_float_009f72f4@@3MB

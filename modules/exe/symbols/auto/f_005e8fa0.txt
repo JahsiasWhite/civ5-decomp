@@ -1,0 +1,5 @@
+0x005e8fa0 ?DrawPlots@Shape_005e8fa0@@QAEXPBULayout_005e8fa0@@PBVPlots_005e8fa0@@PAV?$map@HUValue_00865e10@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUValue_00865e10@@@std@@@3@@std@@@Z
+0x00a1bdb8 __real@3b800000
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z
+0x007e1360 ?Map@ConstantBuffer_005e87e0@@QAEPAUConstants_005e87e0@@PAVQueue_005e87e0@@@Z
+0x0085b020 ?Unlock@Resource_0057c410@@QAEXXZ

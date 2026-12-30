@@ -1,0 +1,7 @@
+0x00635b00 ?Move@Mover_00635b00@@QAE_NM@Z
+0x0080e760 _D3DXMatrixRotationAxis@12
+0x00a1bd6c __real@3f7fbe77
+0x0094e8f8 __real@bf7fbe77
+0x00889eba __CIacos
+0x00635a10 ?Get@Path_00635a10@@QAEX_NMPAUVec3_00635a10@@1@Z
+0x0080e73c _D3DXMatrixMultiply@12

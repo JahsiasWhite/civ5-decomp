@@ -1,0 +1,3 @@
+0x0055d820 ?LookAt@Camera_0055c710@@QAEXABUTarget_0055d820@@@Z
+0x0084a9f0 ?GetPoint@PointSet_008e4a50@@QBEXAAUVec3_008e4a50@@H@Z
+0x0055c710 ?SetPosition@Camera_0055c710@@QAE_NABUVec2_0055c710@@@Z

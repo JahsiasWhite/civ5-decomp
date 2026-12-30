@@ -1,0 +1,5 @@
+0x00503a00 ?SetConstants@World_00503a00@@QAEXH@Z
+0x007e1550 ?SetAndGetc0_007e1550@Unk_008cfd50@@QAEHH@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_0059fdc0@@QAEXH@Z
+0x04daec48 ?g_akBuffers_0059fdc0@@3PAVConstantBuffer_0059fdc0@@A
+0x0080e73c _D3DXMatrixMultiply@12

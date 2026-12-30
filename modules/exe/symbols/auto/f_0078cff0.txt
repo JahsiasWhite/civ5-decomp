@@ -1,0 +1,13 @@
+0x0078cff0 ?FindMainKind@View_0078b490@@QAEHPBURect_0078b490@@H@Z
+0x0078cb40 ??A?$map@IMU?$less@I@std@@V?$Alloc_0078b890@U?$pair@$$CBIM@std@@@@@std@@QAEAAMABI@Z
+0x0078b820 ?_Init@?$_Tree@V?$_Tmap_traits@IMU?$less@I@std@@V?$Alloc_0078b890@U?$pair@$$CBIM@std@@@@$0A@@std@@@std@@IAEXXZ
+0x0078a500 ?erase@?$_Tree@V?$_Tmap_traits@IMU?$less@I@std@@V?$Alloc_0078b890@U?$pair@$$CBIM@std@@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x00665eb0 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@HIU?$less@H@std@@V?$allocator@U?$pair@$$CBHI@std@@@2@$0A@@std@@@std@@QAEXXZ
+0x02c62f2c ?g_pFreeNodes_02c62f2c@@3PAXA
+0x0086cde0 ?GetC@Groups_0086cd20@@QAEPAUEntry_0086cd20@@I@Z
+0x05efc9b0 ?g_pkEngine_0078cff0@@3PAVGroups_0086cd20@@A
+0x006c7f00 ?CreateHandle_00423c50@@YA?AUHandle_00423c50@@XZ
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x00786d90 ?GetKind@View_0078b490@@QAEHPAVSource_00786d90@@HH_N@Z

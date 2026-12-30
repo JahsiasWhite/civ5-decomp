@@ -1,0 +1,4 @@
+0x004ea5e0 ?GetVertexBuffer@Border_004ea5e0@@QAEHXZ
+0x0082c180 ?CreateVertexBuffer@Textures_0044d0f0@@QAEHHHHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x004e9d10 ?GrowSize@?$FStaticVector@UElem_004e9d10@@$03$00$0CK@$0A@@@QAEXI@Z

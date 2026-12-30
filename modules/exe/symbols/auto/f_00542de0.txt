@@ -1,0 +1,4 @@
+0x00542de0 ?RemoveArc@BeachLine_00542de0@@QAEXPAUDiagram_00542de0@@HHH@Z
+0x0094b9a0 __real@3f000000
+0x00a1bc50 __real@3f800000
+0x00a1bcd0 __mask@@NegFloat@

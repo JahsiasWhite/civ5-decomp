@@ -1,0 +1,6 @@
+0x0083f3a0 ?Collect_0083f3a0@@YAXAAVCursor_0083fc50@@AAUCollector_0083fc50@@@Z
+0x0047da60 ??0Cursor_0083fc50@@QAE@ABV0@@Z
+0x0047a500 ??1Cursor_0083fc50@@QAE@XZ
+0x0047a750 ?GetFirstChild@Cursor_0083fc50@@QBE_NPAV1@@Z
+0x0047a7b0 ?GetNextSibling@Cursor_0083fc50@@QBE_NPAV1@@Z
+0x0083edc0 ?Visit@Collector_0083fc50@@QAEXABVCursor_0083fc50@@@Z

@@ -1,0 +1,9 @@
+0x0049c700 ?Update@Player_0049c700@@QAEXXZ
+0x0049a900 ?_Insert_n@?$vector@DV?$allocator@D@std@@@std@@IAEXV?$_Vector_const_iterator@DV?$allocator@D@std@@@2@IABD@Z
+0x0049b440 ?Begin@Records_0049b590@@QAEPAURecord_0049b590@@XZ
+0x0049b490 ?End@Records_0049b590@@QAEPAURecord_0049b590@@XZ
+0x00499b90 ?Flip@DoubleBuffer_00499b90@@QAEXXZ
+0x00493bf0 ?Next@ChunkReader_00493bf0@@QAEHXZ
+0x00889ce8 _memcpy
+0x00939800 __imp__memmove_s
+0x0049b590 ?Dispatch@Dispatcher_0049c700@@QBEXPAVRecords_0049b590@@PBUHandler_0049b590@@@Z

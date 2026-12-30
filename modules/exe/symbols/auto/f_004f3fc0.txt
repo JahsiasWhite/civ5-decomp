@@ -1,0 +1,2 @@
+0x004f3fc0 ?push_back@?$FFastVector@UElem_004f3af0@@$0A@$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004f3af0@@$0A@@@@@QAEXPBUElem_004f3af0@@I@Z
+0x004f3af0 ?GrowSize@?$FFastVector@UElem_004f3af0@@$0A@$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004f3af0@@$0A@@@@@QAEXI@Z

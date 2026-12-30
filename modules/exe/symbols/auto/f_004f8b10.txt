@@ -1,0 +1,17 @@
+0x004f8b10 ?Add_004f8b10@HighlightSystem_004f50a0@@QAEXABURequest_004faca0@@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004d7290 ??0Placed_004d7290@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x004f6d70 ??0Elem_004f8080@@QAE@ABU0@@Z
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x008477c0 ?LoadTexture_008477c0@@YAGPBDHH@Z
+0x0082c320 ?CreateIndexBuffer@Textures_0044d0f0@@QAEHHHHH@Z
+0x0082c180 ?CreateVertexBuffer@Textures_0044d0f0@@QAEHHHHH@Z
+0x004f8080 ?GrowSize@?$FFastVector@UElem_004f8080@@$0A@$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004f8080@@$0A@@@@@QAEXI@Z
+0x00824f20 ?LockIndexBuffer@Textures_0044d0f0@@QAEPAXHH@Z
+0x00824d80 ?LockVertexBuffer@Textures_0044d0f0@@QAEPAXHH@Z
+0x00824f60 ?UnlockIndexBuffer@Textures_0044d0f0@@QAEXHHH@Z
+0x00824dc0 ?UnlockVertexBuffer@Textures_0044d0f0@@QAEXHHH@Z

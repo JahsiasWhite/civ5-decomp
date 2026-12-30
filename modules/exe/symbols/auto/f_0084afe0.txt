@@ -1,0 +1,5 @@
+0x0084afe0 ?GetFrustum@Camera_0084afe0@@QBEXPAUPlane_00834f60@@@Z
+0x00834f60 ?BuildFrustumPlanes_00834f60@@YAXPBUMatrix_00834f60@@PAUPlane_00834f60@@@Z
+0x0080e766 _D3DXMatrixInverse@12
+0x0080e7b4 _D3DXMatrixTranspose@8
+0x0080e7a8 _D3DXPlaneTransform@12

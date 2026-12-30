@@ -1,0 +1,7 @@
+0x0067ca60 ?LookupColor@ColorCache_0067ca60@@QAE_NPBDHPAI@Z
+0x00a1bc74 __real@437f0000
+0x00889ed0 __ftol2_sse
+0x0093904c __imp_?Bind@Results@Database@@QAE_NHPBDH_N@Z
+0x009390e8 __imp_?GetFloat@Results@Database@@QAEMH@Z
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ

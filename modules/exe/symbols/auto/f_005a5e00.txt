@@ -1,0 +1,4 @@
+0x005a5e00 ?Reload@Effects_005a5e00@@QAEXXZ
+0x005a3960 ?Clear@Host_0059f5e0@@QAEXXZ
+0x005a4cd0 ?ReloadParticles@Effects_005a4cd0@@QAEXXZ
+0x005a4fe0 ?Load@Effects_005a4fe0@@QAEXXZ

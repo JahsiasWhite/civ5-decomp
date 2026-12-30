@@ -1,0 +1,11 @@
+0x005dfe60 ?AddRoundedHex@Drawer_005def80@@QAEXPBUPlace_005def80@@IHPAV?$FFastVector@UElem_005de050@@$00$0DP@$0A@UTempHeapAllocator_0050cdf0@@@@PAV?$FFastVector@UElem_005de130@@$00$0DP@$00UTempHeapAllocator_0050cdf0@@@@@Z
+0x005def80 ?AddHex@Drawer_005def80@@QAEXPBUPlace_005def80@@PAV?$FFastVector@UElem_005de050@@$00$0DP@$0A@UTempHeapAllocator_0050cdf0@@@@PAV?$FFastVector@UElem_005de130@@$00$0DP@$00UTempHeapAllocator_0050cdf0@@@@@Z
+0x005df130 ?GetSideCurve@Drawer_005def80@@QAEPBUCurve_005df130@@PBUPlace_005def80@@HIH@Z
+0x005de210 ?GetCurvePoint_005de210@@YAXPAUElem_005de050@@HPBU1@MH@Z
+0x00964f78 ?g_aiSideOrder_00964f78@@3QBHB
+0x00a1bc50 __real@3f800000
+0x00a1bce0 __real@40000000
+0x0050cf50 ?Project@Projector_0050cf50@@QAEPAUVec2_0050cf50@@PAU2@PBUVec3_0050cf50@@@Z
+0x00964de0 ?g_aaiTriangles_005def80@@3QAY01$$CBHA
+0x005de050 ?GrowSize@?$FFastVector@UElem_005de050@@$00$0DP@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x005de130 ?GrowSize@?$FFastVector@UElem_005de130@@$00$0DP@$00UTempHeapAllocator_0050cdf0@@@@QAEXI@Z

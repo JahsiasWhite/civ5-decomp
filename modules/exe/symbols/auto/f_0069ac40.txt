@@ -1,0 +1,3 @@
+0x0069ac40 ?DrawChildren@Control_0069ac40@@QAEXHPBUVec2_0067d4b0@@PBMHH@Z
+0x0067d4b0 ?DrawOutline@Unk_0067d4b0@@QAEXHURect_0069ac40@@@Z
+0x02c5941c ?g_pInterface_0069ac40@@3PAUUnk_0067d4b0@@A

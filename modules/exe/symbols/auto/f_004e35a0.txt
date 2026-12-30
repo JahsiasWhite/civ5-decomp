@@ -1,0 +1,2 @@
+0x004e35a0 ?Record_004e35a0@Buffer_004e3c10@@QAEXABUAdded_004e3c10@@@Z
+0x0080e77e _D3DXFloat16To32Array@12

@@ -1,0 +1,15 @@
+0x00638810 ?SetUp@Sides_00636ac0@@QAEXHHH@Z
+0x00636ac0 ?ResetSide@Sides_00636ac0@@QAEXH@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c16720 ?g_kFromGrid_00c16720@@3UHexMatrix_004c0190@@A
+0x005105a0 ?Project@Projector_004c0a50@@QAEPAUVec2_005105a0@@PAU2@PBUVec3_005105a0@@@Z
+0x00c16574 ?g_pkProjector_00c16574@@3PAVProjector_004c0a50@@A
+0x02bf5728 ?g_kModels_02bf5728@@3VHost_004739c0@@A
+0x00643eb0 ?GetVal@Host_004739c0@@QBEHI@Z
+0x0094b9a0 __real@3f000000
+0x00a1bc50 __real@3f800000
+0x0096a16c __real@3f5db3d0
+0x0096a168 __real@bf5db3d0
+0x00a1bc88 __real@bf000000
+0x00a1bd28 __real@bf800000
+0x00a1be5c __real@41000000

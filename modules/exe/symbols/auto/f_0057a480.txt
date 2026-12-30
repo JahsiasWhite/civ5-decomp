@@ -1,0 +1,14 @@
+0x0057a480 ?Begin@Shader_0057e880@@QAEXHH@Z
+0x0057cef0 ?SetColor_0057e880@@YAXABUShader_0057e880@@MMM@Z
+0x0057d270 ?SetBlur_0057e880@@YAXABUShader_0057e880@@MHH@Z
+0x0082c180 ?CreateVertexBuffer@Renderer_0057a480@@QAEHHHPBXH@Z
+0x0082c320 ?CreateIndexBuffer@Renderer_0057a480@@QAEHHHPBXH@Z
+0x00824d80 ?LockVertexBuffer@Renderer_0057a480@@QAEPAXHH@Z
+0x00824f20 ?LockIndexBuffer@Renderer_0057a480@@QAEPAXHH@Z
+0x00824dc0 ?UnlockVertexBuffer@Renderer_0057a480@@QAEXHHH@Z
+0x00824f60 ?UnlockIndexBuffer@Renderer_0057a480@@QAEXHHH@Z
+0x0082ca50 ?AcquireRecord@Renderer_0057a480@@QAEXPAPAURecord_0057a480@@PAHF@Z
+0x02ea1430 ?g_pkRenderer_0057a480@@3PAVRenderer_0057a480@@A
+0x007f7760 ?MakeShader_0057a480@@YAXHPAX@Z
+0x0095c3c8 __real@40490fda
+0x0095da50 __real@40c90fda

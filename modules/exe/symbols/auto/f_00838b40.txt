@@ -1,0 +1,10 @@
+0x00838b40 ?Clear@Lists_004d99f0@@QAEXXZ
+0x00822c20 ?GetRecord@Game_00669660@@QAEXHPAUUnkRecord80_0313de88@@@Z
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ
+0x00838520 ?RemoveBelow@Tree_00838520@@QAEXH@Z
+0x00939800 __imp__memmove_s

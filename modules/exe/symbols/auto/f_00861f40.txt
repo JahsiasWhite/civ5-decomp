@@ -1,0 +1,5 @@
+0x00861f40 ?ListTriggers@Object_00861f40@@QAEXXZ
+0x00861d40 ??$_Sort@PAUItem16@@HUItem16Less_00861170@@@std@@YAXPAUItem16@@0HUItem16Less_00861170@@@Z
+0x0084cf70 ?GetType_FIGrannyTimedTrigger@@YAAAUTypeHandle_0084cf70@@XZ
+0x00860d90 ?SetSize@Entries_00861f40@@QAEXI@Z
+0x00860fc0 ?GrowSize@Entries_00861f40@@QAEXI@Z

@@ -1,0 +1,6 @@
+0x007dd860 ?Receive_007dd860@SecureSocket_007dc450@@QAEXPBUTimeout_007dc450@@@Z
+0x0088a09e __CxxThrowException@8
+0x00939a94 __imp__select@20
+0x0080e70c ___WSAFDIsSet@8
+0x007dc450 ?Receive@SecureSocket_007dc450@@QAEXPAUssl_st@@PBUTimeout_007dc450@@@Z
+0x00939a54 __imp__recv@16

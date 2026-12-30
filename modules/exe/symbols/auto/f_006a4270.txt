@@ -1,0 +1,3 @@
+0x006a4270 ?AutoSize@Control_006a4270@@QAEXXZ
+0x00699ac0 ?ReprocessAnchoring@ControlBase@@QAEXXZ
+0x006992c0 ?ForwardPair@Unk_006987c0@@QAEXUVector2_0069a930@@@Z

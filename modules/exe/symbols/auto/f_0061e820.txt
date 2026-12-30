@@ -1,0 +1,6 @@
+0x0061e820 ?OnEvent_0061e820@HandlerSet_00620b60@@QAEXH@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x0061da50 ?GetHandleAt@HandlerSet_00620b60@@AAE?AUHandle_0061ab10@@UPosition_0061da50@@@Z
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@AAE?AUHandle_0061ab10@@HH@Z
+0x0061a050 ?Place@HandlerSet_00620b60@@AAEXUHandle_0061ab10@@ABUPlace_0061e820@@@Z
+0x0061dcf0 ?Add@CallQueue_0061dcf0@@QAEXPAVMessage_00601f70@@ABUCall_00601f70@@H@Z

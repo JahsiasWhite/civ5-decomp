@@ -1,0 +1,10 @@
+0x004bb170 ?Shut@LeaderScreen_004bb170@@QAEXXZ
+0x00681a60 ?RemoveListener@GlobalState_0055bbf0@@QAEXPAVListener_00681a60@@@Z
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x006773a0 ?Shut@Screen_006773a0@@QAEXXZ
+0x006bce10 ?Shut_006bce10@Panel_004bb170@@QAEXXZ
+0x004bacf0 ?OnMessage_004bb200@@YAXPAUMessage_004bb200@@@Z
+0x0049a510 ?Unregister_0071f560@@YAXABUDelegate_0071f560@@@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x008255b0 ?DeleteTask@Textures_0044d0f0@@QAEXPAUTask_0044d0f0@@@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A

@@ -1,0 +1,7 @@
+0x00699b10 ?UpdatePosition@LayoutElement_00699b10@@QAEXXZ
+0x00a1bc68 ?g_minPositive_00a0b4ec@@3MA
+0x0094b9a0 __real@3f000000
+0x00a1bd28 __real@bf800000
+0x00a1bc50 _g_float_009f72f4
+0x00939630 __imp__ceil
+0x00889ec0 _floor

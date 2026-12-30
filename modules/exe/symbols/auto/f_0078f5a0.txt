@@ -1,0 +1,4 @@
+0x0078f5a0 ??0Sounds_0078f5a0@@QAE@XZ
+0x0045e0a0 ??2@YAPAXI@Z
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

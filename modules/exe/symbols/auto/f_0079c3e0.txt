@@ -1,0 +1,4 @@
+0x0079c3e0 ??0PartC_0079e350@@QAE@XZ
+0x009a75f8 ??_7PartC_0079e350@@6B@
+0x009a7604 __real@3c75c28f
+0x0084b120 ??0Camera_0055c5f0@@QAE@M@Z

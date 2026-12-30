@@ -1,0 +1,16 @@
+0x00861910 ?Save@EventTracks_00862910@@UAEXPAVXmlNode_00861910@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_0045e5c0@@YAPAXXZ
+0x0045fda0 ?Assign@String_00861910@@QAEXHPBDH@Z
+0x0047a4c0 ??0XmlNode_00861910@@QAE@XZ
+0x0047a500 ??1XmlNode_00861910@@QAE@XZ
+0x0047a910 ?AppendChild@XmlNode_00861910@@QAE_NPAV1@@Z
+0x0047a810 ?SetName@XmlNode_00861910@@QAEXPBD@Z
+0x00486760 ?SetAttribute@XmlNode_00861910@@QAE_NPBDIH@Z
+0x00861400 ?SetAttribute@XmlNode_00861910@@QAE_NPBDIUString_00861910@@@Z
+0x009cba0c ?g_szEventTracks_009cba0c@@3QBDB
+0x009cba1c ?g_szEventTrack_009cba1c@@3QBDB
+0x009cba28 ?g_szId_009cba28@@3QBDB
+0x009cba2c ?g_szTrack_009cba2c@@3QBDB
+0x009cba34 ?g_szId_009cba34@@3QBDB
+0x009cba38 ?g_szName_009cba38@@3QBDB

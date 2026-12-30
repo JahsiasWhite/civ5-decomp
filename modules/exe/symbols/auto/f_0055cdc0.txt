@@ -1,0 +1,6 @@
+0x0055cdc0 ?ZoomTo@Camera_0055c6b0@@QAE_NABUVec3_0055c6b0@@M@Z
+0x009596f4 ?g_fZoomPower_009596f4@@3MB
+0x00959800 __real@4005bf0a80000000
+0x0055bb20 ?Evaluate@LinearRange_0055bb20@@QAEMM@Z
+0x0055cd00 ?MoveBy@Camera_0055c6b0@@QAE_NABUVec3_0055c6b0@@M@Z
+0x00889ec6 __CIpow

@@ -1,0 +1,4 @@
+0x007fa6d0 ?Step_007fa6d0@@YAXPAUItem_007fa6d0@@M@Z
+0x0080ad70 ?ListRemove_0080ad70@@YAXPAUListOwner_0080ad70@@PAUListNode_0080ad70@@@Z
+0x00809e50 ?PoolFree_00809e50@@YAHPAD@Z
+0x007f9a30 ?StepExtra_007f9a30@@YAXPAUItem_007fa6d0@@@Z

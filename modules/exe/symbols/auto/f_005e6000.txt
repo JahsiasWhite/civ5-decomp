@@ -1,0 +1,6 @@
+0x005e6000 ?CreateMesh@Waves_005e8640@@QAEXIHPBUPoint_005e6000@@PBXII@Z
+0x0080e77e _D3DXFloat16To32Array@12
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x0082c1e0 ?CreateFilledVertexBuffer@Textures_0044d0f0@@QAEHHIPBXHH@Z
+0x0082c390 ?CreateFilledIndexBuffer@Textures_0044d0f0@@QAEHHHPBXHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A

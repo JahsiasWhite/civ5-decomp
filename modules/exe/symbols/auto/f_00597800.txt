@@ -1,0 +1,4 @@
+0x00597800 ?Add@Scene_00597800@@QAEXPBUModel_00597800@@PAURange_00597800@@@Z
+0x005967a0 ?GrowSize@?$FFastVector@UElem_005967a0@@$00$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005967a0@@$00@@@@QAEXI@Z
+0x00596830 ?GrowSize@?$FFastVector@UElem_00596830@@$00$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00596830@@$00@@@@QAEXI@Z
+0x005968d0 ?GrowSize@?$FFastVector@UElem_005968d0@@$00$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005968d0@@$00@@@@QAEXI@Z

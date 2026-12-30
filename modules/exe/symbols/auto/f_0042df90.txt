@@ -1,0 +1,5 @@
+0x0042df90 ??_GSocket_0042df90@@UAEPAXI@Z
+0x0042e090 ?Close@ClosedSocket_0042df90@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x00a1865c ??_7Socket_0042df90@@6B@

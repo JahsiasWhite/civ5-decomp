@@ -1,0 +1,13 @@
+0x0057f100 ?Prepare_0057f100@Renderer_00589760@@QAE_NPBULeader_00589760@@@Z
+0x0058c340 ?Reload@Textures_0057f100@@QAEXPBD@Z
+0x00c2e140 ?g_kTextures_0057f100@@3VTextures_0057f100@@A
+0x00c16494 ?g_iSkipped_00c16494@@3HA
+0x008334e0 ?Flush@Queue_0057f100@@QAEXXZ
+0x00468fc0 ?Wait@JobSet_0057f100@@QAEXXZ
+0x0057a580 ?Upload@Image_0057f100@@QAEXXZ
+0x0057cd30 ?PrepareFrame_0057f100@Renderer_00589760@@QAEXPBUFilmPicture_0057cd30@@0II@Z
+0x009393f8 __imp__QueryPerformanceFrequency@4
+0x009393fc __imp__QueryPerformanceCounter@4
+0x00939824 __imp__sprintf
+0x0088a020 __allmul
+0x0095d8f0 ??_C@_0EC@PNLJNKAI@Finished?5initial?5LeaderHead?5Text@

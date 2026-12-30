@@ -1,0 +1,4 @@
+0x005fe110 ?Update@View_005ff100@@QAEXXZ
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0096721c ?g_akCornerPairs_005fe110@@3QBUCornerPair_005fe110@@B
+0x0096722c ?g_aaiCornerSides_005fe110@@3QAY02$$CBHA

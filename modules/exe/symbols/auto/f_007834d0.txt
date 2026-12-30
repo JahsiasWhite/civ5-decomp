@@ -1,0 +1,17 @@
+0x007834d0 ?LoadExtraContentScripts@AudioManager_00783720@@QAEXXZ
+0x00782cf0 ?GrowSize@?$FStaticVector@I$0CA@$00$0M@$0A@@@QAEXI@Z
+0x009a2d6c ?g_szAudioscripts2d_009a2d6c@@3QBDB
+0x009a2d7c ?g_szAudioscripts3d_009a2d7c@@3QBDB
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00621850 ?GetItemCount_00621850@@YAIXZ
+0x00625200 ?QueryItem_00625200@@YAHIHHH@Z
+0x004d6fc0 ??0Timer_004a5ad0@@QAE@PBDH@Z
+0x004d7080 ??1Timer_004a5ad0@@QAE@XZ
+0x0086cba0 ?fn_0086cba0@Struct_0086cba0@@QAEPAUElem_0086cba0@@I@Z
+0x00873e40 ?AddEntry@Engine_00665d50@@QAEPAUElem_0086cba0@@XZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x0087ba70 ?ConvertAll_0087ba70@@YA_NPAVAudioManager_00783720@@PAVStringList_00783720@@H@Z
+0x00879110 ?LoadScripts_00879110@@YA_NPAVAudioManager_00783720@@PAVStringList_00783720@@H@Z
+0x00879290 ?LoadScripts_00879290@@YA_NPAVAudioManager_00783720@@PAVStringList_00783720@@H@Z
+0x009a2d34 ??_C@_0CI@JNJIGDNO@cvAudioManager?3?3LoadExtraContent@
+0x009a2d5c ??_C@_0N@MNHNHGCC@AudioDefines?$AA@

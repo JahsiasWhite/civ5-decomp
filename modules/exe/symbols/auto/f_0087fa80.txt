@@ -1,0 +1,4 @@
+0x0087fa80 ?Reset_0087fa80@Object_00880690@@QAEXXZ
+0x0095e480 __real@461c4000
+0x00a1bd28 __real@bf800000
+0x008756b0 ?Reset@Sound_008756b0@@QAEXXZ

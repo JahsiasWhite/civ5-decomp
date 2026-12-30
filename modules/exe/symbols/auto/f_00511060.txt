@@ -1,0 +1,11 @@
+0x00511060 ?Init@FieldOwner_00510a20@@QAEXPBUGrid_0050d230@@USizePair_00511060@@UVec2_00511060@@UVec3_00511060@@3_NM@Z
+0x00664480 ?GetInverseMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x006644b0 ?GetMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x005264f0 ?SetPos@PlacedMatrices_004c0c20@@QAEXABUHexPos_005264f0@@@Z
+0x0050d230 ?CopyFrom@Map_0050d230@@QAEXPBUGrid_0050d230@@@Z
+0x00c16800 ?g_kStartPos_00c16800@@3UHexPos_005264f0@@A
+0x00509670 ?Alloc@?$FFastAllocator@UElem_00509060@@$00$0CL@$0BAK@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00509060@@$00@@@@QAEIABUElem_00509060@@@Z
+0x00509710 ?Alloc@?$FFastAllocator@UElem_00509100@@$00$0CL@$0BAK@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00509100@@$00@@@@QAEIABUElem_00509100@@@Z
+0x00510aa0 ?Init@?$FDataField@DUElem_0050d110@@$0BA@$0CL@$0BAK@@@QAEXABUSize_00510aa0@@ABDI@Z
+0x00510f50 ?Init@?$FDataField@FUElem_0050d400@@$0BA@$0CL@$0BAK@@@QAEXABUSize_00510f50@@ABFI@Z
+0x00889ce2 _memset

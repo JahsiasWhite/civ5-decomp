@@ -1,0 +1,10 @@
+0x0057cd30 ?StartNext@Renderer_0057cc50@@QAEXPAUEntry_0057cd30@@0HH@Z
+0x0095d934 ??_C@_0BD@CMFGFIIH@Texture?5Decompress?$AA@
+0x00468fc0 ?Wait@FJobSetImpl@@QAEXXZ
+0x00469180 ?AddJobToSet@@YAXPAXPAVFJobSetImpl@@PBDH@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x06027810 ?g_kTempHeap_00459e00@@3VTempHeap_00459e00@@A
+0x00822900 ?GetRecord_00822900@Game_00669660@@QAEPAURecordView_005852a0@@I@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x0057cc50 ?GetView@Renderer_0057cc50@@QAEHHH@Z

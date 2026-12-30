@@ -1,0 +1,10 @@
+0x0084b120 ??0Camera_0084b120@@QAE@M@Z
+0x00859d00 ??1Camera_0084b120@@UAE@XZ
+0x0084ad20 ?Update_0084ad20@Camera_0084b120@@UAEXM@Z
+0x0084aa20 ?Update_0084aa20@Camera_0084b120@@UAEXPAUD3DXMATRIX@@@Z
+0x0088a48c ___libm_sse2_cos
+0x0088a480 ___libm_sse2_sin
+0x009ca3a0 ??_7Camera_0084b120@@6B@
+0x0088a498 ___libm_sse2_tan
+0x0088a492 ___libm_sse2_atan
+0x009ca398 __real@3fe7fffff4000006

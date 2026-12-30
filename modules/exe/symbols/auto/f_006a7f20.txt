@@ -1,0 +1,2 @@
+0x006a7f20 ?UpdateSlices@GridControl@@QAEXXZ
+0x006a60c0 ?Refresh_006a60c0@Control_006a7e00@@QAEXXZ

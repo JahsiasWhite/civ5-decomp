@@ -1,0 +1,8 @@
+0x005045a0 ?SetTracks@Owner_005045a0@@QAEXHURowId_005045a0@@PBUNewTracks_005045a0@@@Z
+0x005022e0 ?SetTrack@UnkTimeline_005022e0@@QAE_NMMMMPBHEH@Z
+0x00502180 ?ActivateAt@UnkTimeline_00502180@@QAEXM@Z
+0x005022b0 ?Update@View_005022b0@@QAEXXZ
+0x00501ee0 ?SetValue_00501ee0@ItemTableHolder_00501ec0@@QAEXIHM@Z
+0x00836480 ?SetByte@BufferHost_008d03e0@@QAEXDI@Z
+0x00954d0c ?g_fStep_00954d0c@@3MB
+0x00889f90 __allshl

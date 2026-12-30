@@ -1,0 +1,3 @@
+0x0062a270 ?HalvePlaces@Overlay_0062a270@@QAEXPBUElem_00629d50@@IPAV?$FFastVector@UElem_00629d50@@$00$0CL@$0BAO@UTempHeapAllocator_0050cdf0@@@@@Z
+0x00629f30 ?GrowSize@?$FFastVector@UElem_00629d50@@$00$0CL@$0BAO@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0094b9a0 __real@3f000000

@@ -1,0 +1,5 @@
+0x00806c00 ?Update_008053d0@@YAXPAUNode_008053d0@@PAUOwner_008053d0@@M@Z
+0x00889ed0 __ftol2_sse
+0x0088a438 _cos
+0x0088a43e _sin
+0x0088a432 _sqrt

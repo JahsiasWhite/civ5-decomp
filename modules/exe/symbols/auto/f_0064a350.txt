@@ -1,0 +1,5 @@
+0x0064a350 ?SortUnits_0064a350@@YAXPAVBattle_00643920@@PBUUnit_0064a350@@@Z
+0x0066cfb0 ?reserve@?$vector@UPair_00648640@@V?$allocator@UPair_00648640@@@std@@@std@@QAEXI@Z
+0x0064a1e0 ?resize@?$vector@UPair_00648640@@V?$allocator@UPair_00648640@@@std@@@std@@QAEXI@Z
+0x00648560 ?IsBefore_00648560@@YA_NUPair_00648640@@0@Z
+0x0064a240 ??$_Sort@V?$_Vector_iterator@UPair_00648640@@V?$allocator@UPair_00648640@@@std@@@std@@HP6A_NUPair_00648640@@0@Z@std@@YAXV?$_Vector_iterator@UPair_00648640@@V?$allocator@UPair_00648640@@@std@@@0@0HP6A_NUPair_00648640@@1@Z@Z
