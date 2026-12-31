@@ -1,0 +1,6 @@
+0x00405180 ?process_list@observer_proxy@internal@tbb@@SAPAV123@PAV123@_N1@Z
+0x004016d0 ?internal_acquire_reader@spin_rw_mutex@tbb@@QAEXXZ
+0x00405060 ?remove_ref_slow@observer_proxy@internal@tbb@@QAEXXZ
+0x05f01ce4 ?the_task_scheduler_observer_mutex@internal@tbb@@3Vspin_rw_mutex@2@A
+0x05f01cb0 ?global_first_observer_proxy@internal@tbb@@3PAVobserver_proxy@12@A
+0x05f01ccc ?global_last_observer_proxy@internal@tbb@@3PAVobserver_proxy@12@A

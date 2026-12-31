@@ -1,0 +1,11 @@
+0x004049c0 ?OpenArenaServer_004049c0@@YAXAAUArenaPrefix@@@Z
+0x00407d50 ?MakePrivateServer_00407d50@@YAPAVtbb_server@rml@internal@tbb@@AAVtbb_client@234@@Z
+0x05f01ced ?g_bPrivateServer_00402c50@@3_NA
+0x05f01cb8 ?g_helperContext_05f01cb8@@3PADA
+0x05f01cc4 ?my_make_server_routine@@3P6AHPAXPAPAXPAUArenaPrefix@@@ZA
+0x00939618 __imp__fprintf
+0x009396ac __imp____iob_func
+0x0093971c __imp___wassert
+0x00a146f8 ??_C@_1KC@FIBMHFOE@?$AAd?$AA?3?$AA?2?$AAp?$AAr?$AAo?$AAj?$AAe?$AAc?$AAt?$AAs?$AA?2?$AAb?$AAr?$AAa?$AAn?$AAc?$AAh?$AAe?$AAs?$AA?2?$AAc?$AAi?$AAv?$AA5?$AAe?$AAx?$AAp?$AAa?$AAn?$AAs?$AAi@
+0x00a14828 ??_C@_1CO@IHOGEOPG@?$AAm?$AAy?$AA_?$AAm?$AAa?$AAk?$AAe?$AA_?$AAs?$AAe?$AAr?$AAv?$AAe?$AAr?$AA_?$AAr?$AAo?$AAu?$AAt?$AAi?$AAn?$AAe?$AA?$AA@
+0x00a13fb8 ??_C@_0FB@DPLJOKIH@warning?5from?5TBB?3?5make_server?5fa@

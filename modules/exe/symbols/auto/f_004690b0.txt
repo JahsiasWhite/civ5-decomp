@@ -1,0 +1,6 @@
+0x004690b0 ?CloseJobs_004690b0@@YAXXZ
+0x00404900 ?cleanup_master_00404900@Scheduler_005f01ce0@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x060274ec ?g_pkSchedulerInit_060274ec@@3PAVtask_scheduler_init_00469010@@A
+0x060277f4 ?g_uiThreads_060277f4@@3IA

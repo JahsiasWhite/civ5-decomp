@@ -1,0 +1,6 @@
+0x00404160 ?get_mailbox_task@Scheduler_00404160@@QAGPAVtask@tbb@@XZ
+0x00402880 ?LockTaskPool_00402880@@YAIAAUTaskPoolSlot_00402880@@@Z
+0x004031f0 ?FreeNonlocalSmallTask_00402f90@@YGXAAVtask@tbb@@@Z
+0x00b420cc ?g_pfnAcquired_00404160@@3P6AXPCX@ZA
+0x00b42424 ?g_pfnFree_00404160@@3P6AXPAX@ZA
+0x00939678 __imp__free

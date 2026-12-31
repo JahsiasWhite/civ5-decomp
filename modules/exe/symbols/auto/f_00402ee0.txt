@@ -1,0 +1,2 @@
+0x00402ee0 ?notify_entry_observers@Scheduler_00405330@internal@tbb@@QAEXXZ
+0x00405180 ?process_list@observer_proxy@internal@tbb@@SAPAV123@PAV123@_N1@Z

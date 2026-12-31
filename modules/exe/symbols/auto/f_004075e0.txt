@@ -1,0 +1,5 @@
+0x004075e0 ?commit_wait@thread_monitor@internal@rml@@QAEXAAVcookie@123@@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939258 __imp__WaitForSingleObject@8
+0x009392a8 __imp__ResetEvent@4
+0x00939310 __imp__LeaveCriticalSection@4

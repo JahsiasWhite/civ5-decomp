@@ -1,0 +1,2 @@
+0x004658b0 ?DestroyRange_004658b0@@YAXPAVText_004658b0@@0AAUAlloc_004658b0@@UTag_004658b0@@@Z
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ

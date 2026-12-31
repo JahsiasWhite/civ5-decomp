@@ -1,0 +1,5 @@
+0x00407c00 ?wake_some@PrivateServer_00407670@@QAEXH@Z
+0x00402670 ?LockByte_00402c50@@YAIAAE@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939278 __imp__SetEvent@4
+0x00939310 __imp__LeaveCriticalSection@4

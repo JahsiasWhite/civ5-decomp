@@ -1,0 +1,4 @@
+0x004076d0 ?request_close_connection@PrivateServer_004076d0@@UAEXXZ
+0x004077f0 ?start_shutdown@Worker_004077f0@@QAEXXZ
+0x00b42424 ?g_pfnFree_00407670@@3P6AXPAX@ZA
+0x00939678 __imp__free

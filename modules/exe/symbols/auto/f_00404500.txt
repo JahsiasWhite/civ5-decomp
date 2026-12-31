@@ -1,0 +1,2 @@
+0x00404500 ?enter_arena_00404500@Scheduler_005f01ce0@@QAEXXZ
+0x00b420d0 ?g_pfnReleasing_00404ef0@@3P6AXPCX@ZA

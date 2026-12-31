@@ -1,0 +1,7 @@
+0x00467ac0 ??0FLogFile_00467ac0@@QAE@PB_W@Z
+0x00467760 ??0Text_004d6130@@QAE@PB_W@Z
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ
+0x00467c90 ?Reopen@FLogFile_00467ac0@@UAEXXZ
+0x00939308 __imp__InitializeCriticalSection@4
+0x00a1a678 ??_7FLogFile_00467ac0@@6B@
+0x060274c8 ?g_szEmpty_0045d880@@3PADA

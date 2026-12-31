@@ -1,0 +1,2 @@
+0x00404680 ?leave_arena_00404680@Scheduler_005f01ce0@@QAEXXZ
+0x00b420d0 ?g_pfnReleasing_00404680@@3P6AXPCX@ZA

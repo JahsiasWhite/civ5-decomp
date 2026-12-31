@@ -1,0 +1,7 @@
+0x00405060 ?remove_ref_slow@observer_proxy@internal@tbb@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00401630 ?internal_acquire_writer@spin_rw_mutex_00405060@tbb@@QAE_NXZ
+0x05f01ce4 ?the_task_scheduler_observer_mutex@internal@tbb@@3Vspin_rw_mutex_00405060@2@A
+0x05f01cb0 ?global_first_observer_proxy@internal@tbb@@3PAVobserver_proxy@12@A
+0x05f01ccc ?global_last_observer_proxy@internal@tbb@@3PAVobserver_proxy@12@A
+0x00402840 ??1scoped_lock@spin_rw_mutex_00405060@tbb@@QAE@XZ

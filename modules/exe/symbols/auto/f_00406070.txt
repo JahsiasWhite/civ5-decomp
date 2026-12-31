@@ -1,0 +1,3 @@
+0x00406070 ?ReleaseReference_00406070@@YA_NAAVtask@tbb@@@Z
+0x00b420cc ?g_pfnAcquired_00406070@@3P6AXPCX@ZA
+0x00b420d0 ?g_pfnReleasing_00406070@@3P6AXPCX@ZA

@@ -1,0 +1,3 @@
+0x00403c30 ?release_task_pool@GenericScheduler_00403c30@@QAEXXZ
+0x00b420d0 ?g_pfnReleasing_00403c30@@3P6AXPCX@ZA
+0x00939694 __imp__memmove

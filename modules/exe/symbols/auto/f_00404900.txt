@@ -1,0 +1,4 @@
+0x00404900 ?cleanup_master_00404900@Scheduler_005f01ce0@@QAEXXZ
+0x00403a00 ?free_scheduler@Scheduler_005f01ce0@@QAEXXZ
+0x00405180 ?process_list@observer_proxy@internal@tbb@@SAPAV123@PAV123@_N1@Z
+0x00402b60 ?FinishWithArena_00402b60@@YAXXZ

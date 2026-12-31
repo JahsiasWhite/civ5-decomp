@@ -1,0 +1,2 @@
+0x00404260 ?StripProxy_00404260@@YGPAVtask@tbb@@PAVGenericScheduler@internal@2@PAVtask_proxy_00404260@@@Z
+0x00402f90 ?FreeTask_00402f90@@YAXPAVGenericScheduler@internal@tbb@@AAVtask@3@@Z

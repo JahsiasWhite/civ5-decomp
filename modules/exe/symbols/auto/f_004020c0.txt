@@ -1,0 +1,5 @@
+0x004020c0 ?get_segment@concurrent_vector_base_004020c0@@QAEPAXI_N@Z
+0x00402560 ?SpinWaitWhileEq_004020c0@@YAXADSAXPAX@Z
+0x00b420c4 ?g_pfnPrepare_004020c0@@3P6AXPCX@ZA
+0x00b420cc ?g_pfnAcquired_004020c0@@3P6AXPCX@ZA
+0x0093939c __imp__SwitchToThread@0

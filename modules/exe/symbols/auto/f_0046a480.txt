@@ -1,0 +1,12 @@
+0x0046a480 ?WindowProc_0046a1c0@@YGJPAUHWND__@@IIJ@Z
+0x0046a390 ?HandleWindowMessage@MainWindow_0046a390@@QAE_NPAUHWND__@@IIJ@Z
+0x060274e8 ?g_pMainWindow_0046a480@@3PAVMainWindow_0046a390@@A
+0x00939924 __imp__DefWindowProcW@16
+0x0046a4d0 ?KeyboardProc_0046a1c0@@YGJHIJ@Z
+0x00466790 ?HandleMessage@Application_00466790@@QAE_NPAUHWND__@@IIJ@Z
+0x00939944 __imp__SetWindowsHookExA@16
+0x009398d8 __imp__UnhookWindowsHookEx@4
+0x00466870 ?SetActive@Application_00466790@@QAEX_N@Z
+0x00465de0 ?Restore@AccessibilitySettings_0081aca0@@QAEXXZ
+0x00465d30 ?SaveAndDisable@AccessibilitySettings_0081aca0@@QAEXXZ
+0x009398e4 __imp__SystemParametersInfoA@16

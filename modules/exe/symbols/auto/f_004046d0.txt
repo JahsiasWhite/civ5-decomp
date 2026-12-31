@@ -1,0 +1,6 @@
+0x004046d0 ?create_worker@Scheduler_004046d0@@SAPAV1@AAVArena_004046d0@@I@Z
+0x004054d0 ?AllocateScheduler_004054d0@@YAPAVGenericScheduler_004054d0@@PAVArena_004054d0@@@Z
+0x00405590 ?AllocateScheduler_00405590@@YAPAVGenericScheduler_00405590@@PAVArena_00405590@@@Z
+0x05f01cd4 ?g_iScheduler_00402c50@@3HA
+0x00b48718 ?g_static_00b48718@@3VStatic_00b48718@@A
+0x060273d0 ?g_iCount_060273d0@@3HA
