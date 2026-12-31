@@ -1,0 +1,1 @@
+0x00490a80 ?ReturnZero@SharedVirtual_00490a80@@UAEHPAXI@Z

@@ -1,0 +1,7 @@
+0x0064d580 ?Load@cvParticleEffectTrigger@@UAEXPAX@Z
+0x0084cfe0 ?Load@FTimedTriggerEffect@@UAEXPAX@Z
+0x0084cd60 ?GetName@FTimedTriggerEffect@@QAEPBDXZ
+0x0064ab90 ?Register@Assets_0064ab90@@QAEIPBD@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x00b1fb10 ?g_kObject_00b1fb10@@3VCmdListOwner_0064b400@@A

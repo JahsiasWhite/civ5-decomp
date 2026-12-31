@@ -1,0 +1,2 @@
+0x004909d0 ?Read@Vtbl_00a1a728@@UAEIPAXI@Z
+0x00889ce8 _memcpy

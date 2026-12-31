@@ -1,0 +1,13 @@
+0x0064e220 ?GetType@Object_0064e220@@WM@AEAAUTypeHandle_0064e0e0@@XZ
+0x0064e150 ?GetType@Object_0064e220@@UAEAAUTypeHandle_0064e0e0@@XZ
+0x0064e0e0 ?GetType_cvTransferEffectTrigger@@YAAAUTypeHandle_0064e0e0@@XZ
+0x0064e0a0 ??_GObject_0064e220@@UAEPAXI@Z
+0x0064e010 ??0Object_0064e220@@QAE@XZ
+0x008631c0 ??0Base_0064e220@@QAE@XZ
+0x00863150 ??1Base_0064e220@@UAE@XZ
+0x0045e060 ??3Base_0064e220@@SAXPAX@Z
+0x0096bb9c ??_7Object_0064e220@@6BInterfaceA_0064e220@@@
+0x0096bb90 ??_7Object_0064e220@@6BInterfaceB_0064e220@@@
+0x0096bb78 ??_7Object_0064e220@@6BInterfaceC_0064e220@@@
+0x0096bb64 ??_7Object_0064e220@@6BInterfaceD_0064e220@@@
+0x0096bb40 ??_7Object_0064e220@@6BInterfaceE_0064e220@@@

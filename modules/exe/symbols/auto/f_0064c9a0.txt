@@ -1,0 +1,1 @@
+0x0064c9a0 ?GetObjectSize@Factory_0096afa8@@QBEIXZ
