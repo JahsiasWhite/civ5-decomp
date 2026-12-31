@@ -1,0 +1,3 @@
+0x0059e240 ?OnRemoved_0059e240@System_0059e070@@QAEXUKey_0059de10@@H@Z
+0x0059ce50 ?LowerBound@HashMap_0059de10@@QAE?AVIterator_0059d100@@ABUKey_0059de10@@@Z
+0x0059e1e0 ?Remove_0059e1e0@System_0059e070@@QAEXABVIterator_0059d100@@@Z

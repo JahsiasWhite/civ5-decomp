@@ -1,6 +1,12 @@
+0x0040dbf0 ?InsertN_0040dbf0@@YGXPAVVector_0040dbf0@@V?$_Vector_const_iterator@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@std@@IABUModId_0040dbf0@@@Z
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
 0x0045e0a0 ??2@YAPAXI@Z
+0x0040d250 ?push_back@?$vector@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@std@@QAEXABUModId_0040dbf0@@@Z
+0x0040d640 ?insert@?$vector@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@std@@QAE?AV?$_Vector_iterator@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@2@V?$_Vector_const_iterator@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@2@ABUModId_0040dbf0@@@Z
+0x0040e3f0 ??$_Allocate@UModId_0040dbf0@@@std@@YAPAUModId_0040dbf0@@IPAU1@@Z
 0x00415aa0 ?_Xlen@?$vector@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@std@@KAXXZ
+0x0040e650 ??$_Umove@PAUModId_0040dbf0@@@?$vector@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@std@@IAEPAUModId_0040dbf0@@PAU2@00@Z
+0x0040ef40 ??$_Uninit_copy@PAUModId_0040dbf0@@PAU1@V?$allocator@UModId_0040dbf0@@@std@@@std@@YAPAUModId_0040dbf0@@PAU1@00AAV?$allocator@UModId_0040dbf0@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
 0x0040a9e0 ??0ModId_0040dbf0@@QAE@ABU0@@Z
 0x0040a9e0 ??0ModId_0040dbf0@@QAE@XZ
 0x004168f0 ?FreeBlock_004168f0@@YAXPAX@Z

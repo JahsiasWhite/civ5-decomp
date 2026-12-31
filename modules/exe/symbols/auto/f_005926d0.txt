@@ -1,0 +1,7 @@
+0x005926d0 ?execute@start_for_005926d0@@UAEPAVtask@tbb_005926d0@@XZ
+0x0095f428 ??_7start_for_005926d0@@6B@
+0x00a14070 ??_7empty_task@tbb_005926d0@@6B@
+0x00404b50 ?allocate@allocate_continuation_proxy@tbb_005926d0@@QBEAAVtask@2@I@Z
+0x00404ba0 ?allocate@allocate_child_proxy@tbb_005926d0@@QBEAAVtask@2@I@Z
+0x00591380 ??RBody_005926d0@@QBEXABUblocked_range@tbb_005926d0@@@Z
+0x00591fc0 ??0start_for_005926d0@@QAE@AAV0@Usplit@tbb_005926d0@@@Z

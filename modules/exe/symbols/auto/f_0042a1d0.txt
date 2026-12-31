@@ -1,11 +1,17 @@
 0x00429a50 ?GetLog_007ecc20@@YAPAVFILogFile@@XZ
 0x0042a1d0 ?Destroy@Base_0042a1d0@@QAEXXZ
+0x0042a540 ?Cancel@Base_0042a1d0@@QAEXXZ
+0x0042a650 ?Refresh@Base_0042a1d0@@QAEHHH@Z
 0x0042a6b0 ?StopList@Base_0042a1d0@@QAEXXZ
 0x0042a740 ?ReleaseAll@Base_0042a1d0@@SGXPAV1@@Z
 0x0042b670 ?RequestLobbies@Base_0042a1d0@@SGHPAV1@@Z
 0x0042b800 ?OnLobbyList@Base_0042a1d0@@QAEXPAX_N@Z
+0x0042bfb0 ?RequestServers@Base_0042a1d0@@SGHPAV1@H@Z
+0x0042c940 ?ClearList@Base_0042a1d0@@SGXPAV1@H@Z
+0x0042ca80 ??1Server_0042ca80@@QAE@XZ
 0x0042d330 ?SetAuthTicket@Connection_0042d3d0@@QAEXI@Z
 0x0042d730 ?Clear@List_0042d730@@SGXPAV1@@Z
+0x0042da40 ?Clear@List_0042da40@@SGXPAV1@@Z
 0x004391c0 ?Clear@List_004391c0@@SGXPAV1@@Z
 0x0045dac0 _GetSmallObjectAllocator
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

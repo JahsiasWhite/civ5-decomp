@@ -1,0 +1,12 @@
+0x00843e90 ?Remove@ResourceManager_00843e90@@QAE_NPAVResource_00843e90@@PAVMap_00843e90@@AAUPlace_00843e90@@_NM@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0045e5c0 ?GetInitData_0045e5c0@@YAPAXXZ
+0x0040a6b0 ?Release@Text_00843e90@@AAEXXZ
+0x0045f8c0 ?Format_00843e90@@YAXAAVText_00843e90@@PBDZZ
+0x00435220 ??0Buffer_00843e90@@QAE@AAVText_00843e90@@@Z
+0x00665eb0 ?Inc@ConstPlace_00843e90@@QAEXXZ
+0x00843720 ?Erase@Map_00843e90@@QAE?AUPlace_00843e90@@UConstPlace_00843e90@@@Z
+0x009c998c ??_C@_0DA@EOLDMDAE@skipping?5res?5?$CFs?5due?5to?5non?5garba@
+0x009c9968 ??_C@_0CC@HPPHEIML@skipping?5res?5?$CFs?5due?5to?5time?5limi@
+0x009c99bc ??_C@_0BP@GJIAHCL@Uncaching?5resource?5?$CFs?0?5type?$DN?$CFs?$AA@
+0x009c99dc ??_C@_0CI@DLDOPDOJ@Warning?3?5resource?5?$CFs?0?5type?$DN?$CFs?5is@

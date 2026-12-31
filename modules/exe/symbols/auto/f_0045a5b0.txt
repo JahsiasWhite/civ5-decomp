@@ -26,6 +26,8 @@
 0x0045d320 ?GrowSize@?$FastVector_0045a5b0@D$00@@QAEXI@Z
 0x0045d3d0 ?GrowSize@?$FastVector_0045a5b0@E$00@@QAEXI@Z
 0x0045d480 ?GrowSize@?$FastVector_0045a5b0@I$00@@QAEXI@Z
+0x0046fc40 ?_Insert_n@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@V?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@@std@@IAEXV?$_Vector_const_iterator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@V?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@@2@IABV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@2@@Z
+0x00439480 ?_Ufill@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@V?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@@std@@IAEPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@2@PAV342@IABV342@@Z
 0x00475740 ?_Xlen@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@V?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@@std@@KAXXZ
 0x00936610 ??__Fs_kOwner@?7??Parse@Label_0045a5b0@@QAEXXZ@YAXXZ
 0x009fa400 ??_C@_08KHFPJLGH@NEWLINE?$FN?$AA@
@@ -33,6 +35,8 @@
 0x009fa434 ??_C@_09GKNFLMFG@ENDCOLOR?$FN?$AA@
 0x009fa440 ??_C@_07PDPKDNF@?1COLOR?$FN?$AA@
 0x009fa448 ??_C@_04PAKDGNHP@ICON?$AA@
+0x0045a9d0 ??0?$_Hash@V?$_Hmap_traits@HVLabel_0045a5b0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@$0A@@stdext@@@stdext@@QAE@ABV?$hash_compare@HU?$less@H@std@@@1@ABV?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@Z
+0x0046f7f0 ?_Init@?$_Hash@V?$_Hmap_traits@HVLabel_0045a5b0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@$0A@@stdext@@@stdext@@IAEXI@Z
 0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HVLabel_0045a5b0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@ABH@Z
 0x0045d630 ?find@?$_Tree@V?$_Tmap_traits@IIU?$less@I@std@@V?$Alloc_0045a5b0@U?$pair@$$CBII@std@@@@$0A@@std@@@std@@QAE?AViterator@12@ABI@Z
 0x0045ac70 ?ArrayCopy_0045ac70@@YGXPADPBDHHP6EXPAXPBX@Z@Z
@@ -74,3 +78,6 @@
 0x00939878 __imp__strncpy
 0x00889d93 _atexit
 0x00889ce8 _memcpy
+0x0046fc10 ?allocate@?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@QAEPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@I@Z
+0x00476280 ??$_Umove@PAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@V?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@@std@@IAEPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@1@PAV231@00@Z
+0x0048c4d0 ?deallocate@?$Alloc_0045a5b0@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@@@QAEXPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVLabel_0045a5b0@@@std@@V?$Alloc_0045a5b0@U?$pair@$$CBHVLabel_0045a5b0@@@std@@@@@std@@I@Z

@@ -1,0 +1,6 @@
+0x009367b0 ??__Fg_strText_00b48834@@YAXXZ
+0x00b48834 ?g_strText_00b48834@@3VString_009367b0@@A
+0x060274bc _s_kEmpty_0040a570
+0x060274c8 ?g_szEmpty_0045d880@@3PADA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

@@ -1,0 +1,6 @@
+0x0043a8c0 ??1Table_0043a8c0@@QAE@XZ
+0x0042efd0 ??_GHolder_0042efd0@@UAEPAXI@Z
+0x00a186ac ??_7Holder_0042efd0@@6B@
+0x004391c0 ?Clear@List_004391c0@@SGXPAV1@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

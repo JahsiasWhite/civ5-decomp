@@ -1,4 +1,8 @@
+0x0042f100 ?_Insert@?$_Hash@V?$_Hmap_traits@HHV?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHH@std@@@std@@$0A@@stdext@@@stdext@@IAE?AU?$pair@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@_N@std@@ABU?$pair@$$CBHH@4@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@4@@Z
 0x0042d810 ?erase@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@QAE?AV?$_Iterator@$0A@@12@V?$_Const_iterator@$0A@@12@@Z
+0x0043ac80 ?_Insert@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@QAEXV?$_Const_iterator@$0A@@12@ABU?$pair@$$CBHH@2@@Z
+0x00432820 ?_Splice@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@QAEXV?$_Const_iterator@$0A@@12@AAV12@00I_N@Z
+0x0048a590 ?_Insert_n@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@V?$allocator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@3@@std@@IAEXV?$_Vector_const_iterator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@V?$allocator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@3@@2@IABV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@2@@Z
 0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HHV?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@ABH@Z
 0x004168f0 ?FreeBlock_004168f0@@YAXPAX@Z
 0x0045e0a0 ??2@YAPAXI@Z
@@ -11,3 +15,8 @@
 0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
 0x00939678 __imp__free
 0x00939648 __imp__ldiv
+0x00432890 ?_Incsize@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@IAEXI@Z
+0x00475740 ?_Xlen@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@V?$allocator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@3@@std@@KAXXZ
+0x00448d00 ??$AllocateArray_0042f100@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@@YAPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@IPAV012@@Z
+0x00439480 ?_Ufill@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@V?$allocator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@3@@std@@IAEPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@2@PAV342@IABV342@@Z
+0x00476280 ??$_Umove@PAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@?$vector@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@V?$allocator@V?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@@3@@std@@IAEPAV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@1@PAV231@00@Z

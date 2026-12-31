@@ -1,4 +1,4 @@
-// c5d-review: #pragma comment keeps a function, which only other files calls.
+// c5d-review: #pragma comment keeps a function, which only other files call.
 // c5d-review: __declspec(noinline) on two helpers that the original calls, with their arguments in registers.
 // Picks the edge piece for a place between the cells of a patch of the terrain grid that is on its own.
 
@@ -193,4 +193,5 @@ bool CellGrid_004552d0::PickPiece(const CellRect_004552d0& kRect, const HexPos_0
     }
     return false;
 }
+
 #pragma comment(linker, "/include:?PickPiece@CellGrid_004552d0@@QBE_NABUCellRect_004552d0@@ABUHexPos_0044dad0@@AAU3@@Z")

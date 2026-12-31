@@ -1,0 +1,11 @@
+0x006d2a70 ?SendWay@Sender_006d2a70@@QAEXPAVUnit_006d2a70@@PBUWay_006d2a70@@@Z
+0x00985178 ??_C@_0BJ@EMLEKFDP@UNIT_DANISH_SKI_INFANTRY?$AA@
+0x004c03f0 ?FromPosition@Transform_006d2a70@@QBE?AUHex_006d2a70@@UPosition_006d2a70@@@Z
+0x00c166e0 ?g_kTransform_006d2a70@@3VTransform_006d2a70@@A
+0x004c05a0 ??0TripleTable_004c05a0@@QAE@XZ
+0x006ce370 ?PushMessage4d_006ce370@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce370@@ABU2@PBUCopyStruct_00490310@@@Z
+0x02895780 ?g_Idx_00583620@@3HA
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x006c7f30 ?GetGame_006d2a70@@YA?AV?$Lent_006d2a70@VGame_006d2a70@@@@XZ
+0x006c7f60 ?GetMap_006d2a70@@YA?AV?$Lent_006d2a70@VMap_006d2a70@@@@XZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

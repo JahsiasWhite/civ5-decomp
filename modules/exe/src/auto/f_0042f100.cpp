@@ -1,5 +1,4 @@
 // c5d-cflags: -/EHsc +/GS- -/arch:SSE2
-// c5d-review: #pragma comment keeps a function, which only other files calls.
 // c5d-review: __declspec(noinline) and __forceinline say which steps of the table the original calls and which it has
 // in line. The linker comment keeps the function at the end, which only stands for the tables' many users.
 // stdext::hash_map<int, int>: adds an entry (its _Insert), which the tables' operator[] calls.

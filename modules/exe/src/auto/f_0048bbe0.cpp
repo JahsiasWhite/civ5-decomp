@@ -1,5 +1,5 @@
 // c5d-cflags: -/EHsc
-// c5d-review: #pragma comment keeps a function, which only other files calls.
+// c5d-review: #pragma comment keeps a function, which only other files call.
 // c5d-review: Destroy has a local that is never read. The original has an 8-byte aligned frame here with nothing in it, so
 // its code has some aligned local that the compiler dropped; this stands for it (as in f_0040a670.cpp).
 // Destroys an object with a hash table, a vector and a name.
@@ -98,4 +98,5 @@ void Object_0048bbe0::Destroy()
     Table_0048bf20::Free(&m_kTable);
     m_ppfnVtable = kVtable_00b89890;
 }
+
 #pragma comment(linker, "/include:?Destroy@Object_0048bbe0@@QAEXXZ")

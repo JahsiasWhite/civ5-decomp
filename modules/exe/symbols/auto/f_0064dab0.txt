@@ -1,0 +1,14 @@
+0x0064dab0 ?Run_0064dab0@cvSoundEffectTrigger_0064dab0@@QAEXPAUEvent_0064d1c0@@@Z
+0x0064d1c0 ?Describe_0064d1c0@Track_0064d3d0@@QAE?AUDescription_0064d1c0@@PAUEvent_0064d1c0@@H@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x00626410 ?GetForUnit_00626410@Paths_0064ab90@@QAEHPBUReference_0064dab0@@PBDH@Z
+0x02bf5140 ?g_kPaths_0064ab90@@3VPaths_0064ab90@@A
+0x0078fab0 ?GetName_0078fab0@Sounds_0064dab0@@QAEPBDH@Z
+0x00b26760 ?g_kObject_00b26760@@3VSwitch_0078fba0@@A
+0x00841b30 ?FindEngineMap_00841b30@@YAHI@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x004dcd50 ?NewRecord15@TraceRing_004dcd50@@QAEPAUPayload_004dcd50@@XZ
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x0096b564 ??_C@_0DI@LPPNMGNE@ERROR?3?5Can?8t?5find?5sound?5trigger?5@
+0x0096b59c ??_C@_0CJ@EHNEOHED@ERROR?3?5Can?8t?5find?5sound?5trigger?5@

@@ -1,0 +1,6 @@
+0x005c9880 ?CloseInner@World_005ca0f0@@AAEXXZ
+0x005c8500 ??ELinkedArrayIter_005c8500@@QAEAAU0@XZ
+0x005c8d80 ?Begin@Frame_005c8d80@@QAEXH@Z
+0x005c8000 ?SubmitJob@ModelJobs_005c8000@@QAEXXZ
+0x00c36950 ?g_pScenes_005ca8f0@@3PAUScenes_005ca8f0@@A
+0x00963708 ??_C@_0BB@GILGBKOE@Render?5Landmarks?$AA@

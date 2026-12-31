@@ -1,0 +1,12 @@
+0x0065eca0 ?OnEvent_0065eca0@Layer_0065ac70@@QAEXH@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x0065ec10 ?Alloc@Entries_0065eca0@@QAEIABUEntry_0065eca0@@@Z
+0x005cb600 ?Start@World_005ca2f0@@QAEXAAUHandle_005cb600@@H@Z
+0x00c36958 ?g_kObject_00c36958@@3VWorld_005ca2f0@@A
+0x00654e30 ?Add@CallQueue_00655040@@QAEXPBUChange_00655040@@ABUDelegate_00655040@@H@Z
+0x0065eb40 ?Remove@Layer_0065ac70@@AAEXUHexVector_004c0190@@@Z
+0x0065dad0 ?FillSecond_0065dad0@Layer_0065ac70@@AAEXPAUEntry_0065eca0@@UHexVector_004c0190@@PAUSettings_0065eca0@@@Z
+0x0065d2c0 ?FillThird_0065d2c0@Layer_0065ac70@@AAEXPAUEntry_0065eca0@@UHexVector_004c0190@@PAUSettings_0065eca0@@@Z
+0x0065c680 ?FillFirst_0065c680@Layer_0065ac70@@AAEXPAUEntry_0065eca0@@UHexVector_004c0190@@PAUSettings_0065eca0@@@Z

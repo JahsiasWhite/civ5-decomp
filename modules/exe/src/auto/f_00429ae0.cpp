@@ -149,6 +149,24 @@ List_00429ae0::Iterator List_00429ae0::Find(const char* pszName)
     return End();
 }
 
+void List_00429ae0::SetValue(const char* pszName, const char* pszValue, int iType, int iWhere)
+{
+    __declspec(align(8)) int iUnused = 0;
+    Iterator kAt = Find(pszName);
+    if (kAt == End())
+    {
+        Value_00429ba0 kNew(pszName, pszValue, iType, iWhere);
+        Insert(End(), kNew);
+    }
+    else
+    {
+        kAt->m_kName = pszName;
+        kAt->m_kValue = pszValue;
+        kAt->m_iType = iType;
+        kAt->m_iWhere = iWhere;
+    }
+}
+
 Node_00429ae0* __stdcall List_00429ae0::BuyNode(Node_00429ae0* pkNext, Node_00429ae0* pkPrev, const Value_00429ba0& kValue)
 {
     Node_00429ae0* pkNode = (Node_00429ae0*)operator new(sizeof(Node_00429ae0));

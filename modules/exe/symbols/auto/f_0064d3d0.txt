@@ -1,0 +1,4 @@
+0x0064d3d0 ?OnTrigger@cvActionTrigger_0064d3d0@@QAEXPAUEvent_0064d1c0@@@Z
+0x0064d1c0 ?Describe_0064d1c0@Track_0064d3d0@@QAE?AUDescription_0064d1c0@@PAUEvent_0064d1c0@@H@Z
+0x0064d340 ?AllocTrace_0064d340@@YAPAXXZ
+0x007bc060 ?GetValue@FieldHolder_005e59b0@@QBEHXZ

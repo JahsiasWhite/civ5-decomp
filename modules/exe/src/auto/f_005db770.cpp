@@ -1,5 +1,5 @@
 // c5d-cflags: -/GL -/arch:SSE2 +/arch:SSE +/GS-
-// c5d-review: #pragma comment keeps a function, which only other files calls.
+// c5d-review: #pragma comment keeps a function, which only other files call.
 // Prepares the map's view for a frame: its three pulsing values, its tiles and its targets.
 #include <math.h>
 // src: GUESS (confidence: low)
@@ -104,4 +104,5 @@ void Map_005d7490::Prepare(int iPass)
     ((Pass_005db770*)&m_kView)->Start(iPass);
     m_kView.m_bReady = true;
 }
+
 #pragma comment(linker, "/include:?Prepare@Map_005d7490@@QAEXH@Z")

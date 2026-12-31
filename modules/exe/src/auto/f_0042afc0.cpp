@@ -761,7 +761,8 @@ public:
     virtual void v04();  // src: GUESS (confidence: low)
     virtual void v05();  // src: GUESS (confidence: low)
     virtual void v06();  // src: GUESS (confidence: low)
-    virtual void v07();  // src: GUESS (confidence: low)
+    // src: SDK
+    virtual class ServerDetails_0042afc0* GetServerDetails(void* hRequest, int iServer);
     virtual void v08();  // src: GUESS (confidence: low)
     virtual void v09();  // src: GUESS (confidence: low)
     virtual void v10();  // src: GUESS (confidence: low)
@@ -882,6 +883,43 @@ public:
     int m_i0C;                         // src: GUESS (confidence: low)
     unsigned int m_uiAddress;          // +0x10, src: GUESS (confidence: low)
     unsigned int m_uiPort;             // +0x14, src: GUESS (confidence: low)
+};
+// Steam's own helper functions.
+// src: SDK
+class SteamUtils_0042afc0
+{
+public:
+    virtual void v00();  // src: GUESS (confidence: low)
+    virtual void v01();  // src: GUESS (confidence: low)
+    virtual void v02();  // src: GUESS (confidence: low)
+    virtual void v03();  // src: GUESS (confidence: low)
+    virtual void v04();  // src: GUESS (confidence: low)
+    virtual void v05();  // src: GUESS (confidence: low)
+    virtual void v06();  // src: GUESS (confidence: low)
+    virtual void v07();  // src: GUESS (confidence: low)
+    virtual void v08();  // src: GUESS (confidence: low)
+    // src: SDK
+    virtual unsigned int GetAppID();
+};
+// src: SDK [0x00939e24]
+extern "C" __declspec(dllimport) SteamUtils_0042afc0* SteamUtils();
+// The request for one of Steam's lists of servers (the rest of it is in f_0042a1d0.cpp).
+// src: GUESS (confidence: low)
+class ServerListRequest_0042ce80
+{
+public:
+    // A server has answered.
+    // src: GUESS (confidence: medium) [0x0042cc90]
+    void ServerResponded(void* hRequest, int iServer);
+    // A server has not answered.
+    // src: GUESS (confidence: medium) [0x0042cdc0]
+    void ServerFailedToRespond(void* hRequest, int iServer);
+
+private:
+    void* m_pVtable;                // src: GUESS (confidence: low)
+    Session_0042afc0* m_pkSession;  // src: GUESS (confidence: low)
+    int m_i08;                      // src: GUESS (confidence: low)
+    int m_iList;                    // src: GUESS (confidence: low)
 };
 // What Steam says when a lobby's settings have changed.
 // src: SDK
@@ -1011,6 +1049,16 @@ public:
     SteamId_0042afc0 GetLobbyId(int iId);
     // src: GUESS (confidence: low) [0x0042c8e0]
     Server_0042afc0* GetServer(int iId);
+    // Says if a server's ping has to be waited for (it never has).
+    // src: GUESS (confidence: low) [0x0042acb0]
+    bool IsPingPending(int iId);
+    // src: GUESS (confidence: low) [0x0042acd0]
+    int GetPing(int iId);
+    // src: GUESS (confidence: low) [0x0042be40]
+    void SetLobbyText(const FStringA& kKey, const FStringA& kText);
+    // Which kind of game it is: 2 is a lobby, 3 a server.
+    // src: GUESS (confidence: low) [0x0042d2f0]
+    int GetKind(int iId);
     // src: GUESS (confidence: low) [0x0042d640]
     int JoinLobby(const SteamId_0042afc0& kLobby);
     // src: GUESS (confidence: low) [0x0042bbd0]
@@ -1254,6 +1302,43 @@ Server_0042afc0* Session_0042afc0::GetServer(int iId)
         }
     }
     return 0;
+}
+
+bool Session_0042afc0::IsPingPending(int iId)
+{
+    if (IsLobby(iId))
+        SteamMatchmaking();
+    return false;
+}
+
+int Session_0042afc0::GetPing(int iId)
+{
+    if (IsLobby(iId))
+    {
+        SteamMatchmaking();
+        return 0;
+    }
+    Server_0042afc0* pkServer = GetServer(iId);
+    if (pkServer)
+        return pkServer->m_iPing;
+    return 0;
+}
+
+void Session_0042afc0::SetLobbyText(const FStringA& kKey, const FStringA& kText)
+{
+    if (((const SteamId_0043b1d0&)m_kLobby).IsValid() && m_kLobby.IsLobby())
+    {
+        Matchmaking_0042afc0* pkMatchmaking = SteamMatchmaking();
+        if (pkMatchmaking)
+            pkMatchmaking->SetLobbyData(m_kLobby, *(const char* const*)&kKey, *(const char* const*)&kText);
+    }
+}
+
+int Session_0042afc0::GetKind(int iId)
+{
+    if (IsLobby(iId))
+        return 2;
+    return IsServer(iId) ? 3 : 0;
 }
 
 int Session_0042afc0::JoinLobby(const SteamId_0042afc0& kLobby)
@@ -1537,16 +1622,6 @@ Server_0042afc0::Server_0042afc0(const ServerDetails_0042afc0* pkDetails) : m_b4
     }
 }
 
-void ServerPing_0042afc0::OnAnswer(const ServerDetails_0042afc0& kDetails)
-{
-    if (GetLogInline_0042afc0())
-        GetLogInline_0042afc0()->Msg(g_szAnswer_00a183b8, kDetails.m_kAddress.GetConnectionText());
-    m_pkSession->AddServer(0, new Server_0042afc0(&kDetails));
-    m_pkSession->m_pkListener->OnServerFound(kDetails.m_kId);
-    m_uiAddress = 0;
-    m_uiPort = 0;
-}
-
 void ServerPing_0042afc0::Ping(unsigned int uiAddress)
 {
     if (GetLogInline_0042afc0())
@@ -1816,6 +1891,29 @@ bool Session_0042afc0::AddServer(int iList, Server_0042afc0* pkServer)
     return true;
 }
 
+void ServerListRequest_0042ce80::ServerResponded(void* hRequest, int iServer)
+{
+    ServerDetails_0042afc0* pkDetails = SteamMatchmakingServers()->GetServerDetails(hRequest, iServer);
+    if (pkDetails && pkDetails->m_uiApp == SteamUtils()->GetAppID())
+    {
+        if (GetLogInline_0042afc0())
+            GetLog_007ecc20()->Msg("STEAM: ServerResponded [%s]",
+                            pkDetails->GetNameInline() ? pkDetails->GetName() : g_szText_00a13f97);
+        m_pkSession->AddServer(m_iList, new Server_0042afc0(pkDetails));
+    }
+}
+
+void ServerListRequest_0042ce80::ServerFailedToRespond(void* hRequest, int iServer)
+{
+    ServerDetails_0042afc0* pkDetails = SteamMatchmakingServers()->GetServerDetails(hRequest, iServer);
+    if (pkDetails && pkDetails->m_uiApp == SteamUtils()->GetAppID())
+    {
+        if (GetLogInline_0042afc0())
+            GetLog_007ecc20()->Msg("STEAM: ServerFailedToRespond [%s]",
+                            pkDetails->GetNameInline() ? pkDetails->GetName() : g_szText_00a13f97);
+    }
+}
+
 #pragma comment(linker, "/include:?JoinFriend@Session_0042afc0@@UAEHH@Z")
 #pragma comment(linker, "/include:?Join@Session_0042afc0@@UAEHH@Z")
 #pragma comment(linker, "/include:?GetName@Session_0042afc0@@UAE?AVFStringA@@H@Z")
@@ -1831,6 +1929,11 @@ bool Session_0042afc0::AddServer(int iList, Server_0042afc0* pkServer)
 #pragma comment(linker, "/include:?OnLobbyList@Base_0042a1d0@@QAEXPAX_N@Z")
 #pragma comment(linker, "/include:?PingAddress@Session_0042afc0@@UAEXABVFStringA@@@Z")
 #pragma comment(linker, "/include:?AfterCallbacks_0042a520@@YGXPAVSteamHost_0042a520@@@Z")
-#pragma comment(linker, "/include:?OnAnswer@ServerPing_0042afc0@@UAEXABVServerDetails_0042afc0@@@Z")
 #pragma comment(linker, "/include:?GetName@ServerDetails_0042afc0@@QBEPBDXZ")
 #pragma comment(linker, "/include:?OnLobbyChanged@Session_0042afc0@@QAEXPAULobbyChange_0042afc0@@@Z")
+#pragma comment(linker, "/include:?IsPingPending@Session_0042afc0@@QAE_NH@Z")
+#pragma comment(linker, "/include:?GetPing@Session_0042afc0@@QAEHH@Z")
+#pragma comment(linker, "/include:?SetLobbyText@Session_0042afc0@@QAEXABVFStringA@@0@Z")
+#pragma comment(linker, "/include:?GetKind@Session_0042afc0@@QAEHH@Z")
+#pragma comment(linker, "/include:?ServerResponded@ServerListRequest_0042ce80@@QAEXPAXH@Z")
+#pragma comment(linker, "/include:?ServerFailedToRespond@ServerListRequest_0042ce80@@QAEXPAXH@Z")

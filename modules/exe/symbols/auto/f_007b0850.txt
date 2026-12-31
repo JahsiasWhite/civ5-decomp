@@ -1,0 +1,6 @@
+0x007b0850 ?OnUpdate_007b0850@Object_007b0850@@QAEXH@Z
+0x0040fd70 ?Get@Progress_00767890@@QAE_NPAH00@Z
+0x0040f2b0 ?FindMods@ModFolders_0040f2b0@@QAEHXZ
+0x004d6fc0 ??0Timer_004a5ad0@@QAE@PBDH@Z
+0x004d7080 ??1Timer_004a5ad0@@QAE@XZ
+0x009ab560 ??_C@_0BA@GEBOGMFB@Rediscover?5Mods?$AA@

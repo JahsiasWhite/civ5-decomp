@@ -1,0 +1,13 @@
+0x0062aae0 ?DrawTriangles@Raster_0062aae0@@QAEXPBUElem_00629d50@@IAAUPainter_0062aae0@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x0062a270 ?HalvePlaces@Overlay_0062a270@@QAEXPBUElem_00629d50@@IPAV?$FFastVector@UElem_00629d50@@$00$0CL@$0BAO@UTempHeapAllocator_0050cdf0@@@@@Z
+0x0062b180 ?AddPoints@Overlay_004de670@@QAEXPBUElem_00629d50@@IH_N@Z
+0x0062a1d0 ?Alloc@?$FFastAllocator@UElem_00629e90@@$00$0CL@$0BAO@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00629e90@@$00@@@@QAEIABUElem_00629e90@@@Z
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x004769c0 _GetTempHeap
+0x00939414 __imp__InterlockedExchangeAdd@8
+0x00889ec0 _floor
+0x00889ce2 _memset
