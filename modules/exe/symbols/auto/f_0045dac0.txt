@@ -1,0 +1,13 @@
+0x0045dac0 _GetSmallObjectAllocator
+0x00466c90 ??0FSmallObjectAllocatorInitParams@@QAE@XZ
+0x00466dd0 ??0FSmallBlockRegion@@QAE@ABUFSmallObjectAllocatorInitParams@@@Z
+0x00467440 ??0FSmallObjectAllocator@@QAE@ABUFSmallObjectAllocatorInitParams@@@Z
+0x00467480 ?Init@FSmallObjectAllocator@@QAEXXZ
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0048f9b0 ?ReportLastError_0048f9b0@@YAXPBDH0@Z
+0x009f98d8 ??_C@_0BN@IMOGJBLN@?4?4?2FSmallObjectAllocator?4cpp?$AA@
+0x009fa02c ??_C@_0BI@CLMHKDCB@GetSmallObjectAllocator?$AA@
+0x009fa044 ??_C@_0CC@NOHGCKHE@GetSmallObjectAllocatorInitParam@
+0x060273d6 ?g_bNoExport_0045dac0@@3_NA
+0x060273d7 _s_bPreventCreation
+0x06027a40 ?g_pkAllocator_0045dac0@@3PAVFSmallObjectAllocator@@A

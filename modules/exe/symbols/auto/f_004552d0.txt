@@ -1,0 +1,2 @@
+0x0044dad0 ?GetNeighbours_0044dad0@@YAXABUHexPos_0044dad0@@PAU1@@Z
+0x0044cf10 ?IsInside@@YA_NABUCellRect_004552d0@@ABUHexPos_0044dad0@@@Z

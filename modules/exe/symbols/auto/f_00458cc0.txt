@@ -1,0 +1,16 @@
+0x00458cc0 ?Clear@Scene_005dbc10@@QAEXXZ
+0x0045dac0 _GetSmallObjectAllocator
+0x00467300 ?FindPage@Pool_0045dc20@@QBEPAUPage@FSmallBlockAllocator@@PAX@Z
+0x00467370 ?FreeInPage@Pool_0045dc20@@QAEXPAX@Z
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x0082f4f0 ?FreeBuffer@BufferOwner_0082f4f0@@QAEXXZ
+0x0082a120 ?Register@Entry_0082a120@@QAEXXZ
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00939678 __imp__free

@@ -1,0 +1,3 @@
+0x00435ea0 ?Destroy@List_00437770@@SGXPAV1@@Z
+0x00437770 ?Clear@List_00437770@@SGXPAV1@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

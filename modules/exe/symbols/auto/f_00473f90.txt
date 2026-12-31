@@ -1,0 +1,12 @@
+0x00401bf0 ??0Error_00473f90@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00401c10 ??1Error_00473f90@@UAE@XZ
+0x0040a570 ??0String_00473f90@@QAE@ABV0@@Z
+0x004218f0 ??0String_00473f90@@QAE@PBD@Z
+0x00422de0 ??4String_00473f90@@QAEAAV0@PBD@Z
+0x00432890 ?_Incsize@?$List_00473f90@UName_00473f90@@@@QAEXI@Z
+0x0043d8b0 ?_Incsize@?$List_00473f90@UValue_00472330@@@@QAEXI@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a15f48 ??_C@_0BB@MOGOBHAF@list?$DMT?$DO?5too?5long?$AA@
+0x060274bc _s_FStringAInitData
+0x060274c8 ?g_empty_00435a30@@3DA

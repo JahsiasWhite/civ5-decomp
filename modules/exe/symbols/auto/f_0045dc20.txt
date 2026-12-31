@@ -1,0 +1,8 @@
+0x0045dac0 _GetSmallObjectAllocator
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00466f50 ?ReleasePage@Region_0045dc20@@QAEXPAD@Z
+0x004670f0 ?ReleaseSlot@Region_0045dc20@@QAEXAAUPage@FSmallBlockAllocator@@@Z
+0x00467300 ?FindPage@Pool_0045dc20@@QBEPAUPage@FSmallBlockAllocator@@PAX@Z
+0x00467370 ?FreeInPage@Pool_0045dc20@@QAEXPAX@Z
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x004676c0 ??$swap@UPage@FSmallBlockAllocator@@@std@@YAXAAUPage@FSmallBlockAllocator@@0@Z

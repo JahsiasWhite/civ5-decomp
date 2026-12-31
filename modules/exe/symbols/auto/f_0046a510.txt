@@ -1,0 +1,13 @@
+0x0046a510 ?erase@?$_Tree@UTraits_0046a510@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x0046a910 ?_Inc@const_iterator@?$_Tree@UTraits_0046a510@@@std@@QAEXXZ
+0x0046a820 ?_Lrotate@?$_Tree@UTraits_0046a510@@@std@@IAEXPAU_Node@?$_Tree_nod@UTraits_0046a510@@@2@@Z
+0x0046a8b0 ?_Rrotate@?$_Tree@UTraits_0046a510@@@std@@IAEXPAU_Node@?$_Tree_nod@UTraits_0046a510@@@2@@Z
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00939678 __imp__free
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x0046a890 ?_Min@?$_Tree@UTraits_0046a510@@@std@@KAPAU_Node@?$_Tree_nod@UTraits_0046a510@@@2@PAU342@@Z
+0x0046a870 ?_Max@?$_Tree@UTraits_0046a510@@@std@@KAPAU_Node@?$_Tree_nod@UTraits_0046a510@@@2@PAU342@@Z
+0x00406180 ??0Error_0046a510@std@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z
+0x004061a0 ??1Error_0046a510@std@@UAE@XZ

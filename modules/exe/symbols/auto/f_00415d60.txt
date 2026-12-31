@@ -1,0 +1,14 @@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00415aa0 ?_Xlen@?$vector@UWorkshopFile_00415d60@@V?$allocator@UWorkshopFile_00415d60@@@std@@@std@@KAXXZ
+0x004168f0 ?FreeBlock_004168f0@@YAXPAX@Z
+0x00416bf0 ?FillNew_00416bf0@@YAXPAUWorkshopFile_00415d60@@IABU1@AAV?$allocator@UWorkshopFile_00415d60@@@std@@@Z
+0x00416ef0 ?CopyBackward_00416ef0@@YAPAUWorkshopFile_00415d60@@PAU1@00Urandom_access_iterator_tag@std@@U_Nonscalar_ptr_iterator_tag@3@U_Range_checked_iterator_tag@3@@Z
+0x00889db0 __chkstk
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00939678 __imp__free
+0x00889ce8 _memcpy

@@ -1,0 +1,12 @@
+0x004652b0 ?allocate@?$AlignedAllocator_00464f00@VLocalStringW_00461750@@@@QAEPAVLocalStringW_00461750@@I@Z
+0x004649a0 ?deallocate@?$AlignedAllocator_00464f00@VLocalStringW_00461750@@@@QAEXPAVLocalStringW_00461750@@I@Z
+0x00475740 ?_Xlen@?$vector@VLocalStringW_00461750@@V?$AlignedAllocator_00464f00@VLocalStringW_00461750@@@@@std@@KAXXZ
+0x00939800 __imp__memmove_s
+0x00939678 __imp__free
+0x00939694 __imp__memmove
+0x0093975c __imp___aligned_malloc
+0x00939764 __imp___aligned_free
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x004442d0 ??1LocalStringW_00461750@@QAE@XZ
+0x0045dbe0 _FSBAAllocate
+0x060274cc _s_FStringWInitData

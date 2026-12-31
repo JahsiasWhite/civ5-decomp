@@ -1,0 +1,9 @@
+0x004394b0 ?Destroy@Base_004394b0@@QAEXXZ
+0x00a193d0 ?g_vtable_00a193d0@@3QBQBXB
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x00939304 __imp__DeleteCriticalSection@4
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00939678 __imp__free

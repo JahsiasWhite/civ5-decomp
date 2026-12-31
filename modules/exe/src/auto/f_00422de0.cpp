@@ -7,7 +7,7 @@ private:
     // src: GUESS (confidence: low) [0x00460580]
     void SetLength(int iLength);
     int GetLength() const { return ((int*)m_szText)[-2]; }
-    void Assign(const char* szText, int iLength)
+    __forceinline void Assign(const char* szText, int iLength)
     {
         if (iLength >= 0 && szText != m_szText)
         {

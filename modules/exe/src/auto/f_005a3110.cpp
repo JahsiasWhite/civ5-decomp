@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc
+// c5d-cflags: -/EHsc -/GL
 // Destructor of a holder of a FireWorks allocator of 0x14-byte nodes that have a
 // destructor: the body clears the allocator (resets the free-list anchor, destroys every node's
 // member at +8, empties the node vector and the count); then the node vector frees its block.

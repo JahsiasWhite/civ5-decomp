@@ -1,0 +1,11 @@
+0x004752b0 ?EraseFrom_004752b0@@YG?AUIterator_004752b0@@U1@@Z
+0x00474f80 ?Step@Tree_004752b0@@CAXPAPAUNode_004752b0@@@Z
+0x004757a0 ?Last@Tree_004752b0@@CAPAUNode_004752b0@@PAU2@@Z
+0x060277fc ?g_pTreeHead_004755d0@@3PAUTreeNode_004755d0@@A
+0x06027800 ?g_uiTreeSize_06027800@@3IA
+0x004755d0 ?_Lrotate@TreeNode_004755d0@@QAEXXZ
+0x00475620 ?_Rrotate@TreeNode_00475620@@QAEXXZ
+0x00406180 ??0Error_004752b0@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x004061a0 ??1Error_004752b0@@UAE@XZ
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x0045dac0 _GetSmallObjectAllocator

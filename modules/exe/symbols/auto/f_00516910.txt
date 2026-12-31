@@ -1,0 +1,10 @@
+0x00516910 ?CheckTexture_00516910@@YA_NPBUTextureData_00516910@@PBDH@Z
+0x00955d6c ??_C@_0BI@OLECPLEF@Texture?5has?5no?5data?$CB?6?$CFs?$AA@
+0x00955cd4 ??_C@_0BL@POBPNHMM@Terrain?5Texture?5Load?5Error?$AA@
+0x00955d84 ??_C@_0CG@MFKDACKO@Texture?5should?5be?5A8R8R8B8?5forma@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_00516910@@SAPAXXZ
+0x00423ec0 ??0StringBuffer_00516910@@QAE@AAVString_00516910@@@Z
+0x0045f8c0 ?Format_0042d1e0@@YAXAAVString_00422650@@PBDZZ
+0x00955dac ?g_szTitle_00955dac@@3QBDB
+0x00939960 __imp__MessageBoxA@16

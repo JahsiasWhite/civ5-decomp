@@ -1,0 +1,12 @@
+0x0040a570 ??0String_0040a570@@QAE@ABV0@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e860 ?Mid@String_0045e860@@QBE?AV1@HH@Z
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
+0x060274bc _s_kEmpty_0040a570
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00939678 __imp__free
+0x0045f050 ?GetFileTitle@String_0045e860@@QBE?AV1@D@Z
+0x00422d30 ??4String_00422d30@@QAEAAV0@ABV0@@Z
+0x009396b0 __imp__strchr
+0x00939644 __imp__strrchr
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ

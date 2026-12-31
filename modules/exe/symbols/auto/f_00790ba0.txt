@@ -1,0 +1,16 @@
+0x00790ba0 ?CallForTable_00790ba0@@YAHPAUlua_State@@P6A?AULuaRef_009052f0@@XZPBD@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086ac70 ??0LuaObject@@QAE@ABV0@@Z
+0x0086b090 ?PushTable@LuaRef_009052f0@@QBE_NXZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x008895ac _lua_rawgeti
+0x008895b2 _lua_checkstack
+0x008895b8 _lua_pushnil
+0x05efc9ac ?g_bAllowOtherState_05efc9ac@@3_NA
+0x00790850 ?ToStack_00790850@@YAXPAUlua_State@@ABULuaRef_009052f0@@@Z
+0x007913c0 ?lGetAudioLog@@YAHPAUlua_State@@@Z
+0x00790b80 ?GetRef_00790b80@@YA?AULuaRef_009052f0@@XZ
+0x0088952e _lua_gettop
+0x009a5bd8 ?g_szTakesNoArgs_009a5bd8@@3QBDB
+0x009a5ce0 ??_C@_0DG@LMJINJBF@Can?8t?5push?5table?4?5?5It?5belongs?5to@
+0x009a5900 ??_C@_0M@MADMLAMH@GetAudioLog?$AA@
