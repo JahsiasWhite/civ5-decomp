@@ -1,0 +1,12 @@
+0x005e9e80 ?OnShowAll@Routes_005e9e80@@QAEXPB_N@Z
+0x01891d50 ?g_iEntries_005e9bd0@@3HA
+0x01891d58 ?g_akEntries_005e9bd0@@3PAUEntry_005e9bd0@@A
+0x005e9b60 ?GetFreeEntry_005e9b60@@YAPAUEntry_005e9bd0@@XZ
+0x01891d05 ?g_bShowB_01891d05@@3_NA
+0x01891d04 ?g_bShowA_01891d04@@3_NA
+0x01891d00 ?g_iPlayer_01891d00@@3HA
+0x01891d06 ?g_entriesReset_01a0c77e@@3_NA
+0x005e9ea0 ?OnShowPlayer@Routes_005e9e80@@QAEXPBUShowMessage_005e9ea0@@@Z
+0x005e9ed0 ?OnAdd@Routes_005e9e80@@QAEXPBUAddMessage_005e9ed0@@@Z
+0x005e9f40 ?OnShowOne@Routes_005e9e80@@QAEXPBUEntryMessage_005e9f40@@@Z
+0x005e9f80 ?OnRemove@Routes_005e9e80@@QAEXPBUEntryMessage_005e9f40@@@Z

@@ -1,0 +1,8 @@
+0x0048d410 ?SetName@Named_0048d410@@UAEXPBD@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x05df8108 ?g_bRemember_0083e9c0@@3_NA
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00939678 __imp__free
+0x0093967c __imp__malloc

@@ -1,0 +1,4 @@
+0x00776950 ?PrintLine_00776950@@YAXPBD@Z
+0x0099f9b4 ?g_szS_0099f9b4@@3QBDB
+0x009396ac __imp____iob_func
+0x009396a8 __imp__fprintf_s

@@ -1,0 +1,15 @@
+0x005aaf20 ?OnDensity_005aaf20@Fog_005aabc0@@QAEXHH@Z
+0x005aabc0 ?UpdateSettings@Fog_005aabc0@@QAEXXZ
+0x005aaf60 ?OnSpeed_005aaf60@Fog_005aabc0@@QAEXHH@Z
+0x005aafa0 ?OnDrag_005aafa0@Fog_005aabc0@@QAEXHH@Z
+0x005aafe0 ?OnMasterSize_005aafe0@Fog_005aabc0@@QAEXHH@Z
+0x005ab020 ?OnForceStrength_005ab020@Fog_005aabc0@@QAEXHH@Z
+0x005ab060 ?OnMaxRotate_005ab060@Fog_005aabc0@@QAEXHH@Z
+0x0094b9a0 __real@3f000000
+0x0094e8fc __real@3b03126f
+0x00961860 __real@3983126f
+0x00961864 __real@36a7c5ac
+0x00a1bc50 __real@3f800000
+0x00a1bd20 __real@40a00000
+0x00a1bd28 __real@bf800000
+0x00a1bd88 __real@3c23d70a

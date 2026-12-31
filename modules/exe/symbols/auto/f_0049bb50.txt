@@ -1,0 +1,8 @@
+0x0049bb50 ?GetText@Object_0049bb50@@QAE?AVSaveString_007975e0@@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x007dacf0 ?GetText@Object_007dacf0@@QAE?AVSaveString_007975e0@@XZ
+0x007dad20 ?GetText@Object_007dad20@@QAE?AVSaveString_007975e0@@HH@Z
+0x007dad50 ?GetText@Object_007dad50@@QAE?AVSaveString_007975e0@@HHH@Z
+0x0093e504 ??_C@_0M@HNGELPIG@FWinMainApp?$AA@
+0x00a13f97 ?g_szText_00a13f97@@3QBDB

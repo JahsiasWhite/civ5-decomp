@@ -1,0 +1,12 @@
+0x00632ad0 ?FindLines@Coasts_00633d50@@QAEXAAVLines_00633d50@@@Z
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x0051ea40 ?DestroyRange@RecordVector_0051ea40@@QAEXPAURecord_0051ea40@@I@Z
+0x0050cf00 ?WrapCoord@MapGrid_00548980@@QBE?AUCoord_00548980@@HH@Z
+0x00c16574 ?g_pkMap_00633d50@@3PAUMap_00633d50@@A
+0x0062bad0 ?GrowSize@?$FFastVector@UElem_0062bad0@@$00$0DC@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00631580 ?GrowSize@?$FFastVector@V?$FFastVector@UElem_0062b790@@$00$0DC@$0A@UTempHeapAllocator_0050cdf0@@@@$0A@$0DC@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0062b7e0 ?SetSize@?$FFastVector@UElem_0062b790@@$00$0DC@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x004769c0 _GetTempHeap
+0x00889ce8 _memcpy

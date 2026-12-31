@@ -1,0 +1,5 @@
+0x004b1920 ?OnFindLeaderboard@Leaderboard_004b1990@@QAEXPAULeaderboardFindResult_t@@_N@Z
+0x004af240 ?Set@?$CCallResult@VLeaderboard_004b1990@@ULeaderboardScoresDownloaded_t@@@@QAEX_KPAVLeaderboard_004b1990@@P82@AEXPAULeaderboardScoresDownloaded_t@@_N@Z@Z
+0x004b0410 ?AllocTrace_004b0410@@YAPAXXZ
+0x004b1690 ?OnDownloaded_004b1690@Leaderboard_004b1990@@QAEXPAULeaderboardScoresDownloaded_t@@_N@Z
+0x00939e3c __imp__SteamUserStats

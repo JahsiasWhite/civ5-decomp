@@ -1,0 +1,2 @@
+0x004db920 ?WriteMatrix@Buffer_004db920@@QAE_NHPBURange_004db920@@@Z
+0x004dab50 ??0Piece_004dab50@@QAE@PAPAVBlock_004dab50@@PAVFreeList_004dab50@@H@Z

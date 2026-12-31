@@ -1,0 +1,7 @@
+0x00865d20 ?GetType_FIFSMState@@YAAAUTypeHandle_00865d20@@XZ
+0x05dfb94c ?$S1@?1??GetType_FIFSMState@@YAAAUTypeHandle_00865d20@@XZ@4IA
+0x05dfb938 ?s_info@?1??GetType_FIFSMState@@YAAAUTypeHandle_00865d20@@XZ@4UTypeInfo_00865d20@@A
+0x05dfb934 ?s_handle@?1??GetType_FIFSMState@@YAAAUTypeHandle_00865d20@@XZ@4U2@A
+0x00480f10 ??0TypeLink_00865d20@@QAE@XZ
+0x00486fe0 ??0TypeHandle_00865d20@@QAE@PAUTypeInfo_00865d20@@@Z
+0x009cc8bc ??_C@_0L@NFHHNIJK@FIFSMState?$AA@

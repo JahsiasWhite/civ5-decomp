@@ -1,0 +1,11 @@
+0x006b73b0 ?SetWrapWidthHelp_006b73b0@@YAHPAUlua_State@@@Z
+0x006b8550 ?CalculateSizeHelp_006b8550@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00981d64 ?g_szSetWrapWidth_00981d64@@3QBDB
+0x00981da0 ?g_szCalculateSize_00981da0@@3QBDB
+0x00981ec0 ?s_szFormat@?1??Push@?$HelpText_006b73b0@P8ExposedType_006b87d0@@AEXH@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00981f28 ?s_szFormat@?1??Push@?$HelpText_006b73b0@P8ExposedType_006b87d0@@AEXXZ@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00981fe8 ?s_szName@?$TypeText_006b73b0@X@@2QBDB
+0x00981ff0 ?s_szName@?$TypeText_006b73b0@H@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

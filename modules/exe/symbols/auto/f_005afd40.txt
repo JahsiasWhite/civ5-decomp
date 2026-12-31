@@ -1,0 +1,4 @@
+0x005afd40 ?Add@Cells_005afd40@@QAEXPBUParticle_005afd40@@I@Z
+0x005afe00 ??RBody_005b1890@@QBEXABURange_005afe00@@@Z
+0x009393dc __imp__InterlockedDecrement@4
+0x00939418 __imp__InterlockedIncrement@4

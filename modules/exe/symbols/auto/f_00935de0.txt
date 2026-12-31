@@ -1,0 +1,10 @@
+0x00935de0 ??__Eg_akJobs_05c55d40@@YAXXZ
+0x00935e10 ??__Eg_akJobs_05ce5d40@@YAXXZ
+0x00935e40 ??__Eg_akBatches_05d75d40@@YAXXZ
+0x05c55d40 ?g_akJobs_05c55d40@@3PAVJob_00935de0@@A
+0x05ce5d40 ?g_akJobs_05ce5d40@@3PAVJob_00935de0@@A
+0x05d75d40 ?g_akBatches_05d75d40@@3PAVBatch_00935de0@@A
+0x009c83f8 ??_7Job_00935de0@@6B@
+0x009c83fc ??_7Batch_00935de0@@6B@
+0x008289c0 ?Run@Job_00935de0@@UAEXH@Z
+0x008270e0 ?Run@Batch_00935de0@@UAEXH@Z

@@ -1,0 +1,5 @@
+0x0079dc80 ?SetOneShotEffects@EffectPreview_0079dc80@@QAEX_N@Z
+0x005fde40 ?AllocTrace_005fde40@@YAPAXXZ
+0x01893980 ?g_iFirstSlot_0079e860@@3HA
+0x02894a00 ?g_iSecondSlot_0079e860@@3HA
+0x02895780 ?g_kSystem_0079e860@@3VSystem_0079e860@@A

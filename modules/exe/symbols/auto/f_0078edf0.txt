@@ -1,0 +1,2 @@
+0x0078edf0 ?OnEvent_0078edf0@HandlerSet_0078f220@@QAEXH@Z
+0x0078e6f0 ?Share@Records_0078e6f0@@QAEXHH@Z

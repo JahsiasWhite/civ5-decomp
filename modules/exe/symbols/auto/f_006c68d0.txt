@@ -1,0 +1,13 @@
+0x006c68d0 ?GetElem@RefObject_006c6920@@UAG?AUElem_006c68d0@@XZ
+0x0098473c ??_7RefObject_006c6920@@6B@
+0x00984748 ??_7ElemList_006c6910@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x006c6920 ?QueryInterface@RefObject_006c6920@@UAGPAV1@U_GUID@@@Z
+0x006c6b10 ?Release@RefObject_006c6920@@UAGXXZ
+0x006c69b0 ?QueryInterface@ElemList_006c6910@@UAGPAV1@U_GUID@@@Z
+0x006c6e30 ?Release@ElemList_006c6910@@UAGXXZ
+0x006c6a40 ?MoveNext@ElemList_006c6910@@UAG_NXZ
+0x006c6910 ?Reset@ElemList_006c6910@@UAGXXZ
+0x006c6b40 ?GetCurrent@ElemList_006c6910@@UAGPAVRefObject_006c6920@@XZ
+0x00939678 __imp__free
+0x0093967c __imp__malloc

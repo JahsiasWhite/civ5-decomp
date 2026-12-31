@@ -1,0 +1,12 @@
+0x006b9420 ?SetTextHelp_006b9420@@YAHPAUlua_State@@@Z
+0x006b9490 ?LocalizeAndSetTextHelp_006b9490@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00982408 ?g_szSetText_00982408@@3QBDB
+0x00982440 ?g_szLocalizeAndSetText_00982440@@3QBDB
+0x009825a8 ?s_szFormat@?1??Push@?$HelpText_006b9420@P8ExposedType_006b9730@@AEXPBD@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009825f4 ?s_szName@?$TypeText_006b9420@X@@2QBDB
+0x009825fc ?s_szName@?$TypeText_006b9420@PBD@@2QBDB
+0x00982608 ?g_szPlainFormat_00982608@@3QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x00a15fc4 ??_C@_01NBENCBCI@?$CK?$AA@

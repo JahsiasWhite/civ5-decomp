@@ -1,0 +1,2 @@
+0x00491e50 ?GetValue@Curve_00491e50@@QBEMM@Z
+0x00a07900 ?g_fHalf_00a07900@@3MB

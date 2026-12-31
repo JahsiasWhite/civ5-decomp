@@ -1,0 +1,7 @@
+0x00635410 ?DrawSide@Rivers_006356c0@@AAEXABUEdge_006348e0@@HHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004d0cf0 ?WrapHex_004d0cf0@@YAXPAUHexVector_004c0190@@@Z
+0x00634aa0 ?AtHex@Grid_00634aa0@@QAEAAUCell_00634aa0@@ABUHexVector_004c0190@@@Z
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x00635310 ?Alloc@Pool_00635310@@QAEIABUElem_00635310@@@Z
+0x004e9b00 ?GrowSize@?$FStaticVector@UElem_004e9b00@@$03$0A@$0DL@$0A@@@QAEXI@Z

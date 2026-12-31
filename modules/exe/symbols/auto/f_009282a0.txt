@@ -1,0 +1,11 @@
+0x009282a0 ??__Eg_kReport_00b4a440@@YAXXZ
+0x00b4a440 ?g_kReport_00b4a440@@3VSystemReport_004a06f0@@A
+0x00b4c450 ?g_kReport_00b4c450@@3VSystemReport_004a06f0@@A
+0x02bf53b0 ?g_kSettings_02bf53b0@@3VTuningSettings_004fc960@@A
+0x05df4818 ?g_kBuffers_05df4818@@3VBuffers_00851060@@A
+0x009282b0 ??__Eg_kReport_00b4c450@@YAXXZ
+0x0092a6c0 ??__Eg_kSettings_02bf53b0@@YAXXZ
+0x00936070 ??__Eg_kBuffers_05df4818@@YAXXZ
+0x004a06f0 ??0SystemReport_004a06f0@@QAE@XZ
+0x004fc960 ??0TuningSettings_004fc960@@QAE@XZ
+0x00851060 ??0Buffers_00851060@@QAE@XZ

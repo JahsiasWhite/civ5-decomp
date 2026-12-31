@@ -1,0 +1,3 @@
+0x007b73c0 ?Clone@Bitmap_007b7680@@UAEPAV1@XZ
+0x00889720 _GdipCloneImage@8
+0x00889702 _GdipAlloc@4

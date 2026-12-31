@@ -1,0 +1,6 @@
+0x006d3230 ?SendUnitOnPlot_006d3230@@YGXPAVUnit_006d3230@@PAVPlot_006d3230@@@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUHandle_005d1de0@@XZ
+0x004c03f0 ?FromPosition@Transform_006d50c0@@QBE?AUHex_006d50c0@@UPosition_006d50c0@@@Z
+0x00c166e0 ?g_kTransform_006d50c0@@3VTransform_006d50c0@@A
+0x006d1e30 ?Post@MessageRecord_006ce440@@QAEJPBUCopyStruct_00490310@@@Z

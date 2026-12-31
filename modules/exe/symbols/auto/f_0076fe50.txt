@@ -1,0 +1,7 @@
+0x0076fe50 ?Lua_GetTurnNotifySmtpPassword_Cached_0076fe50@@YAHPAUlua_State@@@Z
+0x00b4f7cc ?g_strOption_00b4f7cc@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A
+0x0099d112 ?g_szText_0099d112@@3QBDB
+0x0099e6b8 ?g_szHidden_0099e6b8@@3QBDB
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x00939524 __imp_?empty@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBE_NXZ
+0x0088951c _lua_pushstring

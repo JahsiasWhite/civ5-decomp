@@ -1,0 +1,8 @@
+0x006aff50 ?BuildEntryHelp_006aff50@@YAHPAUlua_State@@@Z
+0x0097f6c0 ??_C@_0BG@EACACFIJ@?$CFs?$CFs?5?$CFs?$CI?5?$CFs?$CFs?0?5?$CFs?$CFs?5?$CJ?$AA@
+0x0097fbcc ??_C@_0L@KAELLEIO@const?5char?$AA@
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x0097f384 ?g_szBuildEntry_0097f384@@3QBDB
+0x0097fbf4 ?g_szTable_0097fbf4@@3QBDB
+0x00939604 __imp__sprintf_s
+0x0088951c _lua_pushstring

@@ -1,0 +1,4 @@
+0x0044cda0 ?SendPart_0044cda0@Holder_0044cb50@@QAE_NHHH@Z
+0x0043a480 ?FindSecond@Table_0043a3f0@@QAEPAUEntry_0044cb50@@H@Z
+0x060273e8 ?g_pHost_007daf60@@3PAVTable_0043a3f0@@A
+0x00939648 __imp__ldiv

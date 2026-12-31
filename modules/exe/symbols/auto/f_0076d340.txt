@@ -1,0 +1,7 @@
+0x0076d340 ?ResetAchievementsHelp_0076d340@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x0099cf08 ?g_szResetAchievements_0099cf08@@3QBDB
+0x0099cf30 ?s_szFormat@?1??Push@?$HelpText_0076d340@P6AXXZ@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x0099cf40 ?s_szName@?$TypeText_0076d340@X@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

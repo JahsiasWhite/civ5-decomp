@@ -1,0 +1,5 @@
+0x007bd1f0 ?Draw@Ticker_007bd1f0@@QAEXPAX@Z
+0x007bd080 ?Draw@Row_007bd080@@QAEHPAX@Z
+0x007bab70 ?DrawChildren@Row_007bd080@@QAEXPAX@Z
+0x007bcf90 ?Scroll@HorizontalLayout_007bcee0@@QAEXH@Z
+0x00939408 __imp__GetTickCount@0

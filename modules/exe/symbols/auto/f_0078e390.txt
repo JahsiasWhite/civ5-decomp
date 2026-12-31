@@ -1,0 +1,7 @@
+0x0078e390 ?GetCurCivSongHelp_0078e390@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x009a4e98 ?g_szGetCurCivSong_009a4e98@@3QBDB
+0x009a4f1c ?s_szFormat@?1??Push@?$HelpText_0078e390@P6APBDXZ@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009a4f30 ?s_szName@?$TypeText_0078e390@PBD@@2QBDB
+0x00a15fc4 ??_C@_01NBENCBCI@?$CK?$AA@

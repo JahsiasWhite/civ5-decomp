@@ -1,0 +1,2 @@
+0x0067bf20 ?RegisterBasicControls@ToolTipManager@@QAEXPAVLuaObject_0067b990@@0PAVLuaObject_0067ba40@@PAVLuaObject_0067baf0@@@Z
+0x00678d90 ?Get@ElemMap_00678d90@@QAEAAIABI@Z

@@ -1,0 +1,4 @@
+0x005d5cd0 ?GetSize@Adapter_005d5cd0@@QAE?AUSize_005607d0@@I@Z
+0x005607d0 ?GetTextureSize@Host_00560780@@QAE?AUSize_005607d0@@I@Z
+0x00560860 ?GetTexture2Size@Host_00560780@@QAE?AUSize_005607d0@@I@Z
+0x005d5cf0 ?GetSize2@Adapter_005d5cd0@@QAE?AUSize_005607d0@@I@Z

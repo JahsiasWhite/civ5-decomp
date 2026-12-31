@@ -1,0 +1,5 @@
+0x0086c6c0 ?UpdatePools_0086c6c0@@YAXH@Z
+0x00884240 ?Update@Owner_00884240@@QAEXH@Z
+0x00884100 ?Free@PoolHolder_00884100@@QAEXPAUElement_00883e90@@@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x0086c6e0 ?FreeElement_0086c6e0@@YAXPAUElement_00883e90@@@Z

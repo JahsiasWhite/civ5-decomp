@@ -1,0 +1,7 @@
+0x0075a330 ?l_PopReceivedData_0075a330@@YAHPAUlua_State@@@Z
+0x0075a070 ?TryPop_0075a070@PieceQueue_0075a330@@QAE_NPAX@Z
+0x00889672 _luaL_addlstring
+0x00889678 _luaL_buffinit
+0x0088966c _luaL_pushresult
+0x00889588 _lua_touserdata
+0x00889ce2 _memset

@@ -1,0 +1,6 @@
+0x005d5a00 ?OnButton@World_005d5a00@@QAEXPBH@Z
+0x0044d210 ?OnCursorMoved@Orbit_0044d210@@QAEXII@Z
+0x00454b40 ?Move@Scroller_00454b40@@QAEX_N@Z
+0x02ea1428 ?g_iHeight_00583610@@3HA
+0x02ea142c ?g_iWidth_00583610@@3HA
+0x005d5a30 ?OnWheel@World_005d5a00@@QAEXPBH@Z

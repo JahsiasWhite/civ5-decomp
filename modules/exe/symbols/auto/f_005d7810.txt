@@ -1,0 +1,12 @@
+0x005d7810 ?StartGame_005d7810@Banners_005dbc10@@QAEXXZ
+0x006c7f60 ?CreateMap_005d7810@@YA?AUMapHandle_005d7810@@XZ
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c16720 ?g_kFromGrid_00c16720@@3UHexMatrix_004c0190@@A
+0x0050cf50 ?Project@Projector_0050cf50@@QAEPAUVec2_0050cf50@@PAU2@PBUVec3_0050cf50@@@Z
+0x00c16574 ?g_pkProjector_0050cf50@@3PAVProjector_0050cf50@@A
+0x0044d9e0 ?f_0044d9e0@F0044d9e0@@QAEXPBUF0044d9e0In@@PAUF0044d9e0Out@@@Z
+0x0044d170 ?SetSize@Grid_0044d170@@QAEXHH@Z
+0x005cdce0 ?SetSize_005cdce0@Picker_00c4fed0@@QAEXHH@Z
+0x00c4fed0 ?g_kPicker_00c4fed0@@3VPicker_00c4fed0@@A
+0x005d7260 ?Update@PlayerColors_005d7260@@QAEXXZ
+0x009393fc __imp__QueryPerformanceCounter@4

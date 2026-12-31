@@ -1,0 +1,2 @@
+0x005038a0 ?OnScale_005038a0@Overlay_00502bf0@@QAEXPBH@Z
+0x00502bf0 ?UpdateCounts@Overlay_00502bf0@@QAEXXZ

@@ -1,0 +1,7 @@
+0x006d93c0 ?SendName_006d93c0@@YGXH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUUnkHandle_0066a390@@XZ
+0x00493090 ??0Record_00493090@@QAE@XZ
+0x006d22f0 ?Post@MessageRecord_006d08d0@@QAEJPBUCopyStruct_00490310@@@Z
+0x00939878 __imp__strncpy

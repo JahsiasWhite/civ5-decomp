@@ -1,0 +1,6 @@
+0x004d6340 ??_GDialog_004d6130@@UAEPAXI@Z
+0x0094fe24 ??_7Dialog_004d6130@@6B@
+0x0094b6a8 ??_7Object_004b9ae0@@6B@
+0x00496290 ??1Host_006d7950@@QAE@XZ
+0x004d37c0 ?OnGoToMenu@MainMenu_004d36f0@@QAEXH@Z
+0x004d3f10 ?Unregister_004d3f10@@YAXABUDelegate_004d3f10@@@Z

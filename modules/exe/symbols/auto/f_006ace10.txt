@@ -1,0 +1,17 @@
+0x006ace10 ?SetPercentHelp_006ace10@@YAHPAUlua_State@@@Z
+0x006ace70 ?SetShadowPercentHelp_006ace70@@YAHPAUlua_State@@@Z
+0x006aced0 ?SetPercentsHelp_006aced0@@YAHPAUlua_State@@@Z
+0x006acf30 ?SetShadowColorHelp_006acf30@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x0097e9ec ?g_szSetPercent_0097e9ec@@3QBDB
+0x0097ea24 ?g_szSetShadowPercent_0097ea24@@3QBDB
+0x0097ea68 ?g_szSetPercents_0097ea68@@3QBDB
+0x0097eaa0 ?g_szSetShadowColor_0097eaa0@@3QBDB
+0x0097ebc0 ?s_szFormat@?1??Push@?$HelpText_006ace10@P8ExposedType_006ad510@@AEXM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x0097ec60 ?s_szFormat@?1??Push@?$HelpText_006ace10@P8ExposedType_006ad510@@AEXMM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x0097ed78 ?s_szFormat@?1??Push@?$HelpText_006ace10@P8ExposedType_006ad510@@AEXUFGXVector4@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x0097edfc ?s_szName@?$TypeText_006ace10@X@@2QBDB
+0x0097ee04 ?s_szName@?$TypeText_006ace10@M@@2QBDB
+0x0097ee1c ?s_szName@?$TypeText_006ace10@UFGXVector4@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

@@ -1,0 +1,6 @@
+0x008503d0 ?Update@Renderer_0084e240@@QAEXM@Z
+0x0084e240 ?RenderItems@Renderer_0084e240@@QAEXXZ
+0x00850350 ?RemoveFinished_00850350@Renderer_0084e240@@QAEXXZ
+0x0091f4f0 ?Forward_004f2750@@YAXPAUNode_0091f6b0@@M@Z
+0x0091fb30 ?UpdateModelMatrix_009158e0@@YAXPBXMPBMPAM_N@Z
+0x0091fee0 ?FreeUnused_0091fee0@@YAXPAUNode_0091f6b0@@@Z

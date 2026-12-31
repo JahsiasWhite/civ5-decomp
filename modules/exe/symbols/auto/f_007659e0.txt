@@ -1,0 +1,5 @@
+0x007659e0 ?l_IsEnabled_004a2140@@YAHPAUlua_State@@@Z
+0x00765a20 ?l_Enable_00447b70@@YAHPAUlua_State@@@Z
+0x004715e0 ?GetMemTracker@@YAPAVFMemTracker@@XZ
+0x0088953a _lua_pushboolean
+0x00889546 _lua_toboolean

@@ -1,0 +1,14 @@
+0x0079d440 ?OnMouseMove@Object_0079d440@@QAEXHH@Z
+0x0079c820 ?OnMouseMove@Thing_0079c490@@QAEXHH_N00@Z
+0x007a9e00 ?OnMouseMove@Object_007a9e00@@QAEXHH@Z
+0x007aaa40 ?OnMouseMove_007aaa40@FormationLink_007ae100@@QAEXHH@Z
+0x00939954 __imp__GetAsyncKeyState@4
+0x02c63834 ?s_iLastY@?1??OnMouseMove@Object_0079d440@@QAEXHH@Z@4HA
+0x02c63838 ?s_iLastX@?1??OnMouseMove@Object_0079d440@@QAEXHH@Z@4HA
+0x02c6383c ?$S1@?1??OnMouseMove@Object_0079d440@@QAEXHH@Z@4IA
+0x02c63840 ?s_iLastY@?1??OnMouseMove@Object_007a9e00@@QAEXHH@Z@4HA
+0x02c63844 ?s_iLastX@?1??OnMouseMove@Object_007a9e00@@QAEXHH@Z@4HA
+0x02c63848 ?$S2@?1??OnMouseMove@Object_007a9e00@@QAEXHH@Z@4IA
+0x02c6384c ?s_iLastY@?1??OnMouseMove_007aaa40@FormationLink_007ae100@@QAEXHH@Z@4HA
+0x02c63850 ?s_iLastX@?1??OnMouseMove_007aaa40@FormationLink_007ae100@@QAEXHH@Z@4HA
+0x02c63854 ?$S3@?1??OnMouseMove_007aaa40@FormationLink_007ae100@@QAEXHH@Z@4IA

@@ -1,0 +1,6 @@
+0x006c5c90 ?SetHexPosition@WorldAnchorControl@@QAEXHH@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x005105a0 ?Project@View_006c5c90@@QBEXPAUVector4_006c5c90@@PBU2@@Z
+0x00c16574 ?g_pkView_006c5c90@@3PBVView_006c5c90@@B

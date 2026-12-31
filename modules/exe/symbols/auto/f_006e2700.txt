@@ -1,0 +1,10 @@
+0x006e2700 ?l_Release_006e2770@@YAHPAUlua_State@@@Z
+0x006e2900 ?l_ExitGame@@YAHPAUlua_State@@@Z
+0x006e2920 ?Lua_AutoIsExitingGame_00750240@@YAHPAUlua_State@@@Z
+0x006e2c50 ?Lua_AutoGetAutorunTurnLimit_0072c330@@YAHPAUlua_State@@@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AU?$ObjectHandle_006e2700@VICvPreGame1@@@@XZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006e25f0 ?PostDeferred@Poster_006e25f0@@QAEXXZ
+0x0088953a _lua_pushboolean
+0x00889558 _lua_pushnumber
+0x00889588 _lua_touserdata

@@ -1,0 +1,13 @@
+0x004a1360 ?Run@?$CCallback@VSteamStatsListener_004a1390@@UUserStatsReceived_t@@$0A@@@EAEXPAX@Z
+0x004a1370 ?Run@?$CCallback@VSteamStatsListener_004a1390@@UUserStatsReceived_t@@$0A@@@EAEXPAX_N_K@Z
+0x004a12e0 ?IsThisGame@SteamHost_004a12e0@@QAE_NUGameID_004a12e0@@@Z
+0x004a1860 ?Read@SteamStats_004a1860@@QAEXXZ
+0x006c7f00 ?CreateHandle_00423c50@@YA?AUHandle_00423c50@@XZ
+0x004a1ac0 ?OnUserStatsReceived@SteamStatsListener_004a1390@@QAEXPAUUserStatsReceived_t@@@Z
+0x004a1b10 ?OnUserStatsStored@SteamStatsListener_004a1390@@QAEXPAUUserStatsStored_t@@@Z
+0x004a1450 ?Unlock@Achievements_004a1450@@QAE_NH@Z
+0x004a1550 ?SetStat_004a1550@Achievements_004a1450@@QAE_NHH@Z
+0x004a1620 ?IncrementStat_004a1620@Achievements_004a1450@@QAE_NH@Z
+0x004a1720 ?IncrementStatAndUnlock_004a1720@Achievements_004a1450@@QAE_NHHH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00939e3c __imp__SteamUserStats

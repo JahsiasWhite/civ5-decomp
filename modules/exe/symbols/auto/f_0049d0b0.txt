@@ -1,0 +1,6 @@
+0x0049d0b0 ?SetFlag@Application_0049d0b0@@QAEXXZ
+0x0049c160 ?Dispatch@Window_0049d0d0@@QAE_NHHHH@Z
+0x0049d0c0 ?ClearFlag@Application_0049d0b0@@QAEXXZ
+0x0049d150 ?OnEvent_0049d150@Poster_0049d640@@QAEXH@Z
+0x0049d620 ?OnEvent_0049d620@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049ae40 ?PostNetSession_0049ae40@@YAXH@Z

@@ -1,0 +1,13 @@
+0x007ca400 ?WriteRow_007ca400@@YAAAVFDataStream@@AAV1@ABV?$vector@EV?$allocator@E@std@@@std@@@Z
+0x0044a7c0 ?_Insert_n@?$vector@EV?$allocator@E@std@@@std@@IAEXV?$_Vector_const_iterator@EV?$allocator@E@std@@@2@IABE@Z
+0x0040e0f0 ?_Insert_n@?$vector@HV?$allocator@H@std@@@std@@IAEXV?$_Vector_const_iterator@HV?$allocator@H@std@@@2@IABH@Z
+0x0044b860 ??$_Copy_opt@PAEPAEUrandom_access_iterator_tag@std@@@std@@YAPAEPAE00Urandom_access_iterator_tag@0@U_Scalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00448a00 ?clear@?$vector@HV?$allocator@H@std@@@std@@QAEXXZ
+0x00478f20 ?WriteU32@FDataStream@@QAEXPBI@Z
+0x00478bb0 ?WriteU8@FDataStream@@QAEXPBX@Z
+0x004795d0 ?ReadU32@FDataStream@@QAEXPAX@Z
+0x00478e80 ?ReadU8@FDataStream@@QAEXPAX@Z
+0x007cebb0 ?ReadRow_007cebb0@@YAXAAVFDataStream@@AAV?$vector@EV?$allocator@E@std@@@std@@@Z
+0x007ca450 ?WriteRow_007ca450@@YAAAVFDataStream@@AAV1@ABV?$vector@HV?$allocator@H@std@@@std@@@Z
+0x007ced00 ?ReadRow_007ced00@@YAXAAVFDataStream@@AAV?$vector@HV?$allocator@H@std@@@std@@@Z
+0x00939800 __imp__memmove_s

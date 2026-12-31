@@ -1,0 +1,12 @@
+0x00769520 ?Lua_Func_00769520@@YAHPAUlua_State@@@Z
+0x005cd6b0 ?_Incsize@?$list@UListItem_00769520@@V?$allocator@UListItem_00769520@@@std@@@std@@IAEXI@Z
+0x00495980 ??1?$list@UListItem_00769520@@V?$allocator@UListItem_00769520@@@std@@@std@@QAE@XZ
+0x006237d0 ??0?$list@UListItem_00769520@@V?$allocator@UListItem_00769520@@@std@@@std@@QAE@XZ
+0x0099be34 ?g_kPackageId_00769520@@3UInterfaceId_007cbdc0@@B
+0x006c7ec0 ?GetPreGame_00769520@@YA?AV?$Lent_00769520@VPreGame_00769520@@@@XZ
+0x00409860 ??1ModList_00769520@@QAE@XZ
+0x007b47c0 ?Search@Mods_00769520@@QAE_NPAV?$list@UListItem_00769520@@V?$allocator@UListItem_00769520@@@std@@@std@@PAVModList_00769520@@HH@Z
+0x00b49338 ?g_pkEngineOwner_00769520@@3PAUEngineOwner_00769520@@A
+0x0045e0a0 ??2@YAPAXI@Z
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

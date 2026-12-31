@@ -1,0 +1,3 @@
+0x0048de10 ?Apply@RandomEffect_0048de10@@QAEXPAUTarget_0048de10@@@Z
+0x0048c940 ?GetInstance_0048c940@@YAPAU?$StaticRef_00b897ec@VRegistered_0048c940@@@@XZ
+0x0048ca00 ?Range@Random_0048ca00@@QAEMMM@Z

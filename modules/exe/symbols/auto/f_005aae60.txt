@@ -1,0 +1,9 @@
+0x005aae60 ?OnReload@Fog_005aabc0@@QAEXHH@Z
+0x00829030 ?SetTexture@Queue_00524ad0@@QAEXPBDH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x00c26860 ?g_iTexture_00c26860@@3HA
+0x009616e4 ?g_szFogCloudTile_009616e4@@3QBDB
+0x009616fc ?g_szFogDif_009616fc@@3QBDB
+0x005aaea0 ?OnPadding@Fog_005aabc0@@QAEXHH@Z
+0x005aaee0 ?OnIterations@Fog_005aabc0@@QAEXHH@Z
+0x005aabc0 ?UpdateSettings@Fog_005aabc0@@AAEXXZ

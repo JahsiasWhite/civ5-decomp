@@ -1,0 +1,2 @@
+0x007943c0 ?OnEvent_007943c0@HandlerSet_00794c10@@QAEXH@Z
+0x00794330 ?SetState@Automation_007942b0@@QAEXH@Z

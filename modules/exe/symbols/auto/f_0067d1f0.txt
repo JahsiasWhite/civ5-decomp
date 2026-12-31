@@ -1,0 +1,5 @@
+0x0067d1f0 ?DrawClear@UIManager_0067c9e0@@QAEXPAX@Z
+0x00971e9c ?g_szUIClear_00971e9c@@3QBDB
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00833ba0 ?Commit@DrawBatchQueue_008337a0@@QAEHXZ
+0x008334c0 ?Enqueue@DrawBatchQueue_008337a0@@QAEXH@Z

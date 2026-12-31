@@ -1,0 +1,2 @@
+0x004e0660 ?OnDrag_004e0660@WonderMenu_004df740@@QAEXABUDrag_004e0660@@@Z
+0x004df740 ?UpdateTexts@WonderMenu_004df740@@QAEXXZ

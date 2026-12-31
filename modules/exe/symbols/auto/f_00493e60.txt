@@ -1,0 +1,2 @@
+0x00493e60 ?FreeManager_00493e60@@YAXXZ
+0x00b4a438 ?g_pManager_00b4a438@@3PAVManager_00495930@@A

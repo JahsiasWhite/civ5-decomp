@@ -1,0 +1,15 @@
+0x007bdee0 ?Describe@NetPickYourCiv_007bdee0@@QBEXPADI@Z
+0x00423440 ?WriteTo@Record_007dac90@@QBEXAAVFDataStream@@@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x00478c10 ?WriteText@MoreStream_007bdd60@@QAEXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00478ec0 ?ReadText@Stream_0082bde0@@QAEXAAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00479120 ??6FDataStream@@QAEXABK@Z
+0x00479540 ?ReadFloat@Stream_0082bde0@@QAEXPAM@Z
+0x004a4d30 ?ReadIntOp_006d7db0@@YAAAUStream_0082bde0@@AAU1@AAH@Z
+0x004a4d90 ??6@YAAAVFDataStream@@AAV0@ABW4SaveHeaderEnum_0078bd50@@@Z
+0x007c0ad0 ?Write@Message_007c0ad0@@QBEXAAVFDataStream@@@Z
+0x007c0b10 ?Read@Message_007c0ad0@@QAEXPAUStream_0082bde0@@@Z
+0x007c2770 ?Write@Message_007c2770@@QBEXAAVFDataStream@@@Z
+0x007c2790 ?Read@Message_007c2770@@QAEXPAUStream_0082bde0@@@Z
+0x00939604 __imp__sprintf_s
+0x009bd590 ??_C@_0CO@IFDAAEEF@NetPickYourCiv?5?5?9?5Civ?5Choices?5se@

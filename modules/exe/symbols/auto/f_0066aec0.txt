@@ -1,0 +1,16 @@
+0x0066aec0 ?ShowYields@Screen_0066aec0@@QAEXXZ
+0x00668ec0 ?Allocate@FrameAllocator_0066af40@@QAEPAUCommand_0066af40@@XZ
+0x01893980 ?g_iFrame_0066af40@@3HA
+0x01894600 ?g_akFrames_0066af40@@3PAVFrameAllocator_0066af40@@A
+0x004b7230 ?ApplySettings_004b7230@@YAX_N@Z
+0x00b4f5f0 ?g_bYieldOn_00b4f5f0@@3_NA
+0x00b4f6f8 ?g_bYieldOn_Cached_00b4f6f8@@3_NA
+0x00b4f5ef ?g_bResourceOn_00b4f5ef@@3_NA
+0x00b4f6f7 ?g_bResourceOn_Cached_00b4f6f7@@3_NA
+0x00b4f5ec ?g_bGridOn_00b4f5ec@@3_NA
+0x00b4f6f4 ?g_bGridOn_Cached_00b4f6f4@@3_NA
+0x004c4350 ?Trace_004c4350@@YAXXZ
+0x004c43a0 ?Trace_004c43a0@@YAXXZ
+0x0066af80 ?ToggleGrid@Screen_0066aec0@@QAEXXZ
+0x0066b7b0 ?ToggleYields@Screen_0066aec0@@QAEXXZ
+0x0066b810 ?ToggleResources@Screen_0066aec0@@QAEXXZ

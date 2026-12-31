@@ -1,0 +1,8 @@
+0x006ab2b0 ?SetColorValHelp_006ab2b0@@YAHPAUlua_State@@@Z
+0x0097e434 ?s_szFormat@?1??SetColorValHelp_006ab2b0@@YAHPAUlua_State@@@Z@4QBDB
+0x0097e634 ?s_szName@?$TypeText_006ab7b0@X@@2QBDB
+0x0097e63c ?s_szName@?$TypeText_006ab7b0@M@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x0097e29c ?g_szSetColorVal_0097e29c@@3QBDB
+0x00939604 __imp__sprintf_s
+0x0088951c _lua_pushstring

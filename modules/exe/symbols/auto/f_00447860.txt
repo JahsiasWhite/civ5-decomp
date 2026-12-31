@@ -1,0 +1,2 @@
+0x00447860 ?GetOwnSteamId@FNetSystem_00447860@@UBE?AUSteamId_0043b1d0@@XZ
+0x00939e38 __imp__SteamUser

@@ -1,0 +1,13 @@
+0x00698550 ?SetColorHelp_00698550@@YAHPAUlua_State@@@Z
+0x00698630 ?SetColorChannelHelp_00698630@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00978bc4 ?g_szSetColor_00978bc4@@3QBDB
+0x00978c38 ?g_szSetColorChannel_00978c38@@3QBDB
+0x00978d58 ?s_szFormat@?1??Push@?$HelpText_00698550@P8ExposedType_00698c20@@AEXUFGXVector4@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00978ee0 ?s_szFormat@?1??Push@?$HelpText_00698550@P8ExposedType_00698c20@@AEXHM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00978fa8 ?s_szName@?$TypeText_00698550@X@@2QBDB
+0x00978fb0 ?s_szName@?$TypeText_00698550@H@@2QBDB
+0x00978fb4 ?s_szName@?$TypeText_00698550@M@@2QBDB
+0x00978fcc ?s_szName@?$TypeText_00698550@UFGXVector4@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

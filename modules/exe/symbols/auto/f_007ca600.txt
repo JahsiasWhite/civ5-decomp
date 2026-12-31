@@ -1,0 +1,17 @@
+0x007ca600 ?NewMessage_007ca600@@YAPAVUnk_00b859ac@@XZ
+0x009c0884 ??_7NetMessage_007ca6c0@@6B@
+0x009c0938 ??_7NetMessage_007cc4f0@@6B@
+0x00a13f97 ?g_szText_00a13f97@@3QBDB
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004218f0 ??0SaveString_007ca600@@QAE@PBD@Z
+0x0045e5c0 ?GetInitData@SaveString_007ca600@@SAPAXXZ
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x007c50e0 ??0NetMessage_007c50e0@@QAE@ABVSaveString_007ca600@@@Z
+0x007ca6c0 ?NewMessage_007ca6c0@@YAPAVUnk_00b859ac@@XZ
+0x0047dc50 ?Zero16_008304b0@@YAXPAX@Z
+0x007cc4f0 ??0NetMessage_007cc4f0@@QAE@XZ
+0x0045e0a0 ??2@YAPAXI@Z
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939510 __imp_??A?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAADU_Size_type_nosscl@01@@Z
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

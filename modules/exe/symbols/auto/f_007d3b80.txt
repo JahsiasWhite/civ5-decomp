@@ -1,0 +1,17 @@
+0x007d3b80 ?AddServer@LobbySession_007d3b80@@UAE_NHPAUServer_0042afc0@@@Z
+0x009c1bfc ?g_szWorldSize_009c1bfc@@3QBDB
+0x009c1be8 ?g_szWorldSizeTranslated_009c1be8@@3QBDB
+0x009c1be0 ?g_szMapName_009c1be0@@3QBDB
+0x009c1bd4 ?g_szDlcHosted_009c1bd4@@3QBDB
+0x009c1bc4 ?g_szDlcRequired_009c1bc4@@3QBDB
+0x02c7131c ?g_kAddOns_007d6960@@3VNames_007d6960@@A
+0x02c71328 ?g_kWorldSizes_007d6960@@3VNames_007d6960@@A
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_0079a5f0@@YAPAXXZ
+0x0045e5f0 ?Write@Text_0045e5f0@@QAEXIHPBDH@Z
+0x0043af20 ?GetText@TextMap_004342f0@@QBEPBDPBD@Z
+0x00429ae0 ?SetValue@List_00429ae0@@QAEXPBD0HH@Z
+0x0042cbc0 ?AddServer@Session_0042afc0@@UAE_NHPAUServer_0042afc0@@@Z
+0x0093914c __imp_??1String@Localization@@UAE@XZ
+0x00939158 __imp_?Lookup@Localization@@YA?AVString@1@PBD@Z
+0x00939150 __imp_?toUTF8@String@Localization@@QAEPBDXZ

@@ -1,0 +1,10 @@
+0x00827130 ?Run@Batch_00827130@@UAEXH@Z
+0x008e6bf0 _D3DPERF_BeginEvent@8
+0x008e6bf6 _D3DPERF_EndEvent@0
+0x00939278 __imp__SetEvent@4
+0x00939734 __imp__mbstowcs
+0x009c8408 ??_C@_0BE@NIAIAEHM@Unnamed?5Command?5Set?$AA@
+0x02cd2d80 ?g_uiCommands_00827130@@3IA
+0x02ea1444 ?g_pkContext_00827130@@3PAUContext_00827130@@A
+0x02ea2104 ?g_hEvent_00827130@@3PAXA
+0x05ce5d50 ?g_akCommands_00827130@@3PAUCommands_00827130@@A

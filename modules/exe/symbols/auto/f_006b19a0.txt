@@ -1,0 +1,7 @@
+0x006b19a0 ?SetMapSizeHelp_006b19a0@@YAHPAUlua_State@@@Z
+0x006b19f0 ?SetPlotHelp_006b19f0@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00980494 ?g_szSetMapSize_00980494@@3QBDB
+0x009804c8 ?g_szSetPlot_009804c8@@3QBDB
+0x00980590 ?g_szPlainFormat_00980590@@3QBDB

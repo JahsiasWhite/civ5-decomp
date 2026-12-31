@@ -1,0 +1,11 @@
+0x00888170 ?InitStream@FAudioSystemMiles_00885a50@@QAEHHPBXIPBD@Z
+0x009d3554 ??_C@_0DE@FGAGAGHM@Could?5not?5setup?52D?5stream?5?8?$CFs?8?5w@
+0x009d351c ??_C@_0DI@LFFEFEIJ@No?5stream?5filename?5specified?0?5ca@
+0x00888080 ?MakeName_00888080@FAudioSystemMiles_00885a50@@QAEXAAVSaveString_007975e0@@PAUSound_00888080@@PBD@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x00423ec0 ??0FixedBuffer_00423ec0@@QAE@AAVText_00423ec0@@@Z
+0x008893f0 ?OpenStream_009237f0@@YAPAXPAXPBQBDH@Z
+0x00888ca0 ?GetLastError_00888ca0@@YAPBDXZ
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ

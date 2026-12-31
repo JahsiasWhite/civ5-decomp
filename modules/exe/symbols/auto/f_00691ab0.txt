@@ -1,0 +1,6 @@
+0x00691ab0 ?SetColor@Object_00691ab0@@QAEXUVector4@@@Z
+0x00697c50 ?SetColor@Object_00697c50@@QAEXUVector4@@@Z
+0x006a51a0 ?SetColor@Object_006a51a0@@QAEXUVector4@@@Z
+0x006a8e30 ?SetColor@Object_006a8e30@@QAEXUVector4@@@Z
+0x006abac0 ?SetColor@Object_006abac0@@QAEXUVector4@@@Z
+0x006c1b40 ?SetShadowColor@TextureBarControl@@QAEXUVector4@@@Z

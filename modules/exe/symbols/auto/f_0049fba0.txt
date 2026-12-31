@@ -1,0 +1,3 @@
+0x0049fba0 ?GetExitCode@Engine_0049fba0@@QAEHXZ
+0x00492d10 ?GetExitCode@Application_00492620@@QAEHXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

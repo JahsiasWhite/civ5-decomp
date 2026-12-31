@@ -1,0 +1,15 @@
+0x007584d0 ?IsGameCoreBusyHelp_007584d0@@YAHPAUlua_State@@@Z
+0x007585a0 ?setEndTurnTimerLengthHelp_007585a0@@YAHPAUlua_State@@@Z
+0x00758680 ?getEndTurnTimerLengthHelp_00758680@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x0099708c ?g_szIsGameCoreBusy_0099708c@@3QBDB
+0x009970c4 ?g_szsetEndTurnTimerLength_009970c4@@3QBDB
+0x0099710c ?g_szgetEndTurnTimerLength_0099710c@@3QBDB
+0x00997178 ?s_szFormat@?1??Push@?$HelpText_007584d0@P6A_NXZ@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00997200 ?s_szFormat@?1??Push@?$HelpText_007584d0@P6AXM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x0099724c ?s_szFormat@?1??Push@?$HelpText_007584d0@P6AMXZ@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x0099725c ?s_szName@?$TypeText_007584d0@X@@2QBDB
+0x00997264 ?s_szName@?$TypeText_007584d0@_N@@2QBDB
+0x0099726c ?s_szName@?$TypeText_007584d0@M@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

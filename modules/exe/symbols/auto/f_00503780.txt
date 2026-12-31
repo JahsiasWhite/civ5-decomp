@@ -1,0 +1,3 @@
+0x00503780 ?PrepareKind89@Drawer_00504fa0@@AAE_NPAUMesh_00504fa0@@PAUPart_00504fa0@@H@Z
+0x004dab50 ??0Piece_004dab50@@QAE@PAPAVBlock_004dab50@@PAVFreeList_004dab50@@H@Z
+0x00889ce8 _memcpy

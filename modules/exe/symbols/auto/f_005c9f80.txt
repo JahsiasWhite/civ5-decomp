@@ -1,0 +1,5 @@
+0x005c9f80 ?OnDraw_005c9f80@World_005ca2f0@@QAEXH@Z
+0x005c76d0 ?SetLayer@Object_005c79f0@@QAEXEMM@Z
+0x005c9bc0 ?DrawOverlay_005c9bc0@@YAXPAVClass_0066d1d0@@PBUModel_005c9690@@PBUD3DXMATRIX@@@Z
+0x005c9ab0 ?AddParts_005c9ab0@@YAXPAVClass_0066d1d0@@PAUShader_005c9ab0@@PBUMatrix_005c9ab0@@@Z
+0x00a2da84 ?g_ucLayer_00a2da84@@3EA

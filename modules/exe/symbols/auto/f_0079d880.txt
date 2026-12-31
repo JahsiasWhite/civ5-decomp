@@ -1,0 +1,3 @@
+0x0079d880 ?OnSendBackgroundColor@Viewer_0079d610@@QAEXXZ
+0x009a7cb8 ?g_szUpdateBackgroundColor_009a7cb8@@3QBDB
+0x0079d640 ?Send@Sender_0079d640@@QAEXPBDABM11@Z

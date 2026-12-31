@@ -1,0 +1,2 @@
+0x0078dee0 ?OnEvent_0078dee0@HandlerSet_0078f220@@QAEXH@Z
+0x0078df20 ?OnEvent_0078df20@HandlerSet_0078f220@@QAEXH@Z

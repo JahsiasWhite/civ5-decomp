@@ -1,0 +1,17 @@
+0x00790cd0 ?LuaGetVolumeKnobValue_00790cd0@@YAHPAUlua_State@@@Z
+0x009a54f4 ??_C@_0BD@IPGDDBEG@GetVolumeKnobValue?$AA@
+0x009a5774 ??_C@_0BG@DLAIFCFE@GetSoundRolloffFactor?$AA@
+0x009a5804 ??_C@_0BI@JJDBPMHI@GetSpeakerFalloffFactor?$AA@
+0x009a5b04 ?g_szNoArguments_009a5b04@@3QBDB
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086cb30 ?GetEntry@Owner_0086cb30@@QAEPAUElem_0086cb30@@H@Z
+0x0086bf90 ?GetValue@FloatHost_009061c0@@QBEMXZ
+0x0086bfe0 ?GetValue@FloatHost_00906210@@QBEMXZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x02c63570 ?g_kOptions_00665480@@3VOptions_00665480@@A
+0x009a599c ?g_szSCouldNotBeCalledRequire_009a599c@@3QBDB
+0x00791070 ?LuaGetSoundRolloffFactor_00791070@@YAHPAUlua_State@@@Z
+0x007911f0 ?LuaGetSpeakerFalloffFactor_007911f0@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x00889558 _lua_pushnumber
+0x0088954c _lua_tointeger

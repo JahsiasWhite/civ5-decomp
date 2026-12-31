@@ -1,0 +1,16 @@
+0x006c5e60 ?SetWorldPositionHelp_006c5e60@@YAHPAUlua_State@@@Z
+0x006c5ec0 ?SetWorldPositionValHelp_006c5ec0@@YAHPAUlua_State@@@Z
+0x006c5f30 ?SetHexPositionHelp_006c5f30@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00984200 ?g_szSetWorldPosition_00984200@@3QBDB
+0x00984250 ?g_szSetWorldPositionVal_00984250@@3QBDB
+0x0098429c ?g_szSetHexPosition_0098429c@@3QBDB
+0x00984388 ?s_szFormat@?1??Push@?$HelpText_006c5e60@P8ExposedType_006c66f0@@AEXUFGXVector3@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00984404 ?s_szFormat@?1??Push@?$HelpText_006c5e60@P8ExposedType_006c66f0@@AEXMMM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00984578 ?s_szFormat@?1??Push@?$HelpText_006c5e60@P8ExposedType_006c66f0@@AEXHH@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00984604 ?s_szName@?$TypeText_006c5e60@X@@2QBDB
+0x0098460c ?s_szName@?$TypeText_006c5e60@H@@2QBDB
+0x00984610 ?s_szName@?$TypeText_006c5e60@M@@2QBDB
+0x00984624 ?s_szName@?$TypeText_006c5e60@UFGXVector3@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

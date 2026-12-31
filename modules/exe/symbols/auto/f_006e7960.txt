@@ -1,0 +1,6 @@
+0x006e7960 ?l_Dispatch_006e7960@@YAHPAUlua_State@@@Z
+0x00889648 _lua_call
+0x0088952e _lua_gettop
+0x00889636 _lua_objlen
+0x00889570 _lua_pushvalue
+0x008895ac _lua_rawgeti

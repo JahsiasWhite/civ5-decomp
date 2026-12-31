@@ -1,0 +1,9 @@
+0x005ff200 ?SetMarkers_005ff200@World_005fe770@@QAEXHABUPoints_005ff200@@@Z
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x005fdb00 ?Alloc_005fdb00@MarkerPool_005fe810@@QAEIABUMarker_005fe810@@@Z
+0x005fad80 ?Unlink_005fad80@MarkerList_005fe810@@QAEXII@Z
+0x005faf70 ?InsertAfter_005faf70@MarkerList_005fe810@@QAEXII@Z
+0x0062a090 ?IsCovered_0062a090@Overlay_0059c230@@QAE_NABUVec2_0059c230@@H@Z
+0x00a348ec ?g_kOverlay_0059c230@@3VOverlay_0059c230@@A
+0x00939414 __imp__InterlockedExchangeAdd@8

@@ -1,0 +1,5 @@
+0x0051bab0 ?TurnSunYaw_0051bab0@Terrain_0051d860@@QAEXHH@Z
+0x0051bb20 ?TurnSunPitch_0051bb20@Terrain_0051d860@@QAEXHH@Z
+0x0051bb90 ?TurnReflectYaw_0051bb90@Terrain_0051d860@@QAEXHH@Z
+0x0051bc00 ?TurnReflectPitch_0051bc00@Terrain_0051d860@@QAEXHH@Z
+0x0051b800 ?UpdateMenu@Terrain_0051d860@@QAEXXZ

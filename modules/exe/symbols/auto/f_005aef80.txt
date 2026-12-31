@@ -1,0 +1,2 @@
+0x005aef80 ?CompareDepths_005aef80@@YAHPAXPBX1@Z
+0x005af210 ??0Vector3_005af210@@QAE@XZ

@@ -1,0 +1,14 @@
+0x0068dad0 ?SetTextureOffsetValHelp_0068dad0@@YAHPAUlua_State@@@Z
+0x0068db30 ?SetSizeHelp_0068db30@@YAHPAUlua_State@@@Z
+0x0068db90 ?SetSizeValHelp_0068db90@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00974804 ?g_szSetTextureOffsetVal_00974804@@3QBDB
+0x00974840 ?g_szSetSize_00974840@@3QBDB
+0x00974868 ?g_szSetSizeVal_00974868@@3QBDB
+0x00975198 ?s_szFormat@?1??Push@?$HelpText_0068dad0@P8ExposedType_0068f770@@AEXMM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00975240 ?s_szFormat@?1??Push@?$HelpText_0068dad0@P8ExposedType_0068f770@@AEXUFGXVector2@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009758c0 ?s_szName@?$TypeText_0068dad0@X@@2QBDB
+0x009758d4 ?s_szName@?$TypeText_0068dad0@M@@2QBDB
+0x009758fc ?s_szName@?$TypeText_0068dad0@UFGXVector2@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

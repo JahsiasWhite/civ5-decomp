@@ -1,0 +1,8 @@
+0x006c7a80 ?Reset@RefObject_006c7a90@@UAGXXZ
+0x00984954 ??_7RefObject_006c7a90@@6B@
+0x006c84e0 ?QueryPlayerValue_006c84e0@@YAHABUPlayerQuery_006c84e0@@@Z
+0x006c7a90 ?QueryInterface@RefObject_006c7a90@@UAGPAV1@U_GUID@@@Z
+0x006c7be0 ?Release@RefObject_006c7a90@@UAGXXZ
+0x006c7b20 ?MoveNext@RefObject_006c7a90@@UAG_NXZ
+0x006c7b80 ?GetCurrent@RefObject_006c7a90@@UAGHXZ
+0x00939678 __imp__free

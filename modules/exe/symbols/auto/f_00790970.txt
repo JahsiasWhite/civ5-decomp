@@ -1,0 +1,5 @@
+0x00790970 ?OnEvent_00790970@Poster_00792d50@@QAEXH@Z
+0x02c63570 ?g_kOptions_00665480@@3VOptions_00665480@@A
+0x0086cb30 ?GetEntry@Owner_0086cb30@@QAEPAUElem_0086cb30@@H@Z
+0x0087e340 ?SetValue@Clamped_009184f0@@QAEXM@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A

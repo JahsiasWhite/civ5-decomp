@@ -1,0 +1,9 @@
+0x00869a30 ?Test@DoneCondition_00869a30@@QAE_NPAVContext_00869a30@@@Z
+0x004134d0 ?ReadAttribute@XmlNode_004134d0@@QBE_NPAHPBDI@Z
+0x004865e0 ?ReadAttribute@XmlNode_004865e0@@QBE_NPAMPBDI@Z
+0x0048c940 ?GetEntityType_0048c940@@YAPAUType_0048c940@@XZ
+0x0048d3d0 ?Save@Order_0048d3d0@@QAEXPAVWriter_0048d3d0@@@Z
+0x00869bb0 ?Read@TimeCondition_00869bb0@@QAEXPBVXmlNode_004134d0@@@Z
+0x00869c40 ?Test@TimeCondition_00869bb0@@QAEHPAVContext_00869a30@@@Z
+0x009ccc64 ?g_szText_009ccc64@@3QBDB
+0x009ccc68 ?g_szText_009ccc68@@3QBDB

@@ -1,0 +1,8 @@
+0x0079dc30 ?WriteTrace@Object_0079dc30@@QAEXXZ
+0x0079d980 ?AllocTrace_0079d980@@YAPAXXZ
+0x0079d9e0 ?AllocTrace_0079d9e0@@YAPAXXZ
+0x0079dcf0 ?WriteTrace@Object_0079dcf0@@QAEXXZ
+0x007ab750 ?OnReloadEffects_007ab750@FormationLink_007ae100@@QAEXXZ
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A

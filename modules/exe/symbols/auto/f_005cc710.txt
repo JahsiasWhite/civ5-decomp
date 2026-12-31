@@ -1,0 +1,1 @@
+0x005cc710 ?OnSize@Target_005cc710@@QAEXPBUSizeMessage_005cc710@@@Z

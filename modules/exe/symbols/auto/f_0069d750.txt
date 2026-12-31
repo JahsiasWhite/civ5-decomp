@@ -1,0 +1,13 @@
+0x0069d750 ?AddToLuaTable@?$ExposedControl_0069d750@VExposedType_00677f60@@@@QAEXAAVLuaRef_009052f0@@@Z
+0x009792ac ?s_szNoParent@?$ExposedControl_0069d750@VExposedType_00677f60@@@@0QBDB
+0x009792c4 ?s_szDuplicateID@?$ExposedControl_0069d750@VExposedType_00677f60@@@@0QBDB
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x004218f0 ??0FStringA@@QAE@PBD@Z
+0x00461680 ?Convert@Text_00461680@@QBEXPAV1@@Z
+0x0086b230 ??1LuaRef_009052f0@@QAE@XZ
+0x0086b3e0 ?GetField@LuaRef_009052f0@@QBE?AV1@PBD@Z
+0x0086afa0 ?IsNil@LuaRef_009052f0@@QBE_NXZ
+0x0069d470 ??$SetField@VExposedType_00677f60@@@LuaRef_009052f0@@QAEXPBDPAVExposedType_00677f60@@@Z
+0x00939824 __imp__sprintf
+0x0097913a _aDefault_00a498c2

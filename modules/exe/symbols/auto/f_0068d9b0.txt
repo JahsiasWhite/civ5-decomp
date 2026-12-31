@@ -1,0 +1,8 @@
+0x0068d9b0 ?SetFrameHelp_0068d9b0@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00974758 ?g_szSetFrame_00974758@@3QBDB
+0x00974ee8 ?s_szFormat@?1??Push@?$HelpText_0068d9b0@P8ExposedType_0068f870@@AEXH@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009758c0 ?s_szName@?$TypeText_0068d9b0@X@@2QBDB
+0x009758d0 ?s_szName@?$TypeText_0068d9b0@H@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

@@ -1,0 +1,7 @@
+0x007d5fc0 ?Run@Object_007d5fc0@@QAEXH@Z
+0x00468360 ?GetLogFileMgr_0042f320@@YAPAVLogFileMgr_0042f320@@XZ
+0x009c1704 ?g_szLogFile_007d5fc0@@3QBDB
+0x009c16b8 ?g_szLogFile_007d5f60@@3QBDB
+0x007d5690 ?AllocTrace_007d5690@@YAPAXXZ
+0x007d5750 ?AllocTrace_007d5750@@YAPAUTraceCmd93_007d5750@@XZ
+0x009c1720 ??_C@_0BM@DJOHBHFF@Abandoning?5game?4?5Reason?3?5?$CFi?$AA@

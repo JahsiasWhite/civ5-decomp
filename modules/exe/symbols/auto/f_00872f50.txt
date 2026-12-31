@@ -1,0 +1,11 @@
+0x00872f50 ?ReloadAll@Manager_00872f10@@QAE_NPBD@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0086dcc0 ?UnloadContext@Audio_0086dcc0@@QAE_NH@Z
+0x0086faa0 ?StartHotload_0086faa0@AudioManager_00783720@@QAEXPBD@Z
+0x00872d50 ?Update@Manager_00872f10@@AAE_NHHH@Z
+0x00873020 ?ReloadSounds@Manager_00872f10@@QAE_NPBD@Z
+0x00873070 ?ReloadInterfaceSounds@Manager_00872f10@@QAE_NPBD@Z
+0x008730c0 ?ReloadWorldSounds@Manager_00872f10@@QAE_NPBD@Z
+0x009ce724 ?g_szNotInitialized_009ce724@@3QBDB
+0x009ce754 ?g_szNotInitialized_009ce754@@3QBDB
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A

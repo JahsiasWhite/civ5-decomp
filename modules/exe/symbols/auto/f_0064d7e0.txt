@@ -1,0 +1,6 @@
+0x0064d7e0 ?OnTrigger@cvParticleEffectTrigger_0064d7e0@@QAEXPAUEvent_0064d1c0@@@Z
+0x0064d0e0 ?GetType_FGrannyContextTrigger@@YAAAUTypeHandle_0064d0e0@@XZ
+0x0064d5f0 ?Draw@Queue_0064d5f0@@QAEXHABUMatrix_0064d5f0@@ABUVec_0064d5f0@@HH@Z
+0x02bf5880 ?g_akCommands_02bf5880@@3VCommandQueue_005792b0@@A
+0x00469160 ?GetFirst_00469160@@YAHXZ
+0x0064d6d0 ?Run_0064d6d0@cvParticleEffectTrigger_0064d7e0@@QAEXHPAUEvent_0064d1c0@@@Z

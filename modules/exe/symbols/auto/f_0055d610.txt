@@ -1,0 +1,5 @@
+0x0055d610 ?OnZoom_0055d610@Camera_0055c6b0@@QAEXPBUZoomEvent_0055d610@@@Z
+0x0080e75a _D3DXVec3Unproject@24
+0x0084a9f0 ?GetPoint@PointSet_008e4a50@@QBEXAAUVec3_008e4a50@@H@Z
+0x00b4f5eb ?g_bStraightZoom_00b4f5eb@@3_NA
+0x0055cdc0 ?ZoomTo@Camera_0055c6b0@@QAE_NABUVec3_0055c6b0@@M@Z

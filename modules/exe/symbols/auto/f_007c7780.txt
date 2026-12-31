@@ -1,0 +1,13 @@
+0x007c7780 ??0Message_007c7780@@QAE@XZ
+0x009c0898 ??_7Message_007c7780@@6B@
+0x009c08ac ??_7Message_007c8180@@6B@
+0x009c08c0 ??_7Message_007c85b0@@6B@
+0x009c08d4 ??_7Message_007c8930@@6B@
+0x009c08e8 ??_7Message_007cb880@@6B@
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x006c7ea0 ?MakeContext_007c7780@@YA?AUContextHandle_007c7780@@XZ
+0x006c7f30 ?MakeGame_007c7780@@YA?AUGameHandle_007c7780@@XZ
+0x007c8180 ??0Message_007c8180@@QAE@XZ
+0x007c85b0 ??0Message_007c85b0@@QAE@XZ
+0x007c8930 ??0Message_007c8930@@QAE@XZ
+0x007cb880 ??0Message_007cb880@@QAE@XZ

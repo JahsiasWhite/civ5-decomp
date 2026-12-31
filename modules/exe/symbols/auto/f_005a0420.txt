@@ -1,0 +1,7 @@
+0x005a0420 ?PrepareKind71@Drawer_005a22e0@@AAE_NPAUMesh_004dd8d0@@PAUPart_004dd8d0@@H@Z
+0x004dab50 ??0Piece_004dab50@@QAE@PAPAVBlock_004dab50@@PAVFreeList_004dab50@@H@Z
+0x05de5d84 ?g_kBlendColor_005a24b0@@3UColor_005a24b0@@A
+0x005a0470 ?PrepareKind72@Drawer_005a22e0@@AAE_NPAUMesh_004dd8d0@@PAUPart_004dd8d0@@H@Z
+0x005a04c0 ?PrepareKind87@Drawer_005a22e0@@AAE_NPAUMesh_004dd8d0@@PAUPart_004dd8d0@@H@Z
+0x005a0540 ?PrepareKind90@Drawer_005a22e0@@AAE_NPAUMesh_004dd8d0@@PAUPart_004dd8d0@@H@Z
+0x00889ce8 _memcpy

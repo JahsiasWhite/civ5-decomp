@@ -1,0 +1,15 @@
+0x007a0270 ?Dispatch@MessageHandler_007a0270@@QAEXP81@AEXPBDE@ZAAUMessageReader_007a0270@@@Z
+0x007a0700 ?GrowSize@?$FFastVector@UName_007a0700@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UName_007a0700@@$0A@@@@@QAEXI@Z
+0x004220a0 ??0PacketWriter_0079d6f0@@QAE@PAUBuffer_0079d6f0@@G@Z
+0x00420b70 ?WriteString@PacketWriter_0079d6f0@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_0079d6f0@@QAEXXZ
+0x007a0bc0 ?Invoke_007a0bc0@MessageHandler_007a0270@@QAEXUHandlerRef_007a0bc0@@PAUMessageReader_007a0270@@@Z
+0x007b6480 ?ActivateEnabledMods@Screen_007b5530@@QAE_NXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x007a03a0 ?GetMapVersion@CommandTable_0079da40@@QAEXXZ
+0x007a0610 ?ActivateEnabledMods@CommandTable_0079da40@@QAEXXZ
+0x007a0c80 ?Add@Names_007a0c80@@QAEHPBD@Z
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x00939600 __imp__strcpy_s
+0x009a84e8 ??_C@_0L@LKGGLAL@MapVersion?$AA@

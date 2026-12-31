@@ -1,0 +1,12 @@
+0x007d32f0 ?AnnounceExpansions@NetSession_007d6870@@QAEXXZ
+0x0042dc30 ?Equals@NetId_007d6870@@QBE_NABU1@@Z
+0x00432250 ?IsReady@Lobby_00432250@@QAE_NXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x007bfbb0 ??1Event_007c5650@@QAE@XZ
+0x007c5650 ??0Event_007c5650@@QAE@XZ
+0x007cb690 ?AllocTrace_007cb690@@YAPAXXZ
+0x007d37d0 ?SetTimeout_007d37d0@NetSession_007d6870@@QAEXM@Z
+0x007d3b10 ?GetPlayerCount@PlayerCounter_007d3b10@@QAEHXZ
+0x007d6870 ?Update@NetSession_007d6870@@QAEXXZ
+0x007da7e0 ?WriteExpansions_007da7e0@@YAXPAVSettings_007da7e0@@_N@Z
+0x0094c59c __real@41f00000

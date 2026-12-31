@@ -1,0 +1,7 @@
+0x004a0fb0 ?OnException_004a0fb0@@YGJPAU_EXCEPTION_POINTERS@@@Z
+0x00939e30 __imp__SteamAPI_SetMiniDumpComment
+0x00939e2c __imp__SteamAPI_WriteMiniDump
+0x00b4c450 ?g_kReport_00b4c450@@3VSystemReport_004a06f0@@A
+0x00b4e450 ?g_uiBuild_00b4e450@@3IA
+0x0049fe60 ?AddMemory@Report_0049fe60@@QAEXXZ
+0x00b4c448 ?g_kCrashHandler_00b4c448@@3VCrashHandler_00927f50@@A

@@ -1,0 +1,7 @@
+0x005d43c0 ?OnMessage_005d43c0@PlotTable_005d3890@@QAEXPBX@Z
+0x005d3270 ??AEntries_005d43c0@@QAEAAUEntry_005d43c0@@ABH@Z
+0x00963c1c ?g_szFortify_00963c1c@@3QBDB
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x00a344cc ?g_kActivities_005d43c0@@3VStringPool_004c61e0@@A
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x005d4530 ?OnMessage_005d4530@PlotTable_005d3890@@QAEXPBX@Z

@@ -1,0 +1,15 @@
+0x0082ac50 ?PlaceConstants_0082ac50@@YAXXZ
+0x00821230 ?CreateState_00821230@@YAXI@Z
+0x0082a430 ??$_Sort@PAUKeyVal8@@H@std@@YAXPAUKeyVal8@@0H@Z
+0x02d36d08 ?g_akUploads_02d36d08@@3PAUSortEntry_00827d30@@A
+0x02e76d00 ?g_apB_00823a50@@3PAPAVObject_00823a50@@A
+0x02ea18d0 ?g_apStatesC_02ea18d0@@3PAPAUIUnknown_00823f40@@A
+0x02ea1cd0 ?g_apStatesD_02ea1cd0@@3PAPAUIUnknown_00823f40@@A
+0x05baf480 ?g_kShaders_05baf480@@3UShaderGroup_007e6640@@A
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x04adb064 ?g_tableA_04adb064@@3PAUTableA_00823010@@A
+0x02ea20e4 ?g_uStatesC_02ea20e4@@3IA
+0x02ea20d4 ?g_uiNumB_00823a50@@3IA
+0x02ea20e8 ?g_uiUploads_02ea20e8@@3IA
+0x00889db0 __chkstk
+0x00889ce2 _memset

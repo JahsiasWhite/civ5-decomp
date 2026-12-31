@@ -1,0 +1,14 @@
+0x007af9e0 ?ParseScript_007af9e0@@YAHPAUlua_State@@@Z
+0x007aedc0 ?LoadMapScript_007aedc0@@YAHPAUlua_State@@@Z
+0x009aa930 ?g_szIndex_009aa930@@3QBDB
+0x007769a0 ?Run_0067a690@Object_00777810@@QAE_NPAUlua_State@@ABVPath_004b2050@@@Z
+0x02c62ec8 ?g_pkRunner_007af9e0@@3PAVObject_00777810@@A
+0x0086ac00 ?LoadLibrary_007587a0@@YA_NPAUlua_State@@P6AH0@ZI@Z
+0x00889534 _lua_createtable
+0x00889666 _lua_getfenv
+0x0088965a _lua_newthread
+0x00889612 _lua_setfenv
+0x00889528 _lua_setfield
+0x008895dc _lua_setmetatable
+0x00889576 _lua_settop
+0x00889588 _lua_touserdata

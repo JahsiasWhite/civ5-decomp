@@ -1,0 +1,15 @@
+0x006e3c90 ?l_QueryIterator_006e3c90@@YAHPAUlua_State@@@Z
+0x00766540 ?l_QueryIterator_00766540@@YAHPAUlua_State@@@Z
+0x0076b100 ?l_QueryIterator_0076b100@@YAHPAUlua_State@@@Z
+0x0076b740 ?l_QueryIterator_0076b740@@YAHPAUlua_State@@@Z
+0x00889642 _lua_error
+0x009390d8 __imp_?PushDatabaseRow@Lua@Scripting@Database@@SAXPAUlua_State@@PAVResults@3@@Z
+0x00986f40 ?g_szQueryError_00986f40@@3QBDB
+0x0099b3e0 ?g_szQueryError_0099b3e0@@3QBDB
+0x0099c1d0 ?g_szQueryError_0099c1d0@@3QBDB
+0x0099c578 ?g_szQueryError_0099c578@@3QBDB
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x008895b8 _lua_pushnil
+0x0088951c _lua_pushstring
+0x00889588 _lua_touserdata

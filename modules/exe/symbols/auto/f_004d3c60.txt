@@ -1,0 +1,9 @@
+0x004d3c60 ?AllocTracea0_004d3c60@@YAPAXXZ
+0x007a6640 ?AllocTrace70_007a6640@@YAPAXXZ
+0x007a66a0 ?AllocTrace71_007a66a0@@YAPAXXZ
+0x007dad80 ?AllocTrace8e_007dad80@@YAPAXXZ
+0x007dade0 ?AllocTrace90_007dade0@@YAPAXXZ
+0x007dae40 ?AllocTrace8f_007dae40@@YAPAXXZ
+0x00939414 __imp__InterlockedExchangeAdd@8
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

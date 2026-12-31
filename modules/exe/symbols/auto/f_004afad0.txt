@@ -1,0 +1,2 @@
+0x004afad0 ?Run@CallResult_004afad0@@UAEXPAX@Z
+0x004afaf0 ?Run@CallResult_004afad0@@UAEXPAX_N_K@Z

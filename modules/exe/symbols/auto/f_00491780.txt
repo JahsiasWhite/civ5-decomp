@@ -1,0 +1,7 @@
+0x00491780 ??0Bstr_004a0300@@QAE@PB_W@Z
+0x00939890 __imp__SysAllocString@4
+0x008898d0 ?_com_issue_error@@YGXJ@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0093967c __imp__malloc
