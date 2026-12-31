@@ -1,0 +1,1 @@
+0x00917e10 ?GetQuarter_00917e10@@YAHPBUObject_00917e10@@@Z

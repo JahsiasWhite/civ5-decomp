@@ -1,0 +1,2 @@
+0x006b01c0 ?OnClick@RadioButton_006b01c0@@QAEXH@Z
+0x00696ce0 ?OnClick@CheckBox_006b01c0@@QAEXH@Z

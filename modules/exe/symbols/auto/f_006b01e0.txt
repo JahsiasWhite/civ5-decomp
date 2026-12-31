@@ -1,0 +1,2 @@
+0x006b01e0 ?OnChosen@RadioButton_006b01e0@@QAEXPBUMessage_006b01e0@@@Z
+0x006968b0 ?SetAndCall@CheckBox_006b01e0@@QAEX_N@Z

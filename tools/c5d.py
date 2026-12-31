@@ -541,7 +541,8 @@ def print_diff(res):
         elif (both and a[k][0] == b[k][0] and a[k][1] == b[k][1]
               and ours[a[k][0] - va:a[k][0] - va + a[k][1]] == orig_full[b[k][0] - va:b[k][0] - va + b[k][1]]
               or both and any(o in masked for o in range(a[k][0] - va, a[k][0] - va + a[k][1]))
-              and all(ours[i] == orig_full[i] for i in range(a[k][0] - va, a[k][0] - va + a[k][1])
+              and all(i < len(orig_full) and ours[i] == orig_full[i]
+                      for i in range(a[k][0] - va, a[k][0] - va + a[k][1])
                       if i not in masked)):
             mark = " r"      # differs only in a relocation that was checked OK
         else:

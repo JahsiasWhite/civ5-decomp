@@ -1,0 +1,2 @@
+0x008f44b0 ?Call_008f44b0@@YAXHHH@Z
+0x00b424a4 ?g_pfnCall_008f44b0@@3P6AXHHH@ZA

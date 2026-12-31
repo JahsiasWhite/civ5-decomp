@@ -1,0 +1,4 @@
+0x008fc500 ?GetWeight_008fc500@@YAMM@Z
+0x00a1bc68 __real@00000000
+0x00a1bc50 __real@3f800000
+0x00a1bcd0 __mask@@NegFloat@

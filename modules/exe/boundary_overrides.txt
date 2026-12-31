@@ -2297,6 +2297,8 @@
 0x006b0050 0x006b005d new  # in a table
 0x006b01a0 0x006b01a6 new  # in a table
 0x006b01b0 0x006b01bd new  # in a table
+0x006b01c0 0x006b01e0 new  # in a table
+0x006b01e0 0x006b020c new  # address taken in code
 0x006b04a0 0x006b0580 new  # in a table
 0x006b0580 0x006b05d2 new  # address taken in code
 0x006b06d0 0x006b079f new  # in a table
