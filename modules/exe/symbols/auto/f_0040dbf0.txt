@@ -1,0 +1,17 @@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00415aa0 ?_Xlen@?$vector@UModId_0040dbf0@@V?$allocator@UModId_0040dbf0@@@std@@@std@@KAXXZ
+0x0040a9e0 ??0ModId_0040dbf0@@QAE@ABU0@@Z
+0x0040a9e0 ??0ModId_0040dbf0@@QAE@XZ
+0x004168f0 ?FreeBlock_004168f0@@YAXPAX@Z
+0x0040e7d0 ?FillNew_0040e7d0@@YAXPAUModId_0040dbf0@@IABU1@AAV?$allocator@UModId_0040dbf0@@@std@@U_Nonscalar_ptr_iterator_tag@3@U_Range_checked_iterator_tag@3@@Z
+0x0040d6b0 ?FillEnd_0040d6b0@@YAPAUModId_0040dbf0@@AAV?$allocator@UModId_0040dbf0@@@std@@PAU1@IABU1@@Z
+0x0040ecf0 ?CopyBackward_0040ecf0@@YAPAUModId_0040dbf0@@PAU1@00Urandom_access_iterator_tag@std@@U_Nonscalar_ptr_iterator_tag@3@U_Range_checked_iterator_tag@3@@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00939678 __imp__free
+0x00939878 __imp__strncpy
+0x00939808 __imp__strncpy_s

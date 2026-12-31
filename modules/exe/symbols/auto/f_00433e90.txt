@@ -1,0 +1,14 @@
+0x00434cc0 ?LowerBound@TextMap_004342f0@@QBEPAUNode_004342f0@@ABQBD@Z
+0x00433f30 ?Find@TextMap_004342f0@@QBE?AUIterator_00433f30@@ABQBD@Z
+0x00434a80 ?InsertAt@TextMap_004342f0@@QAG?AUIterator_00433f30@@_NPAUNode_004342f0@@ABUPair_004342f0@@@Z
+0x004351c0 ?StepBack@TextMap_004342f0@@SGXPAPAUNode_004342f0@@@Z
+0x004218a0 ??RStringLess_004218a0@@QBE_NABQBD0@Z
+0x0040a570 ??0String_0040a570@@QAE@ABV0@@Z
+0x00434040 ??1Names_00434040@@QAE@XZ
+0x060274c8 ?g_empty_00435a30@@3DA
+0x004345b0 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@HHU?$less@H@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@$0A@@std@@@std@@QAEXXZ
+0x0043af20 ?GetText@TextMap_004342f0@@QBEPBDPBD@Z
+0x004218f0 ??0FStringA@@QAE@PBD@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x060274bc _s_kEmpty_0040a570

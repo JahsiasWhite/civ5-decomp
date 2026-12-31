@@ -1,0 +1,7 @@
+0x00421f40 ?_Tidy@?$deque@UWaiting_00421f40@@V?$Allocator_00421f40@UWaiting_00421f40@@@@@std@@IAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00939678 __imp__free

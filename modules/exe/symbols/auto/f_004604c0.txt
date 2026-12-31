@@ -1,0 +1,10 @@
+0x0040a670 ?Release@FStringA@@IAEXPAUFStringAData@1@@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0045e570 ?DecLength@FStringA@@IAEXI@Z
+0x0045f300 ?TrimLeft@FStringA@@QAEXXZ
+0x0045f360 ?TrimLeft@FStringA@@SGXPAV1@PBD@Z
+0x0045f410 ?Delete@FStringA@@QAEHHH@Z
+0x004604c0 ?AllocBuffer@FStringA@@KGXPAV1@I@Z
+0x00460530 ?Reallocate@FStringA@@IAEXI@Z
+0x00460580 ?SetLength@FStringA@@IAEXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z

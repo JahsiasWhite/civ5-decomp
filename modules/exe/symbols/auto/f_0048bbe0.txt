@@ -1,0 +1,6 @@
+0x0048bdf0 ?Clear@Object_0048bbe0@@QAEXXZ
+0x00a1b5ac ?kVtable_00b89890@@3QBQBXB
+0x00a1b7e0 ?g_apfnVtable_00a1b7e0@@3QBQBXB
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274bc _s_FStringAInitData
+0x060274c8 ?g_empty_00435a30@@3DA

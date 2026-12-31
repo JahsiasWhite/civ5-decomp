@@ -1,0 +1,15 @@
+0x0047a850 ?SetName@XmlElementRef_0047ad20@@QAE_NPBDI@Z
+0x0047a8b0 ?SetValue@XmlElementRef_0047ad20@@QAE_NPBDI@Z
+0x0047a910 ?AppendElement@XmlElementRef_0047ad20@@QAE_NPAU1@@Z
+0x0047a980 ?AppendAttribute@XmlElementRef_0047ad20@@QAE_NPAUXmlAttributeRef_00479720@@@Z
+0x0047b450 ?AddAttribute@XmlElementRef_0047ad20@@QAE_NPBDI0@Z
+0x0047ae70 ?ClearPool_0047ae70@@YGXPAPAUXmlPoolBlock_00479720@@@Z
+0x0047a0c0 ?Read@Reader_0047a120@@AAE_NAAPBDAAI@Z
+0x00a1b42c ?g_vtable_00b8971c@@3QBQBXB
+0x009f5f53 ?g_szEmpty_009f5f53@@3QBDB
+0x0047a540 ?SetName@XmlAttributeRef_00479720@@QAE_NPBDI@Z
+0x0047a5f0 ?SetValue@XmlAttributeRef_00479720@@QAE_NPBDI@Z
+0x0047aca0 ?first_attribute_0047aca0@@YGPAUxml_attribute_0047aca0@@PBUxml_node_0047aca0@@PBDI@Z
+0x00479f40 ??$CreateNode_00479f40@D@@YAPAUXmlNode_0047ad20@@PAUXmlDocumentData_00479720@@H@Z
+0x0047ad20 ??$AppendNode@D@XmlNode_0047ad20@@QAEXPAU0@@Z
+0x0047adf0 ??$AppendAttribute@D@XmlNode_0047ad20@@QAEXPAUXmlAttribute_00479720@@@Z

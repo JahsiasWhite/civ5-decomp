@@ -1,0 +1,6 @@
+0x0044d090 ?Open@Drawer_0044d090@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x00823180 ?CreateRenderer@Device_0044d090@@QAEPAVRenderer_00823180@@HHHH@Z
+0x0045dbe0 _FSBAAllocate
+0x00889ce8 _memcpy

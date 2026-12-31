@@ -1,0 +1,8 @@
+0x004219f0 ??0Socket_004219f0@@QAE@XZ
+0x00421ae0 ??0Pinger_00421ae0@@QAE@XZ
+0x0042e260 ?SetReceiveBufferSize@Socket_004219f0@@QAEHH@Z
+0x0048f9b0 ?ReportLastError_0048f9b0@@YAXPBDH0@Z
+0x00939a68 __imp__setsockopt@20
+0x00a1746c ??_7Pinger_00421ae0@@6B@
+0x00a18628 ?g_szFile_00a18628@@3QBDB
+0x00a18638 ?g_szNoBufferSize_00a18638@@3QBDB

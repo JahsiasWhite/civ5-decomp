@@ -1,0 +1,4 @@
+0x00456080 ?Grow@Vector_00456080@@QAEXI@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045dbe0 _FSBAAllocate
+0x00889ce8 _memcpy

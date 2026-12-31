@@ -1,0 +1,16 @@
+0x0045dac0 _GetSmallObjectAllocator
+0x0045dc20 ?TryFreeInline_0045dc20@@YA_NPAX@Z
+0x0045e2e0 ??4FStringW@@QAEABV0@PB_W@Z
+0x0045e360 ??YFStringW@@QAEABV0@ABV0@@Z
+0x004605e0 ?SetAt@FStringW@@QAEXHHPB_WH@Z
+0x00460cd0 ?Truncate@FStringW@@QAEXH@Z
+0x00461540 ?Copy@FStringW@@QAEXHPB_WH@Z
+0x004615b0 ?CopySystemLocale@FStringW@@QAEXPBD@Z
+0x00461750 ?AllocBuffer@FStringW@@KGXPAV1@I@Z
+0x004617d0 ?Reallocate@FStringW@@IAEXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x060274cc _s_FStringWInitData
+0x00461610 ?SetUTF8@FStringW@@QAEXPBD@Z
+0x004442d0 ??1LocalStringW_00461750@@QAE@XZ
+0x00460650 ?Mid@FStringW@@QBE?AVTextResult_00461750@@HH@Z
+0x0045e420 ?CutEnd@FStringW@@QAEXH@Z

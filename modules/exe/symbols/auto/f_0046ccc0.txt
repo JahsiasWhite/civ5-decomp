@@ -1,0 +1,16 @@
+0x0046ccc0 ?Open@File_0046ccc0@@UAEHPBDHII@Z
+0x0046cf80 ?OpenWide@File_0046ccc0@@UAEHPB_WHII@Z
+0x0046d1f0 ?CreateHandle@File_0046ccc0@@SGHPAV1@I_N1@Z
+0x0046d2c0 ?Read@File_0046ccc0@@UAEHPAXI@Z
+0x0046d300 ?ReadDirect@File_0046ccc0@@QAEHPAXI@Z
+0x0046d380 ?Write@File_0046ccc0@@UAEHPBXI@Z
+0x0046d3c0 ?WriteDirect@File_0046ccc0@@QAEHPBXI@Z
+0x0046d6d0 ?FileExists_006799f0@@YA_NPB_W@Z
+0x0046db20 ?DeleteFileWide_0046db20@@YAHPB_W@Z
+0x0046e010 ?ReportMissing_0046e010@@YAXPBD@Z
+0x00490b50 ?Dispatch@FileWatcher_00490bf0@@QAEHXZ
+0x00490bf0 ?Notify@FileWatcher_00490bf0@@QAAHHPAVFile_0046ccc0@@ZZ
+0x060274f0 ?g_pkFileWatcher_060274f0@@3PAVFileWatcher_00490bf0@@A
+0x009f8de4 ?g_szFile_009f8de4@@3QBDB
+0x009f8e18 ?g_szFile_009f8e18@@3QBDB
+0x009f8ea0 ?g_szFile_009f8ea0@@3QBDB

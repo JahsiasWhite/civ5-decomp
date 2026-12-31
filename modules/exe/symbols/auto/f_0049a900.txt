@@ -1,0 +1,12 @@
+0x0049a900 ?_Insert_n@?$vector@DV?$FSTL_Tagged_Allocator@D$0A@$0BP@$0BA@@@@std@@IAEXV?$_Vector_const_iterator@DV?$FSTL_Tagged_Allocator@D$0A@$0BP@$0BA@@@@2@IABD@Z
+0x004da4f0 ?_Xlen@?$vector@DV?$FSTL_Tagged_Allocator@D$0A@$0BP@$0BA@@@@std@@KAXXZ
+0x005e19d0 ?_Ufill@?$vector@DV?$FSTL_Tagged_Allocator@D$0A@$0BP@$0BA@@@@std@@IAEPADPADIABD@Z
+0x005e18f0 ??$_Umove@PAD@?$vector@DV?$FSTL_Tagged_Allocator@D$0A@$0BP@$0BA@@@@std@@IAEPADPAD00@Z
+0x0044b8e0 ??$fill@PADD@std@@YAXPAD0ABD@Z
+0x0044b900 ??$_Unchecked_move_backward@PADPAD@stdext@@YAPADPAD00@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@
