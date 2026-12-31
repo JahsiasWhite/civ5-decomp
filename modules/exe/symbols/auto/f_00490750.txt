@@ -1,0 +1,3 @@
+0x00490750 ?Write_00490750@Buffer_00490750@@QAEIPBXI@Z
+0x0046d3c0 ?WriteDirect@File_0046ccc0@@QAEHPBXI@Z
+0x00889ce8 _memcpy

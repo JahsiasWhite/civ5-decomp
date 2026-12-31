@@ -1,0 +1,6 @@
+0x00480b60 ?ClearTable_0047f510@@YGXPAUTable_0047f510@@@Z
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00939678 __imp__free

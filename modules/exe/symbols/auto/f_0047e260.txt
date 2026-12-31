@@ -1,0 +1,10 @@
+0x0047e260 ?DeletingDestructor@MemoryStream_00422ff0@@QAEPAXI@Z
+0x00a1b438 ??_7MemoryStream_00422ff0@@6B@
+0x00a1a928 ??_7Stream_00422ff0@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00406220 ??0RuntimeError_00406220@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00406280 ??1RuntimeError_00406280@@UAE@XZ
+0x0047e5b0 ?Skip@MemoryStream_00422ff0@@QAEXH@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939678 __imp__free
