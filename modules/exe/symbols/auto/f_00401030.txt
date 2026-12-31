@@ -1,0 +1,3 @@
+0x00401030 ?Normalize@Quaternion_00401030@@QAEMXZ
+0x00a1bdec __real@3727c5ac
+0x00a1bc50 __real@3f800000

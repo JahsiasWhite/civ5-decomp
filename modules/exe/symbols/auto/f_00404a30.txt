@@ -1,0 +1,2 @@
+0x00404a30 ?acknowledge_close_connection@ArenaPrefix_00404a30@@UAEXXZ
+0x00402940 ?Free@Arena_00402940@@QAEXXZ

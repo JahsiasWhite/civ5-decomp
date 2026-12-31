@@ -1,0 +1,5 @@
+0x00460980 ?GetFileName@FStringW@@QBEXAAV1@_W@Z
+0x0045e270 ??4FStringW@@QAEABV0@ABV0@@Z
+0x004606f0 ?Mid@FStringW@@QBEXAAV1@HH@Z
+0x0093976c __imp__wcschr
+0x00939780 __imp__wcsrchr

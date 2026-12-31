@@ -1,0 +1,4 @@
+0x0047eda0 ?ReadTimer_00790a20@@YAN_J@Z
+0x06027510 ?g_iTimerStart_0047eda0@@3_JA
+0x06027518 ?g_iTimerFrequency_0047eda0@@3_JA
+0x06027520 ?g_fTimerPeriod_0047eda0@@3NA

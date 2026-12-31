@@ -1,0 +1,8 @@
+0x00402940 ?Free@Arena_00402940@@QAEXXZ
+0x004028f0 ?Drain@Mailbox_004028f0@@QAEHXZ
+0x00b42424 ?g_pfFree_00402940@@3P6AXPAX@ZA
+0x00939678 __imp__free
+0x0045dac0 _GetSmallObjectAllocator
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4

@@ -1,0 +1,14 @@
+0x00403da0 ?local_spawn@Scheduler_00403da0@@QAEXPAX0@Z
+0x00403b90 ?acquire_task_pool@Scheduler_004042c0@internal@tbb@@QAEXXZ
+0x00403c30 ?release_task_pool@GenericScheduler_00403c30@@QAEXXZ
+0x00403d00 ?prepare_for_spawning@Scheduler_00403da0@@QAEPAVtask@tbb@@PAV23@@Z
+0x00403920 ?grow@Scheduler_00403da0@@QAEXI@Z
+0x00404500 ?enter_arena_00404500@Scheduler_005f01ce0@@QAEXXZ
+0x00404560 ?try_enter_arena_00404560@Scheduler_005f01ce0@@QAEXXZ
+0x004019a0 ?NFS_Allocate@internal@tbb@@YAPAXIIPAX@Z
+0x00403450 ?mark_pool_full@Arena@internal@tbb@@QAGXXZ
+0x00405610 ??1?$fast_reverse_vector_00403da0@PAVtask@tbb@@@internal@tbb@@QAE@XZ
+0x00405660 ?copy_memory@?$fast_reverse_vector_00403da0@PAVtask@tbb@@@internal@tbb@@QBEXPAPAVtask@3@@Z
+0x00b420d0 ?g_pfnReleasing_00403da0@@3P6AXPCX@ZA
+0x00b42424 ?g_pfnFree_00403da0@@3P6AXPAX@ZA
+0x00939678 __imp__free

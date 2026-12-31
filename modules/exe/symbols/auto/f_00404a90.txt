@@ -1,0 +1,7 @@
+0x00404a90 ?allocate@allocate_root_with_context_proxy@internal@tbb@@QBEAAVtask@3@I@Z
+0x00403110 ?allocate_task@Scheduler_00403110@internal@tbb@@QAEAAVtask@3@IPAV43@PAX@Z
+0x004030c0 ?InitScheduler_004030c0@@YAPAVScheduler_005f01ce0@@HI@Z
+0x00404ec0 ?PropagateDirty@ChainNode_007bebd0@@QAEXXZ
+0x05f01ce0 ?g_dwTlsIndex_05f01ce0@@3KA
+0x060273d0 ?global_cancel_count@internal@tbb@@3IA
+0x0093925c __imp__TlsGetValue@4

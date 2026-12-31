@@ -1,0 +1,3 @@
+0x00490810 ?Seek@Vtbl_00a1a748@@UAEIHH@Z
+0x004904d0 ?ResolveSeek@FileBufferBase_00490a90@@IAEIHHI@Z
+0x00939254 __imp__SetFilePointer@16
