@@ -1,0 +1,6 @@
+0x009287c0 ??__Eg_kWater_SetScale_009287c0@@YAXXZ
+0x00b4f7f0 ?s_kRegistry@?1??GetRegistry_009287c0@@YAAAUCommandRegistry_009287c0@@XZ@4U2@A
+0x00b547f8 ??_B?1??GetRegistry_009287c0@@YAAAUCommandRegistry_009287c0@@XZ@51
+0x004c39e0 ?LuaWater_SetScale_004c39e0@@YAHPAUlua_State@@@Z
+0x004c3a40 ?Water_SetScaleHelp_004c3a40@@YAHPAUlua_State@@@Z
+0x0094e374 ?g_szWater_SetScale_0094e374@@3QBDB
