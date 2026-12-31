@@ -1,0 +1,6 @@
+0x0047f490 ?AllocateBuffer_0047f490@@YGXPAUBuffer_0047f560@@H@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0093967c __imp__malloc
+0x00889ce2 _memset

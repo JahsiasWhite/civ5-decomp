@@ -1,0 +1,6 @@
+0x0084ad20 ?Update@DriftCamera_0084ad20@@UAEXM@Z
+0x008e6bfc _D3DXMatrixRotationY@8
+0x0084ac70 ?Move@Camera_0084aa20@@QAEXMMM@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e7de _D3DXMatrixRotationX@8
+0x0080e736 _D3DXMatrixRotationZ@8

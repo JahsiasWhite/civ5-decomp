@@ -1,0 +1,3 @@
+0x0048be90 ?Find@Register_0048be90@@UBEPAVItem_0048bc80@@H@Z
+0x0048c130 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAVItem_0048bc80@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0048bc80@U?$pair@$$CBHPAVItem_0048bc80@@@std@@@@$0A@@stdext@@@stdext@@QBE?AV?$_Const_iterator@$0A@@?$list@U?$pair@$$CBHPAVItem_0048bc80@@@std@@V?$Alloc_0048bc80@U?$pair@$$CBHPAVItem_0048bc80@@@std@@@@@std@@ABH@Z
+0x0048c1b0 ?_Hashval@?$_Hash@V?$_Hmap_traits@HPAVItem_0048bc80@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$Alloc_0048bc80@U?$pair@$$CBHPAVItem_0048bc80@@@std@@@@$0A@@stdext@@@stdext@@IBEIABH@Z

@@ -1,0 +1,7 @@
+0x006c91a0 ?GetListOwner_006c91a0@@YAPAVListOwner_006c78a0@@XZ
+0x02c62db0 ?$S1@?1??GetListOwner_006c91a0@@YAPAVListOwner_006c78a0@@XZ@4IA
+0x02c62da0 ?s_kOwner@?1??GetListOwner_006c91a0@@YAPAVListOwner_006c78a0@@XZ@4V2@A
+0x00937f10 ??__Fs_kOwner@?1??GetListOwner_006c91a0@@YAPAVListOwner_006c78a0@@XZ@YAXXZ
+0x006c78a0 ??0ListOwner_006c78a0@@QAE@XZ
+0x006c78d0 ??1ListOwner_006c78a0@@UAE@XZ
+0x00889d93 _atexit

@@ -1,0 +1,10 @@
+0x0068d4f0 ?SetBeginValHelp_0068d4f0@@YAHPAUlua_State@@@Z
+0x0068d550 ?SetEndValHelp_0068d550@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00974488 ?g_szSetBeginVal_00974488@@3QBDB
+0x009744b8 ?g_szSetEndVal_009744b8@@3QBDB
+0x00974a90 ?s_szFormat@?1??Push@?$HelpText_0068d4f0@P8ExposedType_0068f7f0@@AEXMM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009758c0 ?s_szName@?$TypeText_0068d4f0@X@@2QBDB
+0x009758d4 ?s_szName@?$TypeText_0068d4f0@M@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

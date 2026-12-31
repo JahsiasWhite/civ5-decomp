@@ -1,0 +1,11 @@
+0x006adb20 ?OnButton@PullDown_006adb20@@QAEXHH@Z
+0x00683a30 ?PushModal@UIManager@@QAEXPAVLuaObject_0067f7e0@@_N@Z
+0x00683ab0 ?PopModal@UIManager@@QAEXPAVLuaObject_0067f7e0@@@Z
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager@@A
+0x0086a060 ?RunObject_0086a060@@YAXXZ
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x0086a2a0 ?CallProtected_0086a2a0@@YA_NPAUlua_State@@HH@Z
+0x0086b190 ?IsFunction@LuaCallback_006aeea0@@QBE_NXZ
+0x0086b1e0 ?PushFunction@LuaCallback_006aeea0@@QBE_NXZ
+0x006aeea0 ?OnEntry@PullDown_006adb20@@QAEXHH@Z
+0x00889540 _lua_pushinteger

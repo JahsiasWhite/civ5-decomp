@@ -1,0 +1,15 @@
+0x0087f870 ?Remove@WorldSound_0087f870@@QAEXXZ
+0x0086c660 ?Update@Owner_0086c660@@QAEXH@Z
+0x0086c670 ?Update@Owner_0086c670@@QAEXH@Z
+0x008749d0 ?HasFlag@Class_0090e9f0@@QAEDH@Z
+0x00874a40 ?ApplyVolume@Sound_00874a40@@QAEXXZ
+0x00875c30 ?Update@Sound_00875c30@@QAEXM@Z
+0x00875cb0 ?Start_00875cb0@Sound_00875c30@@QAEXHH@Z
+0x0087f8b0 ?Start@WorldSound_0087f870@@QAEXH@Z
+0x0087f8c0 ?SetKind@WorldSound_0087f870@@QAEXXZ
+0x0087fe90 ?Update@WorldSound_0087f870@@QAEXM@Z
+0x00885560 ?Remove@InterfaceSound_00885560@@QAEXXZ
+0x008855c0 ?Update@InterfaceSound_00885560@@QAEXM@Z
+0x00885650 ?Start@InterfaceSound_00885560@@QAEXH@Z
+0x00885660 ?SetKind@InterfaceSound_00885560@@QAEXXZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A

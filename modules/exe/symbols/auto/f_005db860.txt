@@ -1,0 +1,3 @@
+0x005db860 ?OnOption_005db860@Banners_005dbc10@@QAEXH@Z
+0x00c16539 ?g_pending_00c16539@@3_NA
+0x005db460 ?Reload@Banners_005dbc10@@QAEXXZ

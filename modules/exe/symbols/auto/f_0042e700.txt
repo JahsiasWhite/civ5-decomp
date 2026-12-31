@@ -1,0 +1,4 @@
+0x0042e700 ?Accept_0042e700@Socket_0042dff0@@QAEHPAV1@H@Z
+0x00939a80 __imp__accept@12
+0x004224e0 ??1Address_00422c40@@QAE@XZ
+0x0042e090 ?Close@Socket_0042dff0@@QAEXXZ

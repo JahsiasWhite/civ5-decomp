@@ -1,0 +1,4 @@
+0x00790620 ?OnEvent_00790620@Poster_00792d50@@QAEXH@Z
+0x00863a40 ?Place@Listener_00790620@@QAEXABUVector3_0087ddf0@@00@Z
+0x008416c0 ?SetTarget@Unk_008db640@@QAEXH@Z
+0x05de5df4 ?g_pkDevice_00665d50@@3PAVAudioGame_008420c0@@A

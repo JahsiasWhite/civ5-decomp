@@ -1,0 +1,14 @@
+0x0061c260 ?GetUnitSimHandleHelp_0061c260@@YAHPAUlua_State@@@Z
+0x0061d300 ?TunerSetUnitStateHelp_0061d300@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x009685ac ?g_szGetUnitSimHandle_009685ac@@3QBDB
+0x009685e8 ?g_szTunerSetUnitState_009685e8@@3QBDB
+0x00968688 ?s_szFormat@?1??Push@?$HelpText_0061c260@P6AIHH@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00968718 ?s_szFormat@?1??Push@?$HelpText_0061c260@P6AXHHPBD@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00968738 ?s_szName@?$TypeText_0061c260@X@@2QBDB
+0x00968740 ?s_szName@?$TypeText_0061c260@H@@2QBDB
+0x00968744 ?s_szName@?$TypeText_0061c260@I@@2QBDB
+0x0096874c ?s_szName@?$TypeText_0061c260@PBD@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x00a15fc4 ??_C@_01NBENCBCI@?$CK?$AA@

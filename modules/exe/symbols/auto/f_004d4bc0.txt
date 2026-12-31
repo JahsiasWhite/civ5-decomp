@@ -1,0 +1,5 @@
+0x004d4bc0 ?OnMessage_004d4bc0@VideoWindow_004d5280@@QAE_NPAUHWND__@@IIJ@Z
+0x004d4990 ?OnResize@View_00411d60@@QAEXPAUHWND__@@@Z
+0x004d49d0 ?OnPaint@Window_004d49d0@@QAEXPAUHWND__@@@Z
+0x004d4b70 ?OnPaintFrame@Window_004d49d0@@QAEXPAUHWND__@@@Z
+0x00939964 __imp__ShowCursor@4

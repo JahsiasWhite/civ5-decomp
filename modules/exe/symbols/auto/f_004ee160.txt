@@ -1,0 +1,4 @@
+0x004ee160 ?OnChange@Layers_004ee160@@QAEXPBULayerChange_004ee160@@@Z
+0x004ee820 ?Clear@Grid_004ee820@@QAEXXZ
+0x004eeb50 ?OnClear_004eeb50@Overlay_004eea30@@QAEXPBH@Z
+0x004ef6d0 ??0Box_004ef6d0@@QAE@XZ

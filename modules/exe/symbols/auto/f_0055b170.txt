@@ -1,0 +1,13 @@
+0x0055b170 ?OnFrame@ColorKeyPanel_0055b170@@QAEXH@Z
+0x00832210 ?Save@Picture_00832210@@QAEHPBD@Z
+0x00832560 ??0Picture_0049bb80@@QAE@PAV0@H@Z
+0x0082f4f0 ??1Picture_0049bb80@@QAE@XZ
+0x00c16578 ?g_pkPicture_00c16578@@3PAVPicture_0049bb80@@A
+0x00a2b3d4 ?g_aszRows_0055b6f0@@3PAPBDA
+0x00a2b3e8 ?g_aszColumns_0055b6f0@@3PAPBDA
+0x00959458 ?g_szFormat_00959458@@3QBDB
+0x009595dc ?g_szFormat_009595dc@@3QBDB
+0x0055b3c0 ?Load@Grid_0055b3c0@@QAEXHHPBD@Z
+0x0055b500 ?OnReload@ColorKeyPanel_0055b170@@QAEXHH@Z
+0x00939604 __imp__sprintf_s
+0x00889ce8 _memcpy

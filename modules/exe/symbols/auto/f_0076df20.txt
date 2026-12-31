@@ -1,0 +1,17 @@
+0x0076df20 ?l_Call_0076df20@@YAHPAUlua_State@@@Z
+0x0076e100 ?RegisterEventMethods_0076e100@@YAXPAUlua_State@@HHH@Z
+0x0076e070 ?SetCallableMetatable_0076e070@@YAXPAUlua_State@@@Z
+0x0076dfe0 ?l_Remove@@YAHPAUlua_State@@@Z
+0x0076e1e0 ?LuaEventCall_006e4350@@YAHPAUlua_State@@@Z
+0x00889648 _lua_call
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x0088963c _lua_next
+0x00889636 _lua_objlen
+0x008895b8 _lua_pushnil
+0x00889570 _lua_pushvalue
+0x00889654 _lua_rawequal
+0x008895ac _lua_rawgeti
+0x00889522 _lua_rawseti
+0x00889576 _lua_settop
+0x0088957c _lua_type

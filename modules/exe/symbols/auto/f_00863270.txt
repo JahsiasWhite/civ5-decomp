@@ -1,0 +1,12 @@
+0x00863270 ?Read@CurveTrigger_00863340@@QAEXPBVXmlNode_00486670@@@Z
+0x009cbc14 ?g_szText_009cbc14@@3QBDB
+0x009cbc18 ?g_szText_009cbc18@@3QBDB
+0x009cbc20 ?g_szText_009cbc20@@3QBDB
+0x009cbc2c ?g_szText_009cbc2c@@3QBDB
+0x009cbc38 ?g_szText_009cbc38@@3QBDB
+0x009cbc44 ?g_szText_009cbc44@@3QBDB
+0x009cbc4c ?g_szText_009cbc4c@@3QBDB
+0x009cbc54 ?g_szText_009cbc54@@3QBDB
+0x004134d0 ?ReadAttribute@XmlNode_004134d0@@QBE_NPAHPBDI@Z
+0x004865e0 ?ReadAttribute@XmlNode_004865e0@@QBE_NPAMPBDI@Z
+0x004864a0 ?Read@TimingData_004864a0@@QAEXPBVXmlNode_00486670@@@Z

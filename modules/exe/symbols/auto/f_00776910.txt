@@ -1,0 +1,5 @@
+0x00776910 ?LuaThreadCleanup_00776910@@YAHPAUlua_State@@@Z
+0x0077ca40 ?l_NewIndex_0078e9c0@@YAHPAUlua_State@@@Z
+0x0077c8a0 ?ClearLuaTable_0077c8a0@@YAXPAUlua_State@@H@Z
+0x0088960c _luaL_error
+0x009a2474 ??_C@_0CC@KOOCJECB@Attempt?5to?5modify?5read?9only?5tabl@

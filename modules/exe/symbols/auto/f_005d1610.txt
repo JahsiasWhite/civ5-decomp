@@ -1,0 +1,8 @@
+0x005d1610 ?OnEvent_005d1610@Target_005d2780@@QAEXH@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c166e0 ?g_kHexMatrix_00c166e0@@3UHexMatrix_004c0190@@A
+0x00c16774 ?g_iMapWidth_00c16774@@3HA
+0x00c16778 ?g_iMapHeight_00c16778@@3HA
+0x005cdb90 ?Alloc@Pool_005d1610@@QAEIABUElem_005cd530@@@Z
+0x0077d5c0 ?EraseRange@FadeList_005d1610@@QAEXII@Z
+0x005ccf90 ?InsertAfter@FadeList_005d1610@@QAEXII@Z

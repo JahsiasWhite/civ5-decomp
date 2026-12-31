@@ -1,0 +1,13 @@
+0x006d8fa0 ?SetPlayerArt@Reader_006cd020@@QAEXHH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x004c03f0 ?FromPosition@Transform_006d50c0@@QBE?AUHex_006d50c0@@UPosition_006d50c0@@@Z
+0x00c166e0 ?g_kTransform_006d50c0@@3VTransform_006d50c0@@A
+0x006ce9f0 ?PushMessage46_006ce9f0@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce9f0@@ABU2@PBUCopyStruct_00490310@@@Z
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@QAE?AUHandle_007ad8e0@@HH@Z
+0x00619c00 ?GetValues@HandlerSet_00620b60@@QAEXUHandle_007ad8e0@@PAUValues_007ad8e0@@@Z
+0x02bf4b78 ?g_kSet_006d8fa0@@3VHandlerSet_00620b60@@A
+0x006cc660 ?GetUnitArt@Reader_006cd020@@QAEHHH@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A

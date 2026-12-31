@@ -1,0 +1,2 @@
+0x00492d80 ?CompareShape_00492e90@@YAHPAXPBX1@Z
+0x02cd2d90 ?g_akModes_00492e90@@3PAUMode_00492e90@@A

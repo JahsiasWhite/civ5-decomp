@@ -1,0 +1,12 @@
+0x004c65e0 ?OnEvent_004c65e0@HandlerSet_004cd0c0@@QAEXH@Z
+0x00a1bc50 ?g_float_009f72f4@@3MA
+0x005105a0 ?Project@Projector_004c65e0@@QAE?AUVec4_004c65e0@@ABU2@@Z
+0x004c0660 ??0DirectionalLight_004c0660@@QAE@ABUD3DXVECTOR3@@0ABUD3DXMATRIX@@D_N@Z
+0x004c0720 ?SetView@Camera_004c0720@@QAEXPBUView_004c0720@@@Z
+0x004c5c40 ?Fill_004c5c40@FrameCommandH_004c4620@@QAEXPAXM@Z
+0x004c4500 ?AllocCommandH@FrameAllocator_004c4620@@QAEPAUFrameCommandH_004c4620@@XZ
+0x004c4110 ?AllocTrace_004c4110@@YAPAXXZ
+0x00c16574 ?g_iUnk_004c5090@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x05de5df8 ?g_unk_05f54f38@@3PAUUnk_05f54f38@@A

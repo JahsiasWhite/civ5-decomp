@@ -1,0 +1,3 @@
+0x00652560 ?OnProgress@Atlas_00652560@@QAEXPBM@Z
+0x0047eda0 ?ReadTimer_00790a20@@YAN_J@Z
+0x00531560 ?GetStats@BlockSettings_005314f0@@QBEXPAUBlockStats_00531560@@@Z

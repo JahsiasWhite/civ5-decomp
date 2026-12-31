@@ -1,0 +1,8 @@
+0x006b0580 ?SetCheckHelp_006b0580@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x0097ff70 ?g_szSetCheck_0097ff70@@3QBDB
+0x00980058 ?s_szFormat@?1??Push@?$HelpText_006b0580@P8ExposedType_006b0900@@AEX_N@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00980118 ?s_szName@?$TypeText_006b0580@X@@2QBDB
+0x00980120 ?s_szName@?$TypeText_006b0580@_N@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

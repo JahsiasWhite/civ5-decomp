@@ -1,0 +1,9 @@
+0x0085a490 ?DeletingDestructor@Object_0085a490@@QAEPAXI@Z
+0x00a1b844 ??_7NetEvent_0042afc0@@6B@
+0x00a1b5ac ??_7InterfaceA_0048b7f0@@6B@
+0x009ca87c ??_7Object_0084da20@@6B@
+0x009cb768 ??_7Object_00859f90@@6B@
+0x009cb740 ??_7Object_00859d20@@6B@
+0x009cb750 ??_7Object_00859d40@@6B@
+0x009cb784 ??_7Object_00859f70@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

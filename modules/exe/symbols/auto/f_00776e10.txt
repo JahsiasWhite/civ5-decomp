@@ -1,0 +1,6 @@
+0x00776e10 ?Print_00776e10@@YAXPBD@Z
+0x00874820 ?HasField20@FieldOwner_0090e840@@QBE_NXZ
+0x0077cf00 ?SendText@Connection_0077cf80@@QAE_NPBD@Z
+0x02c62ec8 ?g_pkRegistry_004933d0@@3PAVRegistry_004933d0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01893ba0 ?g_akPrintHandlers_01893ba0@@3PAUPrintHandler_01893ba0@@A

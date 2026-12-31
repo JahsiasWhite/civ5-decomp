@@ -1,0 +1,3 @@
+0x004a0f30 ?Write@Logger_004a0f30@@UAEXPBDH@Z
+0x00468360 ?GetLogFileMgr_0042f320@@YAPAVLogFileMgr_0042f320@@XZ
+0x0093f028 ??_C@_0BB@EDLDCLFG@Localization?4log?$AA@

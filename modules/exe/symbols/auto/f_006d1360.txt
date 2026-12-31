@@ -1,0 +1,13 @@
+0x006d1360 ?SendEvent_006d1360@@YGXHHPAVSource_007cea10@@H@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0047e450 ??1Stream_007d9840@@QAE@XZ
+0x006cd920 ?Destroy@Pairs_006d1360@@AAEXPAUStringPair_004cbc50@@0@Z
+0x007d3080 ?VirtualCall@Host_004976c0@@QAEXPBX@Z
+0x02c712e4 ?g_pHost_004976c0@@3PAUHost_004976c0@@A
+0x007cea10 ??0Event_007cea10@@QAE@HHPAVSource_007cea10@@H@Z
+0x007cea70 ??0Message_007cea70@@QAE@HFFPBVSource_007cea70@@H@Z
+0x007ce9b0 ??0Event_007ce9b0@@QAE@HHPAVSource_007ce9b0@@H@Z
+0x007cead0 ??0Event_007cead0@@QAE@HPAVSource_007cead0@@H@Z
+0x006d13e0 ?SendEvent_006d13e0@@YGXHFFPBVSource_007cea70@@H@Z
+0x006d1470 ?SendEvent_006d1470@@YGXHHPAVSource_007ce9b0@@H@Z
+0x006d14f0 ?SendEvent_006d14f0@@YGXHPAVSource_007cead0@@H@Z

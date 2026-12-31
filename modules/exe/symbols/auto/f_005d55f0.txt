@@ -1,0 +1,5 @@
+0x005d55f0 ?RegisterHandler_005d55f0@@YAXPAVTarget_005d55f0@@@Z
+0x005d2180 ?PostNetSession_005d2180@@YAXH@Z
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x01890308 ?g_auContextMasks_01890308@@3PAIA
+0x005d4d90 ?OnEvent_005d4d90@Target_005d5630@@QAEXH@Z

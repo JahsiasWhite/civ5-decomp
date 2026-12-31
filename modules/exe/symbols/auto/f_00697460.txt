@@ -1,0 +1,8 @@
+0x00697460 ?SetColorHelp_00697460@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x0097868c ?g_szSetColor_0097868c@@3QBDB
+0x00978770 ?s_szFormat@?1??Push@?$HelpText_00697460@P8ExposedType_006978d0@@AEXUFGXVector4@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00978830 ?s_szName@?$TypeText_00697460@X@@2QBDB
+0x00978848 ?s_szName@?$TypeText_00697460@UFGXVector4@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

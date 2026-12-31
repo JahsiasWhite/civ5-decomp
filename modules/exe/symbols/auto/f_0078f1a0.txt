@@ -1,0 +1,3 @@
+0x0078f1a0 ??0Playlist_0078fe30@@QAE@ABV0@@Z
+0x0066bc80 ??$_Ucopy@V?$_Vector_const_iterator@UElem_004a11d0@@V?$allocator@UElem_004a11d0@@@std@@@std@@@?$vector@UElem_004a11d0@@V?$allocator@UElem_004a11d0@@@std@@@std@@IAEPAUElem_004a11d0@@V?$_Vector_const_iterator@UElem_004a11d0@@V?$allocator@UElem_004a11d0@@@std@@@1@0PAU2@@Z
+0x0078e520 ?_Buy@?$vector@UElem_004a11d0@@V?$allocator@UElem_004a11d0@@@std@@@std@@IAE_NI@Z

@@ -1,0 +1,10 @@
+0x006e0a90 ?ProtectedBody_00410c40@@YAHPAUlua_State@@@Z
+0x0077c9d0 ?FindThreadKey_0077c9d0@@YAXPAUlua_State@@0@Z
+0x00986360 ?g_szArtInfo_00986360@@3QBDB
+0x00986368 ?g_szArtInfo_00986368@@3QBDB
+0x00889582 _lua_getfield
+0x0088952e _lua_gettop
+0x00889570 _lua_pushvalue
+0x00889528 _lua_setfield
+0x00889588 _lua_touserdata
+0x0088957c _lua_type

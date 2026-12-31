@@ -1,0 +1,17 @@
+0x00857960 ?AddModel@Asset_00857960@@QAEXPAUModel_00857960@@H@Z
+0x0084ef50 ?_Insert_n@?$vector@PAVElem_0084ef50@@V?$FSTL_Tagged_Allocator@PAVElem_0084ef50@@$0A@$0BL@$03@@@std@@IAEXV?$_Vector_const_iterator@PAVElem_0084ef50@@V?$FSTL_Tagged_Allocator@PAVElem_0084ef50@@$0A@$0BL@$03@@@2@IABQAVElem_0084ef50@@@Z
+0x004da4f0 ?_Xlen@?$vector@PAVElem_0084ef50@@V?$FSTL_Tagged_Allocator@PAVElem_0084ef50@@$0A@$0BL@$03@@@std@@KAXXZ
+0x00851b20 ?_Ufill@?$vector@PAVElem_0084ef50@@V?$FSTL_Tagged_Allocator@PAVElem_0084ef50@@$0A@$0BL@$03@@@std@@IAEPAPAVElem_0084ef50@@PAPAV3@IABQAV3@@Z
+0x00783030 ??$_Umove@PAPAVElem_0084ef50@@@?$vector@PAVElem_0084ef50@@V?$FSTL_Tagged_Allocator@PAVElem_0084ef50@@$0A@$0BL@$03@@@std@@IAEPAPAVElem_0084ef50@@PAPAV2@00@Z
+0x005cd0c0 ??$fill@PAPAVElem_0084ef50@@PAV1@@std@@YAXPAPAVElem_0084ef50@@0ABQAV1@@Z
+0x00782da0 ??$_Unchecked_move_backward@PAPAVElem_0084ef50@@PAPAV1@@stdext@@YAPAPAVElem_0084ef50@@PAPAV1@00@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00939800 __imp__memmove_s
+0x00854a60 ?GrowSize@Starts_00857960@@QAEXI@Z

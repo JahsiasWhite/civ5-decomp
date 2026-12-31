@@ -1,0 +1,8 @@
+0x0046fe80 ?GetSection_00496090@@YAPAVSection_00496090@@XZ
+0x0602806c ?g_uiMade_0046fe80@@3IA
+0x06028068 ?g_pkSection_0046fe80@@3PAVSection_00496090@@A
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00939308 __imp__InitializeCriticalSection@4
+0x0093967c __imp__malloc

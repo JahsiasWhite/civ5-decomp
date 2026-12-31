@@ -1,0 +1,10 @@
+0x00779920 ?Collect_00779920@@YAHPAUlua_State@@@Z
+0x02c62f24 ?g_iOpened_02c62f24@@3HA
+0x00779950 ?Close_00779950@@YAHPAUlua_State@@@Z
+0x00779970 ?Peek_00779970@@YAHPAUlua_State@@@Z
+0x007799d0 ?Receive_007799d0@@YAHPAUlua_State@@@Z
+0x00779a30 ?Send_00779a30@@YAHPAUlua_State@@@Z
+0x00889540 _lua_pushinteger
+0x0088961e _lua_pushlstring
+0x00889564 _lua_tolstring
+0x00889588 _lua_touserdata

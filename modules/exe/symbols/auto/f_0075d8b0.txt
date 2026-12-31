@@ -1,0 +1,4 @@
+0x0075d8b0 ?Lua_GetMapPlayers_0075d8b0@@YAHPAUlua_State@@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x0079ef40 ?Lua_Get21_0079ef40@@YAHPAX@Z
+0x0079ef90 ?Lua_Get20_0079ef90@@YAHPAX@Z

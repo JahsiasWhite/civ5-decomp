@@ -1,0 +1,17 @@
+0x006b57d0 ?RegisterSliderCallbackHelp_006b57d0@@YAHPAUlua_State@@@Z
+0x006b5830 ?GetValueHelp_006b5830@@YAHPAUlua_State@@@Z
+0x006b5880 ?SetValueHelp_006b5880@@YAHPAUlua_State@@@Z
+0x006b5cc0 ?SetAndCallHelp_006b5cc0@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x009815a0 ?g_szRegisterSliderCallback_009815a0@@3QBDB
+0x009815e8 ?g_szGetValue_009815e8@@3QBDB
+0x00981618 ?g_szSetValue_00981618@@3QBDB
+0x0098164c ?g_szSetAndCall_0098164c@@3QBDB
+0x00981730 ?s_szFormat@?1??Push@?$HelpText_006b57d0@P8ExposedType_006b5e10@@AEXULuaFunction@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00981800 ?s_szFormat@?1??Push@?$HelpText_006b57d0@P8ExposedType_006b5e10@@AEMXZ@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009818a0 ?s_szFormat@?1??Push@?$HelpText_006b57d0@P8ExposedType_006b5e10@@AEXM@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00981960 ?s_szName@?$TypeText_006b57d0@X@@2QBDB
+0x00981968 ?s_szName@?$TypeText_006b57d0@M@@2QBDB
+0x00981970 ?s_szName@?$TypeText_006b57d0@ULuaFunction@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB

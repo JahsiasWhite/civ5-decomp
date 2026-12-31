@@ -1,0 +1,10 @@
+0x004bb370 ?OnResetCamera@Viewer_004bf750@@QAEXHH@Z
+0x005893f0 ?Reset@StateBlock_005eea30@@QAEXXZ
+0x0058cbc0 ?ApplyAll@Owner_0058cbc0@@QAEXXZ
+0x00c2dd2b ?g_bColorKey_00c2dd2b@@3_NA
+0x004bb610 ?OnQuit@Viewer_004bf750@@QAEXHH@Z
+0x004bb730 ?OnToggleColorKey@Viewer_004bf750@@QAEXHH@Z
+0x004bb750 ?OnLoadColorKey@Viewer_004bf750@@QAEXHH@Z
+0x00c27d00 ?g_kObject_00c27d00@@3VView_0058b130@@A
+0x00c2e140 ?g_kTextures_0057f100@@3VTextures_0057f100@@A
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

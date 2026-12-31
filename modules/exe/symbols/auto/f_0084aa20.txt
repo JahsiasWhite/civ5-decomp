@@ -1,0 +1,7 @@
+0x0084aa20 ?GetMatrices@Camera_0084aa20@@QAEXPAUD3DXMATRIX_0084acd0@@0@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e766 _D3DXMatrixInverse@12
+0x0080e76c _D3DXMatrixTranslation@16
+0x0080e7cc _D3DXMatrixPerspectiveFovRH@20
+0x0084ac70 ?Move@Camera_0084aa20@@QAEXMMM@Z
+0x009542e0 __real@3f91df46a2529d39

@@ -1,0 +1,12 @@
+0x006b9a20 ?SetForceIME@TextControl@@QAEX_N@Z
+0x004d85d0 ?GetFont@Fonts_004d85d0@@QAEPAVSurface_004d7fa0@@H@Z
+0x00560640 ?GetMember@MemberGetter_006d0c40@@QBEHXZ
+0x00685c30 ?GetFont_00685c30@UIManager@@QAEPAVFont_0067dc80@@PBD@Z
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x006be3a0 ?Layout@Panel_006be3a0@@QAEXXZ
+0x006be550 ?SetSource@Control_006be550@@QAEXPAVMemberGetter_006d0c40@@@Z
+0x006b9aa0 ?SetForceNonIME@TextControl@@QAEX_N@Z
+0x006be450 ?SetColor@TextControl@@QAEXUVector4@@H@Z
+0x006be510 ?SetWrapWidth@TextControl@@QAEXH@Z
+0x006be530 ?SetTruncateWidth@TextControl@@QAEXH@Z
+0x006bebd0 ?SetFontByName@TextControl@@QAEXPBD@Z

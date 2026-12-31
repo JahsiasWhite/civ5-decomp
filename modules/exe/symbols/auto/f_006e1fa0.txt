@@ -1,0 +1,13 @@
+0x006e1fa0 ?lAddWonders_006e1fa0@@YAHPAUlua_State@@@Z
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x00a344a8 ?g_kNames_00a344a8@@3VActivities_004fed30@@A
+0x00b75d44 ?g_pWonders_00b75d44@@3PAUWonderArt_006e1fa0@@A
+0x00b75d48 ?g_uiWonders_00b75d48@@3IA
+0x0098650c ?g_szArtInfo_0098650c@@3QBDB
+0x00986514 ?g_szType_00986514@@3QBDB
+0x0098651c ?g_szWonders_0098651c@@3QBDB
+0x00889534 _lua_createtable
+0x00889582 _lua_getfield
+0x0088951c _lua_pushstring
+0x00889522 _lua_rawseti
+0x00889528 _lua_setfield

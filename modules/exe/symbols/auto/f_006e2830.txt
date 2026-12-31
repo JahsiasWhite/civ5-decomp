@@ -1,0 +1,14 @@
+0x006e2830 ?FindEvent_006e2830@@YAHPAUlua_State@@HPAPBDH@Z
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ
+0x0086ad10 ??0LuaRef_00904f40@@QAE@PAUlua_State@@H@Z
+0x00794dc0 ?SetScript@Automation_007942b0@@QAEXHPBD@Z
+0x00794e60 ?SetFunction@Automation_007942b0@@QAEXHULuaRef_00904ea0@@@Z
+0x02c635b0 ?g_pAutomation_02c635b0@@3PAVAutomation_00794f60@@A
+0x00b2498c ?g_aszEvents_00b2498c@@3PAPBDA
+0x006e28b0 ?Lua_AutoSetEventScript_0075eb40@@YAHPAUlua_State@@@Z
+0x006e2950 ?Lua_AutoSetEventFunction_004a8d60@@YAHPAUlua_State@@@Z
+0x0093982c __imp___stricmp
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring
+0x0088957c _lua_type

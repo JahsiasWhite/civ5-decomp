@@ -1,0 +1,16 @@
+0x00763460 ?l_ToCurrency_0043d290@@YAHPAUlua_State@@@Z
+0x00763580 ?l_ToPercent_005f7640@@YAHPAUlua_State@@@Z
+0x00763600 ?l_ToRomanNumeral_0064c650@@YAHPAUlua_State@@@Z
+0x00763680 ?l_ToSpellout_006c4110@@YAHPAUlua_State@@@Z
+0x00763700 ?l_ToOrdinal_0075a020@@YAHPAUlua_State@@@Z
+0x00939164 __imp_??0String@Localization@@QAE@PBDI@Z
+0x0093914c __imp_??1String@Localization@@UAE@XZ
+0x00939168 __imp_?PushArgument@String@Localization@@QAE_NN@Z
+0x00939178 __imp_?toUTF8@String@Localization@@QAEPBDAAIH@Z
+0x0088961e _lua_pushlstring
+0x00889552 _lua_tonumber
+0x0099970c ??_C@_0O@KKABFOMC@?$HL1?3?5currency?$HN?$AA@
+0x00999730 ??_C@_0N@HJNPHOLP@?$HL1?3?5percent?$HN?$AA@
+0x00999740 ??_C@_0L@DEJGOEDO@?$HL1?3?5roman?$HN?$AA@
+0x0099974c ??_C@_0O@OBGCKGKM@?$HL1?3?5spellout?$HN?$AA@
+0x0099975c ??_C@_0N@OEMLJCDA@?$HL1?3?5ordinal?$HN?$AA@

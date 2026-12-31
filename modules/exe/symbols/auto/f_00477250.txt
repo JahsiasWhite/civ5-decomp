@@ -1,0 +1,9 @@
+0x00477250 ?Run_00477250@Thread_004770e0@@SAKPAX@Z
+0x00939440 __imp__SuspendThread@4
+0x00b4884c ?g_kCurrentThread_00b4884c@@3UThreadLocal_00b4884c@@A
+0x004770e0 ?Finish@Thread_004770e0@@QAEXXZ
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00939410 __imp__Sleep@4
+0x00939260 __imp__TlsSetValue@8
+0x00939258 __imp__WaitForSingleObject@8

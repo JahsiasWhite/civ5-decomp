@@ -1,0 +1,1 @@
+0x00823630 ?ComparePointers_00823630@@YAHPBX0@Z

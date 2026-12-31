@@ -1,0 +1,2 @@
+0x007880f0 ?OnEvent_007880f0@HandlerSet_0078cbb0@@QAEXH@Z
+0x00786150 ?PlayCity@Ambience_00786150@@QAEXXZ

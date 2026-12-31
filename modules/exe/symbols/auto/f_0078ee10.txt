@@ -1,0 +1,3 @@
+0x0078ee10 ?ShareWithTeam@Records_0078e6f0@@QAEXPBUEvent_0078ee10@@@Z
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x0078e6f0 ?Share@Records_0078e6f0@@QAEXHH@Z

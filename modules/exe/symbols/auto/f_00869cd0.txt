@@ -1,0 +1,8 @@
+0x00869cd0 ?FreeScratch_00869cd0@@YGXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00869f60 ?Add@ListWriter_00869f60@@QAEXPBD@Z
+0x00939604 __imp__sprintf_s
+0x009cd788 ?g_szText_009cd788@@3QBDB
+0x009cd78c ??_C@_04HDOCAJNK@?$CFs?$CFs?$AA@
+0x00b32868 ?g_lOwner_0086a0d0@@3JA
+0x05dfb990 ?g_acScratch_0086a0d0@@3PADA

@@ -1,0 +1,4 @@
+0x0077cc10 ?Add@Report_0077cc10@@QAEXPBD@Z
+0x009a29c0 ?g_szFormat_009a29c0@@3QBDB
+0x009a29c8 ?g_szNewLine_009a29c8@@3QBDB
+0x00939604 __imp__sprintf_s

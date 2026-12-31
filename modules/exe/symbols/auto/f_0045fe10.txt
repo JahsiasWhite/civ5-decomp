@@ -1,0 +1,3 @@
+0x0045fe10 ?Assign_0045fe10@String_0040a570@@QAEXPBDH@Z
+0x00460580 ?Reserve@String_0040a570@@QAEXH@Z
+0x00939694 __imp__memmove

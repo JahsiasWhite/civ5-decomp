@@ -1,0 +1,4 @@
+0x007fcdc0 ?GetProperty_007fcdc0@@YAXPBUStream_007fcdc0@@HPAX@Z
+0x007fd7a0 ?GetByteField_00897710@@YAHPBUHost_00897710@@@Z
+0x007fd7f0 ?GetCategory_007fd7f0@@YAHPAUClassifiedObject_007fd7f0@@@Z
+0x00889ed0 __ftol2_sse

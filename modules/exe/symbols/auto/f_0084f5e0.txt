@@ -1,0 +1,7 @@
+0x0084f5e0 ?GetType_FGrannyStateMachineVariableContext@@YAAAUTypeHandle_0084f5e0@@XZ
+0x05df480c ?$S1@?1??GetType_FGrannyStateMachineVariableContext@@YAAAUTypeHandle_0084f5e0@@XZ@4IA
+0x05df47f8 ?s_info@?1??GetType_FGrannyStateMachineVariableContext@@YAAAUTypeHandle_0084f5e0@@XZ@4UTypeInfo_0084f5e0@@A
+0x05df47f4 ?s_handle@?1??GetType_FGrannyStateMachineVariableContext@@YAAAUTypeHandle_0084f5e0@@XZ@4U2@A
+0x00480f10 ??0TypeLink_0084f5e0@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0084f5e0@@QAE@PAUTypeInfo_0084f5e0@@@Z
+0x009ca914 ??_C@_0CD@EPLODPJD@FGrannyStateMachineVariableConte@

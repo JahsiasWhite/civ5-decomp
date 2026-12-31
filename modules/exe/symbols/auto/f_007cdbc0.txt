@@ -1,0 +1,7 @@
+0x007cdbc0 ?ReadFrom@Message_007cdbc0@@QAEXPAUStream_0082bde0@@@Z
+0x00478ec0 ?ReadString_00478ec0@Stream_0082bde0@@QAEXAAUString_007c5510@@@Z
+0x00478e80 ?CallSlot@Class_0082b800@@QAEXPAX@Z
+0x004a4d30 ?ReadIntOp_006d7db0@@YAAAUStream_0082bde0@@AAU1@AAH@Z
+0x0047dce0 ?TransferGuid_0047dce0@@YAAAVStream_0047dce0@@AAV1@AAUGuid_0047dce0@@@Z
+0x007cc1d0 ?ReadIds_007cc1d0@@YAXAAVStream_004795d0@@AAV?$list@UListItem_005cd6b0@@V?$allocator@UListItem_005cd6b0@@@std@@@std@@@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z

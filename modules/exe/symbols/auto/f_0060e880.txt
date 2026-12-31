@@ -1,0 +1,4 @@
+0x0060e880 ?OnEvent_0060e880@HandlerSet_004c9110@@QAEXH@Z
+0x0060e6f0 ?Reset@Map_004c0b50@@QAEXABUHexVector_004c0190@@@Z
+0x00514390 ?Free@Pool_0059b890@@QAEXI@Z
+0x00b9bb90 ?g_kObject_00b9bb90@@3VPool_005208d0@@A

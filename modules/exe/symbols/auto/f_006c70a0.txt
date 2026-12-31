@@ -1,0 +1,11 @@
+0x006c70a0 ?CallHook@CvEngineScriptSystemImpl@@UAE_NPBDPAVICvEngineScriptSystemArgs1@@AA_N@Z
+0x006c70d0 ?CallAccumulator@CvEngineScriptSystemImpl@@UAE_NPBDPAVICvEngineScriptSystemArgs1@@AAH@Z
+0x006c7100 ?CallAccumulator@CvEngineScriptSystemImpl@@UAE_NPBDPAVICvEngineScriptSystemArgs1@@AAM@Z
+0x006c7130 ?CallTestAll@CvEngineScriptSystemImpl@@UAE_NPBDPAVICvEngineScriptSystemArgs1@@AA_N@Z
+0x006c7160 ?CallTestAny@CvEngineScriptSystemImpl@@UAE_NPBDPAVICvEngineScriptSystemArgs1@@AA_N@Z
+0x00759580 ?Call_00759580@@YA_NPAX0HPA_N@Z
+0x007595e0 ?Accumulate_007595e0@@YA_NPAUlua_State@@HHPAH@Z
+0x00759630 ?Accumulate_00759630@@YA_NPAX0HPAM@Z
+0x00759690 ?TestAll_00759690@@YA_NPAX0HPA_N@Z
+0x007596e0 ?TestAny_007596e0@@YA_NPAX0HPA_N@Z
+0x02c62ec8 ?g_pkRegistry_004933d0@@3PAVRegistry_004933d0@@A

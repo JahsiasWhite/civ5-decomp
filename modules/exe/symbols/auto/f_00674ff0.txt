@@ -1,0 +1,12 @@
+0x00674ff0 ?WorldToScreen_00674ff0@@YA?AUVec4_004c65e0@@U1@@Z
+0x005105a0 ?Project@Projector_004c65e0@@QAE?AUVec4_004c65e0@@ABU2@@Z
+0x00c16574 ?g_iUnk_004c5090@@3HA
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x00b21868 ?g_akCorners_00b21868@@3QBUVec4_004c65e0@@B
+0x00675030 ?CornerToScreen_00675030@@YA?AUVec4_004c65e0@@U1@H@Z
+0x00675d90 ?ToGridFromHex_00675d90@@YAHPAUlua_State@@@Z
+0x00675e70 ?ToHexFromGrid_00675e70@@YA?AUFGXInt2@@U1@@Z
+0x00889540 _lua_pushinteger
+0x0088954c _lua_tointeger

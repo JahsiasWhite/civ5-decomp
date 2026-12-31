@@ -1,0 +1,2 @@
+0x004d6890 ?Delete@Object_004d6890@@QAEXXZ
+0x004d68a0 ?Free@Buffer_004d68a0@@QAEXXZ

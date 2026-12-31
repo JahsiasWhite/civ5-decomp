@@ -1,0 +1,11 @@
+0x00695920 ??_9VCallSlotcc@@$BMM@AE
+0x00699860 ??_9VCallSlot9c@@$BJM@AE
+0x00699870 ??_9VCallSlotac@@$BKM@AE
+0x00699880 ??_9VCallSlota0@@$BKA@AE
+0x00699890 ??_9VCallSlotb0@@$BLA@AE
+0x006998c0 ??_9VCallSlota4@@$BKE@AE
+0x006998d0 ??_9VCallSlotb4@@$BLE@AE
+0x006998e0 ??_9VCallSlot98@@$BJI@AE
+0x006998f0 ??_9VCallSlota8@@$BKI@AE
+0x006a0600 ??_9VCallSlot68@@$BGI@AE
+0x006adaa0 ??_9VCallSlot88@@$BII@AE

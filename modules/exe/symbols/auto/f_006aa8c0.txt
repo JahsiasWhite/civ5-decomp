@@ -1,0 +1,3 @@
+0x006aa8c0 ?SetColorVal@LineControl@@QAEXMMMM@Z
+0x006ab560 ?SetWidth@LineControl@@QAEXM@Z
+0x006aaf10 ?UpdateLine_006aaf10@LineControl@@QAEXXZ

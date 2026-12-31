@@ -1,0 +1,15 @@
+0x0067c3d0 ?GetTypeControlTableHelp_0067c3d0@@YAHPAUlua_State@@@Z
+0x0067c710 ?SetToolTipStringHelp_0067c710@@YAHPAUlua_State@@@Z
+0x0067c790 ?SetToolTipTypeHelp_0067c790@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x00971198 ?g_szSetToolTipString_00971198@@3QBDB
+0x00971238 ?g_szSetToolTipType_00971238@@3QBDB
+0x0097127c ?g_szGetTypeControlTable_0097127c@@3QBDB
+0x00971368 ?s_szFormat@?1??Push@?$HelpText_0067c3d0@P8ExposedType_0067bde0@@AEXPBD@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x00971528 ?s_szFormat@?1??Push@?$HelpText_0067c3d0@P8ExposedType_0067bde0@@AEXPBDULuaTable@@@Z@@SAHPAUlua_State@@PBD@Z@4QBDB
+0x009717b8 ?s_szName@?$TypeText_0067c3d0@X@@2QBDB
+0x009717c0 ?s_szName@?$TypeText_0067c3d0@PBD@@2QBDB
+0x009717cc ?s_szName@?$TypeText_0067c3d0@ULuaTable@@@@2QBDB
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x00a15fc4 ??_C@_01NBENCBCI@?$CK?$AA@

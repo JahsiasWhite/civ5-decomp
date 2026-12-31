@@ -1,0 +1,4 @@
+0x00928960 ??__Eg_kRandom_00b562b8@@YAXXZ
+0x00b562b8 ?g_kRandom_00b562b8@@3VRandom_00928960@@A
+0x00a1be30 __real@3df0000301109066
+0x00939408 __imp__GetTickCount@0

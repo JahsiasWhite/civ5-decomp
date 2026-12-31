@@ -1,0 +1,3 @@
+0x00464600 ?GetExtraOwner_00464600@@YAPAUUnk_0046f570@@I@Z
+0x060274dc ?g_pExtraOwners_060274dc@@3PAV?$vector@PAUUnk_0046f570@@V?$allocator@PAUUnk_0046f570@@@std@@@std@@A
+0x00464910 ?_Xran@?$vector@PAUUnk_0046f570@@V?$allocator@PAUUnk_0046f570@@@std@@@std@@KAXXZ

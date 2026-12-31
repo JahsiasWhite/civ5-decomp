@@ -1,0 +1,5 @@
+0x0075b040 ?Lua_DoFinalizePlayerDeal_0075b040@@YAHPAUlua_State@@@Z
+0x00668160 ?SendDeal@Interface_0075b040@@QAEXHH_N@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00889546 _lua_toboolean
+0x0088954c _lua_tointeger

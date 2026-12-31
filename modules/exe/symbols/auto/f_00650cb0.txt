@@ -1,0 +1,4 @@
+0x00650cb0 ?IsWaiting@StateMachine_00650cb0@@QBE_NXZ
+0x00650e10 ?IsReady@StateMachine_00650cb0@@QBE_NXZ
+0x00650cf0 ?Set@Values_00650cb0@@QAEXHM@Z
+0x00650d10 ?Get@Values_00650cb0@@QBEMH@Z

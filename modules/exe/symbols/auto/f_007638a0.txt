@@ -1,0 +1,4 @@
+0x007638a0 ?l_IsUTF8_004d8e90@@YAHPAUlua_State@@@Z
+0x00999a10 ?g_aucUtf8TrailingBytes_00999a10@@3QBEB
+0x0088953a _lua_pushboolean
+0x00889564 _lua_tolstring

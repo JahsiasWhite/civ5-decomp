@@ -1,0 +1,9 @@
+0x007715d0 ?l_NormalizePath_0045eaa0@@YAHPAUlua_State@@@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x00476b30 ?Release@TempHeap@@QAEXH@Z
+0x06027810 ?g_kTempHeap_00459e00@@3VTempHeap@@A
+0x004d6670 ?GetBackslashChar_004d6670@@YADXZ
+0x004d66b0 ?ReplacePathSeparators_004d66b0@@YA_NPADID@Z
+0x009396a4 __imp__memcpy_s
+0x008895fa _luaL_checklstring
+0x0088961e _lua_pushlstring

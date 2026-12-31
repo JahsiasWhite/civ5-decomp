@@ -1,0 +1,7 @@
+0x0086be60 ?TypeInfoHelp_0086be60@@YAHPAUlua_State@@@Z
+0x0086beb0 ?IsNullHelp_0086beb0@@YAHPAUlua_State@@@Z
+0x0088951c _lua_pushstring
+0x00939604 __imp__sprintf_s
+0x009ce1a4 ?g_szPlainFormat_009ce1a4@@3QBDB
+0x009ce380 ?g_szTypeInfo_009ce380@@3QBDB
+0x009ce400 ?g_szIsNull_009ce400@@3QBDB

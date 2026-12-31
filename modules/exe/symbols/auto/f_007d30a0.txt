@@ -1,0 +1,2 @@
+0x007d30a0 ?Run@Object_007d30a0@@QAEXH@Z
+0x00422f10 ?Init@Class_007da6f0@@QAEXH@Z

@@ -1,0 +1,3 @@
+0x0079ab40 ?OnEvent@Layers_0079aaf0@@QAEXH@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x0079aaf0 ?Save@Layers_0079aaf0@@QAEXXZ

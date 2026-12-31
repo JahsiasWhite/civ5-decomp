@@ -1,0 +1,5 @@
+0x007d1890 ?CountPlayers_007d1890@@YAHXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x007d30f0 ?IsSlotReady@Host_005e88c0@@QAEHH@Z
+0x02c712e4 ?g_pHost_004976c0@@3PAUHost_004976c0@@A

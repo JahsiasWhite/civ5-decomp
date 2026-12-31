@@ -1,0 +1,4 @@
+0x007c04a0 ?NewMessage_007c04a0@@YAPAVMessage_007c04a0@@XZ
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x009c00b4 ??_7Message_007c04a0@@6B@

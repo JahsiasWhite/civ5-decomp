@@ -1,0 +1,5 @@
+0x0078fbb0 ?Register@Sounds_0078fbb0@@QAEIPBD@Z
+0x00625db0 ?CheckPathMacros@AssetPaths_00625db0@@QAE_NPBDPAI@Z
+0x02bf5140 ?g_kPaths_0064ab90@@3VPaths_0064ab90@@A
+0x0086d2f0 ?HashName_0086d2f0@@YAHPBD@Z
+0x00481750 ?Add@Names_0064ab90@@QAEXIPBD@Z

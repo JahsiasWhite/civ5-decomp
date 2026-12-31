@@ -1,0 +1,13 @@
+0x005cc490 ?OnShowWater@Terrain_005cc490@@QAEXPBX@Z
+0x01891500 ?g_uiLayers_005d6cd0@@3IA
+0x005cc4a0 ?OnHideWater@Terrain_005cc490@@QAEXPBX@Z
+0x005cc4b0 ?OnFreeze@Terrain_005cc490@@QAEXPBX@Z
+0x005cc4c0 ?OnThaw@Terrain_005cc490@@QAEXPBX@Z
+0x005cc4d0 ?OnClearParts@Terrain_005cc490@@QAEXPBX@Z
+0x005cc500 ?OnSetFlag@Terrain_005cc490@@QAEXPB_N@Z
+0x005cc530 ?OnWaves@Terrain_005cc490@@QAEXPBUWavesMessage_005cc530@@@Z
+0x005d5860 ?ShowAllLayers_005d5860@@YAXXZ
+0x005d5870 ?HideAllLayers_005d5870@@YAXXZ
+0x005d5880 ?ShowLayerA_005d5880@@YAXXZ
+0x005d58a0 ?ShowLayerB_005d58a0@@YAXXZ
+0x005d58c0 ?ShowLayerC_005d58c0@@YAXXZ

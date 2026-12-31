@@ -1,0 +1,5 @@
+0x00617cc0 ?OnEvent_00617cc0@HandlerSet_00620b60@@QAEXH@Z
+0x00616a60 ?Add@Registry_0075f080@@QAEXPBDABUElem_00616820@@@Z
+0x00a33f80 ?g_kFormations_00617cc0@@3VRegistry_0075f080@@A
+0x00a33fb4 ?g_iValue_00a33fb4@@3HA
+0x00617f20 ?OnEvent_00617f20@HandlerSet_00620b60@@QAEXH@Z

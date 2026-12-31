@@ -1,0 +1,4 @@
+0x005c0d40 ?OnMarker@Drawer_005c0d40@@QAEXPBUMessage_005c0d40@@@Z
+0x005105a0 ?Project@Projector_004c0a50@@QAEPAUVec2_005105a0@@PAU2@PBUVec3_005105a0@@@Z
+0x00850e90 ?HasEntries@Lists_008eb230@@QBE_NXZ
+0x0080e76c _D3DXMatrixTranslation@16

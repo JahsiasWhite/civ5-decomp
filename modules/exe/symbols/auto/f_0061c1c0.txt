@@ -1,0 +1,9 @@
+0x0061c1c0 ?LuaGetUnitSimHandle_0061c1c0@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x00968648 ?g_szNeedsTwoArguments_00968648@@3QBDB
+0x009684a4 ?g_szGetUnitSimHandle_009684a4@@3QBDB
+0x00619a80 ?FindEntry@HandlerSet_00620b60@@QAE?AUIter_00619a80@@HH@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x0088952e _lua_gettop
+0x00889558 _lua_pushnumber
+0x0088954c _lua_tointeger

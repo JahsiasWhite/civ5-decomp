@@ -1,0 +1,8 @@
+0x004d8760 ?OnDeviceReset_004d8760@Owner_004d8800@@QAEXH@Z
+0x004d7fa0 ?Release@Surface_004d7fa0@@QAEXXZ
+0x004d8210 ?Create@Surface_004d7fa0@@QAEXPB_WHH@Z
+0x004d8920 ?OnInterface_004d8920@Owner_004d8800@@QAEXPBH@Z
+0x004d8800 ?Clear@Owner_004d8800@@QAEXXZ
+0x009393f0 __imp__OutputDebugStringA@4
+0x00950590 ??_C@_0BP@JBDFALJP@FGXIMEFontManager?3?5update?5UI?4?6?$AA@
+0x0095056c ??_C@_0CC@HFKHDHIM@FGXIMEFontManager?3?5device?5reset?4@

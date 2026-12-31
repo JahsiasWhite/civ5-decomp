@@ -1,0 +1,7 @@
+0x00783940 ?ReloadAll_00783940@AudioManager_00783720@@QAE_NPBD@Z
+0x0086faa0 ?PrepareReload@Engine_00841ca0@@QAEXPBD@Z
+0x0086bfb0 ?SetVolume@Sound_009061e0@@QAEXM@Z
+0x0086c000 ?SetPitch@Sound_00906230@@QAEXM@Z
+0x0086c590 ?SetFloat_0086c590@Unk_0086c590@@QAEXM@Z
+0x00872f10 ?Resume@Manager_00872f10@@QAEX_N@Z
+0x007834d0 ?LoadExtraContentScripts@AudioManager_00783720@@QAEXXZ

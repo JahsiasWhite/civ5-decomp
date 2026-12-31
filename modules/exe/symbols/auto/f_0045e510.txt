@@ -1,0 +1,2 @@
+0x0045e510 ?Append@String_00621d80@@QAEXPBD@Z
+0x00460580 ?SetLength@String_00621d80@@IAEXI@Z

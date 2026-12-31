@@ -1,0 +1,16 @@
+0x004d61f0 ?Load_004d61f0@Dialog_004d6130@@QAEXXZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUUnkHandle_0066a390@@XZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x005cc5b0 ?c_str@Path_004b2050@@QAEPB_WXZ
+0x004d6b90 ?GetUtf8Path@Path_004b2050@@QAEPBDXZ
+0x007c5d30 ??0Event_007c5d30@@QAE@XZ
+0x007c5d80 ??1Event_007c5d80@@UAE@XZ
+0x007ce000 ??0Settings_004adc70@@QAE@H@Z
+0x004adc70 ??1Settings_004adc70@@UAE@XZ
+0x007d79a0 ?Prepare@Host_004976c0@@QAEHH@Z
+0x007d3080 ?VirtualCall@Host_005e88c0@@QAEXH@Z
+0x007d4940 ?Start@Starter_007d4940@@QAEXXZ
+0x02c712e4 ?g_pHost_004976c0@@3PAVHost_004976c0@@A
+0x00a13f97 ?g_szText_00a13f97@@3QBDB
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ

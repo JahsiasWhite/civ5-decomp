@@ -1,0 +1,15 @@
+0x00425400 ?DeletingDestructor@NetStreamMessage_00425400@@QAEPAXI@Z
+0x00a1b438 ??_7MemoryStream_00422ff0@@6B@
+0x00a1a928 ??_7Stream_00422ff0@@6B@
+0x00a175dc ??_7NetEventBase_00424010@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x060275d0 ?g_strVersion_060275d0@@3UText_00427430@@A
+0x00478d30 ?ProcessItem_00478ec0@@YGXPAUItem_00478ec0@@H@Z
+0x00427430 ?Describe@NetRegister_00427430@@QAEHPADH@Z
+0x004276a0 ?ReadFrom@NetRegister_00427430@@QAEXPAUStream_0082bde0@@@Z
+0x0043c9c0 ?GetSocket@Session_00435db0@@QAEHXZ
+0x00435e00 ?Handle@NetSocketMessage_00435e00@@UAEXPAVSession_00435db0@@@Z
+0x00939678 __imp__free
+0x00939824 __imp__sprintf
+0x00a17828 ??_C@_0DB@NHCPCGIB@NetRegister?5?3?5Version?$DN?$CFs?0?5My?5Ver@

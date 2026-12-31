@@ -1,0 +1,4 @@
+0x006abe20 ?SetShadowColor@MeterControl@@QAEXUVector4@@@Z
+0x006ac440 ?UpdateRotations@Sweep_006ac440@@QAEXXZ
+0x006ac800 ?SetPercent@MeterControl@@QAEXM@Z
+0x006ac830 ?SetShadowPercent@MeterControl@@QAEXM@Z
