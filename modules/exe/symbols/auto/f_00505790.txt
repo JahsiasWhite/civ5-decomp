@@ -1,0 +1,6 @@
+0x00505790 ?UpdateInner@Screen_005066b0@@AAEXXZ
+0x00502150 ?Close@View_00502150@@QAEXXZ
+0x005031d0 ?UnLink@?$FCustomList_Core@U?$MultiListNodePolicy@UItem_005031d0@@@@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005031d0@@@@$0A@@@V?$FCustomList_Tail_Pointer@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005031d0@@@@$0A@@@@@@@IAEXII@Z
+0x0085b020 ??1Elem_00878340@@QAE@XZ
+0x005038f0 ?SetCounts@Overlay_00502bf0@@QAEXII@Z
+0x005032f0 ?Erase@PooledList_005032f0@@QAEXII@Z

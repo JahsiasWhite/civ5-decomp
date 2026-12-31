@@ -1,0 +1,4 @@
+0x005fd0e0 ?GetEdges_005fd0e0@World_005fe770@@QAEEABUHexVector_004c0190@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x005fae90 ?At@CellGrid_005fae90@@QAEAAUCell_005fae90@@UCoord_004b68e0@@@Z
+0x00b20ac8 ?g_akNeighbours_00b20ac8@@3PAUHexVector_004c0190@@A

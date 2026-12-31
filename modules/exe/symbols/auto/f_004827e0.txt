@@ -1,0 +1,6 @@
+0x004827e0 ??0LockedFile_004827e0@@QAE@XZ
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z
+0x00444310 ??1FFileIO@@UAE@XZ
+0x00a1a3b4 ??_7FFileIO@@6B@
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x00939308 __imp__InitializeCriticalSection@4

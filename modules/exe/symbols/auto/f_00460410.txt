@@ -1,0 +1,4 @@
+0x00460410 ?Unscramble_00460410@@YGXPAVString_0046af00@@@Z
+0x004603a0 ?NextScaled@Random_00460410@@QAEII@Z
+0x0045f410 ?Delete@String_0045f480@@QAEHHH@Z
+0x00b48820 ?g_iPrintable_00460410@@3HA

@@ -1,0 +1,5 @@
+0x0047e450 ??1MemoryStream_0047e450@@UAE@XZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x00a1b438 ??_7MemoryStream_0047e450@@6B@
+0x00a1a928 ??_7Stream_0047e450@@6B@

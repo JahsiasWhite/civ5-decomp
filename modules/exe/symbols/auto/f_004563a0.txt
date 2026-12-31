@@ -1,0 +1,7 @@
+0x004563a0 ??0Shader_004563a0@@QAE@XZ
+0x0082caf0 ?Create@Device_007e16f0@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_004563a0@@3PAVDevice_007e16f0@@A
+0x05f03110 ?g_pkEditorConstants_05f03110@@3PBUResource_007e64b0@@B
+0x00823150 ?FindState@Device_007e16f0@@QAEHHH@Z
+0x04daec48 ?g_akStates_004563a0@@3QBUResource_004563a0@@B
+0x009fa748 ??_C@_0BC@LCNOLHDL@MapEditorUIShader?$AA@

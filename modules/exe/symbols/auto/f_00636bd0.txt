@@ -1,0 +1,5 @@
+0x00636bd0 ?UpdateItems@Object_00636cc0@@QAEXXZ
+0x004c03f0 ?ToHex@MapGrid_00636bd0@@QBE?AUHex_00636bd0@@UCell_00636bd0@@@Z
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@QAE?AUHandle_00619bb0@@HH@Z
+0x006357c0 ?MakePlacement@Placer_00636bd0@@QAE?AUPlacement_00636bd0@@HHABUHex_00636bd0@@@Z
+0x00c166e0 ?g_kMap_00636bd0@@3UMapGrid_00636bd0@@A
