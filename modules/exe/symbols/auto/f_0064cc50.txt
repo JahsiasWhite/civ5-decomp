@@ -1,0 +1,2 @@
+0x0064cc50 ?Construct@Factory_0096b078@@QAEPAVObject_008626c0@@PAX@Z
+0x008626c0 ??0Object_008626c0@@QAE@XZ

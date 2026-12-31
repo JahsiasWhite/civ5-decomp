@@ -1,0 +1,2 @@
+0x0064c980 ?MakeObjectAt@Factory_0064c950@@UAEPAVObject_0064df30@@PAX@Z
+0x0064dd40 ??0Object_0064df30@@QAE@XZ

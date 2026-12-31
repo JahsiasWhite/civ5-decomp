@@ -1,0 +1,3 @@
+0x00406100 ??1invalid_argument_00406100@@UAE@XZ
+0x00401b70 ??1LogicError_00401b70@@UAE@XZ
+0x00a14234 ??_7invalid_argument_00406100@@6B@

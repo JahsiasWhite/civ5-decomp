@@ -1,0 +1,1 @@
+0x0064cad0 ?GetObjectSize@Vtbl_0096b014@@UAEIXZ

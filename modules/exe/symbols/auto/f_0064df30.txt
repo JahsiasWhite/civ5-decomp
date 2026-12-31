@@ -1,0 +1,14 @@
+0x0064df30 ?GetType@Object_0064df30@@WCM@AEAAUTypeHandle_0064dde0@@XZ
+0x0064dee0 ?GetType@Object_0064df30@@UAEAAUTypeHandle_0064dde0@@XZ
+0x0064dde0 ?GetType_cvSoundStopTrigger@@YAAAUTypeHandle_0064dde0@@XZ
+0x0064dd90 ??_GObject_0064df30@@UAEPAXI@Z
+0x0064dd40 ??0Object_0064df30@@QAE@XZ
+0x0084d310 ??0Base_0064df30@@QAE@XZ
+0x00863120 ??1Base_0064df30@@UAE@XZ
+0x0045e060 ??3Base_0064df30@@SAXPAX@Z
+0x0096b908 ??_7Object_0064df30@@6BInterfaceA_0064df30@@@
+0x0096b8fc ??_7Object_0064df30@@6BInterfaceB_0064df30@@@
+0x0096b8e4 ??_7Object_0064df30@@6BInterfaceC_0064df30@@@
+0x0096b8d0 ??_7Object_0064df30@@6BInterfaceD_0064df30@@@
+0x0096b8ac ??_7Object_0064df30@@6BInterfaceE_0064df30@@@
+0x0096b89c ??_7Object_0064df30@@6BInterfaceF_0064df30@@@
