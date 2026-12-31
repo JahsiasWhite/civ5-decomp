@@ -188,6 +188,12 @@ def _branch_imm(ins):
     return None
 
 
+def _in_relocated(ins, relocs_t):
+    """Whether an instruction overlaps a base-relocated dword. No relative branch does: such
+    a "branch" is a switch table read as code."""
+    return any(va in relocs_t for va in range(ins.address - 3, ins.address + ins.size))
+
+
 def _disasm(code, va):
     import capstone
     md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
@@ -286,7 +292,7 @@ def ref_notes(ours, orig, our_va, orig_va, test_relocs, resolve):
     oi = {i.address - orig_va: i for i in _disasm(orig, orig_va)}
     for ins in _disasm(ours, our_va):
         bi = _branch_imm(ins)
-        if not bi:
+        if not bi or _in_relocated(ins, test_relocs):
             continue
         imm_off, imm_size, target = bi
         if our_va <= target < our_va + len(ours):
@@ -329,7 +335,7 @@ def rewrite_refs(code, our_va, orig_va, relocs_t, resolve, internal_len=None):
     # relative branches leaving the function
     for ins in _disasm(code, our_va):
         bi = _branch_imm(ins)
-        if not bi:
+        if not bi or _in_relocated(ins, relocs_t):
             continue
         imm_off, imm_size, target = bi
         if our_va <= target < our_va + internal_len:
