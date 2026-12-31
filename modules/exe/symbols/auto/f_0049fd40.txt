@@ -1,0 +1,2 @@
+0x0049fd40 ?GetEngineFlag_0049fd40@Object_0049fb00@@QAE_NXZ
+0x00b49338 ?g_pEngine_007d9c90@@3PAUEngine_007d9c90@@A

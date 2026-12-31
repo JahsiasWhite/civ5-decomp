@@ -1,0 +1,5 @@
+0x0046a9a0 ??_GOwner_0046a9a0@@UAEPAXI@Z
+0x0046c420 ?Erase@List_0046a9a0@@AAE?AUIter_0046a9a0@@U2@0@Z
+0x0046c490 ?Free@List_0046a9a0@@AAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00a1a704 ??_7Owner_0046a9a0@@6B@

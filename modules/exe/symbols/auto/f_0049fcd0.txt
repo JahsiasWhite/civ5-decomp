@@ -1,0 +1,1 @@
+0x0049fcd0 ?ReturnFalse_0049fcd0@Object_0049fb00@@QAE_NHHH@Z

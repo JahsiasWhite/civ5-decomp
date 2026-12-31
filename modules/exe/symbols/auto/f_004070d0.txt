@@ -1,0 +1,10 @@
+0x004070d0 ?GetIttGroups_004072a0@@YAHXZ
+0x00406fb0 ?__itt_fsplit@@YAPBDPBD0PAPBDPAH@Z
+0x05f01cf0 ?g_szIttEnvBuffer@@3PADA
+0x060273d8 ?g_pfnIttErrorHandler@@3P6AXHPBD@ZA
+0x00b42118 ?g_akIttGroups_004070d0@@3PAUIttGroup_004070d0@@A
+0x00b42158 ?g_akIttGroupAliases_004070d0@@3PAUIttGroupAlias_004070d0@@A
+0x0093926c __imp__GetEnvironmentVariableA@12
+0x00889ce2 _memset
+0x00a146dc ??_C@_0BH@BCIELMCH@INTEL_ITTNOTIFY_GROUPS?$AA@
+0x00a146f4 ??_C@_03IJOFBOLG@?0?$DL?5?$AA@

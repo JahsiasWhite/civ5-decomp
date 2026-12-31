@@ -1,0 +1,5 @@
+0x0049fd50 ?CreateAudio_0049fd50@Object_0049fb00@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00783ad0 ??0AudioManager_0086e740@@QAE@XZ
+0x05efc9b0 ?g_pkAudio_0084a800@@3PAVAudioManager_0086e740@@A
+0x0093e7e4 ??_C@_0BH@PGJJLPBA@?4?2App?2Civ5AppIFace?4cpp?$AA@

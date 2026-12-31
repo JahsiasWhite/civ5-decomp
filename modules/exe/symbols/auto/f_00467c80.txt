@@ -1,0 +1,2 @@
+0x00467c80 ?IsLoggingEnabled@FLogFileMgr@@QAE_NXZ
+0x00b41b2f ?g_bPending_00468420@@3_NA

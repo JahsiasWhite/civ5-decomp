@@ -1,0 +1,2 @@
+0x0049fb80 ?GetData_0049fb80@Object_0049fb00@@QAEPAHXZ
+0x00b562b8 ?g_iData_00b562b8@@3HA

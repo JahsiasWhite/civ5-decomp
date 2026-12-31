@@ -1,0 +1,1 @@
+0x004921d0 ?GetScale@Scaler_004921d0@@QAEMM@Z

@@ -1,0 +1,9 @@
+0x00469010 ?StartWorkers_00469010@@YAXII@Z
+0x004030c0 ?InitScheduler_004030c0@@YAPAVScheduler_005f01ce0@@HI@Z
+0x00405330 ?Unregister_00468e40@@YGXPAXH@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x060274ec ?g_pkSchedulerInit_060274ec@@3PAVtask_scheduler_init_00469010@@A
+0x00b48840 ?g_kThreadCounter_00b48840@@3PADA
+0x060277f4 ?g_uiThreads_060277f4@@3IA
