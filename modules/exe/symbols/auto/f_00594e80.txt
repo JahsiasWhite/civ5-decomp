@@ -1,0 +1,8 @@
+0x00594e80 ?execute@SortTask_00594e80@@UAEPAVtask@tbb_00594e80@@XZ
+0x0095f44c ??_7SortTask_00594e80@@6B@
+0x00a14070 ??_7empty_task@tbb_00594e80@@6B@
+0x00404b50 ?allocate@allocate_continuation_proxy@tbb_00594e80@@QBEAAVtask@2@I@Z
+0x00404ba0 ?allocate@allocate_child_proxy@tbb_00594e80@@QBEAAVtask@2@I@Z
+0x005920b0 ??0SortRange_005920b0@@QAE@AAV0@USplit_005920b0@@@Z
+0x00592c70 ??0SortTask_00594e80@@QAE@AAV0@Usplit@tbb_00594e80@@@Z
+0x005945d0 ??$_Sort@PAUSortKey_00592340@@HU?$less@USortKey_00592340@@@std@@@std@@YAXPAUSortKey_00592340@@0HU?$less@USortKey_00592340@@@0@@Z

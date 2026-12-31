@@ -1,0 +1,16 @@
+0x006d34d0 ?SendCity_006d34d0@@YGXPAVCity_006d34d0@@H@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUUnkHandle_0066a390@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUHandle_005d1de0@@XZ
+0x004c03f0 ?FromPosition@Transform_006d34d0@@QBE?AUHex_006d34d0@@UPosition_006d34d0@@@Z
+0x00c166e0 ?g_kTransform_006d34d0@@3VTransform_006d34d0@@A
+0x006ce510 ?PushMessage22_006ce510@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce510@@ABU2@PBUCopyStruct_00490310@@@Z
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x00b49338 ?g_pkEngineOwner_006d34d0@@3PAUEngineOwner_006d34d0@@A
+0x006c87c0 ?MapValue_006c87c0@@YAHI@Z
+0x005fbd10 ?GetCityStyle_005fbd10@@YAHH@Z
+0x00481440 ?StringCrc_00481440@@YAIPBD@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x00939624 __imp__rand

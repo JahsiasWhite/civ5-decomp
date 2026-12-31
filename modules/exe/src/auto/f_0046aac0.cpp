@@ -851,46 +851,6 @@ bool __stdcall IniFile_0046b580::ChangeInt(const char* szName, const int* piValu
     return false;
 }
 
-bool __stdcall IniFile_0046b580::ChangeFloat(const char* szName, const float* pfValue, const char* szComment)
-{
-    if (m_pkGroup)
-    {
-        for (int i = 0; i < (int)m_pkGroup->m_kEntries.size(); ++i)
-        {
-            Entry_0046aac0* pkEntry = m_pkGroup->m_kEntries[i];
-            if (pkEntry->m_strName.CompareNoCase(szName) == 0)
-            {
-                if (szComment == 0)
-                {
-                    if (!pkEntry->m_strComment.IsEmpty())
-                    {
-                        pkEntry->m_strComment.Empty();
-                        m_bChanged = true;
-                    }
-                }
-                else if (pkEntry->m_strComment != szComment)
-                {
-                    pkEntry->m_strComment = szComment;
-                    m_bChanged = true;
-                }
-                if (pkEntry->m_iValue != (int)*pfValue)
-                {
-                    pkEntry->m_iValue = (int)*pfValue;
-                    m_bChanged = true;
-                }
-                if (pkEntry->m_fValue != *pfValue)
-                {
-                    pkEntry->m_fValue = *pfValue;
-                    m_bChanged = true;
-                }
-                pkEntry->m_strText.Format(g_szNumber_009f9098, *pfValue);
-                return true;
-            }
-        }
-    }
-    return false;
-}
-
 bool __stdcall IniFile_0046b580::ChangeText(const char* szName, const char* szValue, const char* szComment)
 {
     if (!m_pkGroup)
@@ -1100,6 +1060,22 @@ bool Config_00496670::GetUInt(const char* szSection, const char* szName, unsigne
         int iValue = uiDefault;
         m_kFile.SetInt(szName, &iValue, szComment);
         *puiValue = uiDefault;
+    }
+    if (m_kFile.IsChanged() && m_bAutoSave)
+        Save();
+    return bFound;
+}
+
+bool Config_00496670::GetFloat(const char* szSection, const char* szName, float* pfValue, const char* szComment,
+                               float fDefault)
+{
+    m_kFile.SetSection(szSection);
+    float fValue = fDefault;
+    const bool bFound = m_kFile.GetFloat(szName, pfValue);
+    if (!bFound)
+    {
+        m_kFile.SetFloat(szName, &fValue, szComment);
+        *pfValue = fDefault;
     }
     if (m_kFile.IsChanged() && m_bAutoSave)
         Save();

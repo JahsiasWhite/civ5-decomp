@@ -1,0 +1,6 @@
+0x0061e950 ?OnEvent_0061e950@HandlerSet_00620b60@@QAEXH@Z
+0x0061dcf0 ?Add@CallQueue_0061dcf0@@QAEXPAVMessage_00601f70@@ABUCall_00601f70@@H@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x0061da50 ?FindHandleAt@HandlerSet_00620b60@@QAEPAUHandle_0061ab10@@PAUHandlePlace_0061e950@@UPosition_0061da50@@@Z
+0x00619bb0 ?FindHandle@HandlerSet_00620b60@@QAEPAUHandle_0061ab10@@PAUHandlePlace_0061e950@@HH@Z
+0x0061ab10 ?SetVisible@HandlerSet_00620b60@@QAEXUHandle_0061ab10@@PBUChange_0061ab10@@@Z

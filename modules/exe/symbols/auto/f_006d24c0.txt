@@ -1,0 +1,17 @@
+0x006d24c0 ?SendUnit@Sender_006d24c0@@QAEXPAVUnit_006d24c0@@@Z
+0x004c03f0 ?FromPosition@Transform_006d24c0@@QBE?AUHex_006d24c0@@UPosition_006d24c0@@@Z
+0x00c166e0 ?g_kTransform_006d24c0@@3VTransform_006d24c0@@A
+0x004c0930 ??0Unk_004c0930@@QAE@XZ
+0x006ce1d0 ?PushMessage45_006ce1d0@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce1d0@@ABU2@PBUCopyStruct_00490310@@@Z
+0x006ce2a0 ?PushMessage50_006ce2a0@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce2a0@@ABU2@PBUCopyStruct_00490310@@@Z
+0x02895780 ?g_Idx_00583620@@3HA
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x006c7f30 ?GetGame_006d24c0@@YA?AV?$Lent_006d24c0@VGame_006d24c0@@@@XZ
+0x006c7f60 ?GetMap_006d24c0@@YA?AV?$Lent_006d24c0@VMap_006d24c0@@@@XZ
+0x006c7ea0 ?GetInfos_006d24c0@@YA?AV?$Lent_006d24c0@VInfos_006d24c0@@@@XZ
+0x006c7fd0 ?GetPlayer_006d24c0@@YA?AV?$Lent_006d24c0@VPlayer_006d24c0@@@@H@Z
+0x006c9500 ?GetInterface_006c9500@@YGPAXPAUObj_006c9500@@@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006cc660 ?GetUnitArt@Reader_006cd020@@QAEHHH@Z
+0x006c7c80 ?GetHexDirectionAngle@@YAMH@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

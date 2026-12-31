@@ -1,0 +1,6 @@
+0x007d8eb0 ?OnItems@Session_007d8eb0@@QAEXPBUItems_007d8eb0@@@Z
+0x0040e0f0 ?_Insert_n@?$vector@PAUItem_007d85e0@@V?$allocator@PAUItem_007d85e0@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAUItem_007d85e0@@V?$allocator@PAUItem_007d85e0@@@std@@@2@IABQAUItem_007d85e0@@@Z
+0x00939414 __imp__InterlockedExchangeAdd@8
+0x00939800 __imp__memmove_s
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

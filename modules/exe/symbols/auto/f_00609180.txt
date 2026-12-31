@@ -1,0 +1,5 @@
+0x00609180 ?CanFollow@EdgeWalker_00609180@@QAE_NABUHexVector_004c0190@@HH@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x005faff0 ?At@CellGrid_005faff0@@QAEAAUCell_005faff0@@UCoord_004b68e0@@@Z
+0x005fb9b0 ?GetDistance@CubeVector_005fb9b0@@QBEHABV1@@Z

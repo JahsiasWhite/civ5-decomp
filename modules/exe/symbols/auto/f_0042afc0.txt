@@ -81,6 +81,7 @@
 0x0042dc70 ?ToText@ServerAddress_0042afc0@@QBEPBDIG@Z
 0x0042dcd0 ?GetName@ServerDetails_0042afc0@@QBEPBDXZ
 0x00429c70 ??0Server_0042afc0@@QAE@PBVServerDetails_0042afc0@@@Z
+0x0042d0c0 ?OnAnswer@ServerPing_0042afc0@@UAEXABVServerDetails_0042afc0@@@Z
 0x0093963c __imp___snprintf
 0x06027930 ?g_aacAddress_06027930@@3PAY0EA@DA
 0x06027a30 ?g_iNextAddress_06027a30@@3HA
@@ -88,6 +89,7 @@
 0x00a183b8 ?g_szAnswer_00a183b8@@3QBDB
 0x00a17f7c ?g_szServer_00a17f7c@@3QBDB
 0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
 0x0042b9d0 ?OnLobbyChanged@Session_0042afc0@@QAEXPAULobbyChange_0042afc0@@@Z
 0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
 0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
@@ -101,3 +103,12 @@
 0x00a18094 ??_C@_0BN@DNLJOAHH@Can?8t?5find?5the?5session?5host?$CB?$AA@
 0x00a180b4 ??_C@_0BN@LNKAHAPN@I?5am?5also?5the?5host?5?$CI?$CFs?$CJ?5?$FL?$CFu?$FN?$AA@
 0x00a180d4 ??_C@_0CL@PHCGKAAG@Cannot?5migrate?5host?0?5the?5host?5is@
+0x00939e24 __imp__SteamUtils
+0x0042acb0 ?IsPingPending@Session_0042afc0@@QAE_NH@Z
+0x0042acd0 ?GetPing@Session_0042afc0@@QAEHH@Z
+0x0042be40 ?SetLobbyText@Session_0042afc0@@QAEXABVFStringA@@0@Z
+0x0042d2f0 ?GetKind@Session_0042afc0@@QAEHH@Z
+0x0042cc90 ?ServerResponded@ServerListRequest_0042ce80@@QAEXPAXH@Z
+0x0042cdc0 ?ServerFailedToRespond@ServerListRequest_0042ce80@@QAEXPAXH@Z
+0x00a18318 ??_C@_0BM@EOPKPAIJ@STEAM?3?5ServerResponded?5?$FL?$CFs?$FN?$AA@
+0x00a18334 ??_C@_0CC@KFPGKIGI@STEAM?3?5ServerFailedToRespond?5?$FL?$CFs@

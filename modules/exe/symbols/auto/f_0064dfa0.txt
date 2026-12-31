@@ -1,0 +1,5 @@
+0x0064dfa0 ?OnTrigger@cvSoundStopTrigger_0064dfa0@@QAEXPAUEvent_0064d1c0@@@Z
+0x0064d1c0 ?Describe_0064d1c0@Track_0064d3d0@@QAE?AUDescription_0064d1c0@@PAUEvent_0064d1c0@@H@Z
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x0064de50 ?NewRecord16@TraceRing_0064de50@@QAEPAUPayload_0064de50@@XZ

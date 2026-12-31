@@ -1,0 +1,10 @@
+0x0064d6d0 ?Run_0064d6d0@cvParticleEffectTrigger_0064d7e0@@QAEXHPAUEvent_0064d1c0@@@Z
+0x0064d1c0 ?Describe_0064d1c0@Track_0064d3d0@@QAE?AUDescription_0064d1c0@@PAUEvent_0064d1c0@@H@Z
+0x004c4110 ?AllocTrace_004c4110@@YAPAXXZ
+0x0064aa90 ?GetName_0064aa90@CmdListOwner_0064b400@@QAEPBDH@Z
+0x00b1fb10 ?g_kObject_00b1fb10@@3VCmdListOwner_0064b400@@A
+0x0064ab60 ?Has@View_0064ab60@@QAE_NH@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x00626410 ?GetForUnit_00626410@Paths_0064ab90@@QAEHPBUReference_0064d6d0@@PBDH@Z
+0x006262c0 ?Load_006262c0@Paths_0064ab90@@QAEHPBDH@Z
+0x02bf5140 ?g_kPaths_0064ab90@@3VPaths_0064ab90@@A

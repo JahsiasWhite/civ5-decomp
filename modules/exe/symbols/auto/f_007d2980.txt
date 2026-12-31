@@ -1,0 +1,7 @@
+0x007d2980 ?ReleaseNetRef_007d2980@@YAXH@Z
+0x02c712d8 ?g_iNetRefs_007d2980@@3JA
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x0066ef50 ?PushMessage69_0066ef50@MessageQueue_005d9d50@@QAEPAJXZ
+0x02896388 ?g_akNetQueues_007d0820@@3PAUNetQueueSlot_007d0820@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x009393dc __imp__InterlockedDecrement@4

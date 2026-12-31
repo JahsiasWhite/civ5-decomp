@@ -1,0 +1,8 @@
+0x00490920 ?Reset_00490920@BackgroundFile_00490920@@UAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x009392a4 __imp__CreateEventA@16
+0x00939678 __imp__free
+0x0093967c __imp__malloc

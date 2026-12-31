@@ -1052,6 +1052,11 @@ public:
     LabelMap_0045a5b0 m_kMap;  // src: GUESS (confidence: low), +0x08
 };
 
+// src: GUESS (confidence: low) [0x0045a5b0]
+Model_005dbc10::Model_005dbc10(Scene_005dbc10* pkScene) : m_pkFont(0), m_pkScene(pkScene)
+{
+}
+
 // src: GUESS (confidence: medium) [0x0045a690]
 void Labels_0045a690::SetLabel_0045a690(int iKey, const char* szText, const Color_0045a5b0& kColor)
 {

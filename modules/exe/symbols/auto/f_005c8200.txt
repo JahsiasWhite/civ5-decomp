@@ -1,0 +1,2 @@
+0x005c8200 ?Write@Buffer_005c8200@@QAE_NHPBURange_005c8200@@PBD@Z
+0x004dab50 ??0Piece_004dab50@@QAE@PAPAVBlock_004dab50@@PAVFreeList_004dab50@@H@Z

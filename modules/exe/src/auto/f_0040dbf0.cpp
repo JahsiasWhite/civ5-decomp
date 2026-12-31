@@ -1,5 +1,5 @@
-// c5d-cflags: +/Oy- +/GS- -/EHsc -/GL
-// c5d-review: #pragma comment keeps a function, which only other files calls.
+// c5d-cflags: +/Oy- +/GS- -/EHsc
+// c5d-review: #pragma comment keeps a function, which only other files call.
 // c5d-review: the library's push_back, insert and _Allocate have copies here with __declspec(noinline), because the original calls
 // them; _Insert_n, _Uninit_fill_n, _Ufill and _Copy_backward_opt are static functions, so that the linker can build the count of one
 // into the first and choose the registers of the others. FindMods is only a stand-in that calls them.
@@ -174,4 +174,5 @@ int FindMods_0040abc0()
         kMods.push_back(kMod);
     return UseMods_0040abc0(&kMods);
 }
+
 #pragma comment(linker, "/include:?FindMods_0040abc0@@YAHXZ")

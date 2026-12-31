@@ -1,0 +1,7 @@
+0x00592780 ?execute@start_for_00592780@@UAEPAVtask@tbb_00592780@@XZ
+0x0095f434 ??_7start_for_00592780@@6B@
+0x00a14070 ??_7empty_task@tbb_00592780@@6B@
+0x00404b50 ?allocate@allocate_continuation_proxy@tbb_00592780@@QBEAAVtask@2@I@Z
+0x00404ba0 ?allocate@allocate_child_proxy@tbb_00592780@@QBEAAVtask@2@I@Z
+0x00591f30 ??RBody_00592780@@QBEXABUblocked_range@tbb_00592780@@@Z
+0x00592010 ??0start_for_00592780@@QAE@AAV0@Usplit@tbb_00592780@@@Z

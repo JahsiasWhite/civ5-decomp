@@ -1,0 +1,9 @@
+0x00421170 ??1Table_00421170@@QAE@XZ
+0x00420c70 ??1Owner_00420c70@@UAE@XZ
+0x00420c10 ??_GOwner_00420c70@@UAEPAXI@Z
+0x00a1741c ??_7Owner_00420c70@@6B@
+0x00420cd0 ?CloseAll@Owner_00420cd0@@QAEXXZ
+0x00421490 ?Clear@TextList_00421490@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939764 __imp___aligned_free
+0x00939678 __imp__free

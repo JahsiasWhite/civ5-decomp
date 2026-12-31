@@ -1,5 +1,5 @@
 // c5d-cflags: -/EHsc -/arch:SSE2 +/GS-
-// c5d-review: #pragma comment keeps 9 functions, which only other files call.
+// c5d-review: #pragma comment keeps 3 functions, which only other files call.
 // c5d-review: some helpers are __forceinline or __declspec(noinline), because the original has them in place or as
 // calls there. Release has an aligned local that is never used, for the original's 8-byte aligned frames.
 // FreeBlock_004168f0 and ConstructMap_00435050 are static, so that the linker can pick their registers as in the game.
@@ -281,6 +281,8 @@ public:
     }
     // src: LIB [0x00434600]
     Inserted_004342f0 __stdcall Insert(const Pair_004342f0& kValue);
+    // src: GUESS (confidence: low)
+    Inserted_004342f0 __stdcall Draft_00434600(const Pair_004342f0& kValue);
     // src: LIB [0x00434a80]
     Iterator_00433f30 __stdcall InsertAt(bool bLeft, Node_004342f0* pkWhere, const Pair_004342f0& kValue);
     // src: LIB [0x004351c0]
@@ -525,29 +527,6 @@ Iterator_00433f30 __stdcall TextMap_004342f0::InsertAt(bool bLeft, Node_004342f0
     return pkNew;
 }
 
-Inserted_004342f0 __stdcall TextMap_004342f0::Insert(const Pair_004342f0& kValue)
-{
-    Node_004342f0* pkTry = m_pkHead->m_pkParent;
-    Node_004342f0* pkWhere = m_pkHead;
-    bool bLeft = true;
-    while (!pkTry->m_cIsNil)
-    {
-        pkWhere = pkTry;
-        bLeft = strcmp((const char*&)kValue.first, (const char*&)pkTry->m_kValue.first) < 0;
-        pkTry = bLeft ? pkTry->m_pkLeft : pkTry->m_pkRight;
-    }
-    Node_004342f0* pkFound = pkWhere;
-    if (bLeft)
-    {
-        if (pkFound == m_pkHead->m_pkLeft)
-            return Inserted_004342f0(InsertAt(true, pkWhere, kValue), true);
-        StepBack(&pkFound);
-    }
-    if (m_kLess((const char*&)pkFound->m_kValue.first, (const char*&)kValue.first))
-        return Inserted_004342f0(InsertAt(bLeft, pkWhere, kValue), true);
-    return Inserted_004342f0(pkFound, false);
-}
-
 // src: GUESS (confidence: low)
 struct Record_004342f0
 {
@@ -610,56 +589,22 @@ struct Checked_004342f0
 // Copies one record into fresh memory, from a list or a single record.
 // src: LIB [0x00435420]
 void UninitializedFill_00435420(Record_004342f0* pkFirst, unsigned int uiCount, const Record_004342f0& kValue,
-                                Kind_004342f0, Checked_004342f0)
-{
-    Record_004342f0* pkNext = pkFirst;
-    if (1)
-    {
-        for (; uiCount > 0; --uiCount, ++pkFirst)
-            new (pkFirst) Record_004342f0(kValue, Inline_004342f0());
-    }
-    if (0)
-    {
-        for (; pkNext != pkFirst; ++pkNext)
-            pkNext->~Record_004342f0();
-    }
-}
+                                Kind_004342f0, Checked_004342f0);
 
 // src: LIB [0x00435770]
 Record_004342f0* UninitializedCopy_00435770(Record_004342f0* pkFirst, Record_004342f0* pkLast,
-                                            Record_004342f0* pkDest, Kind_004342f0, Checked_004342f0)
-{
-    for (; pkFirst != pkLast; ++pkDest, ++pkFirst)
-        new (pkDest) Record_004342f0(*pkFirst, Inline_004342f0());
-    return pkDest;
-}
+                                            Record_004342f0* pkDest, Kind_004342f0, Checked_004342f0);
 
 // src: LIB [0x00435310]
 Record_004342f0* Copy_00435310(Record_004342f0* pkFirst, Record_004342f0* pkLast, Record_004342f0* pkResult,
-                               Kind_004342f0, Kind_004342f0, Checked_004342f0)
-{
-    Record_004342f0* pkDest = pkResult;
-    for (; pkFirst != pkLast; ++pkDest, ++pkFirst)
-        *pkDest = *pkFirst;
-    return pkDest;
-}
+                               Kind_004342f0, Kind_004342f0, Checked_004342f0);
 
 // src: LIB [0x00435550]
-void Fill_00435550(Record_004342f0* pkFirst, Record_004342f0* pkLast, const Record_004342f0& kValue)
-{
-    for (; pkFirst != pkLast; ++pkFirst)
-        *pkFirst = kValue;
-}
+void Fill_00435550(Record_004342f0* pkFirst, Record_004342f0* pkLast, const Record_004342f0& kValue);
 
 // src: LIB [0x00435660]
 Record_004342f0* CopyBackward_00435660(Record_004342f0* pkFirst, Record_004342f0* pkLast, Record_004342f0* pkResult,
-                                       Kind_004342f0, Kind_004342f0, Checked_004342f0)
-{
-    Record_004342f0* pkDest = pkResult;
-    while (pkFirst != pkLast)
-        *--pkDest = *--pkLast;
-    return pkDest;
-}
+                                       Kind_004342f0, Kind_004342f0, Checked_004342f0);
 
 // src: LIB [0x00435290]
 Record_004342f0* Allocate_00435290(unsigned int uiCount)
@@ -833,23 +778,6 @@ void Records_004342f0::PushBack(const Record_004342f0& kValue)
         m_pkLast = FillNewInline(m_pkLast, 1, kValue);
     else
         Insert(RecordIterator_004342f0(m_pkLast), kValue);
-}
-
-RecordIterator_004342f0* __stdcall Records_004342f0::Erase(Records_004342f0* pkThis,
-                                                           RecordIterator_004342f0* pkResult,
-                                                               RecordIterator_004342f0 kFirst,
-                                                                   RecordIterator_004342f0 kLast)
-{
-    Records_004342f0* pkList = pkThis;
-    *pkResult = kFirst;
-    if (kFirst.m_pkRecord != kLast.m_pkRecord)
-    {
-        Record_004342f0* pkNewLast = Copy_00435310(kLast.m_pkRecord, pkList->m_pkLast, kFirst.m_pkRecord,
-            KindOf_004342f0(pkList->m_pkLast), KindOf_004342f0(pkList->m_pkLast), Checked_004342f0());
-        DestroyInline(pkNewLast, pkList->m_pkLast);
-        pkList->m_pkLast = pkNewLast;
-    }
-    return pkResult;
 }
 
 void __stdcall Records_004342f0::Clear(Records_004342f0* pkThis)
@@ -1159,12 +1087,33 @@ int Base_00432ac0::Leave()
     m_iPending = 0;
     return 1;
 }
+
 #pragma comment(linker, "/include:?Search@Base_00432ac0@@QAEHHH@Z")
-#pragma comment(linker, "/include:?Erase@Records_004342f0@@SGPAURecordIterator_004342f0@@PAV1@PAU2@U2@2@Z")
 #pragma comment(linker, "/include:?Insert@TextMap_004342f0@@QAG?AUInserted_004342f0@@ABUPair_004342f0@@@Z")
 #pragma comment(linker, "/include:?InsertOne@Records_004342f0@@CGXPAV1@URecordIterator_004342f0@@ABURecord_004342f0@@@Z")
-#pragma comment(linker, "/include:?Copy_00435310@@YAPAURecord_004342f0@@PAU1@00UKind_004342f0@@1UChecked_004342f0@@@Z")
-#pragma comment(linker, "/include:?UninitializedFill_00435420@@YAXPAURecord_004342f0@@IABU1@UKind_004342f0@@UChecked_004342f0@@@Z")
-#pragma comment(linker, "/include:?Fill_00435550@@YAXPAURecord_004342f0@@0ABU1@@Z")
-#pragma comment(linker, "/include:?CopyBackward_00435660@@YAPAURecord_004342f0@@PAU1@00UKind_004342f0@@1UChecked_004342f0@@@Z")
-#pragma comment(linker, "/include:?UninitializedCopy_00435770@@YAPAURecord_004342f0@@PAU1@00UKind_004342f0@@UChecked_004342f0@@@Z")
+
+// Not finished: Insert (0x00434600). It is only here because it calls functions of this file.
+// src: GUESS (confidence: low)
+Inserted_004342f0 __stdcall TextMap_004342f0::Draft_00434600(const Pair_004342f0& kValue)
+{
+    Node_004342f0* pkTry = m_pkHead->m_pkParent;
+    Node_004342f0* pkWhere = m_pkHead;
+    bool bLeft = true;
+    while (!pkTry->m_cIsNil)
+    {
+        pkWhere = pkTry;
+        bLeft = strcmp((const char*&)kValue.first, (const char*&)pkTry->m_kValue.first) < 0;
+        pkTry = bLeft ? pkTry->m_pkLeft : pkTry->m_pkRight;
+    }
+    Node_004342f0* pkFound = pkWhere;
+    if (bLeft)
+    {
+        if (pkFound == m_pkHead->m_pkLeft)
+            return Inserted_004342f0(InsertAt(true, pkWhere, kValue), true);
+        StepBack(&pkFound);
+    }
+    if (m_kLess((const char*&)pkFound->m_kValue.first, (const char*&)kValue.first))
+        return Inserted_004342f0(InsertAt(bLeft, pkWhere, kValue), true);
+    return Inserted_004342f0(pkFound, false);
+}
+#pragma comment(linker, "/include:?Draft_00434600@TextMap_004342f0@@QAG?AUInserted_004342f0@@ABUPair_004342f0@@@Z")

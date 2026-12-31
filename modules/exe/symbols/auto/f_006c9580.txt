@@ -1,0 +1,9 @@
+0x006c9580 ?Run@CoreWorker_006c9580@@QAEXXZ
+0x007d12d0 ?IsNonZero_02de044c@@YA_NXZ
+0x004868f0 ?Wait@Synch_00838f50@@QAE_NK@Z
+0x00486910 ?Release@Sem_00838f70@@QAEXXZ
+0x00477140 ?RequestStop@Worker_0082a250@@QAEXXZ
+0x006cc140 ?Run@CoreJob_006cc140@@QAEXH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x00939424 __imp__InterlockedCompareExchange@12
+0x009393dc __imp__InterlockedDecrement@4

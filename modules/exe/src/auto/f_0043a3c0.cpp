@@ -192,6 +192,13 @@ public:
     Factory_0043a510* m_pkFactory;  // +0x84, src: GUESS (confidence: low)
 };
 
+int Host_007d36a0::Add(Class_006fc790* pkObject)
+{
+    FNetSession_004455a0* const pkSession = CreateSession_0043caf0((Observer_00444970*)pkObject);
+    m_kSessions[g_iNextSession_060273ec] = (Item_0043a480*)pkSession;
+    return g_iNextSession_060273ec++;
+}
+
 int Host_007d36a0::AddClient(int iFirst, int iSecond)
 {
     Item_0043a480* const pkClient = m_pkFactory->Create(g_iNextClient_060273f4, iFirst, iSecond);
