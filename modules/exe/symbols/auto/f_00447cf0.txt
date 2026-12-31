@@ -1,0 +1,1 @@
+0x00447cf0 ?GetFlag@Object_00447cf0@@QAE_NXZ

@@ -1,0 +1,2 @@
+0x0084ca80 ?Create@Object_0084ca80@@QAEHPAXHHH@Z
+0x0084c3a0 ?Load@Object_0084ca80@@QAEHPAXH@Z

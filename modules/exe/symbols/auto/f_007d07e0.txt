@@ -1,0 +1,8 @@
+0x007d07e0 ?OnEvent@Object_007d07e0@@QAEXH@Z
+0x007d2b90 ?SetReady@Player_007d07e0@@QAEX_N@Z
+0x007d1280 ?GetPlayer_007d07e0@@YAPAVPlayer_007d07e0@@H@Z
+0x0066ef50 ?Push@Queue_007d07e0@@QAEXXZ
+0x0045e120 ?Leave@Lock_007d07e0@@QAEXXZ
+0x02895780 ?g_iCurrent_007d07e0@@3HA
+0x02896388 ?g_akQueues_007d07e0@@3PAVQueue_007d07e0@@A
+0x028963bc ?g_akLocks_007d07e0@@3PAVLock_007d07e0@@A

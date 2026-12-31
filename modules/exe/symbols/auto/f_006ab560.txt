@@ -1,0 +1,2 @@
+0x006ab560 ?SetValue@Object_006ab560@@QAEXM@Z
+0x006aaf10 ?Update@Object_006ab560@@QAEXXZ

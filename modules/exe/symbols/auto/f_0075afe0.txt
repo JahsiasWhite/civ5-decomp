@@ -1,0 +1,2 @@
+0x0075afe0 ?Lua_Call_0075afe0@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkEngine_0075afe0@@3PAUEngine_0075afe0@@A

@@ -1,0 +1,1 @@
+0x0084f550 ?IsValid@Object_0084f550@@QAE_NI@Z

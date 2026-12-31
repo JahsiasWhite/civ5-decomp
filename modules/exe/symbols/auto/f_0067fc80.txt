@@ -1,0 +1,1 @@
+0x0067fc80 ?IsCurrent@Object_0067fc80@@QAE_NH@Z

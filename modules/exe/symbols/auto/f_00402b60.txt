@@ -1,0 +1,7 @@
+0x00402b60 ?ReleaseArena_00402b60@@YAXXZ
+0x004035a0 ?CloseArena_00402b60@@YGXPAUArena_00402b60@@@Z
+0x06027560 ?g_kMutex_00402b60@@3VMutex_00402b60@@A
+0x05f01cb4 ?g_pkArena_00402b60@@3PAUArena_00402b60@@A
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00402820 ??1ScopedLock@Mutex_00402b60@@QAE@XZ

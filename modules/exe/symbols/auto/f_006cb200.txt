@@ -1,0 +1,3 @@
+0x006cb200 ?SendTurn@Object_006cb200@@QAEXHH@Z
+0x007c2200 ??0Message_006cb200@@QAE@HH@Z
+0x007d2370 ?Send_006cb200@@YAXPBVMessage_006cb200@@@Z

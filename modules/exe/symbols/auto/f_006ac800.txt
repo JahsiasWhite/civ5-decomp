@@ -1,0 +1,3 @@
+0x006ac800 ?SetValue@Object_006ac800@@QAEXM@Z
+0x006ac440 ?Update@Object_006ac800@@QAEXXZ
+0x00a1bc50 __real@3f800000

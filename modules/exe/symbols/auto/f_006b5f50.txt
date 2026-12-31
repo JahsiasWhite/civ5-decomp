@@ -1,0 +1,1 @@
+0x006b5f50 ?SetColor@Object_006b5f50@@QAEXUColor_006b5f50@@@Z

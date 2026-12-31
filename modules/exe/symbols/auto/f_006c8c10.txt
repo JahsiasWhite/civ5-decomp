@@ -1,0 +1,9 @@
+0x006c8c10 ?Open_006c8c10@@YGXH@Z
+0x00408ff0 ?HasProperty@Mods_006c8c10@@QAE_NPBD0@Z
+0x00b49338 ?g_pkGlobal_006c8c10@@3PAUGlobal_006c8c10@@A
+0x0067e150 ?Find@Screens_006c8c10@@QAEHPBD@Z
+0x00683860 ?Open@Screens_006c8c10@@QAEXHH@Z
+0x02c5941c ?g_pkScreens_006c8c10@@3PAVScreens_006c8c10@@A
+0x0098508c ?g_szOn_006c8c10@@3QBDB
+0x00985090 ?g_szProperty_006c8c10@@3QBDB
+0x009850a8 ?g_szMenu_006c8c10@@3QBDB

@@ -1,0 +1,6 @@
+0x0066af80 ?Toggle_0066af80@@YAXXZ
+0x00b4f5ec ?g_bOff_0066af80@@3_NA
+0x00b4f6f4 ?g_bOn_0066af80@@3_NA
+0x004b7230 ?Apply_0066af80@@YAXH@Z
+0x004c4350 ?TurnOn_0066af80@@YAXXZ
+0x004c43a0 ?TurnOff_0066af80@@YAXXZ

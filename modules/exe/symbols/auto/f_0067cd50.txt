@@ -1,0 +1,2 @@
+0x0067cd50 ?GetPair@Object_0067cd50@@QAE?AUPair_0067cd50@@H@Z
+0x00c27190 ?g_akPairs_0067cd50@@3PAUPair_0067cd50@@A

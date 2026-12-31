@@ -1,0 +1,29 @@
+// Switches a mode of a global object on, or off when it already is.
+// src: GUESS (confidence: low)
+class Manager_004bb540
+{
+public:
+    // src: GUESS (confidence: low) [0x005793d0]
+    void SetMode(int iMode);
+private:
+    int m_i00;  // src: GUESS (confidence: low)
+};
+// src: GUESS (confidence: low) [0x00c2dd30]
+extern int g_iMode_004bb540;
+// src: GUESS (confidence: low) [0x00c27d40]
+extern Manager_004bb540 g_kManager_004bb540;
+// src: GUESS (confidence: low)
+class Object_004bb540
+{
+public:
+    // src: GUESS (confidence: low) [0x004bb540]
+    void OnEvent(int, int);
+};
+
+void Object_004bb540::OnEvent(int, int)
+{
+    if (g_iMode_004bb540 == 6)
+        g_kManager_004bb540.SetMode(0);
+    else
+        g_kManager_004bb540.SetMode(6);
+}

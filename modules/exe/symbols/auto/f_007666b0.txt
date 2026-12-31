@@ -1,0 +1,4 @@
+0x007666b0 ?Lua_GetFlag_007666b0@@YAHPAUlua_State@@@Z
+0x007b5530 ?GetFlag@Part_007666b0@@QAE_NXZ
+0x00b49338 ?g_pkEngine_007666b0@@3PAUEngine_007666b0@@A
+0x0088953a _lua_pushboolean

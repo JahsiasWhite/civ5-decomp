@@ -1,0 +1,4 @@
+0x0042aee0 ?GetText@Object_0042aee0@@QAE?AVText_0042aee0@@H@Z
+0x00a13f97 ?g_szEmpty_0042aee0@@3QBDB
+0x004218f0 ??0Text_0042aee0@@QAE@PBD@Z
+0x00939e50 __imp__SteamMatchmaking

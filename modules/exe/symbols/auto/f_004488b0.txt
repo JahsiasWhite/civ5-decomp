@@ -1,0 +1,3 @@
+0x004488b0 ?Take@Object_004488b0@@QAE_NXZ
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4

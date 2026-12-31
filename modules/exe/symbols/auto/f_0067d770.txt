@@ -1,0 +1,3 @@
+0x0067d770 ?LuaGet_0067d770@@YAHPAUlua_State@@@Z
+0x02c5941c ?g_pkGame_0067d770@@3PAUGame_0067d770@@A
+0x00889540 _lua_pushinteger

@@ -1,0 +1,2 @@
+0x006b3e80 ?SetValue@Object_006b3e80@@QAEXMHH@Z
+0x006b39a0 ?DoSet@Object_006b3e80@@QAEXM@Z

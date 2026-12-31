@@ -1,0 +1,6 @@
+0x004597f0 ?SetThird@Pictures_005d7e90@@QAEXPAPBDI@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x00459e00 ?Load@Pictures_00459e00@@SG_NPAV1@PBDIPAUPicture_00459e00@@_N@Z

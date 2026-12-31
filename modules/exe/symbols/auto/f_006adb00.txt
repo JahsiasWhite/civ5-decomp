@@ -1,0 +1,3 @@
+0x006adb00 ?SetHandle@Object_006adb00@@QAEXVHandle_006adb00@@@Z
+0x0086b230 ??1Handle_006adb00@@QAE@XZ
+0x0086b260 ??4Handle_006adb00@@QAEXABV0@@Z

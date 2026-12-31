@@ -1,0 +1,4 @@
+0x00705f20 ?LuaCall_00705f20@@YAHPAUlua_State@@@Z
+0x006e05e0 ?Read_00705f20@@YAXPAUlua_State@@PAUValues_00705f20@@@Z
+0x02895780 ?g_iCurrent_00705f20@@3HA
+0x02895b90 ?g_akCallbacks_00705f20@@3PAUCallback_00705f20@@A

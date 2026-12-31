@@ -1,0 +1,5 @@
+0x0075d100 ?LuaIs_0075d100@@YAHPAUlua_State@@@Z
+0x0075b550 ?IsOn@Part_0075d100@@QAE_NH@Z
+0x00b49338 ?g_pkGlobal_0075d100@@3PAUGlobal_0075d100@@A
+0x0088953a _lua_pushboolean
+0x0088954c _lua_tointeger

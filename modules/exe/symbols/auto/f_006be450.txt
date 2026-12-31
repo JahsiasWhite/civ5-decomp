@@ -1,0 +1,2 @@
+0x006be450 ?SetRect@Object_006be450@@QAEXURect_006be450@@H@Z
+0x006be3a0 ?Layout@Object_006be450@@QAEXXZ

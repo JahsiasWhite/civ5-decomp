@@ -1,0 +1,4 @@
+0x00764500 ?LuaSet_00764500@@YAHPAUlua_State@@@Z
+0x0042d620 ?Set@LobbyPart_00764500@@QAEXHH@Z
+0x02c712e4 ?g_pkHost_00764500@@3PAUHost_00764500@@A
+0x0088954c _lua_tointeger

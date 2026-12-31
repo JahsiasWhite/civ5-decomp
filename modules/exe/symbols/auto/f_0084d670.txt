@@ -1,0 +1,2 @@
+0x0084d670 ?Call@Object_0084d670@@WCM@AEXXZ
+0x0064cce0 ?Call@Object_0084d670@@UAEXXZ

@@ -1,0 +1,2 @@
+0x006c9340 ?IsOn_006c9340@@YAHXZ
+0x02c62ec8 ?g_pkObject_006c9340@@3PAUObject_006c9340@@A

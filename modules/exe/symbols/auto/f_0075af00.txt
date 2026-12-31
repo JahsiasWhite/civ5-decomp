@@ -1,0 +1,4 @@
+0x0075af00 ?Lua_Call_0075af00@@YAHPAUlua_State@@@Z
+0x00667670 ?Call@Part_0075af00@@QAEXH@Z
+0x00b49338 ?g_pkEngine_0075af00@@3PAUEngine_0075af00@@A
+0x0088954c _lua_tointeger

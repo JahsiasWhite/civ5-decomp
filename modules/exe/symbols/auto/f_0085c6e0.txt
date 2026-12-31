@@ -1,0 +1,5 @@
+0x0085c6e0 ?Update@Owner_0085c400@@QAEXM@Z
+0x007f9540 ?MoveTo_007f9540@@YAXPAUPlayer_007f9540@@M@Z
+0x0085b1b0 ?TakeSnapshot@Owner_0085c400@@AAEXXZ
+0x0085c400 ?RemoveEmpty@Owner_0085c400@@AAEXXZ
+0x0085c320 ?RemoveUnused@Owner_0085c400@@AAEXXZ

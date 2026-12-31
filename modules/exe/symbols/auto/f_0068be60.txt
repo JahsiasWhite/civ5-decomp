@@ -1,0 +1,2 @@
+0x0068be60 ?Move@Object_0068be60@@QAEXMM@Z
+0x006c38e0 ?Update@Part_0068be60@@QAEXXZ

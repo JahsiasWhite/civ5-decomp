@@ -1,0 +1,2 @@
+0x00435e00 ?Call@Object_00435e00@@QAEXPAVOther_00435e00@@@Z
+0x0043c9c0 ?Call@Other_00435e00@@QAEXXZ

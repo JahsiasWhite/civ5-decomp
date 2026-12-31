@@ -1,0 +1,4 @@
+0x00691c00 ?SetTexture@Object_00691c00@@QAE_NPBD@Z
+0x00685de0 ?Load@State_00691c00@@QAEPAVTexture_00691c00@@PBD@Z
+0x02c5941c ?g_pkState_00691c00@@3PAVState_00691c00@@A
+0x006c4dc0 ?SetTextures@Scaler_00691c00@@QAEXPAVTexture_00691c00@@0@Z

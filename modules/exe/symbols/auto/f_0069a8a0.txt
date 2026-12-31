@@ -1,0 +1,2 @@
+0x0069a8a0 ?SetFirst@Object_0069a8a0@@QAEXM@Z
+0x00699fd0 ?SetBoth@Object_0069a8a0@@QAEXMM@Z

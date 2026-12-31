@@ -1,0 +1,5 @@
+0x004bb120 ?OnKey@Object_004bb120@@QAE_NHHHH@Z
+0x006726a0 ?Leave@Part_004bb120@@QAEXXZ
+0x00b49338 ?g_pkGlobal_004bb120@@3PAUGlobal_004bb120@@A
+0x02c5941c ?g_pkGame_004bb120@@3PAUGame_004bb120@@A
+0x004baf40 ?Skip_004bb120@@YAXXZ

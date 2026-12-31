@@ -1,0 +1,2 @@
+0x006c8870 ?Clear@Object_006c8870@@QAEXXZ
+0x00889ce2 _memset

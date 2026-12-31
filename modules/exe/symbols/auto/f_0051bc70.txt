@@ -1,0 +1,3 @@
+0x0051bc70 ?OnZoom@Object_0051bc70@@QAEXHH@Z
+0x0051b800 ?Update@Object_0051bc70@@QAEXXZ
+0x00c164c8 ?g_uiZoom_0051bc70@@3IA

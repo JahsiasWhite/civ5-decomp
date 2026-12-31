@@ -1,0 +1,4 @@
+0x0075c250 ?Lua_GetFlag_0075c250@@YAHPAUlua_State@@@Z
+0x0086c580 ?GetFlag@Host_0075c250@@QAE_NXZ
+0x05efc9b0 ?g_pkHost_0075c250@@3PAVHost_0075c250@@A
+0x0088953a _lua_pushboolean

@@ -1,0 +1,6 @@
+0x004064d0 ?ThrowWindowsError_004064d0@@YAXK@Z
+0x009393e4 __imp__FormatMessageA@28
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00406220 ??0WindowsError_004064d0@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00a1d12c __TI2?AVWindowsError_004064d0@@
+0x0088a09e __CxxThrowException@8

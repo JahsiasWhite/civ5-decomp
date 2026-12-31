@@ -1,0 +1,2 @@
+0x004291f0 ?Write@Object_004291f0@@QAEXPAVStream_004291f0@@@Z
+0x00423440 ?DoWrite@Object_004291f0@@QAEXPAVStream_004291f0@@@Z

@@ -1,0 +1,2 @@
+0x004c0070 ?OnEvent@Object_004c0070@@QAEXHH@Z
+0x02df6cfc ?g_bFlag_004c0070@@3_NA

@@ -1,0 +1,5 @@
+0x004d36f0 ?Update@Object_004d36f0@@QAEXXZ
+0x006773a0 ?Update@Part_004d36f0@@QAEXXZ
+0x00683bc0 ?First@Manager_004d36f0@@QAEXXZ
+0x00681a60 ?Second@Manager_004d36f0@@QAEXPAVPart_004d36f0@@@Z
+0x02c5941c ?g_pkManager_004d36f0@@3PAVManager_004d36f0@@A

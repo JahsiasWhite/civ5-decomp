@@ -1,0 +1,4 @@
+0x006e23b0 ?OnEvent@Object_006e23b0@@QAEXH@Z
+0x006e2040 ?LuaStep_006e23b0@@YAHPAUlua_State@@@Z
+0x02c62ec8 ?g_pkGlobal_006e23b0@@3PAUGlobal_006e23b0@@A
+0x0088962a _lua_cpcall

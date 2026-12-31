@@ -1,0 +1,5 @@
+0x00426b60 ?Describe@Object_00426b60@@QAEXPADH@Z
+0x00a17f20 ?g_szTrue_00426b60@@3QBDB
+0x00a17f18 ?g_szFalse_00426b60@@3QBDB
+0x00a17754 ?g_szFormat_00426b60@@3QBDB
+0x00939824 __imp__sprintf

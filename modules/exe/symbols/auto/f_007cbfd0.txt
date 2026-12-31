@@ -1,0 +1,5 @@
+0x007cbfd0 ?OnEvent@Object_007cbfd0@@QAEXH@Z
+0x007d33e0 ?Set@Host_007cbfd0@@QAEXHH@Z
+0x007d4b10 ?Update@Host_007cbfd0@@QAEXXZ
+0x02c712e4 ?g_pkHost_007cbfd0@@3PAVHost_007cbfd0@@A
+0x007cb630 ?Update_007cbfd0@@YAXXZ

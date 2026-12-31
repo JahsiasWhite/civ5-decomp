@@ -1,0 +1,3 @@
+0x007ab5a0 ?OnStateLeft@Object_007ab5a0@@QAEXPBUState_007ab5a0@@@Z
+0x009aa124 ?g_szEvent_007ab5a0@@3QBDB
+0x0079d6f0 ?Send@Object_007ab5a0@@QAEXPBDPBH1@Z

@@ -1,0 +1,2 @@
+0x006655b0 ?SetFlag@Object_006655b0@@QAEX_N@Z
+0x00b4f723 ?g_bFlag_006655b0@@3_NA

@@ -1,0 +1,2 @@
+0x006b3e60 ?Step@Object_006b3e60@@QAEXHH@Z
+0x006b39a0 ?SetValue@Object_006b3e60@@QAEXM@Z

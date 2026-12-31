@@ -1,0 +1,7 @@
+0x004e8410 ?AddToScene@Holder_004e8dd0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x004769c0 _GetTempHeap
+0x004e7d90 ?PlaceMeshDecals_004e7d90@@YAXPBUModel_004e7d90@@HPAHH1PBUD3DXMATRIX@@EAAV?$FFastVector@UElem_004e7d90@@$00$0CL@$0BAE@UVectorAllocator_004e7d90@@@@AAV?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@@Z
+0x00b9c084 ?g_kCorners_004e8410@@3V?$FFastVector@UElem_004e7d90@@$00$0CL@$0BAE@UVectorAllocator_004e7d90@@@@A

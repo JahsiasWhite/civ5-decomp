@@ -1,0 +1,4 @@
+0x006cbc30 ?Call_006cbc30@@YAXXZ
+0x006c9360 ?First_006cbc30@@YAXXZ
+0x0079ae20 ?Call@Part_006cbc30@@QAEXXZ
+0x00b49338 ?g_pkEngine_006cbc30@@3PAUEngine_006cbc30@@A

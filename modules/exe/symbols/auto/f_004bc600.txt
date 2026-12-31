@@ -1,0 +1,2 @@
+0x004bc600 ?OnEvent@Object_004bc600@@QAEXMHH@Z
+0x004bba90 ?Update@Object_004bc600@@QAEXXZ

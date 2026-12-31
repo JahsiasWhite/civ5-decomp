@@ -1,0 +1,3 @@
+0x0076fb40 ?Lua_Apply_0076fb40@@YAHPAUlua_State@@@Z
+0x004b4ee0 ?First_0076fb40@@YAXXZ
+0x004b41e0 ?Second_0076fb40@@YAXXZ

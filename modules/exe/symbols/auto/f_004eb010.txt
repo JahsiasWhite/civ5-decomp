@@ -1,0 +1,6 @@
+0x004eb010 ?Clear@Object_004eb010@@QAEXXZ
+0x00c16774 ?g_iFirst_004eb010@@3HA
+0x00c16778 ?g_iSecond_004eb010@@3HA
+0x00c1656c ?g_iMode_004eb010@@3HA
+0x004ea520 ?ClearBorder_004eb010@@YAXXZ
+0x004e9600 ?Reset@Object_004eb010@@QAEXXZ

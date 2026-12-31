@@ -1,0 +1,2 @@
+0x0075a070 ?PopIfPresent@QueueBase_0075a070@@QAE_NPAX@Z
+0x00759f90 ?Pop@MicroQueue_0075a070@@QAE_NPAXIAAVQueueBase_0075a070@@@Z

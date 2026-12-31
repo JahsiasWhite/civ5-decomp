@@ -1,0 +1,2 @@
+0x006c8e60 ?Fails_006c8e60@@YA_NXZ
+0x007d12a0 ?Check_006c8e60@@YA_NXZ

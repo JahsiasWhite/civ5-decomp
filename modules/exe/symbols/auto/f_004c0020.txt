@@ -1,0 +1,2 @@
+0x004c0020 ?OnMode@Object_004c0020@@QAEXHH@Z
+0x02ea1430 ?g_pkDevice_004c0020@@3PAUDevice_004c0020@@A

@@ -1,0 +1,5 @@
+0x00778860 ?LuaOpen_00778860@@YAHPAUlua_State@@@Z
+0x00492fc0 ?GetGame@Global_00778860@@QAEHXZ
+0x00b49338 ?g_pkGlobal_00778860@@3PAVGlobal_00778860@@A
+0x00939e48 __imp__SteamFriends
+0x00889684 _luaL_optinteger

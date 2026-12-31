@@ -1,0 +1,4 @@
+0x004bb3e0 ?OnEvent@Object_004bb3e0@@QAEXHH@Z
+0x005793d0 ?SetMode@Manager_004bb3e0@@QAEXH@Z
+0x00c2dd30 ?g_iMode_004bb3e0@@3HA
+0x00c27d40 ?g_kManager_004bb3e0@@3VManager_004bb3e0@@A

@@ -1,0 +1,1 @@
+0x006c7040 ?GetNumber@Object_006c7040@@QAE_NIAAM@Z

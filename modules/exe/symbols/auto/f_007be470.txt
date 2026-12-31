@@ -1,0 +1,3 @@
+0x007be470 ?Describe@Object_007be470@@QAEXPADI@Z
+0x009be38c ?g_szFormat_007be470@@3QBDB
+0x00939604 __imp__sprintf_s

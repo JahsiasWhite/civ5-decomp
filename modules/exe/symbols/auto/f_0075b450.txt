@@ -1,0 +1,3 @@
+0x0075b450 ?Lua_GetFlag_0075b450@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkEngine_0075b450@@3PAUEngine_0075b450@@A
+0x0088953a _lua_pushboolean

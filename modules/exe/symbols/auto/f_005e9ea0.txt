@@ -1,0 +1,4 @@
+0x005e9ea0 ?OnEvent@Object_005e9ea0@@QAEXABUEvent_005e9ea0@@@Z
+0x01891d04 ?g_bFlag_005e9ea0@@3_NA
+0x01891d00 ?g_iValue_005e9ea0@@3HA
+0x01891d06 ?g_bChanged_005e9ea0@@3_NA

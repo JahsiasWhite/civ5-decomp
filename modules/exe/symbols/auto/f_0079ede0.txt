@@ -1,0 +1,4 @@
+0x0079ede0 ?RegisterHandler_0079ede0@@YA_NXZ
+0x0079ed40 ?Handle_0079ede0@@YAXXZ
+0x009a7d14 ?g_szName_0079ede0@@3QBDB
+0x007aa5f0 ?Register_0079ede0@@YGXPBDP6AXXZ@Z

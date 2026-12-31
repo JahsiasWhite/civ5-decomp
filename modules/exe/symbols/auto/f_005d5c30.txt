@@ -1,0 +1,2 @@
+0x005d5c30 ?Call@Owner_005d5c30@@QAEXXZ
+0x005606a0 ?Call@Object_005d5c30@@QAEXXZ

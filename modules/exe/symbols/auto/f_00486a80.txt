@@ -1,0 +1,2 @@
+0x00486a80 ?Call@Object_00486a80@@QAE_NH@Z
+0x0046db20 ?Call_00486a80@@YA_NH@Z

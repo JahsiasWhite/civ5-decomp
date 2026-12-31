@@ -1,0 +1,5 @@
+0x005ab060 ?OnStep@Object_005ab060@@QAEXHH@Z
+0x005aabc0 ?Update@Object_005ab060@@QAEXXZ
+0x0094e8fc __real@3b03126f
+0x00a1bd28 __real@bf800000
+0x00a1bc50 __real@3f800000

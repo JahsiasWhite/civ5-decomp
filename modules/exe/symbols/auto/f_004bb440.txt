@@ -1,0 +1,6 @@
+0x004bb440 ?OnEvent@Object_004bb440@@QAEXHH@Z
+0x005793d0 ?SetMode@Mode_004bb440@@QAEXH@Z
+0x005893d0 ?Refresh@Owner_004bb440@@QAEXXZ
+0x00c27d40 ?g_kMode_004bb440@@3VMode_004bb440@@A
+0x00c27d00 ?g_kOwner_004bb440@@3VOwner_004bb440@@A
+0x00c2dd30 ?g_iMode_004bb440@@3HA

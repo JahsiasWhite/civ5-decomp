@@ -1,0 +1,2 @@
+0x008626b0 ?Call@Object_008626b0@@WEI@AEXXZ
+0x0064cd50 ?Call@Object_008626b0@@UAEXXZ

@@ -1,0 +1,4 @@
+0x007a5aa0 ?GetHex@Window_007a5aa0@@QBE?AUHex_007a5aa0@@XZ
+0x0080e742 _D3DXVec4Transform@12
+0x00c165a0 ?g_kToWorld_007a5aa0@@3UD3DXMATRIX@@A
+0x004c0200 ?RoundHexes_004c0200@@YAPAUHexPoint_004c0200@@PAU1@PBU1@I@Z

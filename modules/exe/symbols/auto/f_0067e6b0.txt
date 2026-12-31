@@ -1,0 +1,5 @@
+0x0067e6b0 ?LuaFind_0067e6b0@@YAHPAUlua_State@@@Z
+0x0067e150 ?Find@Screens_0067e6b0@@QAEPAVScreen_0067e6b0@@PBD@Z
+0x02c5941c ?g_pkScreens_0067e6b0@@3PAVScreens_0067e6b0@@A
+0x00889576 _lua_settop
+0x00889564 _lua_tolstring

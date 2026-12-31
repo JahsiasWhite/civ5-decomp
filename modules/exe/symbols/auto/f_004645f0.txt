@@ -1,0 +1,2 @@
+0x004645f0 ?GetCount_004645f0@@YAHXZ
+0x060274dc ?g_pkArray_004645f0@@3PAUArray_004645f0@@A

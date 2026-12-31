@@ -1,0 +1,3 @@
+0x00766ac0 ?Lua_Call_00766ac0@@YAHPAUlua_State@@@Z
+0x0040f2b0 ?Call@Part_00766ac0@@QAEXXZ
+0x00b49338 ?g_pkEngine_00766ac0@@3PAUEngine_00766ac0@@A

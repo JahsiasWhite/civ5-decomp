@@ -1,0 +1,5 @@
+0x0075ea80 ?LuaGet_0075ea80@@YAHPAUlua_State@@@Z
+0x00408d00 ??0Names_0075ea80@@QAE@ABU0@@Z
+0x0040a5f0 ??1Names_0075ea80@@QAE@XZ
+0x00b49338 ?g_pkGlobal_0075ea80@@3PAUGlobal_0075ea80@@A
+0x0088951c _lua_pushstring

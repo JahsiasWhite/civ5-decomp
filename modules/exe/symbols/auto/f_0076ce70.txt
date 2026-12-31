@@ -1,0 +1,4 @@
+0x0076ce70 ?Lua_Call_0076ce70@@YAHPAUlua_State@@@Z
+0x007d3350 ?Call@Host_0076ce70@@QAEXH@Z
+0x02c712e4 ?g_pkHost_0076ce70@@3PAVHost_0076ce70@@A
+0x0088954c _lua_tointeger

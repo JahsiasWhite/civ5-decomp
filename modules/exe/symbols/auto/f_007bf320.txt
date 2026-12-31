@@ -1,0 +1,6 @@
+0x007bf320 ?OnBack@Object_007bf320@@QAEXPAVPlayer_007bf320@@@Z
+0x007d72c0 ?Announce@Host_007bf320@@QAEXXZ
+0x02c63dcc ?g_bFirst_007bf320@@3_NA
+0x02c63dcb ?g_bSecond_007bf320@@3_NA
+0x02c712e4 ?g_pkHost_007bf320@@3PAVHost_007bf320@@A
+0x007bdcc0 ?SetTurnSlicing_007bf320@@YAX_N@Z

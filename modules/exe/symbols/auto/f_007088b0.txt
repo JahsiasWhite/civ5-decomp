@@ -1,0 +1,5 @@
+0x007088b0 ?LuaCall_007088b0@@YAHPAUlua_State@@@Z
+0x006dcca0 ?Read_007088b0@@YAXPAUlua_State@@PAUValues_007088b0@@@Z
+0x01893980 ?g_iCurrent_007088b0@@3HA
+0x01893cb0 ?g_akCallbacks_007088b0@@3PAUCallback_007088b0@@A
+0x00889ce2 _memset

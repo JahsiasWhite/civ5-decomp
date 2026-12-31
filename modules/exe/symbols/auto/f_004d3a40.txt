@@ -1,0 +1,6 @@
+0x004d3a40 ?OnEvent@Object_004d3a40@@QAEXPBD@Z
+0x00665520 ?SetValue@Part_004d3a40@@QAEXD@Z
+0x00b49338 ?g_pkGlobal_004d3a40@@3PAUGlobal_004d3a40@@A
+0x007da1d0 ?Find@Host_004d3a40@@QAEHPBD@Z
+0x02c712e4 ?g_pkHost_004d3a40@@3PAVHost_004d3a40@@A
+0x004d3970 ?Leave@Object_004d3a40@@QAEXXZ

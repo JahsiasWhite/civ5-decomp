@@ -1,0 +1,2 @@
+0x00619ff0 ?HasAnyOfKind3@HandlerSet_00620b60@@QAE_NHI@Z
+0x00504740 ?HasAnyOfKind3@Owner_00504740@@QAE_NUHandle_00619ff0@@@Z

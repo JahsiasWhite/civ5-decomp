@@ -1,0 +1,5 @@
+0x004bd1a0 ?Show@ErrorScreen_004bd1a0@@QAEXXZ
+0x004bcdd0 ?ShowErrors@ErrorScreen_004bd1a0@@QAEXXZ
+0x00682a90 ?Add@Screens_004bd1a0@@QAEXPAVLayer_004bd1a0@@@Z
+0x02c5941c ?g_pkScreens_004bd1a0@@3PAVScreens_004bd1a0@@A
+0x00939964 __imp__ShowCursor@4

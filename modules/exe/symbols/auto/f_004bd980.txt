@@ -1,0 +1,4 @@
+0x004bd980 ?PlayDemo@Viewer_004bf750@@QAEXHH@Z
+0x004ba530 ?AllocRecord_004bde10@@YAPAXXZ
+0x004bb630 ?ShowDemoMode@Viewer_004bf750@@AAEX_N@Z
+0x004bd4b0 ?HideErrors@Viewer_004bf750@@AAEX_N@Z

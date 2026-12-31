@@ -1,0 +1,3 @@
+0x004bc420 ?OnEvent@Object_004bc420@@QAEXHH@Z
+0x004bba90 ?Update@Object_004bc420@@QAEXXZ
+0x0094c590 __real@3bce703b

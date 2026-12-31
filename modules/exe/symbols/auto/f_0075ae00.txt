@@ -1,0 +1,3 @@
+0x0075ae00 ?LuaSet_0075ae00@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkGlobal_0075ae00@@3PAUGlobal_0075ae00@@A
+0x00889624 _luaL_optlstring

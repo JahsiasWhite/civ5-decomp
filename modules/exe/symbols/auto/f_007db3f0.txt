@@ -1,0 +1,5 @@
+0x007db3f0 ?OnEvent@Object_007db3f0@@QAEXHH@Z
+0x00468360 ?GetLogs_007db3f0@@YAPAVLogs_007db3f0@@XZ
+0x007d5690 ?Disconnect_007db3f0@@YAXXZ
+0x009c1fc4 ?g_szLog_007db3f0@@3QBDB
+0x009c1fe0 ?g_szText_007db3f0@@3QBDB

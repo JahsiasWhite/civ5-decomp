@@ -1,0 +1,2 @@
+0x007a8240 ?DropCurrent@Object_007a8240@@QAEXXZ
+0x007a6940 ?Drop@Object_007a8240@@QAEXH@Z

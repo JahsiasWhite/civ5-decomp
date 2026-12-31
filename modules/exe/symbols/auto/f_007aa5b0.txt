@@ -1,0 +1,6 @@
+0x007aa5b0 ??_GObject_007aa5b0@@UAEPAXI@Z
+0x009a9900 ??_7Object_007aa5b0@@6B@
+0x00a17480 ??_7Base_00422050@@6B@
+0x0079c320 ??1Part_0079c320@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

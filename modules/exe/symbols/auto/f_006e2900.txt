@@ -1,0 +1,2 @@
+0x006e2900 ?Lua_Call_006e2900@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkEngine_006e2900@@3PAUEngine_006e2900@@A

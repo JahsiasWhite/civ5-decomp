@@ -1,0 +1,2 @@
+0x0083dd80 ?GetText_0083dd80@@YAPBDXZ
+0x009c90b8 ?g_szText_0083dd80@@3QBDB

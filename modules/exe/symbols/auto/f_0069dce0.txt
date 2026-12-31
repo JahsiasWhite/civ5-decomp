@@ -1,0 +1,2 @@
+0x0069dce0 ?Update@Object_0069dce0@@QAEXH@Z
+0x0069d8a0 ?GetFlags@Object_0069dce0@@QAEIH@Z

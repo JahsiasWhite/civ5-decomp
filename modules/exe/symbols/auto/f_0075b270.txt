@@ -1,0 +1,2 @@
+0x0075b270 ?Lua_GetFlag_0075b270@@YAHPAUlua_State@@@Z
+0x0088953a _lua_pushboolean

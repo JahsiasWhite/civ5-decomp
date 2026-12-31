@@ -1,0 +1,2 @@
+0x008647e0 ?GetObject_008647e0@@YAAAUObject_008647e0@@XZ
+0x02c638fc ?g_kObject_008647e0@@3UObject_008647e0@@A

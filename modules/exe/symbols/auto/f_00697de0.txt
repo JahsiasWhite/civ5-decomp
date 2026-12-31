@@ -1,0 +1,1 @@
+0x00697de0 ?SetColor@Object_00697de0@@QAEXUColor_00697de0@@@Z

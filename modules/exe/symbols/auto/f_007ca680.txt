@@ -1,0 +1,3 @@
+0x007ca680 ?Create_007ca680@@YAPAVObject_007ca680@@XZ
+0x0045e0a0 ?Alloc_007ca680@@YAPAXI@Z
+0x007c5650 ??0Object_007ca680@@QAE@XZ

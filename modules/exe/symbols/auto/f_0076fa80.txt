@@ -1,0 +1,3 @@
+0x0076fa80 ?LuaSet_0076fa80@@YAHPAUlua_State@@@Z
+0x00b4f730 ?g_fValue_0076fa80@@3MA
+0x00889552 _lua_tonumber

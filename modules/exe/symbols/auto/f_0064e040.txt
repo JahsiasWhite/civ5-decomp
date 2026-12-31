@@ -1,0 +1,2 @@
+0x0064e040 ?GetObject_0064e040@@YAAAUObject_0064e040@@XZ
+0x00a13f97 ?g_kObject_0064e040@@3UObject_0064e040@@A

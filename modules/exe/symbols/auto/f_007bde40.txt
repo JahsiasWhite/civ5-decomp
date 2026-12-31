@@ -1,0 +1,5 @@
+0x007bde40 ?Describe@Object_007bde40@@QAEXPADI@Z
+0x009bd374 ?g_szTrue_007bde40@@3QBDB
+0x009bd37c ?g_szFalse_007bde40@@3QBDB
+0x00939604 __imp__sprintf_s
+0x009bd388 ??_C@_0EB@HBFDDOOP@NetMapScriptAck?5?3?5m_bMapOK?$DN?$CFs?0?5m@

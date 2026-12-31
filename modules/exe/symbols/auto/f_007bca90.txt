@@ -1,0 +1,2 @@
+0x007bca90 ?Apply@Object_007bca90@@QAEXXZ
+0x007ba8e0 ?Next@Object_007bca90@@QAEXXZ

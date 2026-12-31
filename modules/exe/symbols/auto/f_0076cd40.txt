@@ -1,0 +1,4 @@
+0x0076cd40 ?LuaIs_0076cd40@@YAHPAUlua_State@@@Z
+0x02c712e4 ?g_pkHost_0076cd40@@3PAUHost_0076cd40@@A
+0x00939e38 __imp__SteamUser
+0x0088953a _lua_pushboolean

@@ -1,0 +1,2 @@
+0x006a36a0 ?GetValue@Object_006a36a0@@QAEHXZ
+0x006b9970 ?GetValue@Part_006a36a0@@QAEHXZ

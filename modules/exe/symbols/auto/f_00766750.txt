@@ -1,0 +1,6 @@
+0x00766750 ?LuaSet_00766750@@YAHPAUlua_State@@@Z
+0x00408390 ?Set@Mods_00766750@@QAE_NPBDH@Z
+0x00b49338 ?g_pkGlobal_00766750@@3PAUGlobal_00766750@@A
+0x0088953a _lua_pushboolean
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring

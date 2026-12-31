@@ -1,0 +1,3 @@
+0x006cb040 ?Call@Object_006cb040@@QAEXHHH@Z
+0x007c1f70 ??0Message_006cb040@@QAE@HHH@Z
+0x007d2370 ?Send_006cb040@@YAXABVMessage_006cb040@@@Z

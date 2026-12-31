@@ -1,0 +1,2 @@
+0x005aaea0 ?OnStep@Object_005aaea0@@QAEXHH@Z
+0x005aabc0 ?Update@Object_005aaea0@@QAEXXZ

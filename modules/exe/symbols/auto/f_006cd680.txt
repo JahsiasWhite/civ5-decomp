@@ -1,0 +1,2 @@
+0x006cd680 ?AddRecord_006cd680@@YGXH_N@Z
+0x006cc540 ?NewRecord_006cd680@@YAPAURecord_006cd680@@XZ

@@ -1,0 +1,5 @@
+0x00767740 ?LuaGet_00767740@@YAHPAUlua_State@@@Z
+0x00411f00 ?GetLatest@Mods_00767740@@QAEHPBD@Z
+0x00b49338 ?g_pkGlobal_00767740@@3PAUGlobal_00767740@@A
+0x00889540 _lua_pushinteger
+0x008895fa _luaL_checklstring

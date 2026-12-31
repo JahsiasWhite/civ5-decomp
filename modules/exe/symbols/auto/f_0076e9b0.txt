@@ -1,0 +1,3 @@
+0x0076e9b0 ?LuaGetScreen_0076e9b0@@YAHPAUlua_State@@@Z
+0x00939968 __imp__GetSystemMetrics@4
+0x00889540 _lua_pushinteger

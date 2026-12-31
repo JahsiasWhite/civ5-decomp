@@ -1,0 +1,1 @@
+0x00917bf0 ?GetNumber_00917bf0@@YAHXZ

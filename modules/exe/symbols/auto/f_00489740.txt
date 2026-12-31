@@ -1,0 +1,4 @@
+0x00489740 ?ToText_00489740@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PBH@Z
+0x009f7634 ?g_szFormat_00489740@@3QBDB
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939824 __imp__sprintf

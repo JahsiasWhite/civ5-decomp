@@ -1,0 +1,5 @@
+0x007bdf20 ?Describe@Object_007bdf20@@QAEXPADI@Z
+0x009bd5d8 ?g_szFirst_007bdf20@@3QBDB
+0x009bd5e0 ?g_szSecond_007bdf20@@3QBDB
+0x009bd5e8 ?g_szFormat_007bdf20@@3QBDB
+0x00939604 __imp__sprintf_s

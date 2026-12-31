@@ -1,0 +1,2 @@
+0x0056de70 ?AddLight@Scene_0056de70@@QAEHPAULights_0056de70@@ABULight_0056de70@@@Z
+0x0056cdc0 ?GrowSize@?$FStaticVector@ULight_0056de70@@$03$00$0CO@$0A@@@QAEXI@Z

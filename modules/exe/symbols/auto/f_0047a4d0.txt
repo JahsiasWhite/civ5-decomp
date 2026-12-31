@@ -1,0 +1,5 @@
+0x0047a4d0 ??_GObject_0047a4d0@@UAEPAXI@Z
+0x0047a4d0 ??_EObject_0047a4d0@@UAEPAXI@Z
+0x0045dc20 ?TryFree_0047a4d0@@YA_NPAX@Z
+0x00939678 __imp__free
+0x00a1b42c ??_7Object_0047a4d0@@6B@

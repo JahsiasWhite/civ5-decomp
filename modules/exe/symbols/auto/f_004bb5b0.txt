@@ -1,0 +1,7 @@
+0x004bb5b0 ?OnEvent@Object_004bb5b0@@QAEXHH@Z
+0x0057d810 ?Update@View_004bb5b0@@QAEX_N00HH@Z
+0x00c27d40 ?g_kView_004bb5b0@@3VView_004bb5b0@@A
+0x00c2dd28 ?g_bFirst_004bb5b0@@3_NA
+0x00c2dd29 ?g_bSecond_004bb5b0@@3_NA
+0x00c2dd2a ?g_bThird_004bb5b0@@3_NA
+0x00c2dd1c ?g_bFourth_004bb5b0@@3_NA

@@ -1,0 +1,3 @@
+0x007bb080 ?Close@Object_007bb080@@QAEXH@Z
+0x007bc070 ?Clear@Handle_007bb080@@QAEXXZ
+0x007bbf10 ?Close@Handle_007bb080@@QAEXXZ

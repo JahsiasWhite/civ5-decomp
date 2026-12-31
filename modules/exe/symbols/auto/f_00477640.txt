@@ -1,0 +1,5 @@
+0x00477640 ?Close@Console_00477590@@QAEXXZ
+0x00478110 ?Erase@List_00477590@@AAE?AUIter_00477590@@U2@0@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274cc _s_FStringWInitData
+0x00939678 __imp__free

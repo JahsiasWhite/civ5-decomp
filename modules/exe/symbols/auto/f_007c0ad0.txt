@@ -1,0 +1,4 @@
+0x007c0ad0 ?Copy@Object_007c0ad0@@QAEXPAVStream_007c0ad0@@@Z
+0x00478c10 ?Copy@Stream_007c0ad0@@QAEXPAX@Z
+0x004a4d90 ?CopyKind_007c0ad0@@YAXPAVStream_007c0ad0@@PAH@Z
+0x00423440 ?CopyBase@Object_007c0ad0@@QAEXPAVStream_007c0ad0@@@Z

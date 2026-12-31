@@ -1,0 +1,2 @@
+0x00470300 ?Unlock@Object_00470300@@QAEX_N@Z
+0x00939310 __imp__LeaveCriticalSection@4

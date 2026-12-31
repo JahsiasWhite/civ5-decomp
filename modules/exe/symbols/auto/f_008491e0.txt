@@ -1,0 +1,2 @@
+0x008491e0 ?Wait_008491e0@@YAXXZ
+0x05df4740 ?g_kLock_008491e0@@3VFCriticalSection@@A

@@ -1,0 +1,2 @@
+0x00691bc0 ?SetSize@Object_00691bc0@@QAEXHH@Z
+0x006c38e0 ?Update@Part_00691bc0@@QAEXXZ

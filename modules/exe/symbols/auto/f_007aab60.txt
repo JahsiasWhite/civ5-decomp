@@ -1,0 +1,2 @@
+0x007aab60 ?GetCount_007aab60@@YAMPBUObject_007aab60@@@Z
+0x00a1bc70 __real@4f800000

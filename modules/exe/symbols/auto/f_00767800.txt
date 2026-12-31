@@ -1,0 +1,6 @@
+0x00767800 ?LuaQuery_00767800@@YAHPAUlua_State@@@Z
+0x0099b4e0 ?g_szQuery_00767800@@3QBDB
+0x00766540 ?LuaStep_00767800@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkGlobal_00767800@@3PAUGlobal_00767800@@A
+0x009390c8 __imp_?PushDatabaseQuery@Lua@Scripting@Database@@SAPAVResults@3@PAUlua_State@@PAVConnection@3@PBD@Z
+0x0088956a _lua_pushcclosure

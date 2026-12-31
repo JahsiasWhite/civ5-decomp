@@ -1,0 +1,5 @@
+0x0075b480 ?Lua_Call_0075b480@@YAHPAUlua_State@@@Z
+0x006656c0 ?Call@Part_0075b480@@QAEXH@Z
+0x00b49338 ?g_pkEngine_0075b480@@3PAUEngine_0075b480@@A
+0x00889552 _lua_tonumber
+0x00889ed0 __ftol2_sse

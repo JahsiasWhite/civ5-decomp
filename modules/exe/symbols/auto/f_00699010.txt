@@ -1,0 +1,1 @@
+0x00699010 ?SetFlag@Object_00699010@@QAEX_N@Z

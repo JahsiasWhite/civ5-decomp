@@ -1,0 +1,2 @@
+0x0042cf60 ?Call@Object_0042cf60@@QAEXHH@Z
+0x00429ae0 ?Call@Inner_0042cf60@@QAEXHHHH@Z

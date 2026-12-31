@@ -1,0 +1,5 @@
+0x007a03a0 ?Write@Object_007a03a0@@QAEXXZ
+0x004220a0 ??0Writer_007a03a0@@QAE@PAXG@Z
+0x00420b70 ?WriteString@Writer_007a03a0@@QAE_NPBD@Z
+0x004220e0 ?Flush@Writer_007a03a0@@QAEXXZ
+0x009a84e8 ??_C@_0L@LKGGLAL@MapVersion?$AA@

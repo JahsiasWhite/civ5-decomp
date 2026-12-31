@@ -1,0 +1,2 @@
+0x007bc550 ?SetPosition@Object_007bc550@@QAEXH@Z
+0x007bad10 ?Update@Object_007bc550@@QAEXH@Z

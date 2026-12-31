@@ -1,0 +1,2 @@
+0x004c0090 ?OnEvent@Object_004c0090@@QAEXH@Z
+0x009393fc __imp__QueryPerformanceCounter@4

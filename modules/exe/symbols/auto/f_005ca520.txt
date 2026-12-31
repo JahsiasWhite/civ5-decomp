@@ -1,0 +1,5 @@
+0x005ca520 ?Remove@Scene_005ca520@@QAEXUId_005ca520@@@Z
+0x005c9bc0 ?DrawOverlay_005ca520@@YAXPAVObject_005ca520@@PBUModel_005c9690@@PBUD3DXMATRIX@@@Z
+0x005c78f0 ?Release@Object_005ca520@@QAEXXZ
+0x005c8070 ?Erase@?$List_005ca520@VObject_005ca520@@@@QAEXII@Z
+0x0077d5c0 ?Erase@?$List_005ca520@UFade_005ca520@@@@QAEXII@Z

@@ -1,0 +1,1 @@
+0x00699f30 ?GetPosition@Object_00699f30@@QAE?AUVector2_00699f30@@XZ

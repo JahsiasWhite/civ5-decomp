@@ -1,0 +1,1 @@
+0x00666a90 ?SetSource@Object_00666a90@@QAEXPAVSource_00666a90@@@Z

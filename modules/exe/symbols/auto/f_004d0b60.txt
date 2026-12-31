@@ -1,0 +1,2 @@
+0x004d0b60 ?Call@Object_004d0b60@@QAEXM@Z
+0x05de5df0 ?g_pkGlobal_004d0b60@@3PAVGlobal_004d0b60@@A

@@ -1,0 +1,4 @@
+0x0075db70 ?LuaShow_0075db70@@YAHPAUlua_State@@@Z
+0x006654e0 ?Show@Part_0075db70@@QAEXHHH@Z
+0x00b49338 ?g_pkGlobal_0075db70@@3PAUGlobal_0075db70@@A
+0x0088954c _lua_tointeger

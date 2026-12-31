@@ -1,0 +1,2 @@
+0x007ae060 ?Set@Object_007ae060@@QAEXMMM@Z
+0x007adc90 ?ShowUnit@Object_007ae060@@QAEXPBD@Z

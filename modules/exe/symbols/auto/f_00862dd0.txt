@@ -1,0 +1,2 @@
+0x00862dd0 ?GetText_00862dd0@@YAPBDXZ
+0x009cbaf8 ?g_szText_00862dd0@@3QBDB

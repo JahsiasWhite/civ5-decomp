@@ -1,0 +1,2 @@
+0x007db5e0 ?Add@Object_007db5e0@@QAEXHH_N@Z
+0x007daf00 ?NewRecord@Object_007db5e0@@QAEPAURecord_007db5e0@@XZ

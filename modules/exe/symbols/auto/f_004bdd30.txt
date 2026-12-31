@@ -1,0 +1,4 @@
+0x004bdd30 ?OnShowScreen@Viewer_004bf750@@QAEXHH@Z
+0x00681a60 ?RemoveListener@GlobalState_0055bbf0@@QAEXPAUListener_00681a60@@@Z
+0x00682a90 ?AddScreen@GlobalState_0055bbf0@@QAEXPAVScreen_00682a90@@@Z
+0x02c5941c ?g_pUI_004bdd30@@3PAVGlobalState_0055bbf0@@A

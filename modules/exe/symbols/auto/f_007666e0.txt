@@ -1,0 +1,6 @@
+0x007666e0 ?LuaEnable_007666e0@@YAHPAUlua_State@@@Z
+0x00408740 ?Enable@Mods_007666e0@@QAE_NPBD@Z
+0x00b49338 ?g_pkGlobal_007666e0@@3PAUGlobal_007666e0@@A
+0x004a5a60 ?SaveDatabase_007666e0@@YA_NXZ
+0x0088953a _lua_pushboolean
+0x00889564 _lua_tolstring

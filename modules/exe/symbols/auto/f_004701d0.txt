@@ -1,0 +1,1 @@
+0x004701d0 ?IsOwn@Object_004701d0@@QAEHPBUEntry_004701d0@@@Z

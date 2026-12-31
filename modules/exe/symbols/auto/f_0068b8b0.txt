@@ -1,0 +1,4 @@
+0x0068b8b0 ?Call@Object_0068b8b0@@QAE_NH@Z
+0x00685de0 ?Find@Manager_0068b8b0@@QAEHH@Z
+0x02c5941c ?g_pkManager_0068b8b0@@3PAVManager_0068b8b0@@A
+0x006c4dc0 ?Set@Part_0068b8b0@@QAEXHH@Z

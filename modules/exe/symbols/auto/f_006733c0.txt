@@ -1,0 +1,3 @@
+0x006733c0 ?Call@Object_006733c0@@W3AEX_N@Z
+0x00b4f723 ?g_bFlag_006733c0@@3_NA
+0x006655b0 ?Call@Object_006733c0@@UAEX_N@Z

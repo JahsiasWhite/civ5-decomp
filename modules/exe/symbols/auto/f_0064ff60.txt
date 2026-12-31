@@ -1,0 +1,2 @@
+0x0064ff60 ?Trace@TableOwner_0064ff60@@QAEXABI@Z
+0x0064f790 ?Trace@Decal_0064f2e0@@QAEXXZ

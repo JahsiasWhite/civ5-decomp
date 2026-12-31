@@ -1,0 +1,2 @@
+0x006cde20 ?CallWith_006cde20@@YAXHHHHH_N@Z
+0x006cd950 ?Call_006cde20@@YAXHHHHHH@Z

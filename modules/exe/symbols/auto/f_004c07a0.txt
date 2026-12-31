@@ -1,0 +1,8 @@
+0x004c07a0 ?CallUnsigned_004c07a0@@YAHPAUlua_State@@P6AXI@ZPBD@Z
+0x004ce900 ?LuaFOW_SetAll_004ce900@@YAHPAUlua_State@@@Z
+0x004ce8b0 ?FOW_SetAll@@YAXI@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0094e798 ?kNegativeNumber_0094e798@@3QBDB
+0x0094e564 ?kInvalidArgument_0094e564@@3QBDB
+0x0094e59c ?kWrongArgumentCount_0094e59c@@3QBDB
+0x0094e1f8 ??_C@_0L@LCHKAODM@FOW_SetAll?$AA@

@@ -1,0 +1,2 @@
+0x007a6be0 ?SetValue@Object_007a6be0@@QAEXH@Z
+0x007a61a0 ?SetChanged@Object_007a6be0@@QAEXH@Z

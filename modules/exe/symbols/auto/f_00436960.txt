@@ -1,0 +1,4 @@
+0x060273e8 ?g_pkHost_007d3e70@@3PAVHost_007d3e70@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAVOwner_00436960@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAVOwner_00436960@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAVOwner_00436960@@@std@@V?$allocator@U?$pair@$$CBHPAVOwner_00436960@@@std@@@2@@std@@ABH@Z
+0x00436960 ?Mark_00436960@@YGHPAVBoard_00436960@@HHH@Z
+0x00435f80 ?AddMark_00435f80@@YGXPAVMarks_00436960@@HHHHH@Z

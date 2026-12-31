@@ -1,0 +1,2 @@
+0x0064d6c0 ?Call@Object_0064d6c0@@W7AEXXZ
+0x0064d660 ?Call@Object_0064d6c0@@UAEXXZ

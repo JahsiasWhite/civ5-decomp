@@ -1,0 +1,3 @@
+0x004dc730 ?CallObject_004dc730@@YAXXZ
+0x004dbce0 ?GetObject_004dc730@@YAPAVObject_004dc730@@XZ
+0x00480f60 ?Call@Object_004dc730@@QAEXXZ

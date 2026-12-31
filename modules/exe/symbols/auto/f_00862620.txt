@@ -1,0 +1,7 @@
+0x00862620 ??1Object_008626c0@@UAE@XZ
+0x0048bbe0 ??1Base_0048bbe0@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00862440 ?clear@?$list@U?$pair@$$CBHUValue_00862620@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_00862620@@@std@@$0A@$0CC@$0A@@@@std@@QAEXXZ
+0x00a1b5e0 ??_7IA_0048d380@@6B@
+0x009cba58 ??_7Object_008626c0@@6BBase_0048bbe0@@@
+0x009cba40 ??_7Object_008626c0@@6BIA_0048d380@@@

@@ -1,0 +1,5 @@
+0x007be2a0 ?Describe@Object_007be2a0@@QAEXPADI@Z
+0x007d19d0 ?GetDone_007be2a0@@YAHXZ
+0x007d1a70 ?GetTotal_007be2a0@@YAHXZ
+0x00939604 __imp__sprintf_s
+0x009bdbb4 ??_C@_0CL@NILFFOEO@NetTurnComplete?5?3?5Turn?5Complete?0@

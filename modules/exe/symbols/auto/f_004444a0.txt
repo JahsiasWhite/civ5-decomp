@@ -1,0 +1,1 @@
+0x004444a0 ?GetSum@Object_004444a0@@QAEHXZ

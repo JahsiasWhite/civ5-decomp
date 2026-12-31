@@ -1,0 +1,4 @@
+0x0076ce50 ?Lua_GetNumber_0076ce50@@YAHPAUlua_State@@@Z
+0x007d3340 ?GetNumber@Host_0076ce50@@QAEHXZ
+0x02c712e4 ?g_pkHost_0076ce50@@3PAVHost_0076ce50@@A
+0x00889540 _lua_pushinteger

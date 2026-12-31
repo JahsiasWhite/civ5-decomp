@@ -1,0 +1,2 @@
+0x007ca450 ?Write_007ca450@@YAPAVStream_007ca450@@PAV1@PBUList_007ca450@@@Z
+0x00478f20 ?Write@Stream_007ca450@@QAEXABI@Z

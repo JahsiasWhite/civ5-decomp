@@ -1,0 +1,2 @@
+0x0075b120 ?Lua_GetNumber_0075b120@@YAHPAUlua_State@@@Z
+0x00889540 _lua_pushinteger

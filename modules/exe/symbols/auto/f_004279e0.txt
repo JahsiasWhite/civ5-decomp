@@ -1,0 +1,2 @@
+0x004279e0 ?Apply@Change_004279e0@@QAEXPAVPlayer_004279e0@@@Z
+0x00a17e14 ??_7ChangeMessage_004279e0@@6B@

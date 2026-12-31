@@ -1,0 +1,3 @@
+0x006ffd50 ?Handle@EventHandle_006ffd50@@QAEXPBUArguments_006ffd50@@@Z
+0x0086ac00 ?RunProtected_0086ac00@@YA_NPAUlua_State@@P6AH0@ZPAX@Z
+0x006f9bd0 ?Dispatch_006f9bd0@@YAHPAUlua_State@@@Z

@@ -1,0 +1,1 @@
+0x00433860 ?GetCount@Object_00433860@@QAEHXZ

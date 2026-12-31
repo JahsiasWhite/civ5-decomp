@@ -1,0 +1,4 @@
+0x007643c0 ?Lua_GetFlag_007643c0@@YAHPAUlua_State@@@Z
+0x007d3130 ?GetFlag@Host_007643c0@@QAE_NXZ
+0x02c712e4 ?g_pkHost_007643c0@@3PAVHost_007643c0@@A
+0x0088953a _lua_pushboolean

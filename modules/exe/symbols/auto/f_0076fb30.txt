@@ -1,0 +1,3 @@
+0x0076fb30 ?Lua_Call_0076fb30@@YAHPAUlua_State@@@Z
+0x004b3d40 ?Call_0076fb30@@YAXXZ
+0x0088952e _lua_gettop

@@ -1,0 +1,1 @@
+0x00917c30 ?GetNumber_00917c30@@YAHXZ

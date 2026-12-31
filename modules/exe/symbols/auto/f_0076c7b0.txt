@@ -1,0 +1,2 @@
+0x0076c7b0 ?Lua_Call_0076c7b0@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkEngine_0076c7b0@@3PAUEngine_0076c7b0@@A

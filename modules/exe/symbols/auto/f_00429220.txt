@@ -1,0 +1,5 @@
+0x00429220 ?Describe@Object_00429220@@QAEXPADI@Z
+0x00a17f20 ?g_szTrue_00429220@@3QBDB
+0x00a17f18 ?g_szFalse_00429220@@3QBDB
+0x00939824 __imp__sprintf
+0x00a17c18 ??_C@_0BH@COHLENCB@NetMuted?5?3?5m_bMuted?$DN?$CFs?$AA@

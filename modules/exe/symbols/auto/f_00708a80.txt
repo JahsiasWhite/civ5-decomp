@@ -1,0 +1,5 @@
+0x00708a80 ?LuaPush_00708a80@@YAHPAUlua_State@@@Z
+0x006dbe30 ?Read_00708a80@@YAXPAUlua_State@@PAUValues_00708a80@@@Z
+0x006f8960 ?Push@Frame_00708a80@@QAEXPBUValues_00708a80@@@Z
+0x01893980 ?g_iCurrent_00708a80@@3HA
+0x01894600 ?g_akFrames_00708a80@@3PAVFrame_00708a80@@A

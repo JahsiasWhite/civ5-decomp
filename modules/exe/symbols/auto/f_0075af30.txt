@@ -1,0 +1,4 @@
+0x0075af30 ?LuaSet_0075af30@@YAHPAUlua_State@@@Z
+0x00667530 ?Call@Part_0075af30@@QAEXH@Z
+0x00b49338 ?g_pkGlobal_0075af30@@3PAUGlobal_0075af30@@A
+0x0088954c _lua_tointeger

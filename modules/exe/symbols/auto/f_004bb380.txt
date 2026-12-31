@@ -1,0 +1,5 @@
+0x004bb380 ?OnEvent@Object_004bb380@@QAEXHH@Z
+0x00583450 ?SetMode@Manager_004bb380@@QAEXIH@Z
+0x00c2dd14 ?g_uiMode_004bb380@@3IA
+0x00c2dd18 ?g_iFlag_004bb380@@3HA
+0x00c27d40 ?g_kManager_004bb380@@3VManager_004bb380@@A

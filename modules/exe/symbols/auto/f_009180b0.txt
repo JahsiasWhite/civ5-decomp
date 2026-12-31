@@ -1,0 +1,1 @@
+0x009180b0 ?GetNumber_009180b0@@YAHXZ

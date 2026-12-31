@@ -1,0 +1,2 @@
+0x006655c0 ?GetFlag_006655c0@@YA_NXZ
+0x00b4f724 ?g_bFlag_006655c0@@3_NA

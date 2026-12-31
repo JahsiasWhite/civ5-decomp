@@ -1,0 +1,1 @@
+0x007bc590 ?IsDone@Object_007bc590@@QAEHXZ

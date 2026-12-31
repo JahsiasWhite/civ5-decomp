@@ -1,0 +1,4 @@
+0x006c1e80 ?SetPercent@TextureBarControl@@QAEXM@Z
+0x006c38e0 ?UpdateScales@Scaler_006c38e0@@QAEXXZ
+0x00939630 __imp__ceil
+0x00889ec0 _floor

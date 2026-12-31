@@ -1,0 +1,6 @@
+0x006ab750 ?Create@Object_006ab750@@QAEXXZ
+0x0082c280 ?CreateBuffer@Textures_006ab750@@QAEHHHH@Z
+0x02c5941c ?g_pkGame_006ab750@@3PAUGame_006ab750@@A
+0x02ea1430 ?g_pkTextures_006ab750@@3PAVTextures_006ab750@@A
+0x006aaf10 ?Update@Object_006ab750@@QAEXXZ
+0x0069a930 ?UpdateLayout@Object_006ab750@@QAEXXZ

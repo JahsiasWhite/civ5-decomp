@@ -1,0 +1,6 @@
+0x00672cf0 ?Push@Object_00672cf0@@QAEXHH@Z
+0x0066f570 ?Push@Queue_00672cf0@@QAEPAUEntry_00672cf0@@XZ
+0x0045e120 ?Leave@Lock_00672cf0@@QAEXXZ
+0x02895780 ?g_iCurrent_00672cf0@@3HA
+0x02896388 ?g_akQueues_00672cf0@@3PAVQueue_00672cf0@@A
+0x028963bc ?g_akLocks_00672cf0@@3PAVLock_00672cf0@@A

@@ -1,0 +1,2 @@
+0x0069dbf0 ?SetOwner@Object_0069dbf0@@QAEXPAVOwner_0069dbf0@@@Z
+0x0069b920 ?Remove@Owner_0069dbf0@@QAEXPAVObject_0069dbf0@@@Z

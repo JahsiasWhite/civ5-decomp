@@ -1,0 +1,4 @@
+0x006bebd0 ?Call@Object_006bebd0@@QAEXH@Z
+0x00685c30 ?Find@Manager_006bebd0@@QAEHH@Z
+0x02c5941c ?g_pkManager_006bebd0@@3PAVManager_006bebd0@@A
+0x006be550 ?DoCall@Object_006bebd0@@QAEXH@Z

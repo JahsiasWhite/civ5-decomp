@@ -1,0 +1,2 @@
+0x0068c380 ?SetPlace@Object_0068c380@@QAEXM@Z
+0x00a1bc50 __real@3f800000

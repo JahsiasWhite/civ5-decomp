@@ -1,0 +1,2 @@
+0x00859dd0 ?Call@Object_00859dd0@@QAEXXZ
+0x0084da40 ?GetTarget@Part_00859dd0@@QAEPAVTarget_00859dd0@@XZ

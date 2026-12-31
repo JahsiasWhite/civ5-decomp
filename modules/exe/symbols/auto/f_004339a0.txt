@@ -1,0 +1,8 @@
+0x004339a0 ?Update@Named_004339a0@@QAEH_N@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x060274bc _s_FStringAInitData
+0x004218f0 ??0Text_004339a0@@QAE@PBD@Z
+0x00422d30 ??4Text_004339a0@@QAEAAV0@ABV0@@Z
+0x0040a6b0 ??1Result_004339a0@@QAE@XZ
+0x00939678 __imp__free

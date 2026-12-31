@@ -1,0 +1,2 @@
+0x00470ca0 ?Call@Object_00470ca0@@QAEXH@Z
+0x00471360 ?Call_00470ca0@@YGXPAVObject_00470ca0@@H@Z

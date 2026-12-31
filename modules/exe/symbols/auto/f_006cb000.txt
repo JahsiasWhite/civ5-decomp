@@ -1,0 +1,3 @@
+0x006cb000 ?Send@Object_006cb000@@QAEXHHHH@Z
+0x007c1eb0 ??0Message_006cb000@@QAE@HHHH@Z
+0x007d2370 ?Send_006cb000@@YAXPBVMessage_006cb000@@@Z

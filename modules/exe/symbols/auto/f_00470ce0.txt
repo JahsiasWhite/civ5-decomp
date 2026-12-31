@@ -1,0 +1,2 @@
+0x00470ce0 ?Step@Object_00470ce0@@QAEXHH@Z
+0x00471360 ?Step_00470ce0@@YGXPAVObject_00470ce0@@H@Z

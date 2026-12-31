@@ -1,0 +1,3 @@
+0x00775a20 ?Lua_Call_00775a20@@YAHPAUlua_State@@@Z
+0x004d7080 ?Call@Object_00775a20@@QAEXXZ
+0x00889588 _lua_touserdata

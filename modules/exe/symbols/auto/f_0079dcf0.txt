@@ -1,0 +1,5 @@
+0x0079dcf0 ?Call@Object_0079dcf0@@QAEXXZ
+0x0079d9e0 ?Call_0079dcf0@@YAXXZ
+0x02895780 ?g_iFirst_0079dcf0@@3HA
+0x01893980 ?g_iSecond_0079dcf0@@3HA
+0x02894a00 ?g_iThird_0079dcf0@@3HA

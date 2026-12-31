@@ -1,0 +1,4 @@
+0x007dad20 ?GetText@Object_007dad20@@QAE?AVText_007dad20@@HH@Z
+0x0045e5c0 ?GetEmpty_007dad20@@YAPADXZ
+0x00a13f97 ?g_szEmpty_007dad20@@3QBDB
+0x0045fda0 ?Assign@Text_007dad20@@QAEXHPBDH@Z

@@ -1,0 +1,6 @@
+0x005a9ab0 ??1Panel_005a9980@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ
+0x005a7ac0 ?Prepare_005a7ac0@Panel_005a9980@@AAEXXZ
+0x005a97c0 ?Finish_005a97c0@Panel_005a9980@@AAEXXZ
+0x005a7b20 ?Tidy@List_005a9ab0@@QAEXXZ

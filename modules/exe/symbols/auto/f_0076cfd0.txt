@@ -1,0 +1,3 @@
+0x0076cfd0 ?Lua_GetNumber_0076cfd0@@YAHPAUlua_State@@@Z
+0x007bdc90 ?GetNumber_0076cfd0@@YAHXZ
+0x00889540 _lua_pushinteger

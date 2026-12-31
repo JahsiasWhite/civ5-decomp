@@ -1,0 +1,4 @@
+0x006cb470 ?Send@Object_006cb470@@QAEXHHHHHHH@Z
+0x007bfb00 ??0Message_006cb470@@QAE@HHHHHHH@Z
+0x007d3080 ?Send@Host_006cb470@@QAEXPBVMessage_006cb470@@@Z
+0x02c712e4 ?g_pkHost_006cb470@@3PAVHost_006cb470@@A

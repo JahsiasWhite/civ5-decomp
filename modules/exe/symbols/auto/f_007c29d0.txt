@@ -1,0 +1,4 @@
+0x007c29d0 ?Write@Object_007c29d0@@QAEXPAVStream_007c29d0@@@Z
+0x00478f20 ?Write@Stream_007c29d0@@QAEXABI@Z
+0x004a4d90 ?WriteKind_007c29d0@@YAXPAVStream_007c29d0@@PBH@Z
+0x00423440 ?WriteBase@Object_007c29d0@@QAEXPAVStream_007c29d0@@@Z

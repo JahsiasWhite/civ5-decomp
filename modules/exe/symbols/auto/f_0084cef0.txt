@@ -1,0 +1,11 @@
+0x0084cef0 ??_EObject_0084cef0@@WCA@AEPAXI@Z
+0x0045e060 ?Free_0084cef0@@YAXPAX@Z
+0x00486430 ??1First_0084cef0@@UAE@XZ
+0x009ca6a0 ??_7Object_0084cef0@@6BPart0_0084cef0@@@
+0x009ca694 ??_7Object_0084cef0@@6BPart4_0084cef0@@@
+0x009ca67c ??_7Object_0084cef0@@6BPart8_0084cef0@@@
+0x009ca668 ??_7Object_0084cef0@@6BPartc_0084cef0@@@
+0x0084cf30 ??_GObject_0084cef0@@UAEPAXI@Z
+0x0084cf30 ??_EObject_0084cef0@@UAEPAXI@Z
+0x0045e060 ??3@YAXPAX@Z
+0x009ca620 ??_7Part20_0084cef0@@6B@

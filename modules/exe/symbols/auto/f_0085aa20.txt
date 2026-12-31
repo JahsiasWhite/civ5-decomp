@@ -1,0 +1,2 @@
+0x0085aa20 ?Call@Object_0085aa20@@WM@AEXXZ
+0x0085a880 ?Call@Object_0085aa20@@UAEXXZ

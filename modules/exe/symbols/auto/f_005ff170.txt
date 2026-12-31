@@ -1,0 +1,4 @@
+0x005ff170 ?Clear@World_005ff170@@QAEXXZ
+0x005fce70 ?Clear@Things_005ff170@@QAEXXZ
+0x005fd050 ?ClearSecond@World_005ff170@@AAEXXZ
+0x005fc010 ?ClearGrids@World_005ff170@@AAEXXZ

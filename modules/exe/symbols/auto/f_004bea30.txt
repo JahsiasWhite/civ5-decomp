@@ -1,0 +1,6 @@
+0x004bea30 ?TurnOn@Object_004bea30@@QAEXHH@Z
+0x0049b390 ?Push@Queue_004bea30@@QAEPAUEntry_004bea30@@XZ
+0x0045e120 ?Leave@Lock_004bea30@@QAEXXZ
+0x02895780 ?g_iCurrent_004bea30@@3HA
+0x02896388 ?g_akQueues_004bea30@@3PAVQueue_004bea30@@A
+0x028963bc ?g_akLocks_004bea30@@3PAVLock_004bea30@@A

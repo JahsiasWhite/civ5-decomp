@@ -1,0 +1,5 @@
+0x007ab750 ?Call@Object_007ab750@@QAEXXZ
+0x0079d9e0 ?Call_007ab750@@YAXXZ
+0x02895780 ?g_iFirst_007ab750@@3HA
+0x01893980 ?g_iSecond_007ab750@@3HA
+0x02894a00 ?g_iThird_007ab750@@3HA

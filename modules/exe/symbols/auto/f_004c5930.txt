@@ -1,0 +1,3 @@
+0x004c5930 ?Call@Object_004c5930@@QAEXXZ
+0x004c55d0 ?CallSet@Object_004c5930@@QAEXXZ
+0x004c50f0 ?CallClear@Object_004c5930@@QAEXXZ

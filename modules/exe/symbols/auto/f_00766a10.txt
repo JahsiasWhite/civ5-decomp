@@ -1,0 +1,5 @@
+0x00766a10 ?LuaHas_00766a10@@YAHPAUlua_State@@@Z
+0x00409170 ?Has@Mods_00766a10@@QAE_NPBD0@Z
+0x00b49338 ?g_pkGlobal_00766a10@@3PAUGlobal_00766a10@@A
+0x0088953a _lua_pushboolean
+0x008895fa _luaL_checklstring

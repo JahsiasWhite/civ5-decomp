@@ -1,0 +1,2 @@
+0x007beef0 ?Apply@Object_007beef0@@QAEXH@Z
+0x00b29dac ?g_iValue_007beef0@@3HA

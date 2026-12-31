@@ -1,0 +1,3 @@
+0x00428f90 ?Apply@Change_00428f90@@QAEXPAVPlayer_00428f90@@@Z
+0x00438f90 ?ChangeItem_00438f90@@YG_NPAVOwned_00439100@@HHH@Z
+0x00a17ef0 ??_7ChangeMessage_00428f90@@6B@

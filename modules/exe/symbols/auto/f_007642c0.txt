@@ -1,0 +1,4 @@
+0x007642c0 ?Lua_IsFirst_007642c0@@YAHPAUlua_State@@@Z
+0x007d4090 ?GetState@Host_007642c0@@QAEHXZ
+0x02c712e4 ?g_pkHost_007642c0@@3PAVHost_007642c0@@A
+0x0088953a _lua_pushboolean

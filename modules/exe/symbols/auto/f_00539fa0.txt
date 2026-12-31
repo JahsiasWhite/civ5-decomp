@@ -1,0 +1,10 @@
+0x00539fa0 ?GetLevel@Texture_00539fa0@@QBEMPBULabel_00539fa0@@@Z
+0x00539cc0 ?GetSize_00539fa0@@YGMPBULabel_00539fa0@@@Z
+0x00c164c8 ?g_uiWidth_00539fa0@@3IA
+0x00c164c4 ?g_uiHeight_00539fa0@@3IA
+0x009580b0 __real@3ff71547652b82fe
+0x0094b9a0 __real@3f000000
+0x00a1bc70 __real@4f800000
+0x00a1bc50 __real@3f800000
+0x00a1bd24 __real@40800000
+0x00a1bcc0 __real@c0000000

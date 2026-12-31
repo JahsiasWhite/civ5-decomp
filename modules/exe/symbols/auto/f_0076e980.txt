@@ -1,0 +1,4 @@
+0x0076e980 ?Lua_GetPair_0076e980@@YAHPAUlua_State@@@Z
+0x00b4f544 ?g_iFirst_0076e980@@3HA
+0x00b4f548 ?g_iSecond_0076e980@@3HA
+0x00889540 _lua_pushinteger

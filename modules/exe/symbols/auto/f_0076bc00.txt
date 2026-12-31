@@ -1,0 +1,3 @@
+0x0076bc00 ?Lua_Call_0076bc00@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkEngine_0076bc00@@3PAUEngine_0076bc00@@A
+0x0088954c _lua_tointeger

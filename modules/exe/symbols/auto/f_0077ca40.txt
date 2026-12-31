@@ -1,0 +1,3 @@
+0x0077ca40 ?Lua_Error_0077ca40@@YAHPAUlua_State@@@Z
+0x009a2474 ?g_szText_0077ca40@@3QBDB
+0x0088960c _luaL_error

@@ -1,0 +1,2 @@
+0x006c8c00 ?GetFlag_006c8c00@@YA_NXZ
+0x02c5941c ?g_pkGame_006c8c00@@3PAUGame_006c8c00@@A

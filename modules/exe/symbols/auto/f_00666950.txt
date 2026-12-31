@@ -1,0 +1,1 @@
+0x00666950 ?GetFirst@Object_00666950@@QAEPAHXZ

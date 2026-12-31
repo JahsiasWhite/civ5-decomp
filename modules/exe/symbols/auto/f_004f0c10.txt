@@ -1,0 +1,5 @@
+0x004f0c10 ?CheckSettings@HexGrid_004f0a30@@QAEXM@Z
+0x00795000 ?IsChanged@FileWatch_004f0a30@@QBE_NXZ
+0x00795040 ?Reset@FileWatch_004f0a30@@QAEXXZ
+0x004f0210 ?MakeHexCorners_004f0210@@YAXM@Z
+0x004f0a30 ?LoadSettings@HexGrid_004f0a30@@AAEXXZ

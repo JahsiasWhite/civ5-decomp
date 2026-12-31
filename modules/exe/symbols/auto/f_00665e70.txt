@@ -1,0 +1,2 @@
+0x00665e70 ?IsZero_00665e70@@YA_NXZ
+0x02c5941c ?g_pkObject_00665e70@@3PAUObject_00665e70@@A

@@ -1,0 +1,1 @@
+0x006c6fe0 ?GetFlag@Object_006c6fe0@@QAE_NIAA_N@Z

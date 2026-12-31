@@ -1,0 +1,5 @@
+0x0079fbc0 ?SetOn@Object_0079fbc0@@QAEXPBD_N@Z
+0x00411f00 ?GetLatest@Query_0079fbc0@@QAEHPBD@Z
+0x00408390 ?Show@Mods_0079fbc0@@QAEXPBDH@Z
+0x00408410 ?Hide@Mods_0079fbc0@@QAEXPBDH@Z
+0x00b49338 ?g_pkGlobal_0079fbc0@@3PAUGlobal_0079fbc0@@A

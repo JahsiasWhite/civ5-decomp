@@ -1,0 +1,3 @@
+0x006c8f70 ?CallObject_006c8f70@@YAXXZ
+0x00492b30 ?Call@Object_006c8f70@@QAEXXZ
+0x00b49338 ?g_pkObject_006c8f70@@3PAVObject_006c8f70@@A

@@ -1,0 +1,2 @@
+0x00502af0 ?Free@Object_00502af0@@QAEXI@Z
+0x0045e060 ?Free_00502af0@@YAXPAX@Z

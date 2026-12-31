@@ -1,0 +1,1 @@
+0x007bd5f0 ?GetText@Object_007bd5f0@@QAEPBDXZ

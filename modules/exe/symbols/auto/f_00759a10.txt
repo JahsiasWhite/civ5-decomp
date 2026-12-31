@@ -1,0 +1,2 @@
+0x00759a10 ?Lua_Call_00759a10@@YAHPAUlua_State@@@Z
+0x00889588 _lua_touserdata

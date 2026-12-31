@@ -1,0 +1,4 @@
+0x007c2a10 ?Read@Object_007c2a10@@QAEXPAVStream_007c2a10@@@Z
+0x004795d0 ?Read@Stream_007c2a10@@QAEXPAH@Z
+0x004a4d30 ?ReadKind_007c2a10@@YAXPAVStream_007c2a10@@PAH@Z
+0x004234b0 ?ReadBase@Object_007c2a10@@QAEXPAVStream_007c2a10@@@Z

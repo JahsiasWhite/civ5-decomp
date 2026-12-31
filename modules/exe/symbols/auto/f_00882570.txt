@@ -1,0 +1,4 @@
+0x00882570 ?MakeRoom@Waiting_00882570@@QAE_NPAVE_00882260@@@Z
+0x00874a80 ?IsLess@Host_0090eaa0@@QAE_NH@Z
+0x00874760 ?Unload@Sound_00874760@@QAE_NXZ
+0x00882450 ??$_Sort@V?$_Vector_iterator@PAVE_00882260@@V?$allocator@PAVE_00882260@@@std@@@std@@HULs_00882260@@@std@@YAXV?$_Vector_iterator@PAVE_00882260@@V?$allocator@PAVE_00882260@@@std@@@0@0HULs_00882260@@@Z

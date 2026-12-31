@@ -1,0 +1,3 @@
+0x007cdb20 ?Create_007cdb20@@YAPAVObject_007cdb20@@XZ
+0x0045e0a0 ?Alloc_007cdb20@@YAPAXI@Z
+0x007cc4f0 ??0Object_007cdb20@@QAE@XZ

@@ -1,0 +1,2 @@
+0x0067cd20 ?GetPair_0067cd20@@YG?AUPair_0067cd20@@H@Z
+0x00c27170 ?g_akPairs_0067cd20@@3PAUPair_0067cd20@@A

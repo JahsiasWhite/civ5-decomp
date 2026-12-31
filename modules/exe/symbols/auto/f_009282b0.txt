@@ -1,0 +1,3 @@
+0x009282b0 ?CallObject_009282b0@@YAXXZ
+0x004a06f0 ?Call@Object_009282b0@@QAEXXZ
+0x00b4c450 ?g_kObject_009282b0@@3VObject_009282b0@@A

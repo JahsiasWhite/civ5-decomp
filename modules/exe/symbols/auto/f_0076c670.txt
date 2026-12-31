@@ -1,0 +1,3 @@
+0x0076c670 ?LuaSet_0076c670@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pkGlobal_0076c670@@3PAUGlobal_0076c670@@A
+0x00889606 _luaL_checkinteger

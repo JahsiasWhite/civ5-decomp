@@ -1,0 +1,4 @@
+0x00859d80 ?GetValue@Object_00859d80@@QAEMH@Z
+0x008662a0 ?GetValue@Target_00859d80@@QAEMH@Z
+0x0084da70 ?GetTarget@Part_00859d80@@QAEPAVTarget_00859d80@@XZ
+0x00a1bc68 __real@00000000

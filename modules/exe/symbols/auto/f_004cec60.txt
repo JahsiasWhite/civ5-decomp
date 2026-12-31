@@ -1,0 +1,10 @@
+0x004cec60 ?Close@HandlerSet_004cd0c0@@QAEXXZ
+0x004cd1d0 ?UnregisterHandlers@HandlerSet_004cd0c0@@QAEXXZ
+0x0055f7f0 ?UnregisterHandlers@HandlerSet_0055f7f0@@QAEXXZ
+0x004c9110 ?UnregisterHandlers@HandlerSet_004c9110@@QAEXXZ
+0x004c9ef0 ?Shutdown@Object_004c9ef0@@QAEXXZ
+0x00663030 ?Clear@Owner_00663030@@QAEXXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x029f8b68 ?g_kCamera_029f8b68@@3VHandlerSet_004c9110@@A
+0x00a33090 ?g_kScreen_00a33090@@3VObject_004c9ef0@@A
+0x00b208c8 ?g_kObject_00b208c8@@3VOwner_00663030@@A

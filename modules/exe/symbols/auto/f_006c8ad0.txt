@@ -1,0 +1,4 @@
+0x006c8ad0 ?Send@Object_006c8ad0@@QAEXHHHHHH@Z
+0x007c8200 ??0Event_006c8ad0@@QAE@HHHHHH@Z
+0x007c82b0 ??1Event_006c8ad0@@QAE@XZ
+0x007d2370 ?Send_006c8ad0@@YAXPBVEvent_006c8ad0@@@Z

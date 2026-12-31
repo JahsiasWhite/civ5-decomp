@@ -1,0 +1,2 @@
+0x0077d090 ?OnEvent@Object_0077d090@@QAEXH@Z
+0x0077cf80 ?Call@Object_0077d090@@QAEXXZ

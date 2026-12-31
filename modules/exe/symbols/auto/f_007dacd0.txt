@@ -1,0 +1,2 @@
+0x007dacd0 ?Call@Object_007dacd0@@QAEPAHPAH@Z
+0x007d4ad0 ?Call@Part_007dacd0@@QAEXPAH@Z

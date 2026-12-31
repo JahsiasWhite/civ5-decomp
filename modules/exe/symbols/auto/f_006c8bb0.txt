@@ -1,0 +1,2 @@
+0x006c8bb0 ?SetFlag@Object_006c8bb0@@QAEX_N@Z
+0x00b49338 ?g_pkEngine_006c8bb0@@3PAUEngine_006c8bb0@@A

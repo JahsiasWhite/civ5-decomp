@@ -1,0 +1,1 @@
+0x0042abc0 ?GetHandle@Object_0042abc0@@QAEHH@Z

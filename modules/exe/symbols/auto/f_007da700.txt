@@ -1,0 +1,2 @@
+0x007da700 ?Call@Owner_007da700@@QAEXXZ
+0x007d3380 ?Call@Object_007da700@@QAEXXZ

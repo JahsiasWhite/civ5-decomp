@@ -1,0 +1,4 @@
+0x00413560 ?ReadAttribute@XmlNode_00413560@@QBE_NPA_NPBDI@Z
+0x0047aca0 ?first_attribute_0047aca0@@YGPAUxml_attribute_0047aca0@@PBUxml_node_0047aca0@@PBDI@Z
+0x0047a1f0 ?ReadBool@ByteSource_0047a400@@QAE_NPA_N@Z
+0x00a1b42c ??_7AttributeText_00413560@@6B@

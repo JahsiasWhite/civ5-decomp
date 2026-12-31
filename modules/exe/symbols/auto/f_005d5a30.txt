@@ -1,0 +1,2 @@
+0x005d5a30 ?OnEvent@Object_005d5a30@@QAEXPBH@Z
+0x00454b40 ?SetOn@Part_005d5a30@@QAEXH@Z

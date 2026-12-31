@@ -1,0 +1,6 @@
+0x004fbdb0 ??0Object_004fbdb0@@QAE@XZ
+0x007950f0 ??0SlotRecord_007950f0@@QAE@XZ
+0x004ead60 ??0Part_004ead60@@QAE@XZ
+0x004fade0 ??0Record_004fade0@@QAE@XZ
+0x004f8900 ??0RangeSet_004f8900@@QAE@XZ
+0x005e9ff0 ??0IntValue_0066cdc0@@QAE@XZ

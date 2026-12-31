@@ -1,0 +1,4 @@
+0x0065a6b0 ?Clear@Object_0065a6b0@@QAEXXZ
+0x0065e9a0 ?Clear@First_0065a6b0@@QAEXXZ
+0x00656de0 ?Clear@Second_0065a6b0@@QAEXXZ
+0x0085b020 ?Clear@Third_0065a6b0@@QAEXXZ

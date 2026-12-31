@@ -1,0 +1,2 @@
+0x0042ae30 ?Get@Object_0042ae30@@QAEHH@Z
+0x00939e50 __imp__SteamMatchmaking

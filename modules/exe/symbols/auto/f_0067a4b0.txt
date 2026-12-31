@@ -1,0 +1,2 @@
+0x0067a4b0 ?Add@Object_0067a4b0@@QAEXPAUChild_0067a4b0@@H@Z
+0x0069ec90 ?DoAdd@Object_0067a4b0@@QAEXPAUChild_0067a4b0@@H@Z

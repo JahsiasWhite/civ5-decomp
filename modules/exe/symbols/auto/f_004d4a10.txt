@@ -1,0 +1,2 @@
+0x004d4a10 ?OnEvent@Object_004d4a10@@QAEXH@Z
+0x00b49338 ?g_pkEngine_004d4a10@@3PAUEngine_004d4a10@@A

@@ -1,0 +1,4 @@
+0x006cbc50 ?Step_006cbc50@@YAXXZ
+0x006c9360 ?Finish_006cbc50@@YAXXZ
+0x0079a150 ?Call@Part_006cbc50@@QAEXXZ
+0x00b49338 ?g_pkGlobal_006cbc50@@3PAUGlobal_006cbc50@@A
