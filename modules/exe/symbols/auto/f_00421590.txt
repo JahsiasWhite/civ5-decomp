@@ -1,0 +1,2 @@
+0x00421590 ?_Assign_n@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEXIABUPlace_004215e0@@@Z
+0x004215e0 ?_Insert_n@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEXV?$_Vector_const_iterator@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@2@IABUPlace_004215e0@@@Z

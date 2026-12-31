@@ -1,0 +1,17 @@
+0x00845960 ?GetConstant@Object_00845960@@QAEIXZ
+0x00845b40 ?GetConstant@Object_00845b40@@QAEIXZ
+0x0084bb50 ?GetConstant@Object_0084bb50@@QAEIXZ
+0x009c90b8 ?g_szText_009c90b8@@3QBDB
+0x009c9e18 ?g_szText_009c9e18@@3QBDB
+0x009c9f0c ?g_szText_009c9f0c@@3QBDB
+0x009c9f94 ?g_szText_009c9f94@@3QBDB
+0x009cbaf8 ?g_szText_009cbaf8@@3QBDB
+0x009cbc08 ?g_szText_009cbc08@@3QBDB
+0x00a13f97 ?g_iObject_00a13f97@@3HB
+0x00b311d0 ?g_iObject_00b311d0@@3HA
+0x00b311d8 ?g_iObject_00b311d8@@3HA
+0x00b323b0 ?g_iObject_00b323b0@@3HA
+0x00b32850 ?g_iObject_00b32850@@3HA
+0x00b3285c ?g_iObject_00b3285c@@3HA
+0x02c638fc ?g_kMachines_008681e0@@3VFactoryList_008681e0@@A
+0x02c6390c ?g_kNodes_008681e0@@3VFactoryList_008681e0@@A
