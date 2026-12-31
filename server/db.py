@@ -36,6 +36,8 @@ DEFAULT_MODULE = "exe"
 # verifies it, but nobody can claim or report its functions, and its claims never count
 # toward the limit. switch-build turns the exe's rows into exe-2014.
 LEGACY = {"exe-2014": ("exe", "2014")}
+# `lib` of a function that isn't in the repo's list of functions in scope (see set_scope)
+UNLISTED = "unlisted"
 # meta.exe_build until switch-build runs: the exe module is still the 2014 build
 EXE_BUILD_BEFORE_SWITCH = "2014"
 
@@ -440,6 +442,8 @@ class DB:
                     if not self.one("SELECT 1 FROM functions WHERE module=? LIMIT 1", (module,)):
                         raise LookupError(f"module {module} isn't on this server yet")
                     raise LookupError("unknown or out-of-scope function")
+                if f["lib"] == UNLISTED:
+                    raise LookupError("out of scope: not in the repo's function list")
                 if f["lib"]:
                     raise LookupError(f"out of scope: {f['lib']} library code, built from its own source")
                 if f["status"] == "matched":
@@ -743,6 +747,40 @@ class DB:
                              module=module)
         return changes
 
+    def set_scope(self, listed, module=DEFAULT_MODULE):
+        """`listed`: every address in scope (the entries of data/callgraph.csv). Unmatched
+        functions that aren't in it (since found to be library code or part of another
+        function) are marked UNLISTED and lose any claim; ones that are back in it are
+        unmarked. Matched functions and libraries are left alone. An empty list does
+        nothing. Returns (hidden, restored)."""
+        listed = set(listed)
+        if not listed:
+            return 0, 0
+        hidden = restored = 0
+        with self.tx():
+            for f in self.q("SELECT addr, status, lib FROM functions WHERE module=? AND lib IN ('', ?)",
+                            (module, UNLISTED)):
+                if f["addr"] in listed:
+                    lib = ""
+                elif f["status"] != "matched":
+                    lib = UNLISTED
+                else:
+                    continue
+                if lib == f["lib"]:
+                    continue
+                key = (module, f["addr"])
+                self.conn.execute("UPDATE functions SET lib=?, updated=? WHERE module=? AND addr=?",
+                                  (lib, time.time(), *key))
+                if not lib:
+                    restored += 1
+                    continue
+                hidden += 1
+                c = self.one("SELECT user_id FROM claims WHERE module=? AND addr=?", key)
+                if c:
+                    self.conn.execute("DELETE FROM claims WHERE module=? AND addr=?", key)
+                    self.log("release", c["user_id"], f["addr"], "", "out of scope", module=module)
+        return hidden, restored
+
     def set_library_twins(self, module=DEFAULT_MODULE):
         """A legacy build of `module` (exe-2014) holds the same libraries: each of its
         functions that is the twin (twin_addr) of one of `module`'s library functions takes
@@ -852,7 +890,8 @@ class DB:
                 "SELECT module, lib, COUNT(*) functions, COALESCE(SUM(size),0) bytes, "
                 "SUM(status='matched') matched, "
                 "COALESCE(SUM(CASE WHEN status='matched' THEN size END),0) matched_bytes "
-                "FROM functions WHERE lib<>'' GROUP BY module, lib ORDER BY module, lib")],
+                "FROM functions WHERE lib NOT IN ('', ?) GROUP BY module, lib ORDER BY module, lib",
+                (UNLISTED,))],
         }
 
     def _view_stats(self, mods, now, today, joined, cur):

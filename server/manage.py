@@ -228,6 +228,9 @@ def module_payload(module, status, queue, callgraph, qualify=False):
         pass                                        # view-only: nothing is handed out
     elif cg.exists():
         part["ready"] = {key(k): v for k, v in ready_from_callgraph(cg, status).items()}
+        part["scoped"] = [module]                   # the call graph lists every function in scope
+        for mg in part["merges"]:                   # so a `new` one outside it isn't added
+            mg["new"] = mg["new"] and mg["addr"] in part["ready"]
     elif q.exists():
         if q.stat().st_mtime < Path(status).stat().st_mtime:
             print(f"warning: {q} is older than {status}; run `python tools/c5d.py queue` "
@@ -270,6 +273,7 @@ def cmd_push(_db, args):
             payload["models"].update(part["models"])
             if "ready" in part:
                 payload.setdefault("ready", {}).update(part["ready"])
+            payload.setdefault("scoped", []).extend(part.get("scoped", ()))
             if module_build(mid):
                 payload["build"][mid] = module_build(mid)
     else:
@@ -284,7 +288,8 @@ def cmd_push(_db, args):
           f"{r.get('credited', 0)} credits, {r.get('owned', 0)} credited to you, "
           f"{r.get('ready_changed', 0)} readiness changes, {r.get('requeued', 0)} stale reports requeued, "
           f"{r.get('resized', 0)} resized / {r.get('merged_away', 0)} removed / "
-          f"{r.get('added', 0)} added by boundary fixes")
+          f"{r.get('added', 0)} added by boundary fixes, "
+          f"{r.get('hidden', 0)} out of scope / {r.get('restored', 0)} back in scope")
     for text in r.get("milestones", []):
         print(f"push: new milestone: {text}")
 

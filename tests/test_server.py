@@ -324,7 +324,7 @@ def test_admin_verify(srv):
     code, j = req(base, "POST", "/api/admin/verify", payload, token=boss)    # C5D_ADMINS is case-insensitive
     assert code == 200 and j == {"received": 3, "changed": 2, "closed": 0, "credited": 0, "owned": 1, "ready_changed": 0,
                                  "requeued": 0, "resized": 0, "merged_away": 0, "added": 0,
-                                 "milestones": ["First function matched"] + [
+                                 "hidden": 0, "restored": 0, "milestones": ["First function matched"] + [
                                      f"{p} of the code matched (20 of 245 bytes, 1 functions)"
                                      for p in ("0.1%", "1%", "5%")]}
     f = {r["addr"]: r["status"] for r in db.q("SELECT addr, status FROM functions")}
@@ -461,6 +461,38 @@ def test_admin_verify_adds_new_function(srv):
                {"statuses": {}, "merges": merges, "ready": {"0x00401038": 1}}, token=boss)
     assert j["added"] == 0 and j["ready_changed"] == 1   # pushing again adds nothing
     assert db.one("SELECT ready FROM functions WHERE addr=?", (0x401038,))["ready"] == 1
+
+
+def test_push_keeps_out_of_scope_functions_out(srv, tmp_path, monkeypatch):
+    base, db = srv
+    import argparse
+    import manage
+    boss, alice = make_user(db, "boss"), make_user(db, "alice")
+    add_dll(db, "db", n=4)                       # 0x10001000, 10, 20, 30
+    add_dll(db, "loc", n=2)
+    db.set_libraries({0x10001010: "sqlite"}, module="db")
+    assert req(base, "POST", "/api/claim", {"addr": "db:0x10001020"}, token=alice)[0] == 200
+    monkeypatch.setattr(manage, "read_merges", lambda module="exe": [
+        {"addr": 0x10001500, "size": 73, "absorbed": [], "new": True},      # not in the call graph
+        {"addr": 0x10001600, "size": 40, "absorbed": [], "new": True}])
+    status, cg = tmp_path / "status.csv", tmp_path / "callgraph.csv"
+    status.write_text("address,symbol,status,bytes,source,since\n0x10001030,F,MATCH,9,,2026-12-30\n")
+
+    def push(*listed):
+        cg.write_text("entry,callees\n" + "".join(f"0x{a:08x},\n" for a in listed))
+        manage.cmd_push(None, argparse.Namespace(status=str(status), queue=str(tmp_path / "x"), callgraph=str(cg),
+                                                 server=base, token=boss, module="db"))
+        return {r["addr"]: r["lib"] for r in db.q("SELECT addr, lib FROM functions WHERE module='db'")}
+
+    want = {0x10001000: "", 0x10001010: "sqlite", 0x10001020: "unlisted", 0x10001030: "", 0x10001600: ""}
+    assert push(0x10001000, 0x10001600) == want                             # 0x10001030 is matched: stays
+    assert not db.q("SELECT 1 FROM claims")
+    s = req(base, "GET", "/api/stats")[1]
+    assert s["modules"]["db"]["functions"] == 3 and s["modules"]["loc"]["functions"] == 2
+    assert [x["lib"] for x in s["libraries"]] == ["sqlite"]
+    assert req(base, "POST", "/api/claim", {"addr": "db:0x10001020"}, token=alice)[0] != 200
+    assert push() == want                                                   # an empty list changes nothing
+    assert push(0x10001000, 0x10001020, 0x10001600) == {**want, 0x10001020: ""}     # back in scope
 
 
 def test_admin_verify_accepts_large_body_others_dont(srv):

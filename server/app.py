@@ -417,7 +417,8 @@ def make_handler(cfg, db):
 
         def admin_verify(self):
             """Maintainer pushes a full local `c5d match` result: {"statuses": {"0x..": "MATCH"}},
-            plus optional ready / merges / models. Addresses are in body["module"] (default
+            plus optional ready / merges / models. `scoped` names the modules whose `ready`
+            lists every function in scope (see db.set_scope). Addresses are in body["module"] (default
             exe) unless qualified ("db:0x10001234"), so one push can cover several modules.
             `build` names the exe build the results are for: {"exe": "2026", "exe-2014":
             "2014"}, or a string for body["module"]; a mismatch is refused (409) before
@@ -449,6 +450,10 @@ def make_handler(cfg, db):
                 raise ApiError(400, "merges must be a list of {addr, size, absorbed: [addr]}")
             if any(mg["size"] <= 0 for ms in merges.values() for mg in ms):
                 raise ApiError(400, "merge size must be positive")
+            scoped = body.get("scoped") or []
+            if not isinstance(scoped, list):
+                raise ApiError(400, "scoped must be a list of modules")
+            scoped = [parse_module(m) for m in scoped]
             models = body.get("models")
             if models is not None and not isinstance(models, dict):
                 raise ApiError(400, "models must be an object of addr -> model")
@@ -476,6 +481,10 @@ def make_handler(cfg, db):
             owned = db.credit_owner(u["id"])                # direct commits count for the pusher
             for m, d in ready.items():
                 ready_changed += db.set_ready(d, module=m)
+            hidden = restored = 0
+            for m in scoped:                                # after verify: a new match stays
+                r = db.set_scope(ready.get(m, ()), module=m)
+                hidden, restored = hidden + r[0], restored + r[1]
             requeued = db.expire_reports()
             milestones = db.check_milestones()
             n_statuses = sum(len(d) for d in statuses.values())
@@ -485,10 +494,12 @@ def make_handler(cfg, db):
                              f"{credited} credits, {owned} owned, {ready_changed} readiness changes, "
                              f"{requeued} stale reports requeued, "
                              f"{resized} resized / {removed} removed / {added} added by boundary fixes, "
+                             f"{hidden} out of scope / {restored} back in scope, "
                              f"{len(milestones)} milestones\n")
             return self.send(200, {"received": n_statuses, "changed": changed, "closed": closed, "credited": credited,
                                    "owned": owned, "ready_changed": ready_changed, "requeued": requeued,
                                    "resized": resized, "merged_away": removed, "added": added,
+                                   "hidden": hidden, "restored": restored,
                                    "milestones": milestones})
 
         # ---------------------------------------------------- static
