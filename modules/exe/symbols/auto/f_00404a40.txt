@@ -1,0 +1,3 @@
+0x00404a40 ?create_one_job@ArenaPrefix_00404a40@@UAEPAVJob_00404a40@@XZ
+0x004046d0 ?create_worker@Scheduler_004046d0@@SAPAV1@AAVArena_004046d0@@I@Z
+0x00403010 ?register_with_thread@Scheduler_00404770@internal@tbb@@QAEXXZ

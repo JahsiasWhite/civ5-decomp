@@ -1,0 +1,3 @@
+0x00404560 ?try_enter_arena_00404560@Scheduler_005f01ce0@@QAEXXZ
+0x00404500 ?enter_arena_00404500@Scheduler_005f01ce0@@QAEXXZ
+0x00b420cc ?g_pfnAcquired_00404560@@3P6AXPCX@ZA

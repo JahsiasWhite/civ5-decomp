@@ -1,0 +1,12 @@
+0x00467c30 ??1FLogFileMgr_00467c30@@QAE@XZ
+0x00468460 ?DeleteAllLogs@FLogFileMgr_00467c30@@AAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0048eb30@@YA_NPAX@Z
+0x00939678 __imp__free
+0x00939764 __imp___aligned_free
+0x00a1a6a8 ??_7FLogFileMgr_00467c30@@6B@
+0x00a1a658 ??_7FLogFileMgrBase_00467c30@@6B@
+0x060274cc ?g_kInitData_00467c30@@3UStringHeader_00467c30@@A
+0x060274d8 ?g_wszEmpty_00467c30@@3PA_WA
+0x06027728 ?g_wszLogFolder_00467c30@@3PA_WA
+0x00939800 __imp__memmove_s
+0x00467c00 ?Destroy@FLogFileMgr_00467c30@@UAEPAXI@Z

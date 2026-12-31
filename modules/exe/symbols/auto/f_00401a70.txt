@@ -1,0 +1,8 @@
+0x00401a70 ?allocate_via_handler_v3@internal@tbb@@YAPAXI@Z
+0x00b42420 ?g_pfnAllocate_00401980@@3P6APAXI@ZA
+0x0088a09e __CxxThrowException@8
+0x00a14224 ??_7bad_alloc_00401a70@@6B@
+0x00a1d23c __TI2?AVbad_alloc_00401a70@@
+0x00a13df8 ?g_szBadAllocation_00401a70@@3QBDB
+0x00401b10 ??0logic_error_00401a70@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00406220 ??0runtime_error_00401a70@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z

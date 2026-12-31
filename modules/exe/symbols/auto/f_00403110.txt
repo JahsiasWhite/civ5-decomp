@@ -1,0 +1,3 @@
+0x00403110 ?allocate_task@Scheduler_00403110@internal@tbb@@QAEAAVtask@3@IPAV43@PAX@Z
+0x004019a0 ?Allocate_004094e0@@YAPAXIHH@Z
+0x00b420cc ?g_pfnAcquired_00403110@@3P6AXPCX@ZA

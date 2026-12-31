@@ -1,0 +1,5 @@
+0x004026e0 ??0CapturedException_004026e0@tbb@@QAE@ABV01@@Z
+0x00402710 ??1CapturedException_004026e0@tbb@@UAE@XZ
+0x00404c50 ?set_00404c50@CapturedException_00404c50@@QAEXPBD0@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14080 ??_7CapturedException_004026e0@tbb@@6B@

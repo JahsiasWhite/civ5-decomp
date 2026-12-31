@@ -1,0 +1,4 @@
+0x00403b90 ?acquire_task_pool@Scheduler_004042c0@internal@tbb@@QAEXXZ
+0x00b420c4 ?g_pfnPrepare_00403b90@@3P6AXPCX@ZA
+0x00b420cc ?g_pfnAcquired_00403b90@@3P6AXPCX@ZA
+0x0093939c __imp__SwitchToThread@0

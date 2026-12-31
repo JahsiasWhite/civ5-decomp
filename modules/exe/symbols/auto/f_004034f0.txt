@@ -1,0 +1,2 @@
+0x004034f0 ?check_if_pool_is_empty@Arena_004034f0@internal@tbb@@QAE_NXZ
+0x004024d0 ?CompareExchange@AtomicInt_004024d0@@QAEHHH@Z

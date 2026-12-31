@@ -1,0 +1,5 @@
+0x00403c60 ?LockTaskPool_00403c60@@YAPAXPAUArenaSlot_00403c60@@@Z
+0x00b420c4 ?g_pfnPrepare_00403c60@@3P6AXPCX@ZA
+0x00b420c8 ?g_pfnCancel_00403c60@@3P6AXPCX@ZA
+0x00b420cc ?g_pfnAcquired_00403c60@@3P6AXPCX@ZA
+0x0093939c __imp__SwitchToThread@0

@@ -1,0 +1,4 @@
+0x00404990 ?cleanup@ArenaPrefix_00404990@@QAEXPAVJob_00404990@@@Z
+0x00403a00 ?free_scheduler@Scheduler_005f01ce0@@QAEXXZ
+0x00405180 ?process_list@observer_proxy@internal@tbb@@SAPAV123@PAV123@_N1@Z
+0x00405060 ?remove_ref_slow@observer_proxy@internal@tbb@@QAEXXZ

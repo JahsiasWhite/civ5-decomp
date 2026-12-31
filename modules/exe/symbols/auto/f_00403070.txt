@@ -1,0 +1,5 @@
+0x00403070 ?SignOff_00403070@internal@tbb@@YAXPAUGenericScheduler_00403070@12@@Z
+0x05f01ce0 ?g_dwTlsIndex_05f01ce0@@3KA
+0x05f01ce8 ?count@__TBB_InitOnce@internal@tbb@@2JC
+0x00402e80 ?ShutdownHelperLibrary_00402e80@@YAXXZ
+0x00939260 __imp__TlsSetValue@8

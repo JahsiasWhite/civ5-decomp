@@ -1,0 +1,13 @@
+0x00467b10 ?Destroy@FLogFile_00467b40@@UAEPAXI@Z
+0x00467b40 ??1FLogFile_00467b40@@QAE@XZ
+0x0045dc20 ?TryFreeSmallObject_00467b40@@YA_NPAX@Z
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ
+0x00467d60 ?CloseFile@FLogFile_00467b40@@UAEXXZ
+0x00939304 __imp__DeleteCriticalSection@4
+0x00939678 __imp__free
+0x060274bc ?g_kInitDataA_00467b40@@3UStringHeader_00467b40@@A
+0x060274cc ?g_kInitDataW_00467b40@@3UStringHeader_00467b40@@A
+0x060274c8 ?g_szEmpty_00467b40@@3PADA
+0x060274d8 ?g_wszEmpty_00467b40@@3PA_WA
+0x00a1a678 ??_7FLogFile_00467b40@@6B@
+0x00a1a628 ??_7FILogFile_00467b40@@6B@

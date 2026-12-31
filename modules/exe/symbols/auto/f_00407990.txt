@@ -1,0 +1,13 @@
+0x00407990 ??0private_server@rml@internal@tbb@@QAE@AAVtbb_client@123@@Z
+0x00a148d0 ??_7private_server@rml@internal@tbb@@6B@
+0x004019a0 ?NFS_Allocate@internal@tbb@@YAPAXIIPAX@Z
+0x004077b0 ?ThreadRoutine_004077b0@@YGIPAX@Z
+0x00889ce2 _memset
+0x00939248 __imp__CloseHandle@4
+0x009392a4 __imp__CreateEventA@16
+0x00939308 __imp__InitializeCriticalSection@4
+0x009395f4 __imp__exit
+0x00939618 __imp__fprintf
+0x009396ac __imp____iob_func
+0x00939700 __imp___beginthreadex
+0x00a1489c ??_C@_0CP@ECLIENFE@thread_monitor?3?3launch?3?5_beginth@

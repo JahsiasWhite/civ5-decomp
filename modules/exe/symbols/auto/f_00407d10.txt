@@ -1,0 +1,2 @@
+0x00407d10 ?adjust_job_count_estimate@PrivateServer_00407670@@QAEXH@Z
+0x00407c00 ?wake_some@PrivateServer_00407670@@QAEXH@Z

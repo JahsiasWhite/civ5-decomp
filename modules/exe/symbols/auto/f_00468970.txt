@@ -1,0 +1,2 @@
+0x00468970 ?FindLog@FLogFileMgr_00468970@@QAE?AVIterator@LogList_00468970@@PB_W@Z
+0x0093968c __imp___wcsicmp

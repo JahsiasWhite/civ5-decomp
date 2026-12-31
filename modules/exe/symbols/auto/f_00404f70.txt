@@ -1,0 +1,8 @@
+0x00404f70 ?DestroyTask_00404f70@@YAXAAVtask@tbb@@@Z
+0x004030c0 ?InitScheduler_004030c0@@YAPAVScheduler_005f01ce0@@HI@Z
+0x05f01ce0 ?g_dwTlsIndex_05f01ce0@@3KA
+0x0093925c __imp__TlsGetValue@4
+0x00404ef0 ?DecrementRefCount_00404ef0@@YAJPAVtask@tbb@@@Z
+0x00b42424 ?g_pfnFree_00404f70@@3P6AXPAX@ZA
+0x00939678 __imp__free
+0x004031f0 ?FreeNonlocalSmallTask_00404f70@@YGXAAVtask@tbb@@@Z

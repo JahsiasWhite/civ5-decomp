@@ -1,0 +1,8 @@
+0x004026e0 ??0CapturedException_00402750@tbb@@QAE@ABV01@@Z
+0x00402710 ??1CapturedException_00402750@tbb@@UAE@XZ
+0x00402750 ?throw_self@CapturedException_00402750@tbb@@UAEXXZ
+0x00404c50 ?set_00404c50@CapturedException_00404c50@@QAEXPBD0@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14080 ??_7CapturedException_00402750@tbb@@6B@
+0x00a1d0f4 __TI3?AVCapturedException_00402750@tbb@@
+0x0088a09e __CxxThrowException@8

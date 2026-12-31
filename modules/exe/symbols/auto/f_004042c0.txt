@@ -1,0 +1,6 @@
+0x004042c0 ?get_task@Scheduler_004042c0@internal@tbb@@QAEPAVtask@3@XZ
+0x00403b90 ?acquire_task_pool@Scheduler_004042c0@internal@tbb@@QAEXXZ
+0x004031f0 ?FreeNonlocalSmallTask_00404f70@@YGXAAVtask@tbb@@@Z
+0x00b420d0 ?g_pfnReleasing_004042c0@@3P6AXPCX@ZA
+0x00b42424 ?g_pfnFree_00404f70@@3P6AXPAX@ZA
+0x00939678 __imp__free

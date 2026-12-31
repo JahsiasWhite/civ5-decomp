@@ -1,0 +1,4 @@
+0x004077f0 ?start_shutdown@Worker_004077f0@@QAEXXZ
+0x0093930c __imp__EnterCriticalSection@4
+0x00939278 __imp__SetEvent@4
+0x00939310 __imp__LeaveCriticalSection@4

@@ -1,0 +1,3 @@
+0x00404ef0 ?DecrementRefCount_00404ef0@@YAJPAVtask@tbb@@@Z
+0x00b420cc ?g_pfnAcquired_00404ef0@@3P6AXPCX@ZA
+0x00b420d0 ?g_pfnReleasing_00404ef0@@3P6AXPCX@ZA

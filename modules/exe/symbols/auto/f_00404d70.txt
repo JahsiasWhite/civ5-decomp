@@ -1,0 +1,5 @@
+0x00404d70 ?AllocateCapturedException_00404d70@tbb@@YAPAVcaptured_exception@1@PBD0@Z
+0x00404c50 ?set_00404c50@CapturedException_00404c50@@QAEXPBD0@Z
+0x00401a70 ?Allocate_00404ce0@@YAPAXI@Z
+0x00a13e70 ??_C@_07CIFAGBMG@unknown?$AA@
+0x00a14080 ??_7captured_exception@tbb@@6B@

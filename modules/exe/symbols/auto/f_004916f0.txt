@@ -1,0 +1,8 @@
+0x004916f0 ??0ComString_004916f0@@QAE@PBD@Z
+0x008898f0 ?ConvertStringToBSTR@_com_util@@YGPA_WPBD@Z
+0x008898d0 ?_com_issue_error@@YGXJ@Z
+0x009f5f5c ?g_szText_009f5f5c@@3QBDB
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x0093967c __imp__malloc

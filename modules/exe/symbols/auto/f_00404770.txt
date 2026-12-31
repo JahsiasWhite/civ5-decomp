@@ -1,0 +1,13 @@
+0x00404770 ?create_master@Scheduler_00404770@internal@tbb@@SAPAV123@PAUArena_00404770@23@@Z
+0x00403010 ?register_with_thread@Scheduler_00404770@internal@tbb@@QAEXXZ
+0x004019a0 ?Allocate_004094e0@@YAPAXIHH@Z
+0x004054d0 ?AllocateScheduler_004054d0@@YAPAVGenericScheduler_004054d0@@PAVArena_004054d0@@@Z
+0x00405590 ?AllocateScheduler_00405590@@YAPAVGenericScheduler_00405590@@PAVArena_00405590@@@Z
+0x00405180 ?process_list@observer_proxy@internal@tbb@@SAPAV123@PAV123@_N1@Z
+0x00429920 ??3@YAXPAX0@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x05f01cd4 ?g_iScheduler_00402c50@@3HA
+0x05f01cd8 ?the_scheduler_list_head@internal@tbb@@3Uscheduler_list_node_t@12@A
+0x06027544 ?the_scheduler_list_mutex@internal@tbb@@3U_RTL_CRITICAL_SECTION@@A
+0x060273d0 ?global_cancel_count@internal@tbb@@3IA

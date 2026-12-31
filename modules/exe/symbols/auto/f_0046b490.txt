@@ -1,0 +1,7 @@
+0x0046b490 ?AddLooseLine@GroupSet_0046b490@@QAEXPBD@Z
+0x004218f0 ??0String_0046b490@@QAE@PBD@Z
+0x004650c0 ?push_back@StringVector_0046b490@@QAEXABVString_0046b490@@@Z
+0x0045dc20 ?TryFreeSmallObject_0046b490@@YA_NPAX@Z
+0x060274bc ?g_kInitData_0046b490@@3UStringHeader_0046b490@@A
+0x060274c8 ?g_szEmpty_0046b490@@3PADA
+0x00939678 __imp__free
