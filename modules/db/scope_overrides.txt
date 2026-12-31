@@ -2,7 +2,10 @@
 # Categories other than "game" are out of scope (see modules/exe/scope_overrides.txt).
 
 # SQLite 3.7.17 (source id 2013-05-20 00:56:22 118a3b35...), compiled into the DLL as the
-# amalgamation. Open source and unchanged as far as we know, so not decompiled here. The
+# amalgamation. Open source and unmodified, so not decompiled here: built from the official
+# source with VC++ 2008 SP1 (/O2 /arch:SSE2 /fp:fast /GS-, THREADSAFE=1, TEMP_STORE=2,
+# OMIT_TCL_VARIABLE, OMIT_PROGRESS_CALLBACK, OMIT_DEPRECATED, OMIT_AUTOINIT,
+# OMIT_AUTHORIZATION), all 1,561 functions and their data match (checked 2026-12-30). The
 # block runs from right after Database::ResultsCache::Prepare to right before the first
 # Database::XMLSerializer method: nothing in it is called from Firaxis code except
 # SQLite's public API (sqlite3_*), and the code before it is called only from Firaxis
