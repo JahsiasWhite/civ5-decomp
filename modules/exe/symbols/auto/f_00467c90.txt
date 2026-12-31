@@ -1,0 +1,11 @@
+0x00467c90 ?Reopen@FLogFile_00467ac0@@UAEXXZ
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ
+0x00422eb0 ?AssertMsg_00887940@@YA_NHPBDZZ
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467830 ??0LogOutput_00467830@@QAE@PB_W@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x0093967c __imp__malloc
+0x009f914c ??_C@_0BL@ELLNNMCH@Failed?5opening?5log?5file?5?$CFs?$AA@

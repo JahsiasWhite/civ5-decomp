@@ -1,0 +1,6 @@
+0x00403d00 ?prepare_for_spawning@Scheduler_00403da0@@QAEPAVtask@tbb@@PAV23@@Z
+0x00403110 ?allocate_task@Scheduler_00403d00@internal@tbb@@QAEAAVtask@3@IPAV43@PAX@Z
+0x00402880 ?LockTaskPool_00402880@@YAIAAUTaskPoolSlot_00402880@@@Z
+0x004019a0 ?NFS_Allocate@internal@tbb@@YAPAXIIPAX@Z
+0x00b420cc ?g_pfnAcquired_00403d00@@3P6AXPCX@ZA
+0x00b420d0 ?g_pfnReleasing_00403da0@@3P6AXPCX@ZA

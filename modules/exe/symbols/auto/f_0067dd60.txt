@@ -1,0 +1,10 @@
+0x0067dd60 ?IsAdvisorsPicture_0067dd60@@YA_NPAUControl_0067dd60@@@Z
+0x004442d0 ??1String_0067dd60@@QAE@XZ
+0x004605d0 ?GetInitData_0067e2b0@@YAPAUInitData_0067e2b0@@XZ
+0x0067d990 ??0?$FStringFixedBufferW@$0BAA@@@QAE@AAVFStringW@@@Z
+0x00460f80 ?ReverseFind@String_0067dd60@@QBEH_WH@Z
+0x004606f0 ?CopyPart@String_0067dd60@@QBEXAAV1@HH@Z
+0x0093968c __imp___wcsicmp
+0x00971a64 ??_C@_1BC@KMMILGGN@?$AAA?$AAd?$AAv?$AAi?$AAs?$AAo?$AAr?$AAs?$AA?$AA@
+0x00b49338 ?g_pEngineOwner_007d9730@@3PAUEngineOwner_007d9730@@A
+0x0067d130 ?GetFileName_0067dd60@@YAXABVString_0067dd60@@AAV1@@Z

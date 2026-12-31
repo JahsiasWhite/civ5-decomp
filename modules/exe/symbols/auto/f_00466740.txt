@@ -1,0 +1,6 @@
+0x00466740 ?SetWindow@Application_00466790@@QAE_NPAUHWND__@@@Z
+0x060274e8 ?g_pkApplication_00466740@@3PAVApplication_00466790@@A
+0x00939238 __imp__LoadLibraryA@4
+0x0093937c __imp__GetProcAddress@8
+0x009f9d90 ??_C@_0N@FHNFOPJB@Wtsapi32?4dll?$AA@
+0x009f9da0 ??_C@_0BP@EBMJGLJJ@WTSRegisterSessionNotification?$AA@

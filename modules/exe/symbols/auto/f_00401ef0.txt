@@ -1,0 +1,8 @@
+0x00401ef0 ?extend_segment_table@Helper_00402360@@SAXAAVconcurrent_vector_base_00402020@@I@Z
+0x004019a0 ?NFS_Allocate@internal@tbb@@YAPAXIIPAX@Z
+0x00889ce2 _memset
+0x0093939c __imp__SwitchToThread@0
+0x00939678 __imp__free
+0x00b420c4 ?g_pfnPrepare_00401ef0@@3P6AXPCX@ZA
+0x00b420cc ?g_pfnAcquired_00401ef0@@3P6AXPCX@ZA
+0x00b42424 ?g_pfnFree_00401ef0@@3P6AXPAX@ZA

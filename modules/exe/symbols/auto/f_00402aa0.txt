@@ -1,0 +1,10 @@
+0x00402aa0 ?ObtainArena_00402aa0@@YAPAUArena_00402aa0@@HI@Z
+0x05f01cb4 ?g_pArena_00402aa0@@3PAUArena_00402aa0@@A
+0x05f01cd0 ?g_dwNumProcs_00402aa0@@3KA
+0x06027560 ?g_kArenaMutex_00402aa0@@3U_RTL_CRITICAL_SECTION@@A
+0x004032c0 ?AllocateArena_00402aa0@@YAPAUArena_00402aa0@@III@Z
+0x004049c0 ?OpenArenaServer_004049c0@@YAXAAUArenaPrefix@@@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x0093941c __imp__GetSystemInfo@4
+0x00402820 ??1ScopedLock_00402aa0@@QAE@XZ

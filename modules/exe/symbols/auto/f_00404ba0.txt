@@ -1,0 +1,5 @@
+0x00404ba0 ?allocate@allocate_child_proxy@internal@tbb@@QBEAAVtask@3@I@Z
+0x00403110 ?allocate_task@Scheduler_00403110@internal@tbb@@QAEAAVtask@3@IPAV43@PAX@Z
+0x004030c0 ?InitScheduler_004030c0@@YAPAVScheduler_005f01ce0@@HI@Z
+0x05f01ce0 ?g_dwTlsIndex_05f01ce0@@3KA
+0x0093925c __imp__TlsGetValue@4

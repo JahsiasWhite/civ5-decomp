@@ -1,0 +1,8 @@
+0x0045e650 ?IsEqual@Text_00624120@@QBE_NPBDH@Z
+0x0045e710 ?IsEqualOne_0045e710@Text_00624120@@QBE_NPBD_N@Z
+0x0040a6b0 ?Release@String_00885090@@QAEXXZ
+0x0045eaf0 ?GetNextPart_0045eaf0@@YAXAAVString_00885090@@PBDAAH@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x0093966c __imp__toupper
+0x00889ce2 _memset
+0x00889fb0 __alloca_probe_16

@@ -1,0 +1,5 @@
+0x00491820 ??0Node_00491820@@QAE@ABVComString_00491820@@0@Z
+0x008898d0 ?_com_issue_error@@YGXJ@Z
+0x00939884 __imp__SysStringLen@4
+0x00939888 __imp__SysAllocStringByteLen@8
+0x009396a4 __imp__memcpy_s

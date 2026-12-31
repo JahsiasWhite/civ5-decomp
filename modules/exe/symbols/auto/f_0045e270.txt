@@ -1,0 +1,8 @@
+0x0045e270 ??4String_0045e270@@QAEAAV0@ABV0@@Z
+0x00461840 ?SetLength@String_0045e270@@QAEXH@Z
+0x004617d0 ?Reallocate@FStringW@@IAEXI@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274cc ?g_aiEmptyString_00465af0@@3PAHA
+0x00889ce8 _memcpy
+0x00939678 __imp__free
+0x00939694 __imp__memmove

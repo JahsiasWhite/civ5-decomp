@@ -1,0 +1,3 @@
+0x0045e3c0 ??YString_0045e270@@QAEABV0@_W@Z
+0x00461840 ?SetLength@String_0045e270@@QAEXH@Z
+0x00939694 __imp__memmove

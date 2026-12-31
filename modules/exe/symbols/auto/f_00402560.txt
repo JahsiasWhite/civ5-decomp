@@ -1,0 +1,2 @@
+0x00402560 ?SpinWaitWhileEq_00402560@@YAXADSAXPAX@Z
+0x0093939c __imp__SwitchToThread@0

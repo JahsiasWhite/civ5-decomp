@@ -1,0 +1,11 @@
+0x00461b30 ??0FFile@@QAE@PB_WHII@Z
+0x00464ce0 ??0PathBuffer_00461b30@@QAE@AAVPath_00461b30@@@Z
+0x00a1a3b4 ??_7FFileIO@@6B@
+0x00a1a40c ??_7FFile@@6B@
+0x00461dd0 ?Open@FFile@@QAEHPB_WHII@Z
+0x00461ba0 ?Close@FFile@@QAEXXZ
+0x00444310 ??1FFileIO@@UAE@XZ
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274cc _s_FStringWInitData
+0x00939678 __imp__free

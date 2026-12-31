@@ -1,0 +1,10 @@
+0x0045d6d0 ??0Contents_0058c340@@QAE@PBD@Z
+0x0045d7c0 ?SetFile@Contents_0058c340@@QAEXPBD@Z
+0x00464ce0 ??0PathBuffer_00461b30@@QAE@AAVPath_00461b30@@@Z
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x00a1a3b4 ??_7FFileIO@@6B@
+0x00a1a40c ??_7FFile@@6B@
+0x00a1a5a4 ??_7Contents_0058c340@@6B@
+0x0045a1c0 ??1FFile@@UAE@XZ
+0x00444310 ??1FFileIO@@UAE@XZ
+0x0046cb40 ?Write@Contents_0058c340@@UAEXXZ

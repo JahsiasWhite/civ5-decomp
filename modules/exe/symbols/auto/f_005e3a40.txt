@@ -1,0 +1,4 @@
+0x005e3a40 ?Update_005e3a40@HandlerSet_005e4100@@QAEXM@Z
+0x004c73f0 ?Clear@Commands_0061d580@@QAEXXZ
+0x005e2ad0 ?Get@Lists_005e4040@@QAEPAUEntries_005e4040@@H@Z
+0x018918c0 ?g_iQuality_005e2a70@@3HA
