@@ -151,7 +151,42 @@ def cmd_dump(args):
     for line in r.stdout.splitlines():
         if "DumpFunctions:" in line:
             print(line.split("DumpFunctions:", 1)[1].strip())
+    stale = [f for a in addrs for f in out.glob(f"{int(a, 16):08x}_*.txt") if not dump_is_current(f)]
+    if stale:
+        for f in stale:
+            f.unlink()
+        print(f"{len(stale)} dump(s) removed: their code isn't {M.file}'s, so the Ghidra project holds "
+              "another build. Run `python tools/c5d.py"
+              + ("" if M.id == config.DEFAULT_MODULE else f" --module {M.id}") + " analyze --reimport`.")
+        return 1
     return r.returncode
+
+
+@functools.lru_cache(maxsize=1)
+def _game_image():
+    from binfmt import PEImage
+    return PEImage(GAME_EXE)
+
+
+DUMP_LINE = re.compile(r"([0-9a-f]{8})  ((?:[0-9a-f]{2} )+) ")
+
+
+def dump_is_current(path):
+    """True if a dump's instruction bytes are the game file's. They aren't when the Ghidra
+    project was made from another build (Steam's 2026 exe kept the 2014 one's name)."""
+    seen = False
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        if line.startswith("// ---- ghidra decompile"):
+            break
+        m = DUMP_LINE.match(line)
+        if m:
+            seen, code = True, bytes.fromhex(m[2])
+            try:
+                if _game_image().read(int(m[1], 16), len(code)) != code:
+                    return False
+            except ValueError:
+                return False
+    return seen
 
 
 # ---------------------------------------------------------------- match
@@ -1113,7 +1148,8 @@ def family_order(ctx, cands, status):
 
 
 def prefetch_dumps(addrs):
-    missing = [f"0x{a:08x}" for a in addrs if not list((BUILD / "dump").glob(f"{a:08x}_*.txt"))]
+    missing = [f"0x{a:08x}" for a in addrs
+               if not any(dump_is_current(f) for f in (BUILD / "dump").glob(f"{a:08x}_*.txt"))]
     if missing:
         print(f"dumping {len(missing)} function(s) with Ghidra...", flush=True)
         cmd_dump(type("A", (), {"addrs": missing})())
@@ -1549,12 +1585,39 @@ def cmd_scope(_args):
     return 0
 
 
+def list_unlisted(boundaries, img, rows):
+    """boundaries --unlisted: drafts build/<module>/unlisted.txt, lines for
+    boundary_overrides.txt to review; changes nothing else."""
+    good, bad = boundaries.find_unlisted(img, rows)
+    more = [dict(entry=f"0x{a:08x}", size=str(e - a), min=f"0x{a:08x}", max=f"0x{e - 1:08x}", ranges="1",
+                 block=".text", name=f"FUN_{a:08x}", thunk="0", external="0") for a, e, _how in good]
+    import scope
+    funcs = [{"addr": int(r["entry"], 16), "size": int(r["size"]), "name": r["name"],
+              "thunk": r["thunk"] == "1", "exported": False} for r in rows + more]
+    cats = scope.classify(img, funcs, LinkCtx(), BUILD, scope.load_overrides(M.scope_overrides))
+    names = {"data": "in a table", "code": "address taken in code", "call": "called or jumped to",
+             "initialiser": "start-up initialiser"}
+    path, n = BUILD / "unlisted.txt", {}
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        for a, e, how in good:
+            cat = cats[a][0]
+            n.setdefault((cat, names[how]), []).append(e - a)
+            fh.write(f"0x{a:08x} 0x{e:08x} new  # {names[how]}" + ("" if cat == "game" else f" ({cat})") + "\n")
+        fh.write("\n# not sure where these end\n" + "".join(f"# 0x{a:08x}  {why}\n" for a, why in bad))
+    for (cat, how), z in sorted(n.items(), key=lambda kv: (kv[0][0] != "game", -len(kv[1]))):
+        print(f"  {cat:<12} {how:<30} {len(z):>6} {sum(z):>8,} bytes")
+    print(f"{len(good)} functions Ghidra didn't list, {len(bad)} more unclear -> {path.relative_to(ROOT)}")
+    return 0
+
+
 def cmd_boundaries(args):
     """Find functions Ghidra split in two, or misread so that entries sit inside another
     function; --write adds them to boundary_overrides.txt."""
     import boundaries
     from binfmt import PEImage
     rows = config.load_functions()          # already-fixed ones aren't reported again
+    if args.unlisted:
+        return list_unlisted(boundaries, PEImage(GAME_EXE), rows)
     img, protected = PEImage(GAME_EXE), set(load_symbols().values())
     found = [(e, x, ab, True, "tail " + ", ".join(f"0x{a:08x}" for a in ab)
               + " reached only by jumps from inside")
@@ -1809,6 +1872,9 @@ def main():
     bd = sub.add_parser("boundaries", help="find functions Ghidra split in two or misread "
                         "(see boundary_overrides.txt)")
     bd.add_argument("--write", action="store_true", help="append what's found to boundary_overrides.txt")
+    bd.add_argument("--unlisted", action="store_true",
+                    help="draft the functions Ghidra didn't list because only a pointer leads to them, "
+                         "to build/<module>/unlisted.txt")
     bd.set_defaults(fn=cmd_boundaries)
     q = sub.add_parser("queue", help="build the leaves-first work queue (build/queue.csv)")
     q.add_argument("--top", type=int, default=20)

@@ -336,3 +336,95 @@ def find_padded(img, rows):
         if callee:
             out.append((a, code_end, callee))
     return out
+
+
+def _initialisers(img, base, text):
+    """The functions in the tables given to _initterm and _initterm_e (`push end; push
+    begin; call`): the constructors of global objects and the CRT's own start-up steps."""
+    thunks, _ = _import_thunks(img, base, text)
+    out = set()
+    for i in range(len(text) - 15):
+        if text[i] == 0x68 and text[i + 5] == 0x68 and text[i + 10] == 0xE8:
+            hi, lo, rel = struct.unpack("<IxIxi", text[i + 1:i + 15])
+            name = thunks.get((base + i + 15 + rel) & 0xFFFFFFFF, "")
+            if name.split("!")[-1] in ("_initterm", "_initterm_e") and lo < hi:
+                out |= {struct.unpack("<I", img.read(v, 4))[0] for v in range(lo, hi, 4)}
+    return out - {0}
+
+
+def find_unlisted(img, rows):
+    """Functions Ghidra didn't list because no call leads to them: only a pointer does (a
+    virtual table, a callback, a start-up initialiser), or a call or jump from another
+    such function. A start is on a 16-byte boundary after padding or a ret, pointed to or
+    called, outside every listed function and not a switch table or its labels. Its end is
+    where the code reached from it ends, and only int3 may follow up to the next start.
+    -> ([(entry, end, how)], [(entry, why not)]), how being "initialiser" (in the
+    CRT's start-up table), "data", "code" (its address is taken) or "call"."""
+    import bisect
+    import config
+    base, text = _text(img)
+    stop = base + len(text)
+    calls, jumps, _ = _incoming(img)
+    tables = _jump_tables(img)
+    labels = set(tables) | {c for cs in tables.values() for c in cs}
+    slots = {s for t, cs in tables.items() for s in range(t, t + 4 * len(cs), 4)}
+    sizes = config.function_sizes(rows)
+    listed = {int(r["entry"], 16): sizes.get(int(r["entry"], 16), int(r["size"])) for r in rows}
+    spans = sorted((a, a + max(n, 1)) for a, n in listed.items())
+    ends, m = [], 0
+    for _a, e in spans:
+        m = max(m, e)
+        ends.append(m)
+
+    def free(a):
+        i = bisect.bisect_right(spans, (a, stop)) - 1
+        return (base <= a < stop and a % 16 == 0 and a not in labels and (i < 0 or ends[i] <= a)
+                and text[a - base] != 0xCC and (a == base or text[a - base - 1] in (0xCC, 0xC3, 0x90, 0x00)
+                                                or text[a - base - 3:a - base - 2] == b"\xc2"))
+
+    def reads_byte(va):         # movzx r32, byte ptr [reg + disp32]: a switch's byte index table
+        i = va - base
+        return 3 <= i < len(text) and text[i - 3:i - 1] == b"\x0f\xb6" and text[i - 1] >> 6 == 2
+
+    sources = defaultdict(list)
+    for va in img.base_relocs():
+        if va in slots or reads_byte(va):
+            continue
+        try:
+            sources[struct.unpack("<I", img.read(va, 4))[0]].append(va)
+        except ValueError:
+            pass
+    init = _initialisers(img, base, text)
+    how = {}
+    for t, vs in sources.items():
+        if free(t):
+            how[t] = ("initialiser" if t in init else
+                      "data" if any(not base <= v < stop for v in vs) else "code")
+    for t in calls:
+        if t not in how and free(t):
+            how[t] = "call"
+    known = sorted(set(listed) | set(how))
+    for t, froms in jumps.items():      # a tail call: a jump from before the start preceding t, or from after t
+        if t not in how and free(t) and text[t - base - 1] == 0xCC:
+            k = bisect.bisect_right(known, t)
+            before = known[k - 1] if k else base
+            after = known[k] if k < len(known) else stop
+            if any(s < before or s >= after for s in froms):
+                how[t] = "call"
+    md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
+    md.detail = True
+    stops = set(listed) | set(how)
+    order = sorted(stops | {stop})
+    good, bad = [], []
+    for a in sorted(how):
+        nxt = order[bisect.bisect_right(order, a)]
+        end = _flow_end(md, img, a, stops - {a}, limit=nxt - a, tables=tables)
+        if end is None:
+            bad.append((a, "doesn't decode"))
+        elif end > nxt:
+            bad.append((a, f"runs into 0x{nxt:08x}"))
+        elif text[end - base:nxt - base].strip(b"\xcc"):
+            bad.append((a, f"other bytes between its end 0x{end:08x} and 0x{nxt:08x}"))
+        else:
+            good.append((a, end, how[a]))
+    return good, bad

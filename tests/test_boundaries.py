@@ -88,6 +88,9 @@ class FakeImage:
     def exports(self):
         return {}
 
+    def imports(self):
+        return {}
+
     def base_relocs(self):
         return {0x10000000 + 4 * i for i in range(len(self._pointers))} | self._code_relocs
 
@@ -177,3 +180,38 @@ def test_find_misplaced_follows_switch_tables():
     assert boundaries.find_misplaced(img, rows) == [(0x401010, 0x401024, [0x40101a], True)]
     rows = rows_of([(0x40101c, 8), (0x401030, 1)])      # Ghidra listed the table itself
     assert boundaries.find_misplaced(img, rows) == [(0x401010, 0x401024, [0x40101c], False)]
+
+
+# 0x401000: ret                                        (listed)
+# 0x401010: call 0x401020; ret                         (only a pointer in data leads here)
+# 0x401020: xor eax,eax; ret                           (only 0x401010 calls it)
+# 0x401030: ret; then a stray byte before 0x401040     (pointed to, but its end is unclear)
+# 0x401040: ret                                        (listed)
+UNLISTED = bytes.fromhex("c3" + "cc" * 15 + "e80b000000c3" + "cc" * 10 + "31c0c3" + "cc" * 13
+                         + "c390" + "cc" * 14 + "c3")
+
+
+def test_find_unlisted():
+    rows = rows_of([(0x401000, 1), (0x401040, 1)])
+    img = FakeImage(UNLISTED, pointers=[0x401000, 0x401010, 0x401015, 0x401030])
+    good, bad = boundaries.find_unlisted(img, rows)
+    assert good == [(0x401010, 0x401016, "data"), (0x401020, 0x401023, "call")]
+    assert [a for a, _why in bad] == [0x401030]
+    good, bad = boundaries.find_unlisted(FakeImage(UNLISTED), rows)
+    assert not good and [a for a, _why in bad] == [0x401020]    # nothing explains 0x401030
+
+
+# 0x401010: jmp 0x401030     (a stub, only in a table)      0x401020: ret (listed)
+# 0x401030: xor eax,eax; ret (only the stub jumps to it)    0x401040: ret (listed)
+def test_find_unlisted_follows_tail_calls():
+    code = bytes.fromhex("c3" + "cc" * 15 + "e91b000000" + "cc" * 11 + "c3" + "cc" * 15 + "31c0c3" + "cc" * 13 + "c3")
+    good, bad = boundaries.find_unlisted(FakeImage(code, pointers=[0x401010]),
+                                         rows_of([(0x401000, 1), (0x401020, 1), (0x401040, 1)]))
+    assert good == [(0x401010, 0x401015, "data"), (0x401030, 0x401033, "call")] and not bad
+
+
+# 0x401010: movzx eax, byte ptr [ecx + 0x401020]; ret       0x401020: a switch's byte index table
+def test_find_unlisted_skips_byte_index_tables():
+    code = bytes.fromhex("c3" + "cc" * 15 + "0fb68120104000c3" + "cc" * 8 + "00" * 8 + "cc" * 8 + "c3")
+    img = FakeImage(code, code_relocs={0x401013})
+    assert boundaries.find_unlisted(img, rows_of([(0x401000, 1), (0x401010, 8), (0x401030, 1)])) == ([], [])

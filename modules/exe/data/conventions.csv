@@ -282,6 +282,7 @@ address,regs
 0x00427470,esi
 0x00427e10,eax
 0x00427e80,esi
+0x00427fe0,eax
 0x00428510,esi
 0x004288e0,esi+edx
 0x004289f0,ecx+edi
@@ -362,6 +363,7 @@ address,regs
 0x004376f0,edi
 0x00437730,edi
 0x00437d90,esi
+0x00437fb0,ecx+edi
 0x00438050,ecx+edi
 0x00438100,ecx+edi
 0x004382c0,eax
@@ -437,6 +439,7 @@ address,regs
 0x00440cb0,esi+eax
 0x00440d50,eax
 0x00440e80,eax
+0x00441d10,eax
 0x00441dd0,esi
 0x00442040,edi
 0x00442310,eax
@@ -914,6 +917,7 @@ address,regs
 0x004eea00,ecx+ebx
 0x004f11f0,ebx
 0x004fc750,ecx+ebx
+0x0050d0e0,ecx+edi
 0x00516910,eax
 0x0053ae80,ecx+ebx
 0x0053e950,edi
@@ -951,6 +955,7 @@ address,regs
 0x005733b0,eax+ecx
 0x005734b0,eax+ecx
 0x0057a480,ecx+eax
+0x00590bf0,eax
 0x00591720,eax
 0x005c40b0,eax+ecx
 0x005c7c10,edx
@@ -1150,6 +1155,7 @@ address,regs
 0x008769b0,ecx+esi
 0x008898d0,edi
 0x008898f0,edi
+0x00889b90,edi+ecx
 0x00889bd0,edi
 0x00889c10,edi+ecx
 0x00889c50,edi+ecx
@@ -1196,9 +1202,12 @@ address,regs
 0x0089d090,esi
 0x0089d670,esi
 0x0089d700,esi
+0x0089e620,ebx
 0x0089e720,ebx
 0x0089e8e0,ecx+edx
+0x008a1540,esi
 0x008a1620,esi
+0x008a2da0,ebx
 0x008a4800,edi
 0x008a48a0,ecx+edx
 0x008a5ad0,esi
@@ -1229,6 +1238,7 @@ address,regs
 0x008e8f90,eax
 0x008e9010,esi
 0x008e9100,ecx+eax
+0x008ef840,eax
 0x008f3900,eax
 0x008f3990,edx+edi
 0x008f3d80,eax+edi
@@ -1462,6 +1472,7 @@ address,regs
 0x00915520,eax
 0x00915680,esi
 0x009156f0,ecx+eax
+0x009157c0,edx
 0x00915800,eax
 0x00915870,eax
 0x009158e0,ecx+eax
@@ -1511,6 +1522,7 @@ address,regs
 0x00921e40,eax
 0x009220d0,eax
 0x00922940,eax+ecx
+0x00922a70,edi
 0x00922ae0,edi
 0x00922c20,eax
 0x00922c50,eax
