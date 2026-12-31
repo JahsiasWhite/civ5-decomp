@@ -1,0 +1,2 @@
+0x00401ad0 ??0exception@stdext@@QAE@ABV01@@Z
+0x00a13e7c ??_7exception@stdext@@6B@

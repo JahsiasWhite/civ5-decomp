@@ -1,0 +1,2 @@
+0x00492b30 ?IsValidateDatabaseEnabled_00492b30@@YA_NXZ
+0x00b4933f ?g_bValidateDatabase_00496670@@3_NA

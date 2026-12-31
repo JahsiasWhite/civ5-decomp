@@ -1,0 +1,1 @@
+0x004922c0 ?AddSquareTable@SizeCounter_004922c0@@QAEXI@Z

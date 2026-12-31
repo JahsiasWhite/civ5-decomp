@@ -1,0 +1,1 @@
+0x00467a00 ?IsOpen@NamedFile_0046aa20@@QBEHXZ

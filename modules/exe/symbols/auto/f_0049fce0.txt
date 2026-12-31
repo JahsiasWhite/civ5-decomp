@@ -1,0 +1,2 @@
+0x0049fce0 ?GetEngineValue_0049fce0@Object_0049fb00@@QAEHXZ
+0x00b49338 ?g_pEngine_0049fce0@@3PAUEngine_0049fce0@@A

@@ -1,0 +1,2 @@
+0x00492310 ?Advance@ProductCounter_00492310@@UAEXI@Z
+0x0093e214 ??_7ProductCounter_00492310@@6B@

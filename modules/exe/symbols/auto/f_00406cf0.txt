@@ -1,0 +1,3 @@
+0x00406cf0 ?InitAndCallHook_00406cf0@@YAXXZ
+0x00402bf0 ?Init_00402bf0@@YAXXZ
+0x00b420bc ?g_pfnHook_00406cf0@@3P6AXXZA

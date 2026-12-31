@@ -1,0 +1,11 @@
+0x0064dcd0 ??_EObject_0064dcd0@@W3AEPAXI@Z
+0x0064dc80 ??_GObject_0064dcd0@@UAEPAXI@Z
+0x00863120 ??1Object_0064dcd0@@UAE@XZ
+0x0084d1e0 ??1Base_0064dcd0@@UAE@XZ
+0x0045e060 ??3Base_0064dcd0@@SAXPAX@Z
+0x0096b87c ??_7Object_0064dcd0@@6BInterfaceA_0064dcd0@@@
+0x0096b870 ??_7Object_0064dcd0@@6BInterfaceB_0064dcd0@@@
+0x0096b858 ??_7Object_0064dcd0@@6BInterfaceC_0064dcd0@@@
+0x0096b844 ??_7Object_0064dcd0@@6BInterfaceD_0064dcd0@@@
+0x0096b820 ??_7Object_0064dcd0@@6BInterfaceE_0064dcd0@@@
+0x0096b810 ??_7Object_0064dcd0@@6BInterfaceF_0064dcd0@@@

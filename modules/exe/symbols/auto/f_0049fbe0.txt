@@ -1,0 +1,1 @@
+0x0049fbe0 ?ReturnFalse_0049fbe0@Interface_0049fae0@@QAE_NHH@Z

@@ -1,0 +1,2 @@
+0x00468420 ?UpdateItems@ItemList_00468420@@QAEXXZ
+0x00b41b2f ?g_bPending_00468420@@3_NA

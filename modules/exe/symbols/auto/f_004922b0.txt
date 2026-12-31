@@ -1,0 +1,1 @@
+0x004922b0 ?SetSizeInK@Object_004922b0@@QAEXH@Z
