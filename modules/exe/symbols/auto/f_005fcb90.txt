@@ -1,0 +1,2 @@
+0x005fcb90 ?DrawLines_005fcb90@Mask_005fcb90@@QAEXABQBUVec2_005fcb90@@0E@Z
+0x005fb8c0 ?DrawLine_005fb8c0@@YAXHHHHPAUByteGrid_005fb8c0@@@Z

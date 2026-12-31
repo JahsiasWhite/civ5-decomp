@@ -1,0 +1,7 @@
+0x00456520 ??0Shader_00456520@@QAE@XZ
+0x0082caf0 ?Create@Device_007e16f0@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_00456520@@3PAVDevice_007e16f0@@A
+0x05f03108 ?g_pkFontConstants_05f03108@@3PBUResource_007e64b0@@B
+0x00823150 ?FindState@Device_007e16f0@@QAEHHH@Z
+0x04daec48 ?g_akStates_00456520@@3QBUResource_00456520@@B
+0x009fa768 ??_C@_0N@IALOAGCI@SVFontShader?$AA@

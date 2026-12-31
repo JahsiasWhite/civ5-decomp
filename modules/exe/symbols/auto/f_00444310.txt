@@ -1,0 +1,8 @@
+0x00444310 ??1FFileIO@@UAE@XZ
+0x0046cc70 ?CloseHandles@FFileIO@@QAEHXZ
+0x00a1a3b4 ??_7FFileIO@@6B@
+0x00a1a35c ??_7FIFile@@6B@
+0x060274cc _s_FStringWInitData
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

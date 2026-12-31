@@ -1,0 +1,3 @@
+0x0059b820 ?IsInView_0059b820@Region_005962a0@@QBE_NABUVec4_00598d00@@I@Z
+0x00c26ac0 ?g_akFrustums_00c26ac0@@3PAUFrustum_0059b820@@A
+0x0095fe28 ?g_fMargin_0095fe28@@3MB

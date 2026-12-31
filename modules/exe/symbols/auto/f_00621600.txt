@@ -1,0 +1,7 @@
+0x006291e0 ?RemoveOwners_006291e0@@YA_NH@Z
+0x006211a0 ?SetVal@Pair_006211a0@@QAEXD@Z
+0x00492fc0 ?GetAppId@EngineOwner_0076c1c0@@QAEIXZ
+0x00939e20 __imp__SteamApps
+0x00939e24 __imp__SteamUtils
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00621600 ?Update@Item_00621880@@QAE_NXZ

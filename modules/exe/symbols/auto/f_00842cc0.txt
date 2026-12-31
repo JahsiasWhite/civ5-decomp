@@ -1,0 +1,5 @@
+0x00842cc0 ??0Manager_00492910@@QAE@XZ
+0x0045e0f0 ?Init@CritSec_00813d30@@QAEPAV1@XZ
+0x00842ac0 ?_Init@?$_Tree@V?$_Tset_traits@UElem_00842ac0@@U?$less@UElem_00842ac0@@@std@@V?$FSTL_Tagged_Allocator@UElem_00842ac0@@$0A@$03$03@@$0A@@std@@@std@@IAEXXZ
+0x00842c20 ?reserve@?$vector@UElem_00842c20@@V?$FSTL_Tagged_Allocator@UElem_00842c20@@$0A@$03$03@@@std@@QAEXI@Z
+0x00842ba0 ?_Buynode@?$_Tree@UTraits_00842cc0@@@std@@IAEPAU_Node@?$_Tree_nod@UTraits_00842cc0@@@2@XZ

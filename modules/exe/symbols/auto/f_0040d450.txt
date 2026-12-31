@@ -1,0 +1,6 @@
+0x0040d450 ?reserve@?$vector@UE_0040d450@@V?$allocator@UE_0040d450@@@std@@@std@@QAEXI@Z
+0x0040e4d0 ??$_Allocate@UE_0040d450@@@std@@YAPAUE_0040d450@@IPAU1@@Z
+0x00415aa0 ?_Xlen@?$vector@UE_0040d450@@V?$allocator@UE_0040d450@@@std@@@std@@KAXXZ
+0x0040e3c0 ??$_Umove@V?$_Vector_iterator@UE_0040d450@@V?$allocator@UE_0040d450@@@std@@@std@@@?$vector@UE_0040d450@@V?$allocator@UE_0040d450@@@std@@@std@@IAEPAUE_0040d450@@V?$_Vector_iterator@UE_0040d450@@V?$allocator@UE_0040d450@@@std@@@1@0PAU2@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
