@@ -1,0 +1,3 @@
+0x00922ae0 ?FindBoneByName_00922ae0@@YA_NPBUSkeleton_00922ae0@@PBDPAH@Z
+0x008ff3d0 ?StringsAreEqual_008ff3d0@@YA_NPBD0@Z
+0x060273c4 ?g_pfnCompare_00921c40@@3P6AHPBD0@ZA

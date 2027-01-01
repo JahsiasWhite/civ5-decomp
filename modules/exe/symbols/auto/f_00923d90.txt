@@ -1,0 +1,8 @@
+0x00923d90 ?GetNodePose_00923d90@@YAPAXPAUInstance_00923d90@@@Z
+0x00a01c28 ?g_szSourceModel_00a01c28@@3QBDB
+0x00a01c40 ?g_szNullFormat_00a01c40@@3QBDB
+0x00a01c60 ?g_szFile_00a01c60@@3QBDB
+0x00a01c7c ?g_szSkeleton_00a01c7c@@3QBDB
+0x00a01c9c ?g_szNullFormat_00a01c9c@@3QBDB
+0x00a01cbc ?g_szFile_00a01cbc@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ

@@ -1,0 +1,4 @@
+0x0040d740 ?Tidy@Vector_0040d740@@QAEXXZ
+0x0040e810 ?DestroyRange_0040e810@@YAXPAVModList_0040de90@@0U_Nonscalar_ptr_iterator_tag@std@@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

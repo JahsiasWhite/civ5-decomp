@@ -1,0 +1,9 @@
+0x0047e910 ?GetName@Devices_0086db70@@QAEPBD_N@Z
+0x0047e7f0 ?AreAllSet_0047e7f0@@YG_NPBUBitArray_0047e7f0@@@Z
+0x0047e8e0 ?ClearAll_0047e8e0@@YAXPAUBitArray_0047e7f0@@@Z
+0x0047ebc0 ?ThrowError_0047ebc0@@YAXXZ
+0x00460580 ?Reserve@String_00422d30@@QAEXH@Z
+0x00422d90 ??YString_00422d30@@QAEAAV0@ABV0@@Z
+0x00939624 __imp__rand
+0x00a1bc70 __real@4f800000
+0x00a1be10 __real@38000100
