@@ -47,10 +47,10 @@ template <class T> struct PackedCurve_0091a420
     }
 
     // src: GUESS (confidence: medium)
-    __forceinline void EncodeKnots(int iKnots, const float* pfKnots)
+    __forceinline void EncodeKnots(int iKnots, const float* pfKnots, int iStoredCount)
     {
         T* pKnots = m_pKnotsControls;
-        float fScale = MaxSample() / pfKnots[GetKnotCount() - 1];
+        float fScale = MaxSample() / pfKnots[iStoredCount - 1];
         unsigned int uiBits;
         memcpy(&uiBits, &fScale, sizeof(uiBits));
         m_usOneOverKnotScale = (unsigned short)(uiBits >> 16);
@@ -88,6 +88,55 @@ template <class T> struct PackedCurve_0091a420
             pfHigh[i] = fLow;
             if (pfLow[i] == 0.0f)
                 pfLow[i] = 1.0f;
+        }
+    }
+
+    // src: GUESS (confidence: medium)
+    __forceinline void SetDiagonalRange(int iKnots, const float* pfControls)
+    {
+        float afLow[3];
+        float afHigh[3];
+        for (int i = 0; i < 3; ++i)
+        {
+            afLow[i] = pfControls[4 * i];
+            afHigh[i] = pfControls[4 * i];
+        }
+        const float* pfFrom = pfControls;
+        for (int k = 0; k < iKnots; ++k)
+        {
+            for (int i = 0; i < 3; ++i)
+            {
+                float f = pfFrom[4 * i];
+                if (afLow[i] > f)
+                    afLow[i] = f;
+                if (f > afHigh[i])
+                    afHigh[i] = f;
+            }
+            pfFrom += 9;
+        }
+        for (int i = 0; i < 3; ++i)
+        {
+            m_afScales[i] = (afHigh[i] - afLow[i]) * (1.0f / MaxSample());
+            m_afOffsets[i] = afLow[i];
+            if (m_afScales[i] == 0.0f)
+                m_afScales[i] = 1.0f;
+        }
+    }
+
+    // Both matrix encoders clamp to the 16-bit limit before narrowing.
+    // src: GUESS (confidence: medium)
+    __forceinline void EncodeDiagonalControls(int iKnots, const float* pfControls, T* pControls, const int* aiDiagonal)
+    {
+        T* pTo = pControls;
+        for (int k = 0; k < iKnots; ++k)
+        {
+            for (int i = 0; i < 3; ++i)
+            {
+                float f = (pfControls[aiDiagonal[i]] - m_afOffsets[i]) / m_afScales[i];
+                pTo[i] = (T)Round_0091a420(Clamp_0091a420(0.0f, f, 65535.0f));
+            }
+            pfControls += 9;
+            pTo += 3;
         }
     }
 
@@ -139,6 +188,20 @@ template <class T> struct PackedCurve_0091a420
                 pControl[j] = aOld[piFrom[j * Stride]];
             pControl += 3;
         }
+    }
+
+    // src: GUESS (confidence: medium)
+    __forceinline void DecodeDiagonal(const T*& pControls, float* pfControls) const
+    {
+        pfControls[0] = *pControls++ * m_afScales[0] + m_afOffsets[0];
+        pfControls[1] = 0.0f;
+        pfControls[2] = 0.0f;
+        pfControls[3] = 0.0f;
+        pfControls[4] = *pControls++ * m_afScales[1] + m_afOffsets[1];
+        pfControls[5] = 0.0f;
+        pfControls[6] = 0.0f;
+        pfControls[7] = 0.0f;
+        pfControls[8] = *pControls++ * m_afScales[2] + m_afOffsets[2];
     }
 };
 

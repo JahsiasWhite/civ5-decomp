@@ -1,0 +1,4 @@
+0x00919be0 ?EncodeDiagonal_00919be0@@YAXABUVariant_0091a7b0@@HHPBM1@Z
+0x00a1bd98 __real@477fff00
+0x00a1bd9c __real@37800080
+0x00a1bc50 __real@3f800000

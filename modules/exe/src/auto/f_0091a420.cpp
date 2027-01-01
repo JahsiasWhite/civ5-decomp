@@ -6,8 +6,9 @@
 void Encode_0091a420(const Variant_0091a420& rkVariant, int iKnots, int, const float* pfKnots, const float* pfControls)
 {
     PackedCurve_0091a420<unsigned char>* pkCurve = rkVariant.m_pkCurve;
-    unsigned char* pControls = pkCurve->m_pKnotsControls + pkCurve->GetKnotCount();
-    pkCurve->EncodeKnots(iKnots, pfKnots);
+    int iCount = pkCurve->GetKnotCount();
+    unsigned char* pControls = pkCurve->m_pKnotsControls + iCount;
+    pkCurve->EncodeKnots(iKnots, pfKnots, iCount);
     const float* pfScales = pkCurve->m_afScales;
     const float* pfOffsets = pkCurve->m_afOffsets;
     pkCurve->SetControlRange(iKnots, pfControls);

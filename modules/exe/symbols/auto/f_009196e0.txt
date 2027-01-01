@@ -1,0 +1,2 @@
+0x009196e0 ?DecodeDiagonal_009196e0@@YAXABUVariant_0091a420@@HHPAM1@Z
+0x00a1bc50 __real@3f800000
