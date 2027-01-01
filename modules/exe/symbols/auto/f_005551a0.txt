@@ -1,0 +1,3 @@
+0x005551a0 ?Closed_005551a0@@YA_NPBURange_005551a0@@PBUStep_005551a0@@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x00964f60 ?g_aiSideAfter_00964f60@@3QBHB
