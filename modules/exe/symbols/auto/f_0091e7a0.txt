@@ -1,0 +1,7 @@
+0x0091e7a0 ?ReplaceKnots_0091e7a0@@YAXPBUCurve_0091e7a0@@HHPBM1@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00b48338 ?g_akCurveFormats_00b48338@@3PAUCurveFormat_009188f0@@A
+0x00a13d78 ?g_szDimensions_00a13d78@@3QBDB
+0x00a13da4 ?g_szFile_00a13da4@@3QBDB
+0x00a13db8 ?g_szKnotCounts_00a13db8@@3QBDB
+0x00a13de4 ?g_szFile_00a13de4@@3QBDB

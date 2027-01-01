@@ -1,0 +1,5 @@
+0x008fc590 ?HasInstanceData_008fc590@@YA_NABUInstance_008fc590@@@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x009fd254 ?g_szInstanceData_009fd254@@3QBDB
+0x009fd26c ?g_szNullFormat_009fd26c@@3QBDB
+0x009fd28c ?g_szFile_009fd28c@@3QBDB

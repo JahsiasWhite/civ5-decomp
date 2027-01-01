@@ -1,0 +1,10 @@
+0x00923350 ?AppendLine_00923350@@YA_NPBD0@Z
+0x009037c0 ?CreateWriter_009037c0@@YAPAUWriter_00907510@@PBD_N@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x009fc9a8 ?g_szFile_009fc9a8@@3QBDB
+0x009fc988 ?g_szNullFormat_009fc988@@3QBDB
+0x009fc97c ?g_szFileName_009fc97c@@3QBDB
+0x009fc9f0 ?g_szFile_009fc9f0@@3QBDB
+0x009fc9d0 ?g_szNullFormat_009fc9d0@@3QBDB
+0x009fc9c8 ?g_szString_009fc9c8@@3QBDB
+0x009fca10 ?g_szNewLine_009fca10@@3QBDB

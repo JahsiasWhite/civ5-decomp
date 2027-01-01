@@ -1,0 +1,2 @@
+0x008fbd40 ?AddPointedPart_008fbd40@@YAHPAUPlan_008fbd40@@HHH@Z
+0x008fbc10 ?AddPart_008fbc10@@YAHPAUPlan_008fbd40@@HH@Z

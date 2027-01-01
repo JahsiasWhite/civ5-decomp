@@ -1,0 +1,4 @@
+0x00478080 ?resize@?$vector@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@QAEXI@Z
+0x00478400 ?Erase@Erase_00478080@@QAE?AV?$_Vector_iterator@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@V?$_Vector_const_iterator@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@3@0@Z
+0x00478440 ?_Insert_n@?$vector@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@IAEXV?$_Vector_const_iterator@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@2@IABUElem_00478440@@@Z
+0x00421570 ?deallocate@Allocator_00421570@@QAEXPAXI@Z

@@ -1,0 +1,8 @@
+0x008ff4f0 ?CopyString_008ff4f0@@YAHPBDPAD@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x009ff6b0 ?g_szNotNull_009ff6b0@@3QBDB
+0x009ff6d0 ?g_szFile_009ff6d0@@3QBDB
+0x009ff6ec ?g_szNotNull_009ff6ec@@3QBDB
+0x009ff70c ?g_szFile_009ff70c@@3QBDB
+0x009ff6a8 ??_C@_04LMIAFEOL@From?$AA@
+0x009ff6e8 ??_C@_02IJGONHOJ@To?$AA@

@@ -1,0 +1,9 @@
+0x008fd3b0 ?GetNodeData_008fd3b0@@YAPAHPAUNode_00915680@@@Z
+0x00921c40 ?FindNodeType_00921c40@@YAHPBD@Z
+0x00b4302c ?g_szTypeName_008fd3b0@@3PBDB
+0x06028018 ?s_iKind@?1??GetKind_008fd3b0@@YAHXZ@4HA
+0x0602801c ??_B?1??GetKind_008fd3b0@@YAHXZ@51
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x009fee6c ?g_szNode_009fee6c@@3QBDB
+0x009fee74 ?g_szNullFormat_009fee74@@3QBDB
+0x009fee94 ?g_szFile_009fee94@@3QBDB
