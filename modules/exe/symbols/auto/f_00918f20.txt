@@ -1,0 +1,2 @@
+0x00918f20 ?DecodeLine_00918f20@@YAXABUVariant_0091a7b0@@HHPAM1@Z
+0x00a1bc50 __real@3f800000
