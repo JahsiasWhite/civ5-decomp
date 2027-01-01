@@ -6,8 +6,9 @@
 #                                                         (legacy builds: regressions only)
 #   bash .github/ci/report_modules.sh push <before sha>   main: nothing that matched may stop
 #
-# The comparison is each module's committed modules/<id>/progress/status.csv at that commit
-# (the exe's was at progress/status.csv before the move). Fails if any module's report does.
+# The comparison is main's earlier results in build/baseline/ (tools/ci_baseline.py). Without
+# them it is each module's committed modules/<id>/progress/status.csv at that commit (the
+# exe's was at progress/status.csv before the move). Fails if any module's report does.
 set -u
 kind=${1:?pr or push}
 base=${2:?commit to compare against}
@@ -27,6 +28,7 @@ build_at() {
   git show "$1:config.json" 2>/dev/null |
     python -c "import json,sys; print(json.load(sys.stdin)['modules']['$2'].get('build_hash', ''))" 2>/dev/null
 }
+baseline_sha=$(cat build/baseline/sha 2>/dev/null || true)
 for id in $(tr -d '\r' < build/modules_ran.txt 2>/dev/null); do
   m=${id%%-*}                                  # exe-2014: module exe, legacy build 2014
   b=""
@@ -51,15 +53,23 @@ for id in $(tr -d '\r' < build/modules_ran.txt 2>/dev/null); do
     fi
     unset C5D_BUILD
   fi
+  # main's own results, unless main targeted another build back then
+  if [ -n "$baseline_sha" ] && [ -f "build/baseline/$id/status.csv" ] &&
+    { [ -n "$b" ] || [ "$(build_at "$baseline_sha" "$m")" = "$(build_at HEAD "$m")" ]; }; then
+    cp "build/baseline/$id/status.csv" "$prev"
+    echo "Compared with main at ${baseline_sha:0:8}."
+    echo
+  fi
   if [ "$kind" = "pr" ]; then
     # a legacy build's symbols are view-only, so a new function can't be made to MATCH
     # there: on a PR it fails only on regressions
     only=""
     [ -n "$b" ] && only="--regressions-only"
     C5D_MODULE="$m" python tools/ci_report.py --status "build/$id/status.csv" \
-      --changed build/changed.txt --base-status "$prev" $only || rc=1
+      --changed build/changed.txt --base-status "$prev" --match-log "build/$id/match.txt" $only || rc=1
   else
-    C5D_MODULE="$m" python tools/ci_report.py --status "build/$id/status.csv" --base-status "$prev" || rc=1
+    C5D_MODULE="$m" python tools/ci_report.py --status "build/$id/status.csv" --base-status "$prev" \
+      --match-log "build/$id/match.txt" || rc=1
   fi
   echo
 done

@@ -33,6 +33,11 @@ on:
   schedule:
     - cron: "17 6,18 * * *"     # 06:17 and 18:17 UTC (off the hour: fewer delays)
   workflow_dispatch:
+    inputs:
+      accept_regressions:
+        description: "Pass despite regressions, so these results become the new baseline"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -281,6 +286,9 @@ jobs:
     if: ${{ !cancelled() && needs.build.result != 'skipped' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read        # earlier runs' results
     steps:
       - name: Every part finished
         run: '[ "${{ needs.build.result }}" = "success" ]'
@@ -308,17 +316,27 @@ jobs:
           cat parts/*/modules_ran.txt > build/modules_ran.txt
           cat build/modules_ran.txt
 
+      # what Report compares with: main's own earlier results
+      - name: Get main's results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python tools/ci_baseline.py \
+            "${{ github.event_name == 'pull_request' && 'pr' || 'push' }}" --out build/baseline
+
       - name: Report
+        env:
+          ACCEPT: ${{ inputs.accept_regressions }}
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
-            # the base branch's last committed results: what a header change must not break
             bash .github/ci/report_modules.sh pr "${{ github.event.pull_request.base.sha }}" >> "$GITHUB_STEP_SUMMARY"
           else
-            # results before this push (the commit before it; the current commit for the
-            # scheduled run): a function that matched there and doesn't now fails the run
+            # a function that matched in main's last passing run and doesn't now fails this
+            # one. "before" is only for the committed results, if there are no earlier ones
             before="${{ github.event.before }}"
             case "$before" in ""|0000000000000000000000000000000000000000) before=HEAD;; esac
-            bash .github/ci/report_modules.sh push "$before" >> "$GITHUB_STEP_SUMMARY"
+            bash .github/ci/report_modules.sh push "$before" >> "$GITHUB_STEP_SUMMARY" ||
+              [ "$ACCEPT" = "true" ]
           fi
 
       - uses: actions/upload-artifact@v4

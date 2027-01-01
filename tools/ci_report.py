@@ -8,9 +8,10 @@ check for work that wouldn't be credited.
 
 A changed header also affects every source that includes it (directly or through other
 headers). Those sources weren't edited by the PR, so they only fail on a regression: a
-function that isn't a MATCH now although --base-status (the base branch's
-progress/status.csv) doesn't list it as anything else. That is what stops a layout
-change in include/ from silently breaking functions that already match.
+function --base-status (main's results, see tools/ci_baseline.py) has as MATCH that isn't
+one now. That is what stops a layout change in include/ from silently breaking functions
+that already match. A function --base-status doesn't list may never have matched, so it
+only gets a warning.
 
 The other files built around the PR's fail on a regression too (only what --base-status
 has as MATCH), and so does a symbol name the PR's symbols files give a second address:
@@ -22,6 +23,9 @@ matched in --base-status and doesn't now.
 
 Without --changed (main), --base-status is the results before the push: every function
 it had as MATCH must still MATCH, in any file, or the run fails.
+
+--match-log: the run's match.txt. status.csv has one row per address, from the last file
+that defines it, so an unfinished copy can hide a match; the log has every copy.
 """
 import argparse
 import csv
@@ -35,6 +39,7 @@ import config  # noqa: E402  (tools/ is on sys.path wherever these run)
 ROOT = Path(__file__).resolve().parent.parent
 INCLUDE_RE = re.compile(r'^\s*#\s*include\s*"([^"]+)"', re.M)
 HEADER_EXT = (".h", ".hpp", ".inl")
+MATCH_RE = re.compile(r"^  MATCH +\S.*  @(0x[0-9a-f]{8})  ", re.M)
 
 
 def _rel(p, root):
@@ -88,34 +93,44 @@ def _read_rows(path):
         return list(csv.DictReader(fh))
 
 
-def header_regressions(rows, base_rows, changed, graph):
-    """(affected sources, [(row, why)]) for sources the PR didn't edit but that include a
-    changed header: each function there must still MATCH unless the base status already
-    had it as something else; one the base matched that is gone now (file no longer
-    defines it) counts too."""
+def header_regressions(rows, base_rows, changed, graph, matched=()):
+    """(affected sources, [(row, why)], [row]) for sources the PR didn't edit but that
+    include a changed header: the regressions there, and the functions that don't MATCH
+    and that the base doesn't list. Without a base those are regressions too."""
     headers = {c for c in changed if c.endswith(HEADER_EXT)}
     affected = sources_including(headers, graph) - set(changed)
-    return sorted(affected), regressions(rows, base_rows, affected, strict_unknown=True)
+    bad = regressions(rows, base_rows, affected, matched)
+    known = {r["address"] for r in base_rows}
+    unknown = [r for r in rows if r["source"] in affected and r["status"] != "MATCH"
+               and r["address"] not in known and r["address"] not in matched]
+    if not base_rows:
+        bad, unknown = bad + [(r, "no base status") for r in unknown], []
+    return sorted(affected), bad, unknown
 
 
-def regressions(rows, base_rows, sources=None, strict_unknown=False):
+def matched_addresses(path):
+    """Addresses with at least one matching copy in a match.txt."""
+    if not path or not Path(path).is_file():
+        return set()
+    return set(MATCH_RE.findall(Path(path).read_text(encoding="utf-8", errors="replace")))
+
+
+def regressions(rows, base_rows, sources=None, matched=()):
     """[(row, why)]: functions the base status had as MATCH that aren't now, by address
     (a function that only moved to another file is fine), including ones no file
-    defines any more. sources: only judge these files (None: all). strict_unknown: a
-    function the base doesn't list must MATCH too."""
+    defines any more. sources: only judge these files (None: all). matched: addresses
+    that have a matching copy, whatever their row says."""
     def judged(src):
         return sources is None or src in sources
     base = {r["address"]: r for r in base_rows}
     bad, seen = [], set()
     for r in rows:
         seen.add(r["address"])
-        if not judged(r["source"]) or r["status"] == "MATCH":
+        if not judged(r["source"]) or r["status"] == "MATCH" or r["address"] in matched:
             continue
         b = base.get(r["address"])
         if b is not None and b["status"] == "MATCH":
             bad.append((r, "was MATCH"))
-        elif b is None and strict_unknown:
-            bad.append((r, "not in the base status"))
     for b in base_rows:
         if judged(b["source"]) and b["status"] == "MATCH" and b["address"] not in seen:
             bad.append((dict(b, status="missing"), "was MATCH, now not built"))
@@ -151,8 +166,11 @@ def main():
     p.add_argument("--base-status", default=None,
                    help="progress/status.csv before the change: the PR's base (header "
                         "regressions) or, without --changed, before the push (all regressions)")
+    p.add_argument("--match-log", default=None,
+                   help="the run's match.txt: an address with a matching copy isn't a regression")
     args = p.parse_args()
 
+    matched = matched_addresses(args.match_log)
     m = config.module()                     # C5D_MODULE / default exe: one module per report
     rows = _read_rows(args.status)
     counts = Counter(r["status"] for r in rows)
@@ -165,7 +183,7 @@ def main():
         base_path = Path(args.base_status) if args.base_status else None
         base_rows = _read_rows(base_path) if base_path and base_path.is_file() else []
         built = {r["source"] for r in rows}         # a PR run builds only the files around it
-        regressed = regressions(rows, base_rows, sources=built)
+        regressed = regressions(rows, base_rows, built, matched)
         out += [f"### Regressions in the files built: {len(regressed)}", ""]
         if regressed:
             out += _regression_table(regressed)
@@ -191,7 +209,7 @@ def main():
         # only this module's sources: another module's includers get their own report
         own = (m.rel(m.root) + "/", "include/")
         graph = {f: d for f, d in include_graph().items() if f.startswith(own)}
-        affected, regressed = header_regressions(rows, base_rows, changed, graph)
+        affected, regressed, unknown = header_regressions(rows, base_rows, changed, graph, matched)
         if affected:
             out += [f"### Sources including a changed header: {len(affected)} file(s), "
                     f"{len(regressed)} regression(s)", ""]
@@ -204,8 +222,17 @@ def main():
                 rc = 1
             else:
                 out += ["No function that matched before stopped matching.", ""]
+            if unknown:
+                out += [f"⚠️ {len(unknown)} function(s) in them don't match and aren't in main's results, "
+                        "so this can't tell whether they ever did:", "",
+                        "| Address | Function | Status | File |", "|---|---|---|---|"]
+                out += [f"| `{r['address']}` | `{r['symbol']}` | {r['status']} | `{r['source']}` |"
+                        for r in unknown]
+                out.append("")
+                print(f"::warning title=Not in main's results ({m.id})::"
+                      + ", ".join(r["address"] for r in unknown), file=sys.stderr)
         others = {r["source"] for r in rows} - changed - set(affected)
-        regressed = regressions(rows, base_rows, sources=others)
+        regressed = regressions(rows, base_rows, others, matched)
         if regressed:
             out += [f"### Regressions in other files: {len(regressed)}", ""]
             out += _regression_table(regressed)
@@ -225,7 +252,7 @@ def main():
         if args.base_status:
             base_path = Path(args.base_status)
             if base_path.is_file():
-                regressed = regressions(rows, _read_rows(base_path))
+                regressed = regressions(rows, _read_rows(base_path), matched=matched)
                 out += [f"### Regressions since the previous results: {len(regressed)}", ""]
                 if regressed:
                     out += _regression_table(regressed)

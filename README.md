@@ -22,6 +22,12 @@ database and localization DLLs, which we use for names and layouts.
 
 Live progress, the leaderboard and contributor sign-up: **[civ5decomp.com](https://civ5decomp.com)**.
 
+## Why?
+
+With its source, a game is easier to mod, fix, and keep running on new systems.
+
+One use-case is that Civ V is a 32-bit game, so huge maps and big mod packs can run out of memory and crash. [civ5-x64](https://github.com/JahsiasWhite/civ5-x64) uses this code to build a 64-bit version.
+
 ## High-level flow
 
 1. **Claim, match and report** several functions (`c5d remote claim`, `c5d match`,
@@ -198,7 +204,8 @@ instead (`tools/fingerprint.py`):
   fetched from Microsoft and checked against its SHA-256 by `.github/ci/vc2008.sh`) runs
   under Wine; paths are passed as `Z:\...` (`tools/config.py`). Pull requests get a check
   that fails if a function in their files doesn't match; `main` also sends the results to
-  the site. The per-module loops are `.github/ci/{match,report,push}_modules.sh`, which also
+  the site. Both are compared with `main`'s own earlier results (`tools/ci_baseline.py`), or with
+  the committed `status.csv` if there are none. The per-module loops are `.github/ci/{match,report,push}_modules.sh`, which also
   run locally (`bash .github/ci/match_modules.sh full`).
 
 ## Exception-handling funclets

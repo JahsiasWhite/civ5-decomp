@@ -50,21 +50,39 @@ def test_header_regressions(tmp_path):
             row("0x2", "MATCH", "modules/exe/src/auto/f_2.cpp")]
     now = [row("0x1", "DIFF", "modules/exe/src/auto/f_1.cpp"),         # broke: regression
            row("0x3", "DIFF", "modules/exe/src/auto/f_3.cpp"),         # already DIFF: not the PR's fault
-           row("0x6", "ERROR", "modules/exe/src/auto/f_3.cpp"),        # unknown to the base: must MATCH
+           row("0x6", "ERROR", "modules/exe/src/auto/f_3.cpp"),        # unknown to the base: only a warning
            row("0x2", "DIFF", "modules/exe/src/auto/f_2.cpp")]         # doesn't include Base.h
-    affected, bad = ci_report.header_regressions(now, base, ["include/Base.h"], g)
+    affected, bad, unknown = ci_report.header_regressions(now, base, ["include/Base.h"], g)
     assert affected == ["modules/exe/src/auto/f_1.cpp", "modules/exe/src/auto/f_3.cpp"]
     assert sorted((r["address"], r["status"], why) for r, why in bad) == [
         ("0x1", "DIFF", "was MATCH"),
-        ("0x5", "missing", "was MATCH, now not built"),
-        ("0x6", "ERROR", "not in the base status")]
+        ("0x5", "missing", "was MATCH, now not built")]
+    assert [r["address"] for r in unknown] == ["0x6"]
+
+
+def test_header_change_without_a_base_has_to_match(tmp_path):
+    now = [row("0x1", "DIFF", "modules/exe/src/auto/f_1.cpp")]
+    _, bad, unknown = ci_report.header_regressions(now, [], ["include/Base.h"], tree(tmp_path))
+    assert [(r["address"], why) for r, why in bad] == [("0x1", "no base status")] and unknown == []
+
+
+def test_a_matching_copy_is_not_a_regression(tmp_path):
+    log = tmp_path / "match.txt"
+    log.write_text("  MATCH  ?f@@YAXXZ  @0x0040a6b0  67 bytes\n"
+                   "  DIFF   ?f@@YAXXZ  @0x0040a6b0  67 bytes\n"
+                   "  DIFF   ?g@@YAXXZ  @0x0040a700  48 bytes\n")
+    matched = ci_report.matched_addresses(log)
+    assert matched == {"0x0040a6b0"}
+    base = [row("0x0040a6b0", "MATCH", "src/a.cpp"), row("0x0040a700", "MATCH", "src/a.cpp")]
+    now = [row("0x0040a6b0", "DIFF", "src/draft.cpp"), row("0x0040a700", "DIFF", "src/a.cpp")]
+    assert [r["address"] for r, _ in ci_report.regressions(now, base, matched=matched)] == ["0x0040a700"]
 
 
 def test_edited_sources_are_left_to_the_direct_check(tmp_path):
     g = tree(tmp_path)
     base = [row("0x1", "MATCH", "modules/exe/src/auto/f_1.cpp")]
     now = [row("0x1", "DIFF", "modules/exe/src/auto/f_1.cpp")]
-    affected, bad = ci_report.header_regressions(
+    affected, bad, _ = ci_report.header_regressions(
         now, base, ["include/Base.h", "modules/exe/src/auto/f_1.cpp"], g)
     assert "modules/exe/src/auto/f_1.cpp" not in affected and bad == []
 
@@ -127,7 +145,7 @@ def test_legacy_pr_report_is_regressions_only(tmp_path, monkeypatch):
 
 def test_no_header_changed(tmp_path):
     g = tree(tmp_path)
-    assert ci_report.header_regressions([], [], ["modules/exe/src/auto/f_4.cpp"], g) == ([], [])
+    assert ci_report.header_regressions([], [], ["modules/exe/src/auto/f_4.cpp"], g) == ([], [], [])
 
 
 def test_pr_report_fails_on_regressions_in_other_files(tmp_path, monkeypatch, capsys):
