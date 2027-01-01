@@ -1,5 +1,6 @@
 // Lua bindings of GridControl.
 // c5d-cflags: -/GL -/EHsc
+#include "GridControl.h"
 
 // src: LIB
 struct lua_State;
@@ -23,13 +24,6 @@ double __cdecl lua_tonumber(lua_State* L, int idx);  // src: LIB
 
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
-
-// src: GUESS (confidence: medium)
-struct Vector2 {
-    Vector2(float x_, float y_) : x(x_), y(y_) {}
-    Vector2(const Vector2& o) : x(o.x), y(o.y) {}
-    float x, y;
-};
 
 // A value kept in the Lua registry.
 // src: GUESS (confidence: medium)
@@ -68,14 +62,6 @@ inline Vector2 MakeVector2(const LuaField& x, const LuaField& y) {
     float y_ = y.ToFloat();
     return Vector2(x_, y_);
 }
-
-// src: EXE (confidence: high)
-class GridControl {
-public:
-    void SetTextureOffset(Vector2);  // src: EXE (confidence: high) [0x006a7e00]
-    void SetSizeVal(float, float);  // src: EXE (confidence: high) [0x006998e0]
-    void SetTextureOffsetVal(float, float);  // src: EXE (confidence: high) [0x006a7e40]
-};
 
 class ExposedType_006a88c0;  // src: GUESS (confidence: low)
 namespace FLua {

@@ -1,0 +1,4 @@
+0x006a60c0 ?Refresh@GridControl@@AAEXXZ
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000
+0x00a1bcd0 __mask@@NegFloat@
