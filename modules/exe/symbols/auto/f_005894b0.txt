@@ -1,0 +1,8 @@
+0x005894b0 ?SetShape@View_0058b130@@QAEXMM@Z
+0x005795e0 ?SetRect@Unk_005795e0@@QAEXMMMM@Z
+0x02ea142c ?g_uiWidth_00827f70@@3IA
+0x02ea1428 ?g_uiHeight_00827f70@@3IA
+0x0094b9a0 __real@3f000000
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000
+0x00a1bce0 __real@40000000

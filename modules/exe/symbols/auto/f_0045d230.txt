@@ -1,0 +1,3 @@
+0x0045d230 ?GrowSize@VertexList_0045d230@@QAEXI@Z
+0x0045dbe0 _FSBAAllocate
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

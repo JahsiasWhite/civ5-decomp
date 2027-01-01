@@ -1,0 +1,5 @@
+0x00477a20 ?Release@Reference_0049b1e0@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274cc ?g_kEmptyHeader_00927da0@@3UTextHeader_00927da0@@A
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x00939678 __imp__free

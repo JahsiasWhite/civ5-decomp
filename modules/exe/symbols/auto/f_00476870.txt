@@ -1,0 +1,5 @@
+0x00476870 ?PeekText@Tokenizer_004766d0@@QAE?AVText_0049db90@@XZ
+0x00476980 ?IsDelimiterOrQuote@Tokenizer_004766d0@@AAE_NXZ
+0x00460580 ?Reserve@Text_0049db90@@QAEXH@Z
+0x060274c8 ?g_szEmpty_0048fdc0@@3PADA
+0x00939694 __imp__memmove

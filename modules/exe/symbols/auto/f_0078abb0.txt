@@ -1,0 +1,13 @@
+0x0078abb0 ?PlayAt@View_0078dac0@@QAEPAUSound_00786b60@@HHH_N@Z
+0x00788690 ?find@?$_Tree@UTraits_0078abb0@@@std@@QAE?AViterator@12@ABH@Z
+0x0078a5d0 ?insert@?$_Tree@UTraits_0078abb0@@@std@@QAE?AU?$pair@Viterator@?$_Tree@UTraits_0078abb0@@@std@@_N@2@ABU?$pair@$$CBHUSound_00786b60@@@2@@Z
+0x007907b0 ?Play@Player_0078abb0@@QAEXPAUPlaying_0078abb0@@ABURequest_007907b0@@@Z
+0x00786b60 ?AddVolumes@View_0078dac0@@QAE_NPAUSound_00786b60@@ABUVector3_00786b60@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x005105a0 ?Project@View_006c5c90@@QBEXPAUVector4_006c5c90@@PBU2@@Z
+0x00a1bc50 __real@3f800000
+0x00a1bd28 __real@bf800000
+0x00c16574 ?g_pkView_006c5c90@@3PBVView_006c5c90@@B
+0x02c573a8 ?g_kPlacement_0078abb0@@3UHexPlacement_006642d0@@B
+0x02c63570 ?g_kPlayer_0078abb0@@3VPlayer_0078abb0@@A

@@ -1,0 +1,2 @@
+0x0040d0f0 ?unique@?$list@UNameKey_0040d0f0@@V?$FastAllocator_0040d0f0@UNameKey_0040d0f0@@@@@std@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

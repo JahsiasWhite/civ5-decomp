@@ -1,0 +1,6 @@
+0x0045a130 ?Free_00516820@@YAXPAX@Z
+0x00476b30 ?Release@TempHeap@@QAEXH@Z
+0x06027810 ?g_kTempHeap_00459e00@@3VTempHeap@@A
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x06027820 ?g_uiTempHeapHead_06027820@@3IA
+0x06027828 ?g_uiTempHeapCapacity_06027828@@3IA

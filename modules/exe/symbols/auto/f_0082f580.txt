@@ -1,0 +1,14 @@
+0x0082f580 ??0TextureData_0082ec70@@QAE@PAEII@Z
+0x0082ebb0 ?GetBits_0082ebb0@@YAII@Z
+0x0082e750 _s_akFormats_0082e750
+0x0082ec70 ?LoadTga@TextureData_0082ec70@@QAEHPAEII@Z
+0x0082eb40 ?CopySwapRedBlue_0082eb40@@YAXPAIPBII@Z
+0x0082ef30 ?GetMessageClass_0082ef30@@YAHI@Z
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x009c8450 ?g_szUnnamed_009c8450@@3QBDB
+0x009c8458 ?g_szTypeless_009c8458@@3QBDB
+0x009c8464 ?g_szFile_009c8464@@3QBDB
+0x05de5d44 ?g_aszKinds_00832b00@@3PAPBDA
+0x05de5d48 ?g_uiKinds_00832b00@@3IA
+0x00889ce2 _memset
+0x00889ce8 _memcpy
