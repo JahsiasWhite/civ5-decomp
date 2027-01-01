@@ -1,10 +1,10 @@
 // c5d-cflags: -/EHsc -/GL
 // Draws a model for one player into that player's scene, with its attached items, then lists what is drawn in the pane.
 
+#include "Sampler_005ca8f0.h"
+
 // src: GUESS (confidence: low)
 struct Parts_005ca8f0;
-// src: GUESS (confidence: low)
-class Item_005ca8f0;
 // src: GUESS (confidence: low)
 class Items_005ca8f0
 {
@@ -78,25 +78,6 @@ struct Scenes_005ca8f0
 };
 // src: GUESS (confidence: low) [0x00c36950]
 extern Scenes_005ca8f0* g_pScenes_005ca8f0;
-// src: GUESS (confidence: low)
-class Sampler_005ca8f0
-{
-public:
-    // src: GUESS (confidence: low)
-    __forceinline Sampler_005ca8f0(float fEnd, float fStart) : m_pItem(0), m_i0c(0), m_i10(0), m_i14(0)
-    {
-        m_fEnd = fEnd;
-        m_fStart = fStart;
-    }
-    // src: GUESS (confidence: low) [0x004e1430]
-    void Sample(Item_005ca8f0* pItem);
-    Item_005ca8f0* m_pItem;
-    float m_fEnd;
-    float m_fStart;
-    int m_i0c;
-    int m_i10;
-    int m_i14;
-};
 
 // src: GUESS (confidence: low)
 class Drawer_005ca8f0
