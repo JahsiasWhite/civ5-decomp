@@ -5,5 +5,5 @@
 void RemapChannels_0091a7b0(const Variant_0091a7b0& kVariant, int, const float* pfScales,
                             const float* pfOffsets, const int* piFrom)
 {
-    kVariant.m_pkCurve->RemapChannels(pfScales, pfOffsets, piFrom);
+    kVariant.m_pkCurve->RemapChannels<1>(pfScales, pfOffsets, piFrom);
 }

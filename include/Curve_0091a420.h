@@ -101,29 +101,42 @@ template <class T> struct PackedCurve_0091a420
         memcpy(m_pKnotsControls, kSource.m_pKnotsControls, m_iKnotControlCount * sizeof(T));
     }
 
-    // piFrom selects among three channels. Save each triple before overwriting it.
+    // D3 selects channels 0, 1 and 2. D9I3 uses the diagonal at 0, 4 and 8.
     // src: GUESS (confidence: medium)
+    template<int Stride>
     __forceinline void RemapChannels(const float* pfScales, const float* pfOffsets, const int* piFrom)
     {
-        int iCount = GetKnotCount();
-        // The curve routines use 16-channel scratch space even for three channels.
+        int iCount = Stride == 1 ? GetKnotCount() : m_iKnotControlCount / 4;
+        // Both formats use the same 16-channel scratch space.
         T aOld[16];
         float afScales[16];
         float afOffsets[16];
-        memcpy(afScales, m_afScales, sizeof(m_afScales));
-        memcpy(afOffsets, m_afOffsets, sizeof(m_afOffsets));
+        if (Stride == 1)
+        {
+            memcpy(afScales, m_afScales, sizeof(m_afScales));
+            memcpy(afOffsets, m_afOffsets, sizeof(m_afOffsets));
+        }
+        else
+        {
+            for (int j = 0; j < 3; ++j)
+            {
+                afScales[j * Stride] = m_afScales[j];
+                afOffsets[j * Stride] = m_afOffsets[j];
+            }
+        }
         for (int j = 0; j < 3; ++j)
         {
-            int iFrom = piFrom[j];
-            m_afScales[j] = afScales[iFrom] * pfScales[j];
-            m_afOffsets[j] = afOffsets[iFrom] * pfScales[j] + pfOffsets[j];
+            int iFrom = piFrom[j * Stride];
+            m_afScales[j] = afScales[iFrom] * pfScales[j * Stride];
+            m_afOffsets[j] = afOffsets[iFrom] * pfScales[j * Stride] + pfOffsets[j * Stride];
         }
         T* pControl = m_pKnotsControls + iCount;
         for (int row = 0; row < iCount; ++row)
         {
-            memcpy(aOld, pControl, 3 * sizeof(T));
             for (int j = 0; j < 3; ++j)
-                pControl[j] = aOld[piFrom[j]];
+                aOld[j * Stride] = pControl[j];
+            for (int j = 0; j < 3; ++j)
+                pControl[j] = aOld[piFrom[j * Stride]];
             pControl += 3;
         }
     }
