@@ -1,0 +1,4 @@
+0x0048ef50 ?Remove@RankedList_0048ef50@@QAEXH@Z
+0x0048efd0 ?Find@RankedList_0048ef50@@QAEPAUItem_0048f260@@H@Z
+0x0048f260 ?FindById_0048f260@@YA?AV?$_Vector_iterator@PAUItem_0048f260@@V?$allocator@PAUItem_0048f260@@@std@@@std@@V12@0UHasId_0048f260@@@Z
+0x00939800 __imp__memmove_s
