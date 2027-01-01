@@ -1,0 +1,5 @@
+0x0046ab70 ??0IniFile_0046b580@@QAE@XZ
+0x0046ac40 ?DeleteGroups@IniFile_0046b580@@AAEXXZ
+0x0046c5b0 ?Reserve@?$Array_0046aac0@PAUEntry_0046aac0@@@@QAEXI@Z
+0x00464fe0 ?Reserve@List_0046a9f0@@QAEXH@Z
+0x00a1a704 ??_7Owner_0046a960@@6B@
