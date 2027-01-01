@@ -1,0 +1,2 @@
+0x0091c5c0 ?RemapControls_0091c5c0@@YAXABUVariant_0091c5c0@@HPBM1PBH@Z
+0x00889ce8 _memcpy
