@@ -1,0 +1,2 @@
+0x00843600 ?Find@Manager_004e53a0@@AAEPAVResource_004e53a0@@PAVResourceMap_00844810@@PBD@Z
+0x00669f00 ?find@?$_Tree@V?$_Tmap_traits@PBDVResourcePtr_004e53a0@@U?$less@PBD@std@@V?$allocator@U?$pair@QBDVResourcePtr_004e53a0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABQBD@Z

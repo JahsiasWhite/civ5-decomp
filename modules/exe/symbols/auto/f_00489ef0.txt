@@ -1,0 +1,10 @@
+0x00489ef0 ?Find@Table_00880ca0@@QAE_NHEPA_N@Z
+0x0048a250 ?Enqueue_0048a250@@YGXPAVRegistry_00489c70@@PAUEntry_00489c70@@@Z
+0x00422eb0 ?Log_008849f0@@YA_NHPBDZZ
+0x00473bf0 ?lower_bound@?$_Hash@V?$_Hmap_traits@IHV?$hash_compare@IU?$less@I@std@@@stdext@@V?$allocator@U?$pair@$$CBIH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBIH@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@@std@@ABI@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x009392cc __imp__TryEnterCriticalSection@4
+0x009f7550 ??_C@_0CJ@OPCMLEFH@Context?5expected?0?5but?5not?5found?5@
+0x009f7440 ??_C@_0GC@MLDKEJAO@WARNING?3?5Trying?5to?5mark?5a?5BG?5loa@
+0x009f74a4 ??_C@_0DG@BGABFHOI@INFO?3?5?$CK?$CK?$CK?$CK?5Skipping?5sound?5becaus@
