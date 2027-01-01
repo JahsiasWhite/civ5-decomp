@@ -1,0 +1,9 @@
+0x007b1d50 ?Close_007b1d50@Screen_007b1cb0@@QAE_NXZ
+0x00939344 __imp__UnregisterWait@4
+0x00939348 __imp__FindCloseChangeNotification@4
+0x007af800 ?Erase@PooledList_007af800@@QAEXII@Z
+0x007b0850 ?OnUpdate_007b0850@Object_007b0850@@QAEXH@Z
+0x005ce870 ?Unregister_0071d1c0@@YAXABUDelegate_0071d1c0@@@Z
+0x004086f0 ?ClearValues@Screen_007b1cb0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00408010 ?Close_00408010@ModsDatabase_00407f90@@QAEXXZ

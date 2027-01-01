@@ -1,0 +1,12 @@
+0x00870740 ??0?$vector@UElem_0086d550@@V?$FSTL_Tagged_Allocator@UElem_0086d550@@$0A@$0M@$03@@@std@@QAE@ABV01@@Z
+0x0086d550 ?_Buy@?$vector@UElem_0086d550@@V?$FSTL_Tagged_Allocator@UElem_0086d550@@$0A@$0M@$03@@@std@@IAE_NI@Z
+0x0086eb90 ??$_Uninit_copy@V?$_Vector_const_iterator@UElem_0086d550@@V?$FSTL_Tagged_Allocator@UElem_0086d550@@$0A@$0M@$03@@@std@@PAUElem_0086d550@@V?$FSTL_Tagged_Allocator@UElem_0086d550@@$0A@$0M@$03@@@std@@YAPAUElem_0086d550@@V?$_Vector_const_iterator@UElem_0086d550@@V?$FSTL_Tagged_Allocator@UElem_0086d550@@$0A@$0M@$03@@@0@0PAU1@AAV?$FSTL_Tagged_Allocator@UElem_0086d550@@$0A@$0M@$03@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00782eb0 ??0Elem_0086d550@@QAE@ABU0@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z

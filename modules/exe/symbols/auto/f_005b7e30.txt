@@ -1,0 +1,7 @@
+0x005b7e30 ?MakePatches@Ground_005b80b0@@QAEXPAVPatches_005b80b0@@PAVPoints_005b80b0@@H@Z
+0x005b7860 ?Follow@Borders_005b7e30@@QAEXPBUEdge_005b7e30@@PAUPoints_005b7e30@@PAVPatches_005b80b0@@H@Z
+0x0062c740 ?IsMarked@Edges_0062c740@@QBE_NABUEdge_0062c830@@@Z
+0x0062dcc0 ?FindStart@Edges_0062c740@@QAE_NABUEdge_0062dcc0@@AAU2@ABUEdgeList_0062dcc0@@@Z
+0x00b9c09c ?g_kLayer_00b9c09c@@3VLayer_0062c830@@A
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB

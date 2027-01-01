@@ -1,0 +1,12 @@
+0x0063ce10 ?PlayEffect@Layers_00640e20@@AAEXHHPAULayer_0063d200@@PBUPoint_0063ce10@@1_NH@Z
+0x0063b890 ?Insert@Path_0063c760@@QAEXPAUPoint_0063c760@@IABU2@@Z
+0x0063a660 ?Start@Mover_0063c7c0@@QAEXPAUObject_0063c7c0@@@Z
+0x0050d520 ?GetHeight@Ground_00637530@@QAEMPBUVec2_006416a0@@@Z
+0x00c16574 ?g_pkGround_00c16574@@3PAVGround_00637530@@A
+0x00616090 ?FindOrFirst@Table_006afdb0@@QAEPAUElem68_006afdb0@@H@Z
+0x00616220 ?GetPlaces@Registry_007ad790@@QAEXIPBUElem68_006afdb0@@IPAUVec2_0061a050@@@Z
+0x00a33f80 ?g_kFormations_007ad790@@3VRegistry_007ad790@@A
+0x00a33fb4 ?g_iValue_00a33fb4@@3HA
+0x0063c0e0 ?PairPlaces_0063c0e0@@YAXPBUVec2_0063c0e0@@0PAH1I@Z
+0x0080e736 _D3DXMatrixRotationZ@8
+0x0094e790 __real@3fc90fdb

@@ -1,0 +1,8 @@
+0x004e90d0 ?Draw_004e90d0@Borders_004edef0@@QAEXPAVQueue_004e90d0@@H@Z
+0x0080e76c _D3DXMatrixTranslation@16
+0x007e1530 ?Lock@Buffer_004e90d0@@QAEPAUConstants_004e90d0@@PAVQueue_004e90d0@@@Z
+0x0085b020 ?Unlock@Buffer_004e90d0@@QAEXXZ
+0x00832e00 ?PushEntry@Queue_004e90d0@@QAEXHHF@Z
+0x00c16594 ?g_kMapSize_007ae230@@3URange_007ae230@@A
+0x00c27110 ?g_akThird_005b2620@@3PAUVec3_005b2620@@A
+0x00c27140 ?g_akFourth_005b2620@@3PAUVec3_005b2620@@A

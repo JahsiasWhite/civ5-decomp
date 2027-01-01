@@ -1,0 +1,15 @@
+0x004bc9a0 ?LoadLeader_004bc9a0@Viewer_004bf750@@QAE_NPBD0@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004218f0 ??0Text_004bc9a0@@QAE@PBD@Z
+0x0045e5c0 ?GetInitData@Text_004bc9a0@@SAPAXXZ
+0x0045fda0 ?Assign@Text_004bc9a0@@QAEXHPBDH@Z
+0x00589760 ?SetLayout@Leaders_004ba590@@QAEXPAVLayout_004ba590@@@Z
+0x00c27d00 ?g_kLeaders_004ba590@@3VLeaders_004ba590@@A
+0x005890a0 ?LoadLayout_0058b020@@YAPAVLayout_0058b020@@PAVCache_0058b020@@PBD@Z
+0x00588870 ?LoadFromText_0058b020@@YAPAVLayout_0058b020@@PAVCache_0058b020@@ABUText_0058b020@@_N2@Z
+0x00588c40 ?LoadScene_00588c40@@YAPAVLayout_0058b020@@PAVCache_0058b020@@ABVText_00588c40@@1_N2@Z
+0x00c164c0 ?g_bWarmed_0058b020@@3_NA
+0x004bc670 ?Refresh@Viewer_004bf750@@QAEXXZ
+0x004bb630 ?ShowDemoMode@Viewer_004bf750@@QAEX_N@Z
+0x00939958 __imp__LoadCursorA@8
+0x0093995c __imp__SetCursor@4

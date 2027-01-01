@@ -1,0 +1,6 @@
+0x00627310 ?AdjustPeriod_00627310@@YANN@Z
+0x05de5df8 ?g_unk_05f54f38@@3PAUUnk_05f54f38@@A
+0x00a34408 _g_dRate_00a34408
+0x00a34410 _g_dPeriod_00a34410
+0x006272a0 ?AdjustRate_006272a0@@YANN@Z
+0x00a1bcf8 __real@bff0000000000000

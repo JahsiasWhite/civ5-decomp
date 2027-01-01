@@ -1,0 +1,17 @@
+0x004afc90 ?OnFound@Leaderboard_004b0f30@@QAEXPAUFound_004b0f30@@_N@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUUnkHandle_0066a390@@XZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x006c7f90 ?CreateHandle_006c8e00@@YA?AUHandle_006c8e00@@H@Z
+0x0047e2c0 ??0Stream_004afc90@@QAE@IPBX_N@Z
+0x0047e450 ??1Stream_004afc90@@QAE@XZ
+0x0047e7c0 ?GetLength@Stream_004afc90@@QBEIXZ
+0x0048ed20 ?GetData@Stream_004afc90@@QBEPAXXZ
+0x004af3e0 ?Write@Item_004af3e0@@QAEXAAVFDataStream@@@Z
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009395b4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@ABV01@@Z
+0x009395b0 __imp_?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV12@PBD@Z
+0x009395ac __imp_?clear@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEXXZ
+0x009393ac __imp__GetSystemTime@4
+0x00939e3c __imp__SteamUserStats

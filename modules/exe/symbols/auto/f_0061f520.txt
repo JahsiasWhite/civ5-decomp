@@ -1,0 +1,12 @@
+0x0061f520 ?OnEvent_0061f520@HandlerSet_00620b60@@QAEXH@Z
+0x0061dcf0 ?Add@CallQueue_0061dcf0@@QAEXPAVMessage_00601f70@@ABUCall_00601f70@@H@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@AAE?AUHandle_0061f520@@HH@Z
+0x00616090 ?FindOrFirst@Table_006afdb0@@QAEPAUElem68_006afdb0@@H@Z
+0x00616110 ?GetEntry@Registry_0075f080@@QBEPAUEntry_0075f080@@PBD@Z
+0x006160d0 ?GetInfo@Registry_0075f080@@QBEPAUInfo_0075f080@@H@Z
+0x0061f170 ?PushMessage1f@MessageQueue_007d2800@@QAEPAUMessageBody1f_0061f170@@XZ
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A
+0x00939600 __imp__strcpy_s
+0x00a33f80 ?g_kFormations_007ad790@@3VRegistry_007ad790@@A

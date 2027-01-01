@@ -1,0 +1,2 @@
+0x0069afb0 ?PassClipped24@Control_0069afb0@@QAEXHPBUVec2_0067d4b0@@PBMHHPBURect_00698f10@@@Z
+0x00698f10 ?Classify@Rect_00698f10@@QBEHABU1@@Z

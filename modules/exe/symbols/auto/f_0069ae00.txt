@@ -1,0 +1,4 @@
+0x0069ae00 ?DrawChildrenClipped@Control_0069ae00@@QAEXHPBUVec2_0067d4b0@@PBMHHPBURect_00698f10@@@Z
+0x0067d4b0 ?DrawOutline@Unk_0067d4b0@@QAEXHURect_0069ae00@@@Z
+0x00698f10 ?Classify@Rect_00698f10@@QBEHABU1@@Z
+0x02c5941c ?g_pInterface_0069ae00@@3PAUUnk_0067d4b0@@A

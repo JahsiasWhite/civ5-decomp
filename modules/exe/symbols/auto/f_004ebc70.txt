@@ -1,0 +1,9 @@
+0x004ebc70 ?BuildColors@Layer_004ee0f0@@AAEXXZ
+0x004e9bd0 ?GrowSize@?$FFastVector@UVec3_004ebc70@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UVec3_004ebc70@@$00@@@@QAEXI@Z
+0x004e9c70 ?SetSize@?$FFastVector@UVec3_004ebc70@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UVec3_004ebc70@@$00@@@@QAEXI@Z
+0x00b75df8 ?$S1@?1??BuildColors@Layer_004ee0f0@@AAEXXZ@4IA
+0x00b75dec ?s_kPoints@?1??BuildColors@Layer_004ee0f0@@AAEXXZ@4V?$FFastVector@UVec3_004ebc70@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UVec3_004ebc70@@$00@@@@A
+0x00889d93 _atexit
+0x00936d30 ??__Fs_kPoints@?1??BuildColors@Layer_004ee0f0@@AAEXXZ@YAXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0080e748 _D3DXVec3Normalize@8

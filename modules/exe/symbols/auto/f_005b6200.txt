@@ -1,0 +1,2 @@
+0x005b6200 ?Smooth@Ground_005b80b0@@QAEXPAVMap_005b80b0@@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A

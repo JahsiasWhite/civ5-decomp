@@ -1,0 +1,2 @@
+0x00550ed0 ?Close@Outline_00550ed0@@QAEXXZ
+0x00550130 ?Triangulate_00550130@@YAIPBUVec2_00550130@@0AAV?$FFastVector@UElem_0054eb80@@$00$0CM@$0O@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0054eb80@@$00@@@@PAH@Z

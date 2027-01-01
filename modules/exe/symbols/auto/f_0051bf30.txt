@@ -1,0 +1,2 @@
+0x0051bf30 ?GetDistance_0051bf30@Segment_0051bf30@@QBEMABUVec2_0051bf30@@@Z
+0x0051c0b0 ?GetDistanceSquared_0051c0b0@Segment_0051bf30@@QBEMABUVec2_0051bf30@@@Z

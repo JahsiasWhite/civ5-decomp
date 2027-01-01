@@ -1,0 +1,7 @@
+0x004dba20 ?GetMatrix@HandlerSet_004e1a90@@QAE?AUMatrix_004dbe10@@ABUElem_004d9010@@@Z
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e736 _D3DXMatrixRotationZ@8
+0x0080e73c _D3DXMatrixMultiply@12
+0x00a1bc50 __real@3f800000
+0x0094e790 __real@3fc90fdb
+0x00950b40 __real@3d1ba5e3

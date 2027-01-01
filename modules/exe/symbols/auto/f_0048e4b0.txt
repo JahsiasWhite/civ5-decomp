@@ -1,0 +1,10 @@
+0x0048e4b0 ?ReadVar_0048e4b0@@YA_NPBVXmlNode_004865e0@@PAD@Z
+0x0048d4e0 ?Read@Key_0048d4e0@@QAEXPBVXmlNode_004865e0@@@Z
+0x004865e0 ?ReadAttribute@XmlNode_004865e0@@QBE_NPAMPBDI@Z
+0x0047a400 ?GetAscii@ByteSource_0047a400@@QAE_NPAPBDPAI@Z
+0x00939878 __imp__strncpy
+0x009f66a0 ??_C@_05NDNMCCJH@order?$AA@
+0x009f66d4 ?g_szValue_009f66d4@@3QBDB
+0x009f66dc ??_C@_03MEPDGFMA@var?$AA@
+0x00a1b42c ??_7AttributeText_004865e0@@6B@
+0x06027a70 ?g_cNullStr_0047aca0@@3DA

@@ -1,0 +1,4 @@
+0x004ddea0 ?OnEvent_004ddea0@HandlerSet_004e1a90@@QAEXH@Z
+0x004e7b70 ?SetTime@Effects_004e7b70@@QAEXEMM@Z
+0x004e8900 ?SetOpacity@Holder_004e8dd0@@QAEXE@Z
+0x00a298d4 ?g_ucOpacity_00a298d4@@3EA

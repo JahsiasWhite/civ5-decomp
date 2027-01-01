@@ -1,0 +1,2 @@
+0x00517af0 ?GetPoints@Terrain_00517af0@@QAEXAAV?$FStaticVector@UPoint_00517af0@@$07$00$0CL@$0A@@@ABUArea_00517af0@@@Z
+0x005163e0 ?GrowSize@?$FStaticVector@UPoint_00517af0@@$07$00$0CL@$0A@@@QAEXI@Z

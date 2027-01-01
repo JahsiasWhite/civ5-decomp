@@ -1,0 +1,7 @@
+0x004f7430 ?ShowAll_004f7430@Highlights_004f6760@@QAEXPAUHighlight_004f6760@@@Z
+0x004f6760 ?Show@Highlights_004f6760@@QAEXPAUHighlight_004f6760@@ABUMatrix_004f6760@@@Z
+0x00c16574 ?g_iUnk_004c5090@@3HA
+0x005105a0 ?Project@Projector_004c65e0@@QAE?AUVec4_004c65e0@@ABU2@@Z
+0x0080e76c _D3DXMatrixTranslation@16
+0x00c166e0 ?g_kGrid_004f4b50@@3UGrid_004f4b50@@A
+0x00a1bc50 ?g_float_009f72f4@@3MA

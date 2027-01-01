@@ -1,0 +1,9 @@
+0x00671d90 ?Finish@Panel_00673b40@@AAEXXZ
+0x006716e0 ?ListPopups_006716e0@Panel_00673b40@@QAEXXZ
+0x00689910 ?Reset@IdSets_00689910@@QAEXXZ
+0x004b9160 ?erase@?$vector@_NV?$allocator@_N@std@@@std@@QAE?AV?$_Vb_iterator@IHV?$vector@_NV?$allocator@_N@std@@@std@@@2@V?$_Vb_const_iterator@IHV?$vector@_NV?$allocator@_N@std@@@std@@@2@0@Z
+0x004b9440 ?resize@?$vector@_NV?$allocator@_N@std@@@std@@QAEXI_N@Z
+0x004b8490 ??Y?$_Vb_const_iterator@IHV?$vector@_NV?$allocator@_N@std@@@std@@@std@@QAEAAV01@H@Z
+0x0067f390 ?_Erase@?$_Tree@V?$_Tset_traits@HULess_00499c00@@V?$allocator@H@std@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tset_traits@HULess_00499c00@@V?$allocator@H@std@@$0A@@std@@@2@@Z
+0x009395b0 __imp_?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV12@PBD@Z
+0x0096df02 ?g_szEmpty_0096df02@@3QBDB

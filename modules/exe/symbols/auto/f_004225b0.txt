@@ -1,0 +1,8 @@
+0x004225b0 ?GetName@Address_004225b0@@QAE?AVText_004225b0@@XZ
+0x0040a570 ??0Text_004225b0@@QAE@ABV0@@Z
+0x004218f0 ??0Text_004225b0@@QAE@PBD@Z
+0x00422de0 ??4Text_004225b0@@QAEAAV0@PBD@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x060274c0 ?g_iEmptyLength_060274c0@@3HA
+0x00939a5c __imp__gethostbyaddr@12
+0x00939a18 __imp__inet_ntoa@4

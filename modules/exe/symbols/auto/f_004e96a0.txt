@@ -1,0 +1,7 @@
+0x004e96a0 ?GetColors_004e96a0@Borders_004edef0@@QAEXPAI000E@Z
+0x009518f8 ??_C@_0CL@IEEKOBBI@Invalid?5Civ?5ID?5found?5in?5culture?5@
+0x006c7ea0 ?CreateGame_005d7260@@YA?AUGameHandle_005d7260@@XZ
+0x006c7fd0 ?CreatePlayer_005d7260@@YA?AUPlayerHandle_005d7260@@H@Z
+0x004e8fa0 ?Format_004e8fa0@StringWrap_00493040@@QAAXPBDZZ
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ

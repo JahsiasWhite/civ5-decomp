@@ -1,0 +1,2 @@
+0x006a5ff0 ?SizeToChildren@GridControl@@QAEXXZ
+0x00699ac0 ?ReprocessAnchoring@ControlBase@@QAEXXZ

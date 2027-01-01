@@ -1,0 +1,17 @@
+0x004cd2e0 ?OnFeatures@GameView_004cea00@@QAEXHH@Z
+0x006c7f30 ?CreateGame_004cd2e0@@YA?AU?$Lent_004cd2e0@VGame_004cd2e0@@@@XZ
+0x006c7fd0 ?CreatePlayer_004cd2e0@@YA?AU?$Lent_004cd2e0@VPlayer_004cd2e0@@@@H@Z
+0x006c7f60 ?CreateMap_004cd2e0@@YA?AU?$Lent_004cd2e0@VMap_004cd2e0@@@@XZ
+0x004c0190 ?Transform@HexMatrix_004cd2e0@@QBE?AUHexVector_004cd2e0@@ABU2@@Z
+0x00c16720 ?g_kHexMatrix_00c16720@@3UHexMatrix_004cd2e0@@A
+0x00c16574 ?g_iUnk_004c5090@@3HA
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x00a34418 ?g_kBuildNames_00a34418@@3VNamePool_004cd2e0@@A
+0x004caeb0 ?AddFeature@Queue_004cd2e0@@QAEPAUMessage_004cd2e0@@XZ
+0x02895780 ?g_iCurrent_02895780@@3HA
+0x02896388 ?g_akQueues_02896388@@3PAVQueue_004cd2e0@@A
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x0094dd78 ?g_szFeaturePrefix_0094dd78@@3QBDB
+0x00939624 __imp__rand
+0x0093987c __imp__strstr

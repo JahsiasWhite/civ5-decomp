@@ -1,0 +1,11 @@
+0x005fefb0 ??0Camera_005fefb0@@QAE@XZ
+0x0096745c __real@40300000
+0x00a1be60 __real@40c00000
+0x00a1bd5c __real@3dcccccd
+0x00a1bd20 __real@40a00000
+0x00a1bd7c __real@3e99999a
+0x00a1bce0 __real@40000000
+0x00a1bd84 __real@3ecccccd
+0x00a1bd24 __real@40800000
+0x00a1bd80 __real@3e4ccccd
+0x00a1bc50 __real@3f800000

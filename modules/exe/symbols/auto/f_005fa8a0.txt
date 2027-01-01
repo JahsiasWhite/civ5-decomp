@@ -1,0 +1,5 @@
+0x005fa8a0 ?GetScreenRect_005fa8a0@@YA?AURect_005fa8a0@@HHH@Z
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x00664080 ?MatrixTranslation_005fa8a0@@YAPAUMatrix_005fa8a0@@PAU1@PBUVector4_005fa8a0@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e742 _D3DXVec4Transform@12

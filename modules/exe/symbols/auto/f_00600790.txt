@@ -1,0 +1,9 @@
+0x00600790 ?Process@Handler_00601f70@@QAEXPAVMessageBody_00601f70@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004c0480 ?WrapCoord@MapGrid_004b68e0@@QBE?AUCoord_004b68e0@@HH@Z
+0x005fcd90 ??0Node_005ffdc0@@QAE@ABUSetup_00600790@@@Z
+0x005ffdc0 ?Alloc@Pool_005ffdc0@@QAEIABUNode_005ffdc0@@@Z
+0x005105a0 ?Project@Projector_004c0a50@@QAEPAUVec2_005105a0@@PAU2@PBUVec3_005105a0@@@Z
+0x004e1b90 ?Add@Cities_004e1b90@@QAEXPAIABUOrder_004e1b90@@@Z
+0x00b562f8 ?g_kObject_00600790@@3VCities_004e1b90@@A
+0x005fe070 ?Mark@TripleMarks_005fe070@@QAEXABUTriple_005fe070@@E@Z

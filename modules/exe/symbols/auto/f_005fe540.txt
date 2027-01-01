@@ -1,0 +1,6 @@
+0x005fe540 ?MarkHex@World_005fe770@@QAEXPBUMessage_005fe540@@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x005fae90 ?At@CellGrid_005fae90@@QAEAAUCell_005fae90@@UCoord_004b68e0@@@Z
+0x005fd8c0 ?AtHex@CellGrid_005fae90@@QAEAAUCell_005fae90@@ABUHexVector_004c0190@@@Z
+0x004f3560 ?IsOnMap@MapView_004f3560@@QBE_NABUHex_004f3560@@@Z
+0x005fd870 ?AtHex@CellGrid_005faff0@@QAEAAUCell_005faff0@@ABUHexVector_004c0190@@@Z
