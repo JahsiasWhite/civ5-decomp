@@ -1,0 +1,8 @@
+0x00461ba0 ?Close@FFile_00461ba0@@UAEHXZ
+0x0046cc70 ?Close@FFileIO_00461ba0@@UAEHXZ
+0x00444310 ??1FFileIO_00461ba0@@UAE@XZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x009393dc __imp__InterlockedDecrement@4
+0x00939678 __imp__free
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x060274e4 ?g_iOpenFiles_060274e4@@3JA

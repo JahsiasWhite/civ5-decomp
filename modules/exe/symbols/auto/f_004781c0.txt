@@ -1,0 +1,5 @@
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_0049ba00@@3QBDB
+0x004781c0 ?_Destroy@?$vector@URecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@std@@IAEXPAURecord_0049ba00@@0@Z
+0x00477a20 ?Release@Reference_0049b1e0@@QAEXXZ

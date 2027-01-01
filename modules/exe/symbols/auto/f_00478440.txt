@@ -1,0 +1,8 @@
+0x00478440 ?_Insert_n@?$vector@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@IAEXV?$_Vector_const_iterator@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@2@IABUElem_00478440@@@Z
+0x00421570 ?deallocate@Allocator_00421570@@QAEXPAXI@Z
+0x00475740 ?_Xlen@?$vector@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@KAXXZ
+0x00478710 ??$_Allocate@UElem_00478440@@@std@@YAPAUElem_00478440@@IPAU1@@Z
+0x00478680 ?_Ufill@?$vector@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@IAEPAUElem_00478440@@PAU3@IABU3@@Z
+0x004658e0 ??$_Umove@PAUElem_00478440@@@?$vector@UElem_00478440@@V?$Allocator_00478440@UElem_00478440@@@@@std@@IAEPAUElem_00478440@@PAU2@00@Z
+0x00421820 ??$fill@PAUElem_00478440@@U1@@std@@YAXPAUElem_00478440@@0ABU1@@Z
+0x004786e0 ??$_Unchecked_move_backward@PAUElem_00478440@@PAU1@@stdext@@YAPAUElem_00478440@@PAU1@00@Z

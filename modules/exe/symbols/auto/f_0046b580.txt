@@ -1,0 +1,10 @@
+0x0046b580 ?AddGroup@IniFile_0049d230@@QAE_NPBD@Z
+0x0046b4f0 ?SetGroupKey@IniFile_0049d230@@QAE_NPBD@Z
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z
+0x0046c4f0 ?Add@?$Array_0046aac0@PAUEntry_0046aac0@@@@QAEHABQAUEntry_0046aac0@@@Z
+0x0046c5b0 ?Reserve@?$Array_0046aac0@PAUEntry_0046aac0@@@@QAEXI@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x0093967c __imp__malloc
+0x060274c8 ?g_empty_00435a30@@3DA
