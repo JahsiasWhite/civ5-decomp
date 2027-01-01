@@ -193,7 +193,7 @@ is available. Readiness describes dependencies. Compiler support and verified
 match status are tracked separately. Apply reviewed match results from merged
 source when available to avoid reissuing completed work.
 
-Once import succeeds, check that `modules.mac` appears in the current
+Once import succeeds, check that `views.mac` appears in the current
 [public dashboard data](https://civ5decomp.com/api/stats). Contributors can
 then reserve through their own accounts. Re-importing refreshes queue metadata
 and preserves active claims and existing match status.

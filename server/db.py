@@ -277,18 +277,19 @@ class DB:
         return r["value"] if r else EXE_BUILD_BEFORE_SWITCH
 
     def views(self):
-        """{build: [modules]} for each exe build the site can show, the current one first.
+        """{view: [modules]} for each view the site can show, the current exe build first.
         The current build's view is the exe and the DLLs; a legacy build with rows on the
-        server gets a view with its legacy module in the exe's place."""
+        server gets a view with its legacy module in the exe's place. The Mac build has its
+        own view once imported, so it never counts toward the Windows totals."""
         cur = self.exe_build()
         imported = {r["module"] for r in self.q("SELECT DISTINCT module FROM functions")}
         base = [m for m in MODULES if m not in LEGACY and m != "mac"] + sorted(imported - MODULES.keys())
-        # A Mac queue joins the current project totals when imported. Historical
-        # Windows views keep their original set of binaries.
-        out = {cur: base + (["mac"] if "mac" in imported else [])}
+        out = {cur: base}
         for lm, (of, build) in LEGACY.items():
             if build != cur and self.one("SELECT 1 FROM functions WHERE module=? LIMIT 1", (lm,)):
                 out[build] = [lm if m == of else m for m in base]
+        if "mac" in imported:
+            out["mac"] = ["mac"]
         return out
 
     def view_modules(self, build=None):
@@ -848,9 +849,9 @@ class DB:
     def stats(self):
         """Everything the dashboard shows. Days are UTC.
 
-        Progress is per view (exe build): `views` maps each build the site can show to its
-        figures, the 2026 view covering exe + db + loc and the 2014 view exe-2014 + db +
-        loc. The top-level fields are the current build's view (older pages read those);
+        Progress is per view: `views` maps each one the site can show to its figures, the
+        2026 view covering exe + db + loc, the 2014 view exe-2014 + db + loc, and the mac
+        view the Mac build alone. The top-level fields are the current build's view (older pages read those);
         tokens, hit rates, verify runs, cost and the log are server-wide."""
         now = time.time()
         today = utc_day(now)

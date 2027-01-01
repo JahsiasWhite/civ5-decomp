@@ -40,7 +40,7 @@ function modTag(m, hover = true) {
 }
 
 // ---------- build switch ----------
-// Which exe build's figures to show (/api/stats `views`), remembered per viewer.
+// Which build's figures to show (/api/stats `views`), remembered per viewer.
 const BUILD_KEY = "c5d-build";
 function savedBuild() {
   try { return localStorage.getItem(BUILD_KEY); } catch (e) { return null; }
@@ -54,10 +54,12 @@ function renderBuildSwitch(s) {
   const box = $("build-switch"), builds = Object.keys(s.views || {});
   box.textContent = "";
   box.hidden = builds.length < 2;                      // nothing to switch before the move
-  for (const b of builds.sort().reverse()) {
+  const order = (b) => (b === "mac" ? 0 : Number(b));  // newest exe first, Mac last
+  for (const b of builds.sort((x, y) => order(y) - order(x))) {
     const btn = el("button", { type: "button", "aria-pressed": String(b === build),
-      title: b === s.exe_build ? `The ${b} Steam build: the one all work happens on`
-                               : `The ${b} build: view-only, still verified, no new claims` }, b);
+      title: b === "mac" ? "The macOS Steam build, counted separately from Windows"
+        : b === s.exe_build ? `The ${b} Windows build: the one Windows work happens on`
+                            : `The ${b} Windows build: view-only, still verified, no new claims` }, b === "mac" ? "Mac" : b);
     btn.addEventListener("click", () => { build = b; saveBuild(b); show(); });
     box.appendChild(btn);
   }
@@ -68,6 +70,8 @@ function show() {
   if (!s.views || !s.views[build]) build = s.exe_build || "2026";
   const v = s.views && s.views[build] ? { ...s, ...s.views[build] } : s;
   renderBuildSwitch(s);
+  $("compiler").textContent = build === "mac" ? "a matching Clang compiler"
+    : "the original 2008 compiler and whole-program optimisation";
   if (tierFilter !== "all" && !(tierFilter in (v.modules || {}))) tierFilter = "all";
   render(v);
 }

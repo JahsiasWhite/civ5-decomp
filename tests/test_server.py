@@ -900,8 +900,15 @@ def test_mac_queue_and_cli_reservations(srv, tmp_path, monkeypatch):
     assert req(base, "POST", "/api/report", {"addr": f"mac:{address}", "status": "MATCH"}, token=alice)[0] == 200
     assert req(base, "POST", "/api/admin/verify", {"statuses": {f"mac:{address}": "MATCH"}}, token=boss)[0] == 200
     stats = req(base, "GET", "/api/stats")[1]
-    assert stats["modules"]["mac"]["matched_bytes"] == 16
+    # its own view, outside the Windows totals
+    assert list(stats["views"]) == ["2026", "2014", "mac"]
+    mac = stats["views"]["mac"]
+    assert list(mac["modules"]) == ["mac"] and mac["matched_bytes"] == mac["bytes"] == 16
+    assert [r["who"] for r in mac["leaderboard"]] == ["alice"]
+    assert list(stats["modules"]) == ["exe", "db", "loc"]
     assert "mac" not in stats["views"]["2014"]["modules"]
+    assert stats["bytes"] == sum(m["bytes"] for m in stats["modules"].values())
+    assert stats["leaderboard"] == []
 
 
 def test_admin_verify_across_modules(srv):
