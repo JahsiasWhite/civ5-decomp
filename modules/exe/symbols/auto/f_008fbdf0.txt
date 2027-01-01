@@ -1,0 +1,7 @@
+0x008fbdf0 ?UnpackCurve_008fbdf0@@YAXABUVariant_0091dd00@@HHPAM1@Z
+0x009fccb0 ?g_akScaleOffsets_008fc1b0@@3QBUScaleOffset_008fc1b0@@B
+0x00b428b0 ?g_afByteToFloat_00b428b0@@3PAMA
+0x00a1bc50 __real@3f800000
+0x00a1bc9c __real@43800000
+0x00a1bcd0 __mask@@NegFloat@
+0x00a1be10 __real@38000100
