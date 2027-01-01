@@ -3,19 +3,11 @@
 // Constructor of the wonder picture's object: two running timers, a view, a screen for a worker's model and empty lists; the
 // first building is Stonehenge.
 #include <string.h>
+#include "View_0055c5f0.h"
 // src: GUESS (confidence: low)
 extern "C" {
 __declspec(dllimport) int __stdcall QueryPerformanceCounter(__int64* piCount);
 }
-// src: GUESS (confidence: low)
-class View_0055c5f0
-{
-public:
-    // src: GUESS (confidence: low) [0x0055c5f0]
-    View_0055c5f0();
-    // src: GUESS (confidence: low)
-    char m_ac000[0x158];
-};
 // src: GUESS (confidence: low)
 class PoolObject_00b21980
 {
@@ -165,8 +157,6 @@ public:
     void* m_pkView;
     // src: GUESS (confidence: low)
     View_0055c5f0 m_kC;
-    // src: GUESS (confidence: low)
-    int m_ai19c[3];
     // src: GUESS (confidence: low)
     Count_004c2910 m_i1a8;
     // src: GUESS (confidence: low)
