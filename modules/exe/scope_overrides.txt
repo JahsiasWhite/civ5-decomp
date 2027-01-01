@@ -53,3 +53,7 @@
 # compiler-generated __finally that calls __ArrayUnwind, so there is no source to write.
 # Found 2026-11-17.
 0x0088a6fb 0x0088a713 eh_funclet
+
+# ATL, statically linked: CAtlStringMgr members and start-up initialisers.
+0x0088ad9b 0x0088adac atl
+0x009362dc 0x00936335 atl

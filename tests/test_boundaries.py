@@ -198,7 +198,7 @@ def test_find_unlisted():
     assert good == [(0x401010, 0x401016, "data"), (0x401020, 0x401023, "call")]
     assert [a for a, _why in bad] == [0x401030]
     good, bad = boundaries.find_unlisted(FakeImage(UNLISTED), rows)
-    assert not good and [a for a, _why in bad] == [0x401020]    # nothing explains 0x401030
+    assert good == [(0x401020, 0x401023, "call")] and not bad   # nothing explains 0x401030: unused
 
 
 # 0x401010: jmp 0x401030     (a stub, only in a table)      0x401020: ret (listed)
@@ -215,3 +215,12 @@ def test_find_unlisted_skips_byte_index_tables():
     code = bytes.fromhex("c3" + "cc" * 15 + "0fb68120104000c3" + "cc" * 8 + "00" * 8 + "cc" * 8 + "c3")
     img = FakeImage(code, code_relocs={0x401013})
     assert boundaries.find_unlisted(img, rows_of([(0x401000, 1), (0x401010, 8), (0x401030, 1)])) == ([], [])
+
+
+# 0x401000: jmp dword ptr [eax*4 + 0x401008]; nop      0x401008: dd 0x401000, 0x401000 (the table)
+# 0x401010: xor eax,eax; ret (pointed to)              0x401020: ret (unused)
+def test_find_unlisted_after_a_switch_table():
+    code = bytes.fromhex("ff248508104000" "90" "00104000" "00104000" "31c0c3" + "cc" * 13 + "c3" + "cc" * 15)
+    img = FakeImage(code, pointers=[0x401010], code_relocs={0x401003, 0x401008, 0x40100c})
+    img.base = getattr(img, "base", 0x401000)
+    assert boundaries.find_unlisted(img, rows_of([(0x401000, 16)])) == ([(0x401010, 0x401013, "data")], [])

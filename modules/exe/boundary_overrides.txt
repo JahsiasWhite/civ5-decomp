@@ -7241,3 +7241,41 @@
 0x009384e0 0x00938511 new  # address taken in code (eh_tail)
 0x00938520 0x00938551 new  # address taken in code (eh_tail)
 0x00938560 0x00938591 new  # address taken in code (eh_tail)
+0x00468310 0x00468337 new  # in a table
+0x0049f600 0x0049f8bc new  # in a table
+0x004bd580 0x004bd7d4 new  # in a table
+0x004e3280 0x004e32d0 new  # in a table
+0x00643b50 0x00643da4 new  # in a table
+0x00672a20 0x00672a30 new  # address taken in code
+0x00672a30 0x00672ae0 new  # in a table
+0x00672ae0 0x00672cef new  # called or jumped to
+0x006a8190 0x006a8230 new  # in a table
+0x006a92f0 0x006a9519 new  # in a table
+0x006d7b90 0x006d874c new  # in a table
+0x00788df0 0x00789208 new  # address taken in code
+0x0079c960 0x0079c9d2 new  # called or jumped to
+0x0087c8c0 0x0087c931 new  # in a table
+0x00887c10 0x00887ddc new  # in a table
+0x008f45b0 0x008f45bd new  # address taken in code
+0x008fc540 0x008fc562 new  # in a table
+0x008fd9e0 0x008fdc17 new  # address taken in code
+0x009038c0 0x00903926 new  # called or jumped to
+0x0090a190 0x0090a1ae new  # in a table
+0x0090ba40 0x0090ba59 new  # address taken in code
+0x0090ba80 0x0090ba94 new  # in a table
+0x0090f870 0x0090f8af new  # called or jumped to
+0x00914e50 0x00914e8d new  # called or jumped to
+0x00918890 0x0091889c new  # in a table
+0x0091c7e0 0x0091c817 new  # in a table
+0x0088ad9b 0x0088ada9 new  # ATL CAtlStringMgr virtual member (in a table)
+0x0088ada9 0x0088adac new  # ATL CAtlStringMgr virtual member (in a table)
+0x009362dc 0x009362f2 new  # ATL start-up initialiser
+0x009362f2 0x0093631a new  # ATL start-up initialiser
+0x0093631a 0x00936335 new  # ATL start-up initialiser
+0x00405700 0x00405c14  # code resumes at 0x00405b23 and 0x00405c0a after its catch blocks
+0x00405c20 0x0040603e  # code resumes at 0x00405fb5 and 0x00406039 after its catch blocks
+0x00799e60 0x0079a123  # code resumes at 0x0079a0e5 after its catch block
+0x0061ff20 0x0062028a  # auto (c5d boundaries): entries inside it: 0x0061ff8c
+0x0043e9c0 0x0043ea40  # cut short before its switch cases
+0x006b6270 0x006b675c  # cut short before its switch cases
+0x008e9100 0x008e9388  # cut short before its switch cases

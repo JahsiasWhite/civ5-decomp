@@ -968,7 +968,6 @@ address,regs
 0x005ebec0,eax
 0x005fab40,ecx+ebx
 0x00615d30,ebx
-0x0061ff8c,ebx
 0x00621e80,eax+ecx
 0x00623210,eax
 0x00623ca0,eax
@@ -1353,6 +1352,7 @@ address,regs
 0x009031a0,edx+eax
 0x009031f0,esi
 0x009032c0,edi
+0x009038c0,esi
 0x00903b40,esi
 0x00903bc0,eax
 0x00903cf0,eax
@@ -1465,6 +1465,7 @@ address,regs
 0x00914640,eax+ecx
 0x00914680,eax+ecx
 0x00914a60,eax
+0x00914e50,edx+eax
 0x00914ec0,eax
 0x00915060,ecx+eax
 0x009150b0,eax

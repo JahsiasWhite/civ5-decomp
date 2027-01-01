@@ -355,9 +355,10 @@ def _initialisers(img, base, text):
 def find_unlisted(img, rows):
     """Functions Ghidra didn't list because no call leads to them: only a pointer does (a
     virtual table, a callback, a start-up initialiser), or a call or jump from another
-    such function. A start is on a 16-byte boundary after padding or a ret, pointed to or
-    called, outside every listed function and not a switch table or its labels. Its end is
-    where the code reached from it ends, and only int3 may follow up to the next start.
+    such function. A start is on a 16-byte boundary after padding, a ret, a jmp or a switch
+    table, pointed to or called, outside every listed function and not a switch table or its
+    labels. Its end is where the code reached from it ends. Up to the next start, only int3,
+    the switch's byte index table and, from a 16-byte boundary on, unused functions may follow.
     -> ([(entry, end, how)], [(entry, why not)]), how being "initialiser" (in the
     CRT's start-up table), "data", "code" (its address is taken) or "call"."""
     import bisect
@@ -376,19 +377,32 @@ def find_unlisted(img, rows):
         m = max(m, e)
         ends.append(m)
 
-    def free(a):
+    table_ends = {t + 4 * len(cs) for t, cs in tables.items()}
+
+    def after_code(a):          # the byte before a can end a function or its padding
+        i = a - base
+        return (a == base or text[i - 1] in (0xCC, 0xC3, 0x90, 0x00) or a in table_ends
+                or text[i - 3:i - 2] == b"\xc2" or text[i - 5:i - 4] == b"\xe9"
+                or (text[i - 2] == 0xFF and 0xE0 <= text[i - 1] <= 0xE7))
+
+    def is_listed(a):
         i = bisect.bisect_right(spans, (a, stop)) - 1
-        return (base <= a < stop and a % 16 == 0 and a not in labels and (i < 0 or ends[i] <= a)
-                and text[a - base] != 0xCC and (a == base or text[a - base - 1] in (0xCC, 0xC3, 0x90, 0x00)
-                                                or text[a - base - 3:a - base - 2] == b"\xc2"))
+        return i >= 0 and a < ends[i]
+
+    def free(a):
+        return (base <= a < stop and a % 16 == 0 and a not in labels and not is_listed(a)
+                and text[a - base] != 0xCC and after_code(a))
 
     def reads_byte(va):         # movzx r32, byte ptr [reg + disp32]: a switch's byte index table
         i = va - base
         return 3 <= i < len(text) and text[i - 3:i - 1] == b"\x0f\xb6" and text[i - 1] >> 6 == 2
 
-    sources = defaultdict(list)
+    sources, byte_tables = defaultdict(list), set()
     for va in img.base_relocs():
-        if va in slots or reads_byte(va):
+        if va in slots:
+            continue
+        if reads_byte(va):
+            byte_tables.add(struct.unpack("<I", img.read(va, 4))[0])
             continue
         try:
             sources[struct.unpack("<I", img.read(va, 4))[0]].append(va)
@@ -405,7 +419,7 @@ def find_unlisted(img, rows):
             how[t] = "call"
     known = sorted(set(listed) | set(how))
     for t, froms in jumps.items():      # a tail call: a jump from before the start preceding t, or from after t
-        if t not in how and free(t) and text[t - base - 1] == 0xCC:
+        if t not in how and free(t) and (text[t - base - 1] == 0xCC or any(map(is_listed, froms))):
             k = bisect.bisect_right(known, t)
             before = known[k - 1] if k else base
             after = known[k] if k < len(known) else stop
@@ -415,6 +429,15 @@ def find_unlisted(img, rows):
     md.detail = True
     stops = set(listed) | set(how)
     order = sorted(stops | {stop})
+
+    def only_unused(end, nxt):  # nothing between end and nxt belongs to the function before it
+        if end in byte_tables:
+            while end < nxt and text[end - base] != 0xCC and end % 16:
+                end += 1
+        while end < nxt and text[end - base] == 0xCC:
+            end += 1
+        return end >= nxt or end % 16 == 0
+
     good, bad = [], []
     for a in sorted(how):
         nxt = order[bisect.bisect_right(order, a)]
@@ -423,7 +446,7 @@ def find_unlisted(img, rows):
             bad.append((a, "doesn't decode"))
         elif end > nxt:
             bad.append((a, f"runs into 0x{nxt:08x}"))
-        elif text[end - base:nxt - base].strip(b"\xcc"):
+        elif not only_unused(end, nxt):
             bad.append((a, f"other bytes between its end 0x{end:08x} and 0x{nxt:08x}"))
         else:
             good.append((a, end, how[a]))

@@ -36,3 +36,43 @@
 0x10003a40 0x10003a70 new  # handler of the "gender" parameter style: only its address is used, in the style table
 0x10003a70 0x10003ab0 new  # handler of the "plural" parameter style: only its address is used, in the style table
 0x100069f0 0x10006a0f new  # PluralityChoiceSelector::Matches: only reached through its virtual table
+0x100012a0 0x100012bf new  # in a table
+0x100012c0 0x100012e9 new  # in a table
+0x10002160 0x1000216b new  # in a table
+0x10002170 0x10002175 new  # in a table
+0x10002390 0x100023a0 new  # in a table
+0x100023a0 0x100023ae new  # in a table
+0x10004740 0x1000476f new  # in a table
+0x10005530 0x10005559 new  # in a table
+0x10005590 0x1000559e new  # in a table
+0x100055a0 0x100055ac new  # in a table
+0x100055e0 0x100055fa new  # in a table
+0x10006880 0x10006889 new  # in a table
+0x10006890 0x100068d3 new  # in a table
+0x10006c00 0x10006c06 new  # in a table
+0x10006c10 0x10006c18 new  # in a table
+0x10006c20 0x10006c2e new  # in a table
+0x10006c30 0x10006c4a new  # in a table
+0x10006c50 0x10006c8f new  # in a table
+0x10006c90 0x10006cac new  # in a table
+0x10006cb0 0x10006cea new  # in a table
+0x10006cf0 0x10006d23 new  # in a table
+0x10006d30 0x10006d36 new  # in a table
+0x10006d40 0x10006d8f new  # in a table
+0x10006d90 0x10006daf new  # in a table
+0x10006db0 0x10006dfc new  # in a table
+0x10006e00 0x10006e06 new  # in a table
+0x10006e10 0x10006e57 new  # in a table
+0x10006e60 0x10006e66 new  # in a table
+0x10006e70 0x10006ea8 new  # in a table
+0x10006eb0 0x10006eb6 new  # in a table
+0x10006ec0 0x10006f1c new  # in a table
+0x10006f20 0x10006f6b new  # in a table
+0x10006f70 0x10006fa6 new  # in a table
+0x10006fb0 0x10006fb6 new  # in a table
+0x10006fc0 0x10006ff2 new  # in a table
+0x100071f0 0x1000720f new  # in a table
+0x10008720 0x10008783 new  # in a table
+0x1000e8d0 0x1000e8e8 new  # in a table
+0x1000e8f0 0x1000e935 new  # in a table
+0x1000fe60 0x1000fe6b new  # in a table
