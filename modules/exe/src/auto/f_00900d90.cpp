@@ -1,9 +1,9 @@
-// c5d-cflags: -/EHsc -/GL
-// c5d-review: the exported caller at the end stands in for the undecompiled ones, so that the compiler picks the calling convention.
-// Finds the knot at or before a time among the knots of an animation curve.
+// c5d-cflags: +/GL
+#include "FindKnot_00900d90.h"
 
+// Find the first later knot, capped at the last knot.
 // src: GUESS (confidence: low) [0x00900d90]
-static int FindKnot_00900d90(const float* pfKnots, int iCount, float fTime)
+int FindKnot_00900d90(const float* pfKnots, int iCount, float fTime)
 {
     int iLeft = iCount;
     int iBase = 0;
@@ -44,10 +44,4 @@ static int FindKnot_00900d90(const float* pfKnots, int iCount, float fTime)
     if (iBase == iCount && iBase > 0)
         --iBase;
     return iBase;
-}
-
-// Stands in for the callers.
-__declspec(dllexport) int CallFindKnot_00900d90(const float* pfKnots, int iCount, float fTime)
-{
-    return FindKnot_00900d90(pfKnots, iCount, fTime);
 }
