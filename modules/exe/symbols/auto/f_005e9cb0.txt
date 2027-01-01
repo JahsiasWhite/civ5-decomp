@@ -1,0 +1,5 @@
+0x005e9cb0 ?Allocate_005e9cb0@@YAXHHPAPAUVertex_005e9cb0@@PAPAHPAH@Z
+0x01891d14 ?g_pkVertices_005e9cb0@@3PAUVertex_005e9cb0@@A
+0x01891d10 ?g_piIndices_005e9cb0@@3PAHA
+0x01891d0c ?g_iVertices_005e9cb0@@3HA
+0x01891d08 ?g_iIndices_005e9cb0@@3HA

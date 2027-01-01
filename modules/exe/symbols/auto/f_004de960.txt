@@ -1,0 +1,4 @@
+0x004de960 ?Close@Owner_004dee60@@QAEXPAUCity_004e0580@@@Z
+0x004e8dd0 ?Free@Holder_004e8dd0@@QAEXXZ
+0x004dcb70 ?Erase@PooledList_004dcb70@@QAEXII@Z
+0x004d9b50 ?Destroy@CityVis_004d9c60@@QAEXXZ

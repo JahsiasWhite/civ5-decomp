@@ -1,0 +1,4 @@
+0x0048a250 ?Enqueue_0048a250@@YGXPAVRegistry_00489c70@@PAUEntry_00489c70@@@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x0048a310 ?Insert@Queue_0048a250@@QAGXV?$_Const_iterator@$0A@@?$list@PAUEntry_00489c70@@V?$allocator@PAUEntry_00489c70@@@std@@@std@@ABQAUEntry_00489c70@@@Z
