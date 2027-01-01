@@ -1,0 +1,3 @@
+0x0069a120 ?SetBase@Control_006ad840@@QAEXH_N@Z
+0x0097913a ?g_szEmpty_0097913a@@3QBDB
+0x006796f0 ?Register@NameTable_006796f0@@QAEXPBDPAVControl_006ad840@@@Z

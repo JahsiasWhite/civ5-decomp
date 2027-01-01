@@ -1,0 +1,2 @@
+0x0091ace0 ?CopyRotation_0091ace0@@YAXABUVariant_0091dd00@@0@Z
+0x00889ce8 _memcpy

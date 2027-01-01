@@ -1,0 +1,7 @@
+0x00913550 ?ReuseBinding_00913550@@YAPAUBinding_00913b00@@PAU1@@Z
+0x06027358 ?g_iRequests_00913550@@3HA
+0x0602736c ?g_iReuses_00913550@@3HA
+0x06027368 ?g_iUsed_00913b00@@3HA
+0x05f006a8 ?g_pkLastReused_009130e0@@3PAUBinding_00913b00@@A
+0x05f006ac ?g_pkFirstUnused_00913b00@@3PAUBinding_00913b00@@A
+0x05f006b0 ?g_pkLastUnused_00913b00@@3PAUBinding_00913b00@@A

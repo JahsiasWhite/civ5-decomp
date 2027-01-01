@@ -65,17 +65,6 @@ void* operator new(size_t uiSize, int iPool, const char* szFile, int iLine, int 
 extern const char g_szFile_009cb4c0[];  // src: EXE [0x009cb4c0]
 
 // src: GUESS (confidence: low)
-class Instance_004e8950
-{
-public:
-    // src: GUESS (confidence: low) [0x008507b0]
-    Instance_004e8950(int iAsset, int iKind);
-
-private:
-    int m_ai00[0x36];  // src: GUESS (confidence: low)
-};
-
-// src: GUESS (confidence: low)
 struct Name_00852c10
 {
     char m_szName[0x108];  // src: GUESS (confidence: low)

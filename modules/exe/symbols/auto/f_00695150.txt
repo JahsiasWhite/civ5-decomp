@@ -12,9 +12,9 @@
 0x0069b920 ?RemoveItem@Owner_0069b920@@QAEPAUItemArray_0069b920@@PAVItem_0069b920@@@Z
 0x0069d8a0 ?ReadPlace@Control_0069d8a0@@QAEHPBD@Z
 0x00693d50 ?SetVal@Class_0049e4b0@@QAEXH@Z
-0x006a7e00 ?SetSize@Control_006a7e00@@QAEXUSize_006a7e00@@@Z
-0x006a7e40 ?SetGridSize@Control_006a7e00@@QAEXMM@Z
-0x006a7e90 ?SetLines@Control_006a7e00@@QAEXI@Z
+0x006a7e00 ?SetTextureOffset@GridControl@@QAEXUVector2@@@Z
+0x006a7e40 ?SetTextureOffsetVal@GridControl@@QAEXMM@Z
+0x006a7e90 ?SetLines@GridControl@@QAEXI@Z
 0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z
 0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
 0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
@@ -52,7 +52,7 @@
 0x006a36a0 ?GetText@GridButton_006a3660@@QAEHXZ
 0x006a36e0 ?SetState@GridButton_006a3660@@UAEXH@Z
 0x006a3840 ?SetButtonSize@GridButton_006a3660@@QAEXMM@Z
-0x006a3880 ?SetTextureOffset@GridButton_006a3660@@QAEXUSize_006a7e00@@@Z
+0x006a3880 ?SetTextureOffset@GridButton_006a3660@@QAEXUVector2@@@Z
 0x009393f0 __imp__OutputDebugStringA@4
 0x00939878 __imp__strncpy
 0x00889ce2 _memset

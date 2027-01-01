@@ -2,20 +2,8 @@
 // Small functions of the controls of the user interface: place, size, the point under the mouse, and the box to type in.
 #include <stdio.h>
 #include <string.h>
+#include "GridControl.h"
 
-struct Vector2
-{
-    __forceinline Vector2(float fX, float fY) : x(fX), y(fY) {}
-    __forceinline Vector2(const Vector2& k) : x(k.x), y(k.y) {}
-    __forceinline Vector2 operator+(Vector2 k) const
-    {
-        k.x += x;
-        k.y += y;
-        return k;
-    }
-    float x;
-    float y;
-};
 struct ScreenSize_00699a40
 {
     __forceinline ScreenSize_00699a40(int iWidth, int iHeight) : x(iWidth), y(iHeight) {}
@@ -112,24 +100,6 @@ class Class_0049e4b0
 public:
     // src: GUESS (confidence: low) [0x00693d50]
     void SetVal(int iValue);
-};
-struct Size_006a7e00
-{
-    __forceinline Size_006a7e00(float fX, float fY) : m_fWidth(fX), m_fHeight(fY) {}
-    __forceinline Size_006a7e00(const Size_006a7e00& k) : m_fWidth(k.m_fWidth), m_fHeight(k.m_fHeight) {}
-    float m_fWidth;
-    float m_fHeight;
-};
-class Control_006a7e00
-{
-public:
-    // src: GUESS (confidence: low) [0x006a7e00]
-    void SetSize(Size_006a7e00 kSize);
-    // src: GUESS (confidence: low) [0x006a7e40]
-    void SetGridSize(float fWidth, float fHeight);
-    // src: GUESS (confidence: low) [0x006a7e90]
-    void SetLines(unsigned int uiLines);
-    int m_ai00[1];
 };
 // A list that grows by doubling.
 class ObjectPool_006a4750
@@ -665,8 +635,8 @@ public:
     // src: GUESS (confidence: low) [0x006a3840]
     void SetButtonSize(float fWidth, float fHeight);
     // src: GUESS (confidence: low) [0x006a3880]
-    void SetTextureOffset(Size_006a7e00 kOffset);
-    __forceinline Control_006a7e00* Grid() { return (Control_006a7e00*)m_acGrid; }
+    void SetTextureOffset(Vector2 kOffset);
+    __forceinline ::GridControl* Grid() { return (::GridControl*)m_acGrid; }
     __forceinline Control_0069a050* GridControl() { return (Control_0069a050*)m_acGrid; }
     char m_acGrid[0x27c];  // +0x108
     UnkLinkedHolder* m_pkLabel;  // +0x384
@@ -674,7 +644,7 @@ public:
 // src: GUESS (confidence: low) [0x006a3660]
 void GridButton_006a3660::SetTextureOffsetVal(float fX, float fY)
 {
-    Grid()->SetGridSize(fX, fY);
+    Grid()->SetTextureOffsetVal(fX, fY);
     ((Control_0069a050*)this)->SetState(m_iState);
 }
 // src: GUESS (confidence: low) [0x006a36a0]
@@ -698,8 +668,8 @@ void GridButton_006a3660::SetButtonSize(float fWidth, float fHeight)
     GridControl()->SetSize(fWidth, fHeight);
 }
 // src: GUESS (confidence: low) [0x006a3880]
-void GridButton_006a3660::SetTextureOffset(Size_006a7e00 kOffset)
+void GridButton_006a3660::SetTextureOffset(Vector2 kOffset)
 {
-    Grid()->SetSize(kOffset);
+    Grid()->SetTextureOffset(kOffset);
     ((Control_0069a050*)this)->SetState(m_iState);
 }

@@ -53,7 +53,12 @@ public:
     // src: GUESS (confidence: low)
     __forceinline T* end() const { return m_pkLast; }
     // src: GUESS (confidence: low)
-    __forceinline T* GetAt(int iIndex) { return iIndex >= 0 && iIndex < m_pkLast - m_pkFirst ? &m_pkFirst[iIndex] : 0; }
+    __forceinline T* GetAt(int iIndex)
+    {
+        // Keep VC9's second load of the first pointer after the bounds check.
+        T* const& first = m_pkFirst;
+        return iIndex >= 0 && iIndex < m_pkLast - m_pkFirst ? &first[iIndex] : 0;
+    }
 
 private:
     int m_i00;  // src: GUESS (confidence: low)
@@ -87,6 +92,24 @@ void HandlerSet_00645880::OnEvent_00644850(int iArg)
         if (pkObject != 0 && pkObject->m_iId == iId)
         {
             pkObject->OnA(pkMessage);
+            break;
+        }
+    }
+}
+
+void HandlerSet_00645880::OnEvent_006448a0(int iArg)
+{
+    const MessageB_00644850* pkMessage = (const MessageB_00644850*)iArg;
+    int iId = (int)(pkMessage->m_llMember >> 32);
+    for (Object_00644850** it = m_kObjects.begin(); it != m_kObjects.end(); ++it)
+    {
+        Object_00644850* pkObject = *it;
+        if (pkObject != 0 && pkObject->m_iId == iId)
+        {
+            Member_00644850* pkMember = m_kMembers.GetAt((int)pkMessage->m_llMember);
+            if (pkMember)
+                pkMember->m_iState = pkMessage->m_iState;
+            pkObject->OnB(pkMessage);
             break;
         }
     }

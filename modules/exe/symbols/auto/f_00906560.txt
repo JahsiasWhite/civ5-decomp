@@ -1,0 +1,2 @@
+0x00906560 ?FindMagic_00906560@@YA_NH_NAAUMagic_00906560@@@Z
+0x00b43fe8 ?g_akPlatforms_00906560@@3PAUPlatform_00906560@@A

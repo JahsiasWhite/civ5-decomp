@@ -1,0 +1,8 @@
+0x005b8470 ?OnHexPair_005b8470@Camera_005b83c0@@QAEXAAY01$$CBUHexVector_004c0190@@@Z
+0x00a1bc50 __real@3f800000
+0x00c16574 ?g_pkView_006c5c90@@3PBVView_006c5c90@@B
+0x005105a0 ?Project@View_006c5c90@@QBEXPAUVector4_006c5c90@@PBU2@@Z
+0x00c16594 ?g_fMapWidth_007aba00@@3MA
+0x00c26ac0 ?g_akFrustums_00c26ac0@@3PAUFrustum_0059b820@@A
+0x0095fe28 ?g_fMargin_0095fe28@@3MB
+0x005b83c0 ?SetView@Camera_005b83c0@@QAEHPBUVector3_005b83c0@@PBUVector2_005b83c0@@@Z

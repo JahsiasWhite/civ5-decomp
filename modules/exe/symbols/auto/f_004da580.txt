@@ -1,0 +1,10 @@
+0x004da580 ?BlendWeights_004da580@@YAXAAM0MUBlendRef_004da580@@@Z
+0x004e1430 ?Sample@Sampler_005ca8f0@@QAEXPAVItem_005ca8f0@@@Z
+0x004e0c60 ?SampleTrack@Sampler_005ca8f0@@QAEXPAEHHMM@Z
+0x00a1bc50 __real@3f800000
+0x004da690 ?Sample@Sampler_004da7a0@@QAEXPAUEntry_004da7a0@@@Z
+0x0084caa0 ??0Sampler_004da7a0@@QAE@XZ
+0x0084cac0 ?SampleTrack@Sampler_004da7a0@@QAEXPAXHHMM@Z
+0x0091f290 ?BeginPose_004da690@@YAXPAUWork_004da7a0@@HHH@Z
+0x0091f2a0 ?BoneCapacity_004da690@@YAHPBUWork_004da7a0@@@Z
+0x0091f8e0 ?RestPose_004da690@@YAXPBUSkeleton_004da7a0@@HHPAUWork_004da7a0@@@Z

@@ -1,0 +1,5 @@
+0x00919890 ?EncodeUniform_00919890@@YAXABU?$UniformVariant_00919890@E@@HHPBM1@Z
+0x00a1bc74 __real@437f0000
+0x00a1bc98 __real@3b808081
+0x00a1bc50 __real@3f800000
+0x00a1bd98 __real@477fff00

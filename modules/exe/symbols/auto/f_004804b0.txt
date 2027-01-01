@@ -1,0 +1,13 @@
+0x004804b0 ?FindFile@Package_0046f100@@QBEPBUEntry_004d64e0@@PB_W@Z
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e2e0 ??4FStringW@@QAEABV0@PB_W@Z
+0x00460980 ?GetFileName@FStringW@@QBEXAAV1@_W@Z
+0x004616c0 ?Convert_004a0300@@YAXPB_WAAVString_004a0300@@@Z
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z
+0x00480a30 ?HashName_00480a30@@YAIPBD@Z
+0x00939678 __imp__free
+0x060274bc _s_kEmpty_0040a570
+0x060274c8 ?g_empty_00435a30@@3DA
+0x060274cc _s_FStringWInitData
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA

@@ -1,0 +1,2 @@
+0x00919850 ?CopyUniform_00919850@@YAXABU?$UniformVariant_00919890@E@@0@Z
+0x00889ce8 _memcpy

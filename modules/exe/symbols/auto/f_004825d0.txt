@@ -1,0 +1,3 @@
+0x004825d0 ?ReadInt@File_0046ccc0@@QAEHAAI@Z
+0x0046d300 ?ReadDirect@File_0046ccc0@@QAEHPAXI@Z
+0x00b41a84 ?g_byteOrder_00cb0ae4@@3HA

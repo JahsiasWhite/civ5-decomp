@@ -1,0 +1,3 @@
+0x00920ac0 ?FindEntry_00920ac0@@YA_NPBUOwner_00920ac0@@PBDAAH@Z
+0x008ff2c0 ?StringsAreEqualLowercase_008ff2c0@@YA_NPBD0@Z
+0x060273c4 ?g_pfnCompare_00921c40@@3P6AHPBD0@ZA

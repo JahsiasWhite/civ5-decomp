@@ -1,0 +1,5 @@
+0x0042e050 ??1ClosedSocket_0042e050@@QAE@XZ
+0x0042e090 ?Close@Socket_0042dff0@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x00a1865c ??_7ClosedSocket_0042e050@@6B@

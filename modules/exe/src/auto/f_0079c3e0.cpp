@@ -1,15 +1,7 @@
 // c5d-cflags: -/EHsc -/GL -/arch:SSE2 +/arch:SSE
 // Constructor of the game's own camera: a camera with a field of view of 45 degrees, at the origin and with its default steps.
-// src: GUESS (confidence: low)
-class Camera_0055c5f0
-{
-public:
-    // src: GUESS (confidence: low) [0x0084b120]
-    Camera_0055c5f0(float fAngle);
-    // src: GUESS (confidence: low)
-    virtual void v00();
-    char m_ac004[0xd4];  // src: GUESS (confidence: low)
-};
+#include "Camera_0055c5f0.h"
+
 // src: GUESS (confidence: low)
 struct Vec3_0079c3e0
 {

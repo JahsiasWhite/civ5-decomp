@@ -1,0 +1,9 @@
+0x004725e0 ?Apply_004725e0@UnkObj_004727d0@@QAEXXZ
+0x00473420 ?lower_bound@?$_Hash@V?$_Hmap_traits@_KUUsage_00470c00@@V?$hash_compare@_KU?$less@_K@std@@@stdext@@V?$PoolAllocator_00470c00@U?$pair@$$CB_KUUsage_00470c00@@@std@@$00@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CB_KUUsage_00470c00@@@std@@V?$PoolAllocator_00470c00@U?$pair@$$CB_KUUsage_00470c00@@@std@@$00@@@std@@AB_K@Z
+0x00472930 ?erase@?$_Hash@V?$_Hmap_traits@PAXUItem_00470c00@@V?$hash_compare@PAXU?$less@PAX@std@@@stdext@@V?$PoolAllocator_00470c00@U?$pair@QAXUItem_00470c00@@@std@@$0A@@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@QAXUItem_00470c00@@@std@@V?$PoolAllocator_00470c00@U?$pair@QAXUItem_00470c00@@@std@@$0A@@@@std@@V?$_Const_iterator@$0A@@45@@Z
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x06027a54 ?g_pFreeItems_06027a54@@3PAUPoolItem_004757c0@@A
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x00939678 __imp__free

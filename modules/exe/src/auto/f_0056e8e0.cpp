@@ -1,5 +1,8 @@
 // c5d-cflags: -/EHsc -/GL
 // Makes an instance of a model: its tree of nodes, and an entry for each of its meshes. Gives false when that fails.
+#include <vector>
+#include "Base_008508a0.h"
+
 // src: GUESS (confidence: low) [0x0045e0a0]
 void* operator new(unsigned int uiSize, int iCount, const char* szFile, int iLine, int iPool, int iFlags);
 // src: GUESS (confidence: low) [0x00951018]
@@ -9,7 +12,6 @@ struct Order_008504c0
 {
     virtual bool IsLess(int iFirst, int iSecond) const;  // src: GUESS (confidence: low)
 };
-#include <vector>
 // src: GUESS (confidence: low)
 struct Host_0043e7d0;
 // src: GUESS (confidence: low)
@@ -125,22 +127,11 @@ public:
     int Sort(int iMaterial, int iGroup, int iMesh, int iNode);
 };
 // src: GUESS (confidence: low)
-class Instance_004e8950
-{
-public:
-    // src: GUESS (confidence: low) [0x008507b0]
-    Instance_004e8950(int iA, int iB);
-    virtual ~Instance_004e8950();  // src: GUESS (confidence: low)
-    int m_ai04[33];
-    int m_iTree;  // +0x88, src: GUESS (confidence: low)
-    int m_ai8c[19];
-};
-// src: GUESS (confidence: low)
-class Instance_0056e8e0 : public Instance_004e8950
+class Instance_0056e8e0 : public Base_008508a0
 {
 public:
     // src: GUESS (confidence: low)
-    Instance_0056e8e0() : Instance_004e8950(0, 1) {}
+    Instance_0056e8e0() : Base_008508a0(0, 1) {}
     // src: GUESS (confidence: low)
     virtual ~Instance_0056e8e0();
     int m_iD8;
@@ -151,7 +142,7 @@ struct Holder_0056e8e0
     // src: GUESS (confidence: low) [0x00850d90]
     int GetMesh();
     const Asset_0056e8e0* m_pkAsset;  // src: GUESS (confidence: low)
-    Instance_004e8950* m_pkInstance;  // src: GUESS (confidence: low)
+    Base_008508a0* m_pkInstance;  // src: GUESS (confidence: low)
     int m_ai08[2];
     Host_0043e7d0 m_kTree;  // +0x10, src: GUESS (confidence: low)
 };

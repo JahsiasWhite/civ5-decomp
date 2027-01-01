@@ -1,0 +1,7 @@
+0x00903ab0 ?ReleasePose_00903ab0@@YAXPAUCache_00903b70@@PAUPose_00903ab0@@@Z
+0x00a04a0c ?g_szCondition_00a04a0c@@3QBDB
+0x00a04a4c ?g_szFormat_00a04a4c@@3QBDB
+0x00a04a5c ?g_szReportFile_00a04a5c@@3QBDB
+0x00a04a7c ?g_szFile_00a04a7c@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00b44854 ?g_free_00b44854@@3P6AXPBDHPAX@ZA

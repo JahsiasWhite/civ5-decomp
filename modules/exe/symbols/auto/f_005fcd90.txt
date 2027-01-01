@@ -1,0 +1,3 @@
+0x005fcd90 ??0Region_005fe810@@QAE@PAVMarkerPool_005fe810@@@Z
+0x004d8c70 ??0Buildings_005fcd90@@QAE@XZ
+0x005fbac0 ?Reset@Host_0052e4a0@@QAEPAV1@XZ

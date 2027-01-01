@@ -1,6 +1,8 @@
 // c5d-cflags: -/GL -/arch:SSE2 +/arch:SSE
 // Works out where an attached model stands: from the pose of the model that carries it, or from its position.
 
+#include "Sampler_004da7a0.h"
+
 // src: GUESS (confidence: low)
 struct Matrix_004da7a0
 {
@@ -8,33 +10,6 @@ struct Matrix_004da7a0
 };
 // src: SDK [0x0080e73c]
 extern "C" Matrix_004da7a0* __stdcall D3DXMatrixMultiply(Matrix_004da7a0* pOut, const Matrix_004da7a0* pA, const Matrix_004da7a0* pB);
-// src: GUESS (confidence: low)
-struct Skeleton_004da7a0
-{
-    const char* m_szName;
-    int m_iBones;                // +0x04
-};
-// src: GUESS (confidence: low)
-struct Model_004da7a0
-{
-    int m_i00;
-    Skeleton_004da7a0* m_pSkeleton;    // +0x04
-};
-// src: GUESS (confidence: low)
-struct Source_004da7a0
-{
-    Model_004da7a0* m_pModel;
-};
-// src: GUESS (confidence: low)
-struct Entry_004da7a0
-{
-    char m_ac00[0x1c];
-    int m_iActive;               // +0x1c
-    int m_ai20[2];
-    Source_004da7a0* m_pSource;        // +0x28
-    int m_ai2c[2];
-};
-struct Work_004da7a0;
 struct World_004da7a0;
 // src: GUESS (confidence: low)
 struct Pose_004da7a0
@@ -60,20 +35,6 @@ void FreeWork_004da7a0(void* pMemory);
 // src: GUESS (confidence: low) [0x0091efe0]
 const Matrix_004da7a0* GetBone_004da7a0(const World_004da7a0* pWorld, int iBone);
 // src: GUESS (confidence: low)
-class Sampler_004da7a0
-{
-public:
-    // src: GUESS (confidence: low) [0x004da690]
-    void Sample(Entry_004da7a0* pEntry);
-    // src: GUESS (confidence: low)
-    __forceinline void Run(Work_004da7a0* pLocal, Entry_004da7a0* pEntry)
-    {
-        m_pLocal = pLocal;
-        Sample(pEntry);
-    }
-    Work_004da7a0* m_pLocal;
-};
-// src: GUESS (confidence: low)
 class Animator_004da7a0
 {
 public:
@@ -92,7 +53,7 @@ void Animator_004da7a0::UpdateAttached(Object_004da7a0* pObject, const Object_00
     Entry_004da7a0* pEntry = &m_pEntries[uiEntry];
     Source_004da7a0* pSource = pEntry->m_pSource;
     Model_004da7a0* pModel;
-    if (pEntry->m_iActive && pSource && (pModel = pSource->m_pModel) != 0)
+    if (pEntry->m_pBlend && pSource && (pModel = pSource->m_pModel) != 0)
     {
         if (!pPoses[uiEntry].m_pLocal)
         {

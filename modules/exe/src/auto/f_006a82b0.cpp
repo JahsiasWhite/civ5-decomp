@@ -2,20 +2,11 @@
 // Functions of the controls that draw lines, grids, panels that scroll, sliders and stacks.
 #include <math.h>
 #include "MessageHandlers.h"
+#include "GridControl.h"
 
 // src: GUESS (confidence: low)
 struct Point2_0069b1b0
 {
-    float x;  // src: GUESS (confidence: low)
-    float y;  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low)
-struct Vector2
-{
-    // src: GUESS (confidence: low)
-    __forceinline Vector2(float fX, float fY) : x(fX), y(fY) {}
-    // src: GUESS (confidence: low)
-    __forceinline Vector2(const Vector2& k) : x(k.x), y(k.y) {}
     float x;  // src: GUESS (confidence: low)
     float y;  // src: GUESS (confidence: low)
 };
@@ -202,13 +193,6 @@ public:
     void SetSize(Vector2 kSize);
 };
 // src: GUESS (confidence: low)
-class GridControl
-{
-public:
-    // src: GUESS (confidence: low) [0x006a7f20]
-    void UpdateSlices();
-};
-// src: GUESS (confidence: low)
 class LineControl
 {
 public:
@@ -249,13 +233,6 @@ class Class_0049e4b0
 public:
     // src: GUESS (confidence: low) [0x00693d50]
     void SetVal(int iValue);
-};
-// src: GUESS (confidence: low)
-class Control_006a7e00
-{
-public:
-    // src: GUESS (confidence: low) [0x006a7e90]
-    void SetLines(unsigned int uiLines);
 };
 // src: GUESS (confidence: low)
 struct Delegate_00694f10
@@ -685,7 +662,7 @@ void SliderHandle_006b4d20::OnMessage(const unsigned int& uiMessage)
 void Slider_006b4d20::SetSliderState(int iState)
 {
     ((Class_0049e4b0*)this)->SetVal(iState);
-    ((Control_006a7e00*)&m_iGrid)->SetLines(iState);
+    ((GridControl*)&m_iGrid)->SetLines(iState);
 }
 // src: GUESS (confidence: low) [0x006b6200]
 void Slider_006b4d20::Update(float fTime)

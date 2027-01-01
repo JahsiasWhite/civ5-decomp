@@ -1,0 +1,4 @@
+0x0079c6c0 ?Slide@Thing_0079c490@@QAEXHH@Z
+0x0094b9a0 __real@3f000000
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000

@@ -1,0 +1,1 @@
+0x008f6ba0 ?WritePointer_008f6ba0@@YAXPBUPlatform_008f6ba0@@IPAI@Z

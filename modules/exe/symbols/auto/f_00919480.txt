@@ -1,0 +1,2 @@
+0x00919480 ?CopyDiagonal_00919480@@YAXABUVariant_0091a420@@0@Z
+0x00889ce8 _memcpy

@@ -1,0 +1,3 @@
+0x00468c20 ?enable_segment@hash_map_base_00468c20@tbb@@QAEXI_N@Z
+0x004019a0 ?NFS_Allocate@internal@tbb@@YAPAXIIPAX@Z
+0x00468bd0 ?ResetEntries_00468bd0@@YAXPAUEntry_00468bd0@@I_N@Z

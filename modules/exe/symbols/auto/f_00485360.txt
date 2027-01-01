@@ -1,0 +1,8 @@
+0x00485360 ?Parse@StringGrid_00485160@@QAEHABVString_00485360@@@Z
+0x004850f0 ?Reset@Value_004850f0@@QAEXXZ
+0x004856a0 ?AllocateCells@StringGrid_00485160@@QAEXXZ
+0x0045dac0 _GetSmallObjectAllocator
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0093967c __imp__malloc
+0x00939878 __imp__strncpy

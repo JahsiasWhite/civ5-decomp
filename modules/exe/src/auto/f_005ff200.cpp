@@ -1,6 +1,7 @@
 // c5d-cflags: -/EHsc -/GL -/arch:SSE2 +/arch:SSE +/GS-
 // Gives a region new markers: takes the old ones off the map and makes one for every free point that has no covered
 // corner around it.
+#include "Region_005fe810.h"
 extern "C" {
 // src: LIB
 __declspec(dllimport) long __stdcall InterlockedExchangeAdd(long* Addend, long Value);
@@ -84,8 +85,6 @@ struct PlainVec2_005ff200
     float m_fY;  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low)
-enum { NO_MARKER_005fe810 = 0x0fffffff };
-// src: GUESS (confidence: low)
 struct Marker_005fe810
 {
     unsigned int m_uiNext;  // src: GUESS (confidence: low)
@@ -101,44 +100,6 @@ struct Marker_005fe810
     unsigned char m_uc1D;  // src: GUESS (confidence: low)
     unsigned short m_usPoint;  // src: GUESS (confidence: low)
     __int64 m_iShown;  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low)
-class MarkerPool_005fe810
-{
-public:
-    // src: GUESS (confidence: low) [0x005fdb00]
-    unsigned int Alloc_005fdb00(const Marker_005fe810& k);
-    int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;  // src: GUESS (confidence: low)
-    Marker_005fe810* m_pkMarkers;  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low)
-class MarkerList_005fe810
-{
-public:
-    // src: GUESS (confidence: low) [0x005fad80]
-    void Unlink_005fad80(unsigned int uiFirst, unsigned int uiEnd);
-    // src: GUESS (confidence: low) [0x005faf70]
-    void InsertAfter_005faf70(unsigned int uiNew, unsigned int uiAt);
-
-    // src: GUESS (confidence: low)
-    __forceinline void Clear() { Unlink_005fad80(m_uiFirst, NO_MARKER_005fe810); }
-
-    // src: GUESS (confidence: low)
-    __forceinline void PushBack(const Marker_005fe810& k)
-    {
-        const unsigned int uiNew = m_pkPool->Alloc_005fdb00(k);
-        ++m_uiSize;
-        const unsigned int uiLast = m_uiLast;
-        m_uiLast = uiNew;
-        if (m_uiFirst == NO_MARKER_005fe810)
-            m_uiFirst = uiNew;
-        InsertAfter_005faf70(uiNew, uiLast);
-    }
-    MarkerPool_005fe810* m_pkPool;  // src: GUESS (confidence: low)
-    unsigned int m_uiSize;  // src: GUESS (confidence: low)
-    unsigned int m_uiFirst;  // src: GUESS (confidence: low)
-    unsigned int m_uiLast;  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low)
 struct MarkerIterator_005fe810
@@ -167,14 +128,6 @@ struct MarkerIterator_005fe810
     }
     MarkerList_005fe810* m_pkList;  // src: GUESS (confidence: low)
     unsigned int m_uiMarker;  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low)
-struct Region_005fe810
-{
-    MarkerList_005fe810 m_kMarkers;  // src: GUESS (confidence: low)
-    char m_ac010[0x532 - 0x10];  // src: GUESS (confidence: low)
-    unsigned char m_ucLevel;  // src: GUESS (confidence: low)
-    char m_ac533[0x6f4 - 0x533];  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low)
 struct Point_005ff200

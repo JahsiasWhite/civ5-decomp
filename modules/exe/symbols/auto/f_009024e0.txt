@@ -1,0 +1,2 @@
+0x009024e0 ?QuaternionFromLargest_009024e0@@YAXPAMPAY02$$CBMH@Z
+0x00a07900 _s_kHalf_00a07900

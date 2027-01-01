@@ -1,0 +1,2 @@
+0x008f6f40 ?FindTarget_008f6f40@@YA_NPBUReference_008f6d10@@PAUTarget_008f6f40@@PBUConversion_008f6f40@@@Z
+0x008f6d10 ?Find_008f6d10@@YAPAUNode_008f6d10@@PBUTree_008f6d10@@UReference_008f6d10@@@Z

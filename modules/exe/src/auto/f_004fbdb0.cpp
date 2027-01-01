@@ -1,5 +1,7 @@
 // c5d-cflags: -/EHsc -/GL
 // Constructor of a big object from its parts.
+#include "Part_004ead60.h"
+
 // A number that starts at zero.
 // src: GUESS (confidence: low)
 struct Zero_004fbdb0
@@ -15,22 +17,6 @@ struct Eight_004fbdb0
     // src: GUESS (confidence: low)
     Eight_004fbdb0() : m_i00(8) {}
     int m_i00;  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low)
-class SlotRecord_007950f0
-{
-public:
-    // src: GUESS (confidence: low) [0x007950f0]
-    SlotRecord_007950f0();
-    char m_ac000[0x22c];  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low)
-class Part_004ead60
-{
-public:
-    // src: GUESS (confidence: low) [0x004ead60]
-    Part_004ead60();
-    char m_ac00000[0x11058];  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low)
 class Record_004fade0

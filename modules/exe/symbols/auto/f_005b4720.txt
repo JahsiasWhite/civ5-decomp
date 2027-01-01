@@ -1,0 +1,4 @@
+0x005b4720 ?EvaluateSpline_005b4720@@YAMHPBMMH@Z
+0x00889ec0 _floor
+0x00a1bc50 __real@3f800000
+0x00a2d1f4 ?g_aafBasis_00a2d1f4@@3QAY02$$CBMA

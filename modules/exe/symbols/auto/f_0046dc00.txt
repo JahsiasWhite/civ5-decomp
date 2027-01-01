@@ -1,0 +1,10 @@
+0x0046dc00 ?RenameFile_0046dc00@@YAHPB_W0@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e2e0 ??4WideString_0046dc00@@QAEABV0@PB_W@Z
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z
+0x0048f9b0 ?ReportLastError_0048f9b0@@YAXPBDH0@Z
+0x00939428 __imp__MoveFileW@8
+0x00939678 __imp__free
+0x009f8ec0 ?g_szFile_009f8ec0@@3QBDB
+0x060274cc _s_FStringWInitData
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA

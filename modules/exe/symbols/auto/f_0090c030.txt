@@ -1,0 +1,5 @@
+0x0090c030 ?GetConstantTransform_0090c030@@YAXPBUTrack_0090c030@@PAUTransform_00906bb0@@@Z
+0x00b48350 ?g_akCurveFormats_00b48350@@3PAUCurveFormat_00918920@@A
+0x06027128 ?g_afIdentityPosition_06027128@@3QBMB
+0x00b482f4 ?g_afIdentityOrientation_00b482f4@@3QBMB
+0x00b48304 ?g_afIdentityScaleShear_00b48304@@3QBMB

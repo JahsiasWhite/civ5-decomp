@@ -1,0 +1,10 @@
+0x007b2210 ?Load@Setup_007afab0@@QAEXH@Z
+0x006c7ec0 ?CreateSettings_007afab0@@YA?AUSettingsRef_007afab0@@XZ
+0x009ac52c ?g_kIdItem_009ac52c@@3U_GUID@@B
+0x0045e0a0 ??2@YAPAXI@Z
+0x005cd6b0 ?_Incsize@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@IAEXI@Z
+0x00495980 ??1?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@QAE@XZ
+0x007b1880 ??$_Assign@V?$_Const_iterator@$0A@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@QAEXV?$_Const_iterator@$0A@@01@0Uinput_iterator_tag@1@@Z
+0x009395b4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@ABV01@@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x007b0750 ??$_Insert@V?$_Const_iterator@$0A@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@QAEXV?$_Const_iterator@$0A@@01@00Uforward_iterator_tag@1@@Z

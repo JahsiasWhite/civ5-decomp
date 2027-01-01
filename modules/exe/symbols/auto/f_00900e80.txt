@@ -1,0 +1,2 @@
+0x00900e80 ?AlignKeys_00900e80@@YAXHPAUQuat_00900e80@@@Z
+0x00a1bcd0 __mask@@NegFloat@

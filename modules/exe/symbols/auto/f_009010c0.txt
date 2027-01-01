@@ -1,0 +1,3 @@
+0x009010c0 ?Matrix_009010c0@@YAXPBMPAM@Z
+0x00a1bc50 __real@3f800000
+0x00a1bce0 __real@40000000

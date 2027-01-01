@@ -2,6 +2,9 @@
 // Makes an instance of a model: its tree of nodes, and an entry for each of its meshes. Gives false when that fails.
 // c5d-review: noalias on NextValid and FindNext stands in for the original compiler seeing that they do not change the
 // iterator.
+#include <vector>
+#include "Base_008508a0.h"
+
 // src: GUESS (confidence: low) [0x0045e0a0]
 void* operator new(unsigned int uiSize, int iCount, const char* szFile, int iLine, int iPool, int iFlags);
 // src: GUESS (confidence: low) [0x00951018]
@@ -11,7 +14,6 @@ struct Order_008504c0
 {
     virtual bool IsLess(int iFirst, int iSecond) const;  // src: GUESS (confidence: low)
 };
-#include <vector>
 // src: GUESS (confidence: low)
 struct Host_0043e7d0;
 // src: GUESS (confidence: low)
@@ -107,23 +109,12 @@ public:
     int Add(int iMaterial, int iGroup, int iMesh, int iNode, const Order_008504c0* pkOrder);
 };
 // src: GUESS (confidence: low)
-class Instance_004e8950
-{
-public:
-    // src: GUESS (confidence: low) [0x008507b0]
-    Instance_004e8950(int iA, int iB);
-    virtual ~Instance_004e8950();  // src: GUESS (confidence: low)
-    int m_ai04[33];
-    int m_iTree;  // +0x88, src: GUESS (confidence: low)
-    int m_ai8c[19];
-};
-// src: GUESS (confidence: low)
 struct Holder_004e8950
 {
     // src: GUESS (confidence: low) [0x00850d90]
     int GetMesh();
     const Asset_004e8950* m_pkAsset;  // src: GUESS (confidence: low)
-    Instance_004e8950* m_pkInstance;  // src: GUESS (confidence: low)
+    Base_008508a0* m_pkInstance;  // src: GUESS (confidence: low)
     int m_ai08[2];
     char m_acTree[0x10];  // +0x10, src: GUESS (confidence: low)
 };
@@ -138,7 +129,7 @@ public:
 bool Models_004e8950::Create(const Asset_004e8950* pkAsset, Holder_004e8950& kHolder, unsigned char ucFlags, int iOwner,
                              const Order_008504c0* pkOrder)
 {
-    kHolder.m_pkInstance = new(1, g_szFile_004e2bd0, 0x407, 0x1c, 0) Instance_004e8950(0, 1);
+    kHolder.m_pkInstance = new(1, g_szFile_004e2bd0, 0x407, 0x1c, 0) Base_008508a0(0, 1);
     if (!kHolder.m_pkInstance)
         return false;
     Host_0043e7d0* pkTree = (Host_0043e7d0*)kHolder.m_acTree;

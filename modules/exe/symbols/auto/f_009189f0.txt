@@ -1,0 +1,1 @@
+0x009189f0 ?IsConstant_009189f0@@YA_NPBUCurve_009189f0@@@Z

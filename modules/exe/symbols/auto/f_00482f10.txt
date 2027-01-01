@@ -1,0 +1,2 @@
+0x00482f10 ?ReadByte@File_0046ccc0@@QAEHAAE@Z
+0x0046d300 ?ReadDirect@File_0046ccc0@@QAEHPAXI@Z

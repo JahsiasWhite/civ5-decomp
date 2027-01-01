@@ -1,0 +1,1 @@
+0x0091c860 ?IsConstantNotIdentity_0091c860@@YAHPBUCurveVariant_0091c860@@@Z

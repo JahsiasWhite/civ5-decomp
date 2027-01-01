@@ -1,5 +1,6 @@
 // c5d-cflags: -/EHsc -/GL -/arch:SSE2 +/arch:SSE +/GS-
 // Brings the markers of a region up to its level: tells the renderer which ones to take away and which ones to put up.
+#include "Region_005fe810.h"
 #include <stdlib.h>
 #include <new>
 
@@ -126,9 +127,6 @@ struct Vec3_005fe810
 };
 
 // src: GUESS (confidence: low)
-enum { NO_MARKER_005fe810 = 0x0fffffff };
-
-// src: GUESS (confidence: low)
 struct Marker_005fe810
 {
     unsigned int m_uiNext;  // src: GUESS (confidence: low)
@@ -141,22 +139,6 @@ struct Marker_005fe810
     unsigned char m_ucLevel;  // src: GUESS (confidence: low)
     unsigned char m_uc1D[3];  // src: GUESS (confidence: low)
     __int64 m_iShown;  // src: GUESS (confidence: low)
-};
-
-// src: GUESS (confidence: low)
-struct MarkerPool_005fe810
-{
-    int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;  // src: GUESS (confidence: low)
-    Marker_005fe810* m_pkMarkers;  // src: GUESS (confidence: low)
-};
-
-// src: GUESS (confidence: low)
-struct MarkerList_005fe810
-{
-    MarkerPool_005fe810* m_pkPool;  // src: GUESS (confidence: low)
-    int m_i04;  // src: GUESS (confidence: low)
-    unsigned int m_uiFirst;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
@@ -181,15 +163,6 @@ struct MarkerIterator_005fe810
 
     MarkerList_005fe810* m_pkList;  // src: GUESS (confidence: low)
     unsigned int m_uiMarker;  // src: GUESS (confidence: low)
-};
-
-// src: GUESS (confidence: low)
-struct Region_005fe810
-{
-    MarkerList_005fe810 m_kMarkers;  // src: GUESS (confidence: low)
-    char m_ac00C[0x532 - 0xc];  // src: GUESS (confidence: low)
-    unsigned char m_ucLevel;  // src: GUESS (confidence: low)
-    char m_ac533[0x6f4 - 0x533];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

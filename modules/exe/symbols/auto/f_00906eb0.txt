@@ -1,0 +1,9 @@
+0x00906eb0 ?BuildComposites_00906eb0@@YAXPBUSkeleton_00906eb0@@HHPAUWorldPose_00906eb0@@@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00b4249c ?g_pfnMultiply_00b4249c@@3P6AXPBUMatrix_00906eb0@@0PAU1@@ZA
+0x00a06d64 ?g_szComposites_00a06d64@@3QBDB
+0x00a06d84 ?g_szNullFormat_00a06d84@@3QBDB
+0x00a06da4 ?g_szFile_00a06da4@@3QBDB
+0x00a06dc0 ?g_szOnePastLastBone_00a06dc0@@3QBDB
+0x00a06dd0 ?g_szRangeFormat_00a06dd0@@3QBDB
+0x00a06df0 ?g_szFile_00a06df0@@3QBDB

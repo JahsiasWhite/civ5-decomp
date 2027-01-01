@@ -1,0 +1,2 @@
+0x008f7010 ?ReadSection_008f7010@@YAXPBUPlatform_008f7010@@PBEHPAUSection_008f7010@@@Z
+0x008f6c30 ?ReadPointer_008f7010@@YAIPBEPBUPlatform_008f7010@@@Z

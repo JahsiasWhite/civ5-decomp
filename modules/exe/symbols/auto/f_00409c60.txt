@@ -1,0 +1,2 @@
+0x00409c60 ?_Splice@List_00409cc0@@QAEXVIterator_00409c60@@AAV1@00I@Z
+0x00409cc0 ?_Incsize@List_00409cc0@@QAEXI@Z

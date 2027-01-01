@@ -1,0 +1,4 @@
+0x008f6640 ?FreeConversion_008f6640@@YAXPAUConversion_008f6640@@@Z
+0x009fc15c ?g_szFile_009fc15c@@3QBDB
+0x009fc17c ?g_szFile_009fc17c@@3QBDB
+0x00b44854 ?g_free_00b44854@@3P6AXPBDHPAX@ZA

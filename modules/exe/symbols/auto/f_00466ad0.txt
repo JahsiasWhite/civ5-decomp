@@ -1,0 +1,13 @@
+0x00466ad0 ?CheckSystem_00466ad0@@YA_NXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e4c0 ??1FBuffer@FStringA@@QAE@XZ
+0x00460580 ?SetLength@FStringA@@IAEXI@Z
+0x060274bc _s_FStringAInitData
+0x060274b8 ?g_iCounting_060274b8@@3HA
+0x00a1a5ac ?g_kClass_00a1a5ac@@3U_GUID@@B
+0x00a1a5bc ?g_kInterface_00a1a5bc@@3U_GUID@@B
+0x0093934c __imp__GetModuleFileNameA@12
+0x00939678 __imp__free
+0x00939de8 __imp__CoInitialize@4
+0x00939dec __imp__CoCreateInstance@20
+0x00939df0 __imp__CoUninitialize@0

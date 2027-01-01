@@ -1,0 +1,3 @@
+0x00795040 ?Reset@FileWatch_0067a690@@QAEXXZ
+0x005cc5b0 ?c_str@Path_004b2050@@QBEPB_WXZ
+0x009393b8 __imp__GetFileAttributesExW@12
