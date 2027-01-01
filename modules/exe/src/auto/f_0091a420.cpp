@@ -2,24 +2,7 @@
 // c5d-review: two lines of inline assembly round a float with the x87 unit's current mode; C has no way to say that without a
 // library call, and the original stores and reloads the value just like this.
 // Packs an animation curve into 8-bit numbers: the knots by their largest value, the controls by the range of each of the three channels.
-
-// src: GUESS (confidence: medium)
-struct Curve_0091a420
-{
-    unsigned char m_ucFormat;
-    unsigned char m_ucDegree;
-    unsigned short m_usOneOverKnotScale;  // the upper half of the float
-    float m_afScales[3];
-    float m_afOffsets[3];
-    int m_iKnotControlCount;
-    unsigned char* m_pKnotsControls;  // the knots, then the controls
-};
-// src: GUESS (confidence: medium)
-struct Variant_0091a420
-{
-    void* m_pType;
-    Curve_0091a420* m_pkCurve;
-};
+#include "Curve_0091a420.h"
 
 // src: GUESS (confidence: medium)
 static __forceinline int Round_0091a420(float f)
