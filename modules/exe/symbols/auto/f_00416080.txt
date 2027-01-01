@@ -1,7 +1,12 @@
-0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
-0x00406180 ??0Error_00416080@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
-0x004061a0 ??1Error_00416080@@UAE@XZ
+0x00415c70 ?erase@?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x00416080 ?erase@?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x00416960 ?_Erase@?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@2@@Z
+0x00416910 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@QAEXXZ
+0x00416a90 ?_Max@?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@KAPAU_Node@?$_Tree_nod@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@2@PAU342@@Z
+0x00406180 ??0RangeError_00416080@std@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z
+0x004061a0 ??1RangeError_00416080@std@@UAE@XZ
 0x00416a30 ?_Lrotate@TreeNode_00416a30@@QAEXPAPAU1@@Z
 0x00416ab0 ?_Rrotate@TreeNode_00416ab0@@QAEXPAPAU1@@Z
-0x00416910 ?Step@Tree_00416080@@CAXPAPAUNode_00416080@@@Z
-0x00416a90 ?Last@Tree_00416080@@CAPAUNode_00416080@@PAU2@@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00467610 ?Free@Allocator_0045dc20@@SGXPAXIPAV1@@Z

@@ -1,0 +1,15 @@
+0x00416700 ?InsertN_00416700@@YGXPAVVector_00416700@@V?$_Vector_const_iterator@USetting_00416700@@V?$allocator@USetting_00416700@@@std@@@std@@IABUSetting_00416700@@@Z
+0x004166e0 ?DestroyRange_004166e0@@YAXPAUSetting_00416700@@0@Z
+0x00416cb0 ?FillNew_00416cb0@@YAXPAUSetting_00416700@@IABU1@AAV?$allocator@USetting_00416700@@@std@@@Z
+0x00416e30 ?CopyBackward_00416e30@@YAPAUSetting_00416700@@PAU1@00@Z
+0x00416e00 ?Fill_00416e00@@YAXPAUSetting_00416700@@0ABU1@@Z
+0x00416e70 ??$Allocate_00416e70@UElem_00416e70@@@@YAPAUElem_00416e70@@IPAU0@@Z
+0x004168f0 ?FreeBlock_004168f0@@YAXPAX@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00415aa0 ?_Xlen@?$vector@USetting_00416700@@V?$allocator@USetting_00416700@@@std@@@std@@KAXXZ
+0x00416dd0 ??$_Umove@PAUSetting_00416700@@@?$vector@USetting_00416700@@V?$allocator@USetting_00416700@@@std@@@std@@IAEPAUSetting_00416700@@PAU2@00@Z
+0x00416fb0 ??$_Uninit_copy@PAUSetting_00416700@@PAU1@V?$allocator@USetting_00416700@@@std@@@std@@YAPAUSetting_00416700@@PAU1@00AAV?$allocator@USetting_00416700@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009395b4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@ABV01@@Z
+0x00939678 __imp__free

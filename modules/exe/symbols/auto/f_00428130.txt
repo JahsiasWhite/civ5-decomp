@@ -1,0 +1,12 @@
+0x00428210 ?ReadFrom@NetVoice_00428130@@QAEXAAVFDataStream@@@Z
+0x004793c0 ?WriteDouble_004793c0@FDataStream@@QAEXPBN@Z
+0x00423440 ?WriteTo@Record_007dac90@@QBEXAAVFDataStream@@@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x004791a0 ?WriteShort@Stream_00428130@@QAEXPBG@Z
+0x00479570 ?ReadShort@Stream_00428130@@QAEXPAG@Z
+0x00479640 ?Read64@Stream_00479640@@QAEXPAX@Z
+0x00b41a84 ?g_byteOrder_00cb0ae4@@3HA
+0x0045dac0 _GetSmallObjectAllocator
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x0093967c __imp__malloc
+0x00478a70 ?SwapBytes8_00478a70@@YAXPAE@Z

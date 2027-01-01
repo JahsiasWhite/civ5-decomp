@@ -208,3 +208,16 @@
 0x00442e90 ?_Growmap@?$deque@PAUPacket_004309d0@@V?$Allocator_0043b1d0@PAUPacket_004309d0@@@@@std@@IAEXI@Z
 0x0042ef70 ?_Xlen@?$deque@PAUPacket_004309d0@@V?$Allocator_0043b1d0@PAUPacket_004309d0@@@@@std@@KAXXZ
 0x00448d00 ??$AllocateArray_0044b9e0@PAPAUPacket_004309d0@@@@YAPAPAPAUPacket_004309d0@@IPAPAPAU0@@Z
+0x00441f40 ?OnData@Connection_00441f40@@QAEXHPBXH_N@Z
+0x009fa818 ??_C@_08FILDAKPJ@SUFReriF?$AA@
+0x00a19740 ??_C@_0HI@IKNEKCML@Connection?5request?5received?5from@
+0x00a197b8 ??_C@_0HH@CMFNPJKJ@Connection?5refuse?5received?5from?5@
+0x00a19830 ??_C@_0FB@OOBALMAJ@Connection?5reply?5received?5from?5?$CI@
+0x00a19884 ??_C@_0DO@FIFJFBGB@Connection?5request?5received?5from@
+0x00a198c4 ??_C@_0DP@IKEBLKJB@Connection?5response?5received?5fro@
+0x00a19904 ??_C@_0DN@GCHBOJG@Connection?5refuse?5received?5from?5@
+0x00a19948 ??_C@_0EP@OGGOENEF@ERROR?3?5Unexpected?5connection?5pac@
+0x00a19998 ??_C@_0FC@MHNNMJNG@ERROR?3?5Connection?5packet?5receive@
+0x00a199ec ??_C@_0DM@GEBKMNLL@ERROR?3?5Packet?5received?5with?5an?5i@
+0x00a19a28 ??_C@_0CE@HKGKCCOA@Connection?5time?5out?5?$CI?$CFs?5?$FL?$CFu?3?$CFu?3?$CF@
+0x00a19a4c ??_C@_0BP@MPPGPMHH@?$CK?$CK?$CK?5ENET_EVENT_TYPE_DISCONNECT?$AA@

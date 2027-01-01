@@ -1,0 +1,4 @@
+0x006a76d0 ?Setup@GridControl@@QAEXXZ
+0x0069a930 ?UpdateLayout@Control_0069b1b0@@QAEXXZ
+0x006a5ff0 ?SizeToChildren@GridControl@@QAEXXZ
+0x006a60c0 ?Refresh_006a60c0@Control_006a7e00@@QAEXXZ

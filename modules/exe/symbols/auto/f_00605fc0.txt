@@ -1,0 +1,2 @@
+0x00605fc0 ?GetArea_00605fc0@@YAMUIterator_00605fc0@@0@Z
+0x00656d20 ??FIterator_00605fc0@@QAEAAU0@XZ

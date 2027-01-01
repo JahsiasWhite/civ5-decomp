@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS-
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: #pragma comment keeps the functions other files call by other names, so that they have their ordinary
 // arguments and the functions they use take theirs in registers, as in the original.
 // Changes an XML tree: sets names and values, adds elements and attributes, and frees the memory of a tree.
@@ -208,7 +209,27 @@ public:
 private:
     // src: GUESS (confidence: medium) [0x0047a0c0]
     bool Read(const char*& szText, unsigned int& uiSize);
+    // src: GUESS (confidence: low)
+    bool Draft_0047a0c0(const char*& szText, unsigned int& uiSize);
 };
+
+bool Reader_0047a120::Draft_0047a0c0(const char*& szText, unsigned int& uiSize)
+{
+    const char* szData = 0;
+    unsigned int uiDataSize;
+    GetData(&szData, &uiDataSize);
+    if (szData == 0)
+        return false;
+    for (const char* sz = szData; sz != szData + uiDataSize; ++sz)
+    {
+        if (*sz & 0x80)
+            return false;
+    }
+    uiSize = uiDataSize;
+    szText = szData;
+    return true;
+}
+#pragma comment(linker, "/include:?Draft_0047a0c0@Reader_0047a120@@AAE_NAAPBDAAI@Z")
 
 template <class Ch> void XmlNode_0047ad20::AppendNode(XmlNode_0047ad20* pNode)
 {

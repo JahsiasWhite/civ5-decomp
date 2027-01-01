@@ -1,0 +1,3 @@
+0x006072b0 ?GetAreaOfFirst_006072b0@@YAMUIterator_006072b0@@I@Z
+0x00606860 ??$_Advance@UIterator_006072b0@@I@std@@YAXAAUIterator_006072b0@@IUinput_iterator_tag@0@@Z
+0x00605fc0 ?GetArea_006072b0@@YAMUIterator_006072b0@@0@Z

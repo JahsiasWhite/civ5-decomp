@@ -7,6 +7,8 @@
 0x0043d8b0 ?_Incsize@?$List_00473f90@UValue_00472330@@@@QAEXI@Z
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
 0x0045e0a0 ??2@YAPAXI@Z
+0x00472330 ??1Value_00472330@@QAE@XZ
+0x004737f0 ?Insert@?$List_00473f90@UName_00473f90@@@@QAGXUIterator@1@ABUName_00473f90@@@Z
 0x00a15f48 ??_C@_0BB@MOGOBHAF@list?$DMT?$DO?5too?5long?$AA@
 0x060274bc _s_FStringAInitData
 0x060274c8 ?g_empty_00435a30@@3DA

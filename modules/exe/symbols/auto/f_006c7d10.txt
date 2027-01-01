@@ -1,0 +1,8 @@
+0x006c7d10 ?TryThreadStart_006c7d10@@YA_NXZ
+0x00465d00 ?TryWait@Event_0081abb0@@QAE_NXZ
+0x02c62d94 ?g_startEvent_02c62d94@@3VEvent_0081abb0@@A
+0x02c62d90 ?g_startCount_02c62d90@@3JC
+0x02c62d8c ?g_threadId_02c62d8c@@3KA
+0x006c7d40 ?IsOnCoreThread_006c7d40@@YA_NXZ
+0x009393f4 __imp__GetCurrentThreadId@0
+0x00939418 __imp__InterlockedIncrement@4

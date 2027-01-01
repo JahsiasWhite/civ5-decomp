@@ -1,0 +1,17 @@
+0x00436470 ?Destroy@Base_00436470@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x004372a0 ?Shutdown@SteamServer_004358b0@@QAEXXZ
+0x00435ea0 ?Destroy@Waiting_00436470@@SGXPAV1@@Z
+0x00436390 ??1Texts_00436390@@QAE@XZ
+0x060274bc _s_FStringAInitData
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00939e18 __imp__SteamAPI_UnregisterCallback
+0x00939678 __imp__free
+0x00a19068 ??_7Server_00436470@@6B@
+0x00a18ae0 ??_7ServerBase_00436470@@6B@
+0x00a1917c ??_7?$CCallback@VServer_00436470@@USteamServersConnected_t@@$00@@6B@
+0x00a19170 ??_7?$CCallback@VServer_00436470@@USteamServerConnectFailure_t@@$00@@6B@
+0x00a19170 ??_7?$CCallback@VServer_00436470@@USteamServersDisconnected_00436950@@$00@@6B@
+0x00a1917c ??_7?$CCallback@VServer_00436470@@UGSPolicyResponse_t@@$00@@6B@
+0x00a19188 ??_7?$CCallback@VServer_00436470@@UValidateAuthTicketResponse_t@@$00@@6B@
+0x00434220 ?erase@?$_Tree@V?$_Tset_traits@UPlayer_00436470@@U?$less@UPlayer_00436470@@@std@@U?$Allocator_00436470@UPlayer_00436470@@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z

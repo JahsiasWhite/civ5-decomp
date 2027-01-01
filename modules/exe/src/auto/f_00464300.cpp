@@ -1,7 +1,10 @@
 // c5d-cflags: -/EHsc +/GS-
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: __forceinline and __declspec(noinline) say where the original has a helper's body and where it has a call.
 // #pragma comment keeps functions whose callers are in other files; SetPlaces_00464370 and AddTo_00464370 are small
 // stand-ins for such callers.
+// c5d-review: the insert step calls the step that puts all entries in again under a second name (Table_0046fb10); the two
+// c5d-review: call each other, and this gives the insert step its register arguments.
 // The list of the game's extra file packages, in the order of their priorities.
 #include <windows.h>
 #include <malloc.h>
@@ -258,8 +261,8 @@ class Text_00464370
 public:
     // src: SDK (FString.h)
     __forceinline Text_00464370() { m_pszString = &g_empty_00435a30; }
-    // src: SDK (FString.h)
-    __forceinline Text_00464370(const Text_00464370& strOther) { m_pszString = strOther.m_pszString; }
+    // src: SDK (FString.h) [0x0040a570]
+    Text_00464370(const Text_00464370& strOther);
     // src: SDK (FString.h)
     __forceinline ~Text_00464370() { ((FStringRef_0040a6b0*)this)->Release(); }
     char* m_pszString;  // src: SDK (FString.h)
@@ -836,6 +839,86 @@ template <> __declspec(noinline) void FileHash_00464370::_Init(size_type uiLists
     _Mask = uiLists - 1;
     _Maxidx = uiLists;
 }
+// Whether a name comes before another one.
+// src: GUESS (confidence: low)
+class StringLess_004218a0
+{
+public:
+    // src: GUESS (confidence: low) [0x004218a0]
+    bool operator()(const char* const& szFirst, const char* const& szSecond) const;
+};
+// src: LIB [0x0046f850]
+template <> __declspec(noinline) FileHash_00464370::_Pairib FileHash_00464370::_Insert(const value_type& kValue, iterator itWhere);
+// src: GUESS (confidence: low)
+struct Name_00473f90;
+// A list whose step for counting is shared by all lists in the game (f_00473f90.cpp).
+// src: GUESS (confidence: low)
+template <class T>
+class List_00473f90
+{
+public:
+    // src: LIB [0x00432890]
+    void _Incsize(unsigned int uiCount);
+};
+// src: LIB
+template <> __forceinline void std::list<std::pair<const Text_00464370, Archive_00464370*>, Allocator_00464370<std::pair<const Text_00464370, Archive_00464370*> > >::_Incsize(size_type uiCount)
+{
+    ((List_00473f90<Name_00473f90>*)this)->_Incsize(uiCount);
+}
+// src: GUESS (confidence: low)
+class Table_0046fb10
+{
+public:
+    // src: LIB [0x0046fb10]
+    void PutAgain_0046fb10();
+};
+// Puts an entry into the table, or takes its node out again if the name is there already. The library's steps; only the
+// second comparison is a call in the game.
+// src: LIB [0x0046f850]
+template <> __declspec(noinline) FileHash_00464370::_Pairib FileHash_00464370::_Insert(const value_type& kValue, iterator itWhere)
+{
+    size_type uiBucket = _Hashval(this->_Kfn(kValue));
+    iterator itPlace = _Get_iter_from_vec(_Vec[uiBucket + 1]);
+    for (; itPlace != _Get_iter_from_vec(_Vec[uiBucket]);)
+    {
+        if (this->comp(this->_Kfn(kValue), this->_Kfn(*--itPlace)))
+            ;
+        else if (((const StringLess_004218a0&)*this)(
+                     (const char* const&)this->_Kfn(*itPlace), (const char* const&)this->_Kfn(kValue)))
+        {
+            ++itPlace;
+            break;
+        }
+        else
+        {
+            if (itWhere != end())
+                _List.erase(itWhere);
+            return _Pairib(itPlace, false);
+        }
+    }
+    if (itWhere != end())
+        _List.splice(itPlace, _List, itWhere);
+    else
+        itWhere = _List.insert(itPlace, kValue);
+    for (; itPlace == _Get_iter_from_vec(_Vec[uiBucket]); --uiBucket)
+    {
+        _Vec[uiBucket] = itWhere;
+        if (uiBucket == 0)
+            break;
+    }
+    if (max_load_factor() < load_factor())
+    {
+        size_type uiMaximum = _Vec.max_size() / 2;
+        size_type uiLists = bucket_count();
+        for (int i = 0; i < 3 && uiLists < uiMaximum; ++i)
+            uiLists *= 2;
+        _Vec.assign(uiLists + 1, _List.end());
+        _Mask = uiLists - 1;
+        _Maxidx = uiLists;
+        ((Table_0046fb10*)this)->PutAgain_0046fb10();
+    }
+    return _Pairib(itWhere, true);
+}
 // src: GUESS (confidence: low)
 typedef std::list<std::pair<const Text_00464370, Archive_00464370*>, Allocator_00464370<std::pair<const Text_00464370, Archive_00464370*> > > FileList_00464370;
 // Empties a list of files; the original frees the nodes in place here.
@@ -952,6 +1035,8 @@ struct Unk_0046f570
     ~Unk_0046f570();
     // src: GUESS (confidence: low) [0x0046e310]
     void Close();
+    // src: GUESS (confidence: low)
+    void Draft_0046e310();
     // src: GUESS (confidence: low) [0x0046e640]
     int AddFolder(const char* szFolder, int iKind, int iPriority, int iDeep, int iFiles);
     // src: GUESS (confidence: low)
@@ -981,6 +1066,19 @@ Unk_0046f570::Unk_0046f570(const char* szFolder, int iKind) : m_uiGroup(0), m_ui
         m_kTable.Init(this);
     }
 }
+
+void Unk_0046f570::Draft_0046e310()
+{
+    m_kTable.Free();
+    for (Files_00464370::iterator it = m_kFiles.begin(); it != m_kFiles.end(); ++it)
+    {
+        Archive_00464370* pkArchive = it->second;
+        pkArchive->Destroy();
+        FireDelete_00464370(pkArchive);
+    }
+    m_kFiles.Clear();
+}
+#pragma comment(linker, "/include:?Draft_0046e310@Unk_0046f570@@QAEXXZ")
 
 Unk_0046f570::~Unk_0046f570()
 {
@@ -1074,11 +1172,28 @@ Unk_0046f570* Register_00464370(Unk_0046f570* pkPackage)
 
 // src: GUESS (confidence: low) [0x00464300]
 int Create_00621160(int iFolder, int iKind);
+// src: GUESS (confidence: low)
+int Draft_00464300(int iFolder, int iKind)
+{
+    return (int)Register_00464370(new Unk_0046f570((const char*)iFolder, iKind));
+}
+#pragma comment(linker, "/include:?Draft_00464300@@YAHHH@Z")
 
 // src: GUESS (confidence: low)
 class Resource_00622e00;
 // src: GUESS (confidence: low) [0x004644d0]
 void Release_004644d0(Resource_00622e00* pkResource, int iDelete);
+// src: GUESS (confidence: low)
+void Draft_004644d0(Resource_00622e00* pkResource, int iDelete)
+{
+    if (g_pkPackages_060274dc)
+    {
+        Unk_0046f570* pkPackage = (Unk_0046f570*)pkResource;
+        if (Remove_00464370(g_pkPackages_060274dc, pkPackage) && (bool&)iDelete)
+            delete pkPackage;
+    }
+}
+#pragma comment(linker, "/include:?Draft_004644d0@@YAXPAVResource_00622e00@@H@Z")
 
 // src: GUESS (confidence: low)
 __forceinline void DeletePackage_00464370(Unk_0046f570* pkPackage)
@@ -1134,9 +1249,33 @@ extern Unk_0046f570* g_pMainOwner_060274e0;
 // Deletes all packages.
 // src: GUESS (confidence: low) [0x00462fc0]
 void CloseFiles_00462fc0();
+// src: GUESS (confidence: low)
+void Draft_00462fc0()
+{
+    if (g_pMainOwner_060274e0)
+    {
+        DeletePackage_00464370(g_pMainOwner_060274e0);
+        g_pMainOwner_060274e0 = 0;
+        DeleteAll_00464520();
+    }
+}
+#pragma comment(linker, "/include:?Draft_00462fc0@@YAXXZ")
 // Makes the package of the game's own files.
 // src: GUESS (confidence: low) [0x00462f10]
 void Init_00462f10(int iFolder, int iKind, int iUnused);
+// src: GUESS (confidence: low)
+void Draft_00462f10(int iFolder, int iKind, int iUnused)
+{
+    if (g_pMainOwner_060274e0)
+    {
+        DeletePackage_00464370(g_pMainOwner_060274e0);
+        g_pMainOwner_060274e0 = 0;
+        DeleteAll_00464520();
+    }
+    g_pMainOwner_060274e0 = new Unk_0046f570((const char*)iFolder, iKind);
+    (Text_00422de0&)g_pMainOwner_060274e0->m_strName = "Base";
+}
+#pragma comment(linker, "/include:?Draft_00462f10@@YAXHHH@Z")
 #pragma comment(linker, "/include:?CloseFiles_00462fc0@@YAXXZ")
 #pragma comment(linker, "/include:?Init_00462f10@@YAXHHH@Z")
 #pragma comment(linker, "/include:?Create_00621160@@YAHHH@Z")
@@ -1150,3 +1289,166 @@ int AddTo_00464370(Buffer_00464370* pkTable, unsigned int uiKey, void* pvValue)
     return pkTable->Add(uiKey, pvValue);
 }
 #pragma comment(linker, "/include:?AddTo_00464370@@YAHPAUBuffer_00464370@@IPAX@Z")
+
+// ---- Opening an archive. ----
+// src: SDK (FString.h)
+struct Header_0046e490
+{
+    int m_iAllocLength;        // src: SDK (FString.h)
+    int m_iDataLength;         // src: SDK (FString.h)
+    unsigned short m_bLocked;  // src: SDK (FString.h)
+    unsigned short m_bFixed;   // src: SDK (FString.h)
+};
+extern "C" Header_0046e490 s_kEmpty_0040a570;  // src: GUESS (confidence: medium) [0x060274bc]
+// src: GUESS (confidence: low)
+class FStringA
+{
+public:
+    // src: GUESS (confidence: low) [0x0046e110]
+    void KeepPart(char cEnd);
+};
+// src: GUESS (confidence: low)
+class String_0046e490
+{
+public:
+    // src: GUESS (confidence: low)
+    __forceinline String_0046e490() : m_pszString(&g_empty_00435a30) {}
+    // src: GUESS (confidence: low)
+    __forceinline ~String_0046e490()
+    {
+        Header_0046e490* pkData = (Header_0046e490*)m_pszString - 1;
+        if (pkData && pkData != &s_kEmpty_0040a570 && !pkData->m_bFixed)
+            FireDelete_00464370(pkData);
+    }
+    // src: GUESS (confidence: low)
+    __forceinline void SetFixedBuffer(Header_0046e490* pkData)
+    {
+        ((FStringRef_0040a6b0*)this)->Release();
+        m_pszString = (char*)(pkData + 1);
+    }
+    char* m_pszString;  // src: GUESS (confidence: low)
+};
+// Room for a string's text next to the string.
+// src: SDK (FString.h)
+template <int nLENGTH>
+class FixedBuffer_0046e490
+{
+public:
+    // src: SDK (FString.h)
+    __forceinline FixedBuffer_0046e490(String_0046e490& str)
+    {
+        m_kData.m_bLocked = 0;
+        m_kData.m_bFixed = 1;
+        m_kData.m_iAllocLength = nLENGTH;
+        m_kData.m_iDataLength = 0;
+        m_szStringBuffer[0] = 0;
+        str.SetFixedBuffer(&m_kData);
+    }
+
+private:
+    Header_0046e490 m_kData;         // src: SDK (FString.h)
+    char m_szStringBuffer[nLENGTH];  // src: SDK (FString.h)
+};
+// A file on the disk.
+// src: EXE (RTTI)
+class FFileIO
+{
+public:
+    // src: GUESS (confidence: medium) [0x00444310]
+    virtual ~FFileIO();
+    virtual void Slot04();
+    virtual void Slot08();
+    // src: GUESS (confidence: medium)
+    virtual void Close();
+
+    int m_ai04[140];  // src: GUESS (confidence: low)
+};
+// A lock.
+// src: GUESS (confidence: low)
+struct Lock_004827e0
+{
+    // src: GUESS (confidence: low)
+    __forceinline Lock_004827e0() {}
+    // src: GUESS (confidence: low)
+    __forceinline ~Lock_004827e0() { DeleteCriticalSection(&m_kSection); }
+    CRITICAL_SECTION m_kSection;  // src: GUESS (confidence: medium)
+};
+// An archive with its lock.
+// src: GUESS (confidence: low)
+class LockedFile_004827e0
+{
+public:
+    // src: GUESS (confidence: low) [0x004827e0]
+    LockedFile_004827e0();
+    // src: GUESS (confidence: low)
+    __forceinline ~LockedFile_004827e0()
+    {
+        m_kFile.Close();
+        FireDelete_00464370(m_pBuffer);
+    }
+    // src: GUESS (confidence: low)
+    static __forceinline void* operator new(size_t uiSize) throw() { return FireNew_00464370(uiSize); }
+    // src: GUESS (confidence: low)
+    __forceinline void operator delete(void* p) { FireDelete_00464370(p); }
+
+    bool m_b000;            // +0x000, src: GUESS (confidence: low)
+    Lock_004827e0 m_kLock;  // +0x004, src: GUESS (confidence: medium)
+    FFileIO m_kFile;        // +0x01c, src: GUESS (confidence: medium)
+    int m_i250;             // +0x250, src: GUESS (confidence: low)
+    __int64 m_iTime;        // +0x258, src: GUESS (confidence: low)
+    int m_ai260[6];         // +0x260, src: GUESS (confidence: low)
+    void* m_pBuffer;        // +0x278, src: GUESS (confidence: low)
+    int m_i27c;             // +0x27c, src: GUESS (confidence: low)
+    bool m_b280;            // +0x280, src: GUESS (confidence: low)
+};
+// src: GUESS (confidence: low)
+class Files_00480730;
+// src: GUESS (confidence: low)
+class Archive_00482cf0
+{
+public:
+    // src: GUESS (confidence: low) [0x004828d0]
+    static int __stdcall Open(const char* szPath, Archive_00482cf0* pkArchive, Files_00480730* pkFiles, int iNewer);
+};
+// src: GUESS (confidence: low)
+struct PackedFile_006227a0;
+// src: GUESS (confidence: low)
+class PackedFiles_006227a0
+{
+public:
+    // src: GUESS (confidence: low) [0x0046f020]
+    PackedFile_006227a0* Find(const char* szFile);
+};
+// src: GUESS (confidence: low)
+class Package_0046e640 : public Unk_0046f570
+{
+public:
+    // Opens an archive that isn't open yet and adds its files; gives their number.
+    // src: GUESS (confidence: low) [0x0046e490]
+    int OpenPacked(const char* szFile, int iPriority);
+    // src: GUESS (confidence: low)
+    int Draft_0046e490(const char* szFile, int iPriority);
+};
+int Package_0046e640::Draft_0046e490(const char* szFile, int iPriority)
+{
+    String_0046e490 strPath;
+    FixedBuffer_0046e490<MAX_PATH> kPathBuffer(strPath);
+    if (((PackedFiles_006227a0*)this)->Find(szFile))
+        return 0;
+    (Text_00422de0&)strPath = szFile;
+    LockedFile_004827e0* pkArchive = new LockedFile_004827e0;
+    const int iFiles = Archive_00482cf0::Open(strPath.m_pszString, (Archive_00482cf0*)pkArchive, (Files_00480730*)this, iPriority != 0);
+    if (iFiles)
+    {
+        ((FStringA&)strPath).KeepPart('\\');
+        _strlwr(strPath.m_pszString);
+        m_kFiles.insert(FileHash_00464370::value_type((const Text_00464370&)strPath, (Archive_00464370*)pkArchive));
+    }
+    else
+    {
+        pkArchive->m_kFile.Close();
+        delete pkArchive;
+    }
+    return iFiles;
+}
+#pragma comment(linker, "/include:?Draft_0046e490@Package_0046e640@@QAEHPBDH@Z")
