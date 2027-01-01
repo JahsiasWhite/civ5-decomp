@@ -1,0 +1,4 @@
+0x0090e540 ?InterpolateUnit3_0090e540@@YAXPBM0MPAM@Z
+0x00a1bc50 __real@3f800000
+0x00a1bd00 __real@40400000
+0x00a07900 ?g_fHalf_00a07900@@3MB
