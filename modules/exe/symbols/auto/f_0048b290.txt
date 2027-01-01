@@ -1,0 +1,3 @@
+0x0048b290 ?Evaluate_0048b290@@YGMPBUCurves_0048b290@@HMHH@Z
+0x0048b340 ?EvaluateSegments@Curves_0048b290@@QBEMMPBUSegment_0048b290@@H@Z
+0x00a1bc50 __real@3f800000
