@@ -1,0 +1,3 @@
+0x005d5f40 ?SetColours_005d5f40@Banners_005dbc10@@QAEXXZ
+0x00a2dd08 ?g_auiColours_00a2dd08@@3QBIB
+0x00459970 ?SetColours_00459970@Scene_005dbc10@@QAEXPBUColour_005d5f40@@I@Z
