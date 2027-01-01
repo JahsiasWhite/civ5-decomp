@@ -1,0 +1,2 @@
+0x005456e0 ??$BuildAdjacency_005456e0@UCrackNode_005456e0@@UCrackEdge_005456e0@@@@YAXPAUCrackNode_005456e0@@IPAUCrackEdge_005456e0@@IPAPAU1@@Z
+0x0053eaa0 ??$BuildAdjacency_005456e0@UMeshNode_0053eaa0@@UMeshEdge_0053eaa0@@@@YAXPAUMeshNode_0053eaa0@@IPAUMeshEdge_0053eaa0@@IPAPAU1@@Z
