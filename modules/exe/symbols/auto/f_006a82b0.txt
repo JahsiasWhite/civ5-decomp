@@ -26,7 +26,7 @@
 0x006b39a0 ?SetScrollValue@ScrollPanelControl@@QAEXM@Z
 0x006957e0 ?SetHighBit@Host_0058c1b0@@QAEX_N@Z
 0x00693d50 ?SetVal@Class_0049e4b0@@QAEXH@Z
-0x006a7e90 ?SetLines@Control_006a7e00@@QAEXI@Z
+0x006a7e90 ?SetLines@GridControl@@QAEXI@Z
 0x00694f10 ?UnregisterDelegate_00694f10@@YAXABUDelegate_00694f10@@@Z
 0x006b4d20 ?OnDestroy_006b61a0@@YAXXZ
 0x006a8330 ?PassClipped24@GridBox_006a8330@@QAEXHPBUPoint2_0069b1b0@@PBMHHPBURect_00698f10@@@Z
