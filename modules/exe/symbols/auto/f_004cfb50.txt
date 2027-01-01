@@ -14,7 +14,7 @@
 0x00c1658c ?g_fDefaultBottom_0055bbf0@@3MA
 0x0055c8a0 ?SetPlace_0055c8a0@View_0055c5f0@@QAEXABUPoint_004cfb50@@@Z
 0x0055ba70 ?SetMessages_0055ba70@View_0055c5f0@@QAEXPAUMessageBody04_004ca0d0@@PAUMessageBody05_004ca130@@@Z
-0x0055bf80 ?Reset@View_0055c5f0@@QAEXXZ
+0x0055bf80 ?Reset@View_0055c5f0@@AAEXXZ
 0x004d6400 ?GetFloatConst_004d6400@@YAMXZ
 0x004d63f0 ?GetFloatConst_004d63f0@@YAMXZ
 0x02ea142c ?g_iWidth_00583610@@3HA

@@ -1,0 +1,8 @@
+0x0055bf80 ?Reset@View_0055c5f0@@AAEXXZ
+0x0084aa90 ?Reset@Camera_0055c5f0@@QAEXXZ
+0x00a1bc50 __real@3f800000
+0x00a1bce0 __real@40000000
+0x0094e970 __real@42480000
+0x0093e220 __real@41300000
+0x009597f4 __real@41a40000
+0x009597f0 __real@40e00000
