@@ -2,6 +2,7 @@
 // Constructor of a large renderer-side object: two scales, a started timer, the state block at +0x28,
 // the helper at +0x11d8 that is handed that block, and the starting ids and flags.
 #include <windows.h>
+#include "State_00457b50.h"
 
 // src: GUESS (confidence: low)
 struct Timer_005d5e30
@@ -15,13 +16,6 @@ struct Timer_005d5e30
     LARGE_INTEGER m_kStart;  // src: GUESS (confidence: medium)
     float m_fElapsed;        // +0x08, src: GUESS (confidence: medium)
     int m_i0c;               // src: GUESS (confidence: low)
-};
-
-// src: GUESS (confidence: low) [0x00457b50]
-struct State_00457b50
-{
-    State_00457b50();
-    int m_ai[0x11b0 / 4];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low) [0x0044cf60]
