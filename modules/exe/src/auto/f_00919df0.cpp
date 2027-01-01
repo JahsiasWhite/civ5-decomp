@@ -6,7 +6,7 @@ void DecodeDiagonal_00919df0(const Variant_0091a7b0& kVariant, int iFirst, int i
     const PackedCurve_0091a420<unsigned short>* pCurve = kVariant.m_pkCurve;
     float fScale = 1.0f / pCurve->GetInverseKnotScale();
     const unsigned short* pKnots = pCurve->m_pKnotsControls + iFirst;
-    const unsigned short* pControls = pCurve->m_pKnotsControls + pCurve->m_iKnotControlCount / 4 + 3 * iFirst;
+    const unsigned short* pControls = pCurve->m_pKnotsControls + pCurve->GetMatrixKnotCount() + 3 * iFirst;
     if (pfKnots)
     {
         for (int i = 0; i < iCount; ++i)

@@ -21,13 +21,13 @@ static __forceinline float Clamp_0091a420(float fLow, float f, float fHigh)
 }
 
 // src: GUESS (confidence: medium)
-template <class T> struct PackedCurve_0091a420
+template <class T, int Channels = 3> struct PackedCurve_0091a420
 {
     unsigned char m_ucFormat;  // src: GUESS (confidence: low)
     unsigned char m_ucDegree;  // src: GUESS (confidence: low)
     unsigned short m_usOneOverKnotScale;  // the upper half of the float
-    float m_afScales[3];      // src: GUESS (confidence: medium)
-    float m_afOffsets[3];     // src: GUESS (confidence: medium)
+    float m_afScales[Channels];      // src: GUESS (confidence: medium)
+    float m_afOffsets[Channels];     // src: GUESS (confidence: medium)
     int m_iKnotControlCount;  // src: GUESS (confidence: medium)
     T* m_pKnotsControls;  // the knots, then the controls
 
@@ -36,6 +36,9 @@ template <class T> struct PackedCurve_0091a420
 
     // src: GUESS (confidence: medium)
     int GetKnotCount() const { return m_iKnotControlCount >> 2; }
+
+    // src: GUESS (confidence: medium)
+    int GetMatrixKnotCount() const { return m_iKnotControlCount / (1 + Channels); }
 
     // src: GUESS (confidence: medium)
     __forceinline float GetInverseKnotScale() const
@@ -145,8 +148,16 @@ template <class T> struct PackedCurve_0091a420
     void CopyFrom(const PackedCurve_0091a420& kSource)
     {
         m_usOneOverKnotScale = kSource.m_usOneOverKnotScale;
-        memcpy(m_afScales, kSource.m_afScales, sizeof(m_afScales));
-        memcpy(m_afOffsets, kSource.m_afOffsets, sizeof(m_afOffsets));
+        if (Channels == 1)
+        {
+            m_afScales[0] = kSource.m_afScales[0];
+            m_afOffsets[0] = kSource.m_afOffsets[0];
+        }
+        else
+        {
+            memcpy(m_afScales, kSource.m_afScales, sizeof(m_afScales));
+            memcpy(m_afOffsets, kSource.m_afOffsets, sizeof(m_afOffsets));
+        }
         memcpy(m_pKnotsControls, kSource.m_pKnotsControls, m_iKnotControlCount * sizeof(T));
     }
 
@@ -155,7 +166,7 @@ template <class T> struct PackedCurve_0091a420
     template<int Stride>
     __forceinline void RemapChannels(const float* pfScales, const float* pfOffsets, const int* piFrom)
     {
-        int iCount = Stride == 1 ? GetKnotCount() : m_iKnotControlCount / 4;
+        int iCount = Stride == 1 ? GetKnotCount() : GetMatrixKnotCount();
         // Both formats use the same 16-channel scratch space.
         T aOld[16];
         float afScales[16];
@@ -203,6 +214,57 @@ template <class T> struct PackedCurve_0091a420
         pfControls[7] = 0.0f;
         pfControls[8] = *pControls++ * m_afScales[2] + m_afOffsets[2];
     }
+
+    // src: GUESS (confidence: medium)
+    __forceinline void DecodeUniform(const T*& pControls, float* pfControls) const
+    {
+        float fUniform = *pControls++ * m_afScales[0] + m_afOffsets[0];
+        pfControls[0] = fUniform;
+        pfControls[1] = 0.0f;
+        pfControls[2] = 0.0f;
+        pfControls[3] = 0.0f;
+        pfControls[4] = fUniform;
+        pfControls[5] = 0.0f;
+        pfControls[6] = 0.0f;
+        pfControls[7] = 0.0f;
+        pfControls[8] = fUniform;
+    }
+
+    // D9I1 stores only the first matrix entry as a uniform scale.
+    // src: GUESS (confidence: medium)
+    __forceinline void EncodeUniform(int iKnots, const float* pfKnots, const float* pfControls)
+    {
+        int iCount = GetMatrixKnotCount();
+        T* pControls = m_pKnotsControls + iCount;
+        EncodeKnots(iKnots, pfKnots, iCount);
+
+        float fLow = pfControls[0];
+        float fHigh = pfControls[0];
+        const float* pfFrom = pfControls;
+        for (int i = 0; i < iKnots; ++i)
+        {
+            float f = *pfFrom;
+            if (fLow > f)
+                fLow = f;
+            if (f > fHigh)
+                fHigh = f;
+            pfFrom += 9;
+        }
+        m_afScales[0] = (fHigh - fLow) * (1.0f / MaxSample());
+        m_afOffsets[0] = fLow;
+        if (m_afScales[0] == 0.0f)
+            m_afScales[0] = 1.0f;
+
+        T* pTo = pControls;
+        pfFrom = pfControls;
+        for (int i = 0; i < iKnots; ++i)
+        {
+            float f = (*pfFrom - m_afOffsets[0]) / m_afScales[0];
+            *pTo = (T)Round_0091a420(Clamp_0091a420(0.0f, f, 65535.0f));
+            pfFrom += 9;
+            ++pTo;
+        }
+    }
 };
 
 // src: GUESS (confidence: medium)
@@ -219,4 +281,11 @@ struct Variant_0091a7b0
 {
     void* m_pType;                                     // src: GUESS (confidence: low)
     PackedCurve_0091a420<unsigned short>* m_pkCurve;   // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: medium)
+template <class T> struct UniformVariant_00919890
+{
+    void* m_pType;  // src: GUESS (confidence: low)
+    PackedCurve_0091a420<T, 1>* m_pkCurve;  // src: GUESS (confidence: medium)
 };

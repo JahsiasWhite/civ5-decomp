@@ -6,7 +6,7 @@ void EncodeDiagonal_009194d0(const Variant_0091a420& rkVariant, int iKnots, int,
 {
     PackedCurve_0091a420<unsigned char>* pkCurve = rkVariant.m_pkCurve;
     const int aiDiagonal[3] = { 0, 4, 8 };
-    int iCount = pkCurve->m_iKnotControlCount / 4;
+    int iCount = pkCurve->GetMatrixKnotCount();
     unsigned char* pControls = pkCurve->m_pKnotsControls + iCount;
     pkCurve->EncodeKnots(iKnots, pfKnots, iCount);
     pkCurve->SetDiagonalRange(iKnots, pfControls);
