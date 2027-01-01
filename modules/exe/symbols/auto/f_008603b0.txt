@@ -1,0 +1,3 @@
+0x008603b0 ?SetMode@Builder_00860020@@QAEXH@Z
+0x00860020 ?FinishEntry@Builder_00860020@@QAEXH@Z
+0x008602c0 ?AddEntry@Builder_00860020@@QAEXH@Z
