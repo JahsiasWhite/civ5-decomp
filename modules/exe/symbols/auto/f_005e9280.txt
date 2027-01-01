@@ -1,0 +1,11 @@
+0x005e9280 ?Rebuild@Drawer_005e87e0@@QAEXRBULayout_005e87e0@@PBUHexes_005e87e0@@PBUBatch_005e87e0@@@Z
+0x00965a3c ?g_szClear_00965a3c@@3QBDB
+0x00a1bc50 __real@3f800000
+0x00833720 ?BeginBatch@Queue_005e87e0@@QAEIHIIIPBDUColor_005e87e0@@M_N2I@Z
+0x00833ba0 ?Commit@Queue_005e87e0@@QAEHXZ
+0x007e12f0 ?Map@MapBuffer_005e9280@@QAEPAUMapConstants_005e9280@@H@Z
+0x0084d8c0 ?Unmap@MapBuffer_005e9280@@QAEXH@Z
+0x00965a44 ?g_szReplayMap_00965a44@@3QBDB
+0x005e8fa0 ?DrawPlots@Drawer_005e87e0@@QAEXPBULayout_005e87e0@@PBUHexes_005e87e0@@PBUBatch_005e87e0@@@Z
+0x005e87e0 ?Draw@Drawer_005e87e0@@QAEXPBULayout_005e87e0@@PBUHexes_005e87e0@@PBUBatch_005e87e0@@@Z
+0x008334e0 ?EnqueueAll@Queue_005e87e0@@QAEXXZ
