@@ -1,0 +1,2 @@
+0x008f2340 ?DeformSSE_008f34e0@@YAXHPBXPAXPAUState_008f34e0@@@Z
+0x009fb6d0 ?g_fWeight_009fb6d0@@3MB
