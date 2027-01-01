@@ -1,0 +1,3 @@
+0x00555250 ?UpdateBounds@Outline_00555250@@QAEXXZ
+0x00951094 __real@7f7fffff
+0x00a1bd94 __real@ff7fffff
