@@ -1,20 +1,5 @@
 #include <string.h>
-
-// src: GUESS (confidence: medium)
-struct ControlData_0091c5c0
-{
-    char m_acHeader[2];  // src: GUESS (confidence: low)
-    short m_sDimension;  // src: GUESS (confidence: medium)
-    int m_iControlCount;  // src: GUESS (confidence: medium)
-    float* m_pfControls;  // src: GUESS (confidence: medium)
-};
-
-// src: GUESS (confidence: medium)
-struct Variant_0091c5c0
-{
-    void* m_pType;  // src: GUESS (confidence: low)
-    ControlData_0091c5c0* m_pkCurve;  // src: GUESS (confidence: medium)
-};
+#include "ControlData_0091c5c0.h"
 
 // src: GUESS (confidence: medium) [0x0091c5c0]
 void RemapControls_0091c5c0(const Variant_0091c5c0& kVariant, int, const float* pfScale, const float* pfOffset, const int* piFrom)
