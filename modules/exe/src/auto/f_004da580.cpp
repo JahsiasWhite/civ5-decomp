@@ -1,9 +1,11 @@
 // c5d-cflags: -/GL -/EHsc -/arch:SSE2 +/arch:SSE
 // Blend the current and previous samples, retaining explicit weights when duration is zero.
 // c5d-review: the single-pointer handle keeps the blend data on the stack as in all three callers.
+// The restricted source in 0x004da690 lets VC9 keep one model pointer for the bone checks.
 
 #include "Item_005ca8f0.h"
 #include "Sampler_005ca8f0.h"
+#include "Sampler_004da7a0.h"
 
 // src: GUESS (confidence: low)
 struct Blend_004da580
@@ -107,5 +109,44 @@ void Sampler_005ca8f0::Sample(Item_005ca8f0* pItem)
 
         SampleTrack(m_pData + 0x20, pkBlend->m_ai00[0], pkBlend->m_iCurrent, pkBlend->m_fStart, current);
         SampleTrack(m_pData + 0x20, pkBlend->m_ai00[1], pkBlend->m_iPrevious, pkBlend->m_fPreviousStart, previous);
+    }
+}
+
+// src: GUESS (confidence: low) [0x0091f2a0]
+int BoneCapacity_004da690(const Work_004da7a0* pLocal);
+// src: GUESS (confidence: low) [0x0091f8e0]
+void RestPose_004da690(const Skeleton_004da7a0* pSkeleton, int iFirst, int iCount, Work_004da7a0* pLocal);
+// src: GUESS (confidence: low) [0x0091f290]
+void BeginPose_004da690(Work_004da7a0* pLocal, int iFirst, int iCount, int iFlags);
+
+// src: GUESS (confidence: low) [0x004da690]
+void Sampler_004da7a0::Sample(Entry_004da7a0* pEntry)
+{
+    Blend_004da580* pkBlend = pEntry->m_pBlend;
+    m_pData = pEntry->m_pData;
+    Source_004da7a0* __restrict pSource = pEntry->m_pSource;
+    m_pSource = pSource;
+    if (pkBlend && m_pLocal && m_pData && m_pSource && m_pSource->m_pModel)
+    {
+        m_pModel = pSource->m_pModel;
+        Model_004da7a0* pModel = m_pSource->m_pModel;
+        int iBones = pModel->m_pSkeleton->m_iBones;
+        if (BoneCapacity_004da690(m_pLocal) < iBones)
+            return;
+
+        if (pkBlend->m_iCurrent == -1)
+        {
+            RestPose_004da690(pModel->m_pSkeleton, 0, pModel->m_pSkeleton->m_iBones, m_pLocal);
+            return;
+        }
+
+        float current = 0.0f;
+        float previous = 0.0f;
+        BlendRef_004da580 kBlend = { pkBlend };
+        BlendWeights_004da580(current, previous, m_fTime, kBlend);
+
+        BeginPose_004da690(m_pLocal, 0, iBones, 0);
+        SampleTrack(m_pData, pkBlend->m_ai00[0], pkBlend->m_iCurrent, pkBlend->m_fStart, current);
+        SampleTrack(m_pData, pkBlend->m_ai00[1], pkBlend->m_iPrevious, pkBlend->m_fPreviousStart, previous);
     }
 }
