@@ -2,15 +2,7 @@
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 
-// src: GUESS (confidence: low)
-class Thing_0079c490
-{
-public:
-    // src: GUESS (confidence: low) [0x0079c820]
-    void OnMouseMove(int iX, int iY, bool bEnabled, bool bAlt, bool bControl);
-
-    int m_i00;  // src: GUESS (confidence: low)
-};
+#include "Thing_0079c490.h"
 
 // src: GUESS (confidence: low)
 class Object_0079d440
@@ -21,7 +13,7 @@ public:
 
     char m_ac00[0x27c];        // src: GUESS (confidence: low)
     Thing_0079c490 m_kCamera;  // src: GUESS (confidence: low)
-    char m_ac0280[0x1a8];      // src: GUESS (confidence: low)
+    char m_ac03f8[0x30];      // src: GUESS (confidence: low)
     bool m_bEnabled;           // src: GUESS (confidence: low)
 };
 void Object_0079d440::OnMouseMove(int iX, int iY)
@@ -43,7 +35,7 @@ public:
 
     char m_ac00[0x24];         // src: GUESS (confidence: low)
     Thing_0079c490 m_kCamera;  // src: GUESS (confidence: low)
-    char m_ac0028[0x198];      // src: GUESS (confidence: low)
+    char m_ac01a0[0x20];      // src: GUESS (confidence: low)
     bool m_bEnabled;           // src: GUESS (confidence: low)
 };
 void Object_007a9e00::OnMouseMove(int iX, int iY)
