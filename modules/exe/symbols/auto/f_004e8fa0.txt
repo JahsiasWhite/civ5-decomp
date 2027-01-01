@@ -1,0 +1,2 @@
+0x004e8fa0 ?FormatText_004e8fa0@@YAXAAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PBDZZ
+0x004e8ef0 ?FormatText_004e8ef0@@YA_NAAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PBDPAD@Z

@@ -1,0 +1,3 @@
+0x008ff1a0 ?ParseNumber_008ff1a0@@YANPBD_N@Z
+0x00b430a8 ?g_aucCharKinds_00b430a8@@3PAEA
+0x00a1bcf0 __real@3fb999999999999a

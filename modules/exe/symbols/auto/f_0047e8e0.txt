@@ -1,0 +1,2 @@
+0x0047e8e0 ?ClearAll_0047e8e0@@YAXPAUBitArray_0047e7f0@@@Z
+0x0047e7f0 ?AreAllSet_0047e7f0@@YG_NPBUBitArray_0047e7f0@@@Z

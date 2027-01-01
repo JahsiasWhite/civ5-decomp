@@ -1,0 +1,4 @@
+0x005f93c0 ?EvaluateEase_005f93c0@@YAMABUEase_005f93c0@@M@Z
+0x00a1bc50 __real@3f800000
+0x00a1bc68 __real@00000000
+0x00a1bd00 __real@40400000
