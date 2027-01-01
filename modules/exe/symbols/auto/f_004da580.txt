@@ -1,0 +1,4 @@
+0x004da580 ?BlendWeights_004da580@@YAXAAM0MUBlendRef_004da580@@@Z
+0x004e1430 ?Sample@Sampler_005ca8f0@@QAEXPAVItem_005ca8f0@@@Z
+0x004e0c60 ?SampleTrack@Sampler_005ca8f0@@QAEXPAEHHMM@Z
+0x00a1bc50 __real@3f800000
