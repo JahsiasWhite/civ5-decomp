@@ -1,6 +1,25 @@
 #pragma once
 #include <string.h>
 
+// c5d-review: The encoders use the original x87 conversion to round in the current mode.
+// src: GUESS (confidence: medium)
+static __forceinline int Round_0091a420(float f)
+{
+    int i;
+    __asm fld f
+    __asm fistp i
+    return i;
+}
+// src: GUESS (confidence: medium)
+static __forceinline float Clamp_0091a420(float fLow, float f, float fHigh)
+{
+    if (f < fLow)
+        f = fLow;
+    else if (f > fHigh)
+        f = fHigh;
+    return f;
+}
+
 // src: GUESS (confidence: medium)
 template <class T> struct PackedCurve_0091a420
 {
@@ -12,11 +31,81 @@ template <class T> struct PackedCurve_0091a420
     int m_iKnotControlCount;  // src: GUESS (confidence: medium)
     T* m_pKnotsControls;  // the knots, then the controls
 
-    // The buffer holds all knots first, then one control triple per knot. piFrom indexes the three channels.
+    // src: GUESS (confidence: medium)
+    static float MaxSample() { return sizeof(T) == 1 ? 255.0f : 65535.0f; }
+
+    // src: GUESS (confidence: medium)
+    int GetKnotCount() const { return m_iKnotControlCount >> 2; }
+
+    // src: GUESS (confidence: medium)
+    __forceinline float GetInverseKnotScale() const
+    {
+        unsigned int uiBits = (unsigned int)m_usOneOverKnotScale << 16;
+        float fInverse;
+        memcpy(&fInverse, &uiBits, sizeof(fInverse));
+        return fInverse;
+    }
+
+    // src: GUESS (confidence: medium)
+    __forceinline void EncodeKnots(int iKnots, const float* pfKnots)
+    {
+        T* pKnots = m_pKnotsControls;
+        float fScale = MaxSample() / pfKnots[GetKnotCount() - 1];
+        unsigned int uiBits;
+        memcpy(&uiBits, &fScale, sizeof(uiBits));
+        m_usOneOverKnotScale = (unsigned short)(uiBits >> 16);
+        fScale = GetInverseKnotScale();
+        for (int i = 0; i < iKnots; ++i)
+            pKnots[i] = (T)Round_0091a420(pfKnots[i] * fScale);
+    }
+
+    // src: GUESS (confidence: medium)
+    __forceinline void SetControlRange(int iKnots, const float* pfControls)
+    {
+        float* pfLow = m_afScales;
+        float* pfHigh = m_afOffsets;
+        for (int i = 0; i < 3; ++i)
+        {
+            pfLow[i] = pfControls[i];
+            pfHigh[i] = pfControls[i];
+        }
+        const float* pfFrom = pfControls;
+        for (int k = 0; k < iKnots; ++k)
+        {
+            for (int i = 0; i < 3; ++i)
+            {
+                float f = *pfFrom++;
+                if (pfLow[i] > f)
+                    pfLow[i] = f;
+                if (f > pfHigh[i])
+                    pfHigh[i] = f;
+            }
+        }
+        for (int i = 0; i < 3; ++i)
+        {
+            float fLow = pfLow[i];
+            pfLow[i] = (pfHigh[i] - fLow) * (1.0f / MaxSample());
+            pfHigh[i] = fLow;
+            if (pfLow[i] == 0.0f)
+                pfLow[i] = 1.0f;
+        }
+    }
+
+    // The destination already owns the buffer for this format and knot count.
+    // src: GUESS (confidence: medium)
+    void CopyFrom(const PackedCurve_0091a420& kSource)
+    {
+        m_usOneOverKnotScale = kSource.m_usOneOverKnotScale;
+        memcpy(m_afScales, kSource.m_afScales, sizeof(m_afScales));
+        memcpy(m_afOffsets, kSource.m_afOffsets, sizeof(m_afOffsets));
+        memcpy(m_pKnotsControls, kSource.m_pKnotsControls, m_iKnotControlCount * sizeof(T));
+    }
+
+    // piFrom selects among three channels. Save each triple before overwriting it.
     // src: GUESS (confidence: medium)
     __forceinline void RemapChannels(const float* pfScales, const float* pfOffsets, const int* piFrom)
     {
-        int iCount = m_iKnotControlCount >> 2;
+        int iCount = GetKnotCount();
         // The curve routines use 16-channel scratch space even for three channels.
         T aOld[16];
         float afScales[16];
