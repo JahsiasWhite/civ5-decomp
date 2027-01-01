@@ -1,0 +1,4 @@
+0x00914230 ?AddTransform_00914230@@YAXPAUPose_00914230@@HHMPBUSkeleton_00914230@@HPBUTransform_00914230@@@Z
+0x00a1bc50 __real@3f800000
+0x00a1bc68 __real@00000000
+0x00a1bcd0 __mask@@NegFloat@

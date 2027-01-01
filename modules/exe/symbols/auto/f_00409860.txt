@@ -1,0 +1,4 @@
+0x00409860 ??1?$list@UModId_00409860@@V?$allocator@UModId_00409860@@@std@@@std@@QAE@XZ
+0x00409a60 ?clear@?$list@UModId_00409860@@V?$allocator@UModId_00409860@@@std@@@std@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

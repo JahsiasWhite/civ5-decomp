@@ -1,0 +1,1 @@
+0x00900f30 ?RotateByQuaternion_00900f30@@YAXPAMPBM@Z

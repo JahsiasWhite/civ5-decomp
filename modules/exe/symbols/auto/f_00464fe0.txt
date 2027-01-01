@@ -1,0 +1,8 @@
+0x00464fe0 ?reserve@?$vector@VString_00464fe0@@V?$Allocator_00464fe0@VString_00464fe0@@@@@std@@QAEXI@Z
+0x00475740 ?_Xlen@?$vector@VString_00464fe0@@V?$Allocator_00464fe0@VString_00464fe0@@@@@std@@KAXXZ
+0x00464970 ?_Destroy@?$vector@VString_00464fe0@@V?$Allocator_00464fe0@VString_00464fe0@@@@@std@@IAEXPAVString_00464fe0@@0@Z
+0x00465ba0 ?UninitCopy_00464fe0@@YAPAVString_00464fe0@@PAV1@00AAV?$Allocator_00464fe0@VString_00464fe0@@@@U_Nonscalar_ptr_iterator_tag@std@@U_Range_checked_iterator_tag@4@@Z
+0x0045dbe0 _FSBAAllocate
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0093975c __imp___aligned_malloc
+0x00939764 __imp___aligned_free

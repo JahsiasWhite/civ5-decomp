@@ -1,0 +1,3 @@
+0x0090a260 ?InitState_0090a260@@YAXAAUState_0090a260@@PAUOwner_0090a260@@H@Z
+0x00a0f41c ?g_szAll_00a0f41c@@3QBDB
+0x00a0f420 ?g_szAll_00a0f420@@3QBDB

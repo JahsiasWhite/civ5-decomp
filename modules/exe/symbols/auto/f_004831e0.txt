@@ -1,0 +1,3 @@
+0x004831e0 ?DetectEncoding@TextFile_004831e0@@QAEXXZ
+0x00464630 ?Read@PackedFile_00464630@@UAEHPAXI@Z
+0x00939254 __imp__SetFilePointer@16

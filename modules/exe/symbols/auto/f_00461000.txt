@@ -1,0 +1,11 @@
+0x00461000 ?FormatV@FStringW@@QAEXPB_WPAD@Z
+0x00460fe0 ?Format@FStringW@@QAAXPB_WZZ
+0x004617d0 ?Reallocate@FStringW@@IAEXI@Z
+0x00461910 ?FormatWide_00461910@@YAHPA_WIPB_WZZ
+0x00889fb0 __alloca_probe_16
+0x0093978c __imp___vswprintf_c_l
+0x00939784 __imp___wtoi
+0x00939788 __imp__iswdigit
+0x00939768 __imp__wcsncmp
+0x009f9ff8 ??_C@_17BGFHCBG@?$AAI?$AA6?$AA4?$AA?$AA@
+0x009fa000 ??_C@_1M@IEBPIIK@?$AA?$CF?$AA?$CK?$AA?4?$AA?$CK?$AAf?$AA?$AA@

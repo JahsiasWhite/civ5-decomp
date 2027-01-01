@@ -1,0 +1,5 @@
+0x0045b350 ?Clear@Label_0045b350@@QAEXXZ
+0x0045a3b0 ?Release@RefPool_0045a3b0@@QAEHH@Z
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_0082a0e0@@3PAVHandleUser_0082a0e0@@A
+0x02ea5140 ?g_kRefPool_02ea5140@@3VRefPool_0045a3b0@@A

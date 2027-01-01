@@ -1,0 +1,4 @@
+0x009084a0 ?UpdateFlags_009084a0@@YAXPAUTransform_009084a0@@@Z
+0x00a07800 ?g_afIdentityPosition_00a07800@@3QBMB
+0x00a07810 ?g_afIdentityOrientation_00a07810@@3QBMB
+0x00a07820 ?g_afIdentityScaleShear_00a07820@@3QBMB

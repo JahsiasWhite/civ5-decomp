@@ -1,0 +1,2 @@
+0x00476310 ?InsertRange@NameList_00476310@@SGXPAV1@UIterator@1@11@Z
+0x004737f0 ?Insert@NameList_00476310@@QAGXUIterator@1@ABUName_00473f90@@@Z

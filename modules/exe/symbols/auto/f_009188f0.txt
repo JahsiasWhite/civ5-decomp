@@ -1,0 +1,2 @@
+0x009188f0 ?EncodeCurve_009188f0@@YAXPBUCurve_009188f0@@HHPBM11@Z
+0x00b48338 ?g_akCurveFormats_00b48338@@3PAUCurveFormat_009188f0@@A

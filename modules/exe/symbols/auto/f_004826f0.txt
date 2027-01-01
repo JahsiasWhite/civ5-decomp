@@ -1,0 +1,4 @@
+0x004826f0 ?ReadValue_004826f0@File_0046ccc0@@QAEHPAI@Z
+0x00b41a84 ?g_byteOrder_00cb0ae4@@3HA
+0x00478a10 ?SwapBytes32_00478a10@@YAXPAXH@Z
+0x0046d300 ?ReadDirect@File_0046ccc0@@QAEHPAXI@Z

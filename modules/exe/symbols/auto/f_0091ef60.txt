@@ -1,0 +1,4 @@
+0x0091ef60 ?FindCurveLayout_0091ef60@@YAHPBUMember_0090f960@@@Z
+0x0090f960 ?AreTypesEqual_0090f960@@YA_NPBUMember_0090f960@@0P6AHPBD1@Z0PBUPair_0090f960@@@Z
+0x008ff380 ?CompareStrings_008ff380@@YAHPBD0@Z
+0x00b48338 ?g_akCurveLayouts_00b48338@@3PAUCurveLayout_0091ef60@@A
