@@ -3,23 +3,7 @@
 // library call, and the original stores and reloads the value just like this.
 // Packs an animation curve into 8-bit numbers: the knots by their largest value, the controls by the range of each channel.
 
-// src: GUESS (confidence: medium)
-struct Curve_0091b050
-{
-    unsigned char m_ucFormat;
-    unsigned char m_ucDegree;
-    unsigned short m_usOneOverKnotScale;  // the upper half of the float
-    int m_iScaleOffsetCount;
-    float* m_pfScaleOffsets;  // the scales, then the offsets
-    int m_iKnotControlCount;
-    unsigned char* m_pKnotsControls;  // the knots, then the controls
-};
-// src: GUESS (confidence: medium)
-struct Variant_0091b050
-{
-    void* m_pType;
-    Curve_0091b050* m_pkCurve;
-};
+#include "DynamicCurve_0091b050.h"
 
 // src: GUESS (confidence: medium)
 static __forceinline int Round_0091b050(float f)
