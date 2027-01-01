@@ -1,0 +1,11 @@
+0x006e3d00 ?LuaStep_006e4080@@YAHPAUlua_State@@@Z
+0x006e3c90 ?l_QueryIterator_006e3c90@@YAHPAUlua_State@@@Z
+0x008895f4 _luaL_argerror
+0x00889642 _lua_error
+0x00939038 __imp_?Bind@Results@Database@@QAE_NHH@Z
+0x00939054 __imp_?Bind@Results@Database@@QAE_NHPBD_N@Z
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ
+0x009390d4 __imp_?Bind@Results@Database@@QAE_NHN@Z
+0x00939108 __imp_?BindNULL@Results@Database@@QAE_NH@Z
+0x00986f98 ?g_szQueryError_00986f98@@3QBDB
+0x00986fec ?g_szArgumentError_00986fec@@3QBDB
