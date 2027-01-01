@@ -1,4 +1,5 @@
 // c5d-cflags: +/GL
+// c5d-review: the exported caller at the end stands in for the real ones, which the 2014 build has no addresses for.
 #include "FindKnot_00900d90.h"
 
 // Find the first later knot, capped at the last knot.
@@ -44,4 +45,10 @@ int FindKnot_00900d90(const float* pfKnots, int iCount, float fTime)
     if (iBase == iCount && iBase > 0)
         --iBase;
     return iBase;
+}
+
+// Stands in for the callers.
+__declspec(dllexport) int CallFindKnot_00900d90(const float* pfKnots, int iCount, float fTime)
+{
+    return FindKnot_00900d90(pfKnots, iCount, fTime);
 }
