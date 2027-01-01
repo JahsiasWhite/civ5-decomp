@@ -1,0 +1,5 @@
+0x004e9970 ?GetLength_004e9970@CellGrid_004e9290@@QAEMABUCurve_004e9970@@@Z
+0x004e9300 ?GetCurvePoint_004e9300@@YA?AUVec3_004e9300@@HPBU1@MH@Z
+0x00a1bd3c __real@3e800000
+0x00a1bc94 __real@3a83126f
+0x00a1bcd0 __mask@@NegFloat@

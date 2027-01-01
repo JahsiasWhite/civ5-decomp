@@ -1,0 +1,5 @@
+0x0075a1f0 ??1Stream_0075a160@@QAE@XZ
+0x0075a0f0 ?Finish_0075a0f0@Encoder_0075a160@@QAEXXZ
+0x00759e20 ?ReleaseAllSlots@SlotReleaser_004f8e20@@QAEXXZ
+0x00401a40 ?FreeTagged_00401a40@@YAXPAX@Z
+0x009399f8 __imp__WinHttpCloseHandle@4

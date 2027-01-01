@@ -1,0 +1,4 @@
+0x00690740 ?SetPercent@BarControl@@QAEXM@Z
+0x00889ec0 _floor
+0x00939630 __imp__ceil
+0x0094b9a0 __real@3f000000

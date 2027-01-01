@@ -1,0 +1,5 @@
+0x0048b880 ?Update@Track_0048b880@@UAEXMH@Z
+0x00a1b860 ??_7Base_0048c7e0@@6BInterfaceA_0048c7e0@@@
+0x00a1b864 ??_7Base_0048c7e0@@6BInterfaceB_0048c7e0@@@
+0x00a1b874 ??_7Base_0048c7e0@@6BInterfaceC_0048c7e0@@@
+0x00a1bc68 __real@00000000

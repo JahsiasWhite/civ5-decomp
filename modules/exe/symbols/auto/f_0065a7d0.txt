@@ -1,0 +1,4 @@
+0x0065a7d0 ?Matches_0065a7d0@HandlerSet_0065c0d0@@AAE_NHHHHHPAVBitSet_00653fe0@@@Z
+0x005c4cd0 ?Find@Finder_005c4e00@@QAEHHHHHPAUUnkBitset256_005c3c90@@PAUList_005c4e00@@@Z
+0x005c4e00 ?FindAll@Finder_005c4e00@@QAEHHHHHPAUUnkBitset256_005c3c90@@PAUList_005c4e00@@PAH@Z
+0x00889fb0 __alloca_probe_16

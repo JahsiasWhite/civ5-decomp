@@ -1,0 +1,7 @@
+0x0066a5f0 ?Unk_0066a5f0@Object_006732f0@@UAEXXZ
+0x006c7ea0 ?GetSession_0066a5f0@@YA?AU?$Created_0066a5f0@VSession_0066a5f0@@@@XZ
+0x006c8540 ?FindUnit_0066a5f0@@YA?AU?$Created_0066a5f0@VUnit_0066a5f0@@@@PBUId_0066a5f0@@@Z
+0x006c7f30 ?CreateGame_0066a5f0@@YA?AU?$Created_0066a5f0@VGame_0066a5f0@@@@XZ
+0x00668e00 ?Allocate@Ring_0066b0f0@@QAEPAUTriples_0066b0f0@@XZ
+0x01894600 ?g_akRings_0066b0f0@@3PAURing_0066b0f0@@A
+0x01893980 ?g_iRing_0066b0f0@@3HA

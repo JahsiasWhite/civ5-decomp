@@ -1,0 +1,15 @@
+0x004bfd60 ?PrepareSecond_004bfd60@Mode_004cf080@@AAEXXZ
+0x0094d8e4 ?g_szClearReflections_0094d8e4@@3QBDB
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00833ba0 ?Commit@DrawBatchQueue_008337a0@@QAEHXZ
+0x008334c0 ?Enqueue@DrawBatchQueue_008337a0@@QAEXH@Z
+0x005052c0 ?Create@Units_005052c0@@QAEXH@Z
+0x004de080 ?CreateReflection@World_004de080@@QAEXH@Z
+0x005c8f60 ?Draw@Landmarks_005c8f60@@QAEXH@Z
+0x0053d950 ?Load@Table_0053d950@@QAEXH@Z
+0x00c26870 ?g_iReflectionTexture_00c26870@@3HA
+0x00c16548 ?g_pending_00c16548@@3HA
+0x00b877b0 ?g_kObject_00b877b0@@3VScreen_005066b0@@A
+0x00b562f8 ?g_kObject_00b562f8@@3VOwner_004e1fe0@@A
+0x00c36958 ?g_kObject_00c36958@@3VWorld_005ca2f0@@A
+0x00bee54c ?g_kTable_004c1810@@3VTable_004c1810@@A

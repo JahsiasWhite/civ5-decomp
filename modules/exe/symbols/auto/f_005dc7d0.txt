@@ -1,0 +1,6 @@
+0x005dc7d0 ?SetGame@SmallMap_005dc7d0@@QAEXHHPAUGame_005dc7d0@@@Z
+0x0050cf50 ?Project@Projector_005dc7d0@@QAEPAUVec2_005dc7d0@@PAU2@PBUVec3_005dc7d0@@@Z
+0x00821c40 ?SetView_005810d0@Textures_0044d0f0@@QAEXHPBUParams_00821c40@@@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x00a2dec0 ?g_akCorners_00a2dec0@@3QBUCorner_005dc7d0@@B
+0x00b20ab8 ?g_kMiddle_00b20ab8@@3UVec3_005dc7d0@@B

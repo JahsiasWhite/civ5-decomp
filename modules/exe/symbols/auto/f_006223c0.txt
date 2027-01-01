@@ -1,0 +1,13 @@
+0x006223c0 ?AddPacks@Textures_00628a20@@QAEXABV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_006223c0@@YAPAXXZ
+0x0045fda0 ?Assign@String_006223c0@@QAEXHPBDPAH@Z
+0x0045f130 ?GetRest@String_006223c0@@QBEXAAV1@D@Z
+0x0045f8c0 ?Format_006223c0@@YAXAAVString_006223c0@@PBDZZ
+0x0046e490 ?OpenPacked@Unk_0046f570@@QAEHPBDH@Z
+0x00464300 ?Create_00621160@@YAHHH@Z
+0x00c16540 ?g_pending_00c16540@@3HA
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x00968b34 ?g_szNormalPack_00968b34@@3QBDB
+0x00968b48 ?g_szCommonPack_00968b48@@3QBDB
+0x00968b60 ?g_szLowPack_00968b60@@3QBDB

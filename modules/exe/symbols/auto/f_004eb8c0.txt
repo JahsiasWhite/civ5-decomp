@@ -1,0 +1,5 @@
+0x004eb8c0 ?BuildCorners@Layer_004ee0f0@@AAEXXZ
+0x004e9bd0 ?GrowSize@?$FFastVector@UVec3_004eb8c0@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UVec3_004eb8c0@@$00@@@@QAEXI@Z
+0x004e9c70 ?SetSize@?$FFastVector@UVec3_004eb8c0@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UVec3_004eb8c0@@$00@@@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0080e748 _D3DXVec3Normalize@8

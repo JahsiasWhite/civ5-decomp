@@ -1,0 +1,4 @@
+0x007c4b60 ?Execute@NetMessage_007c4b60@@QAEXH@Z
+0x007c4ca0 ?Execute@NetMessage_007c4ca0@@QAEXH@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x009bfde8 ?g_kGuidHandler2_009bfde8@@3U_GUID@@B

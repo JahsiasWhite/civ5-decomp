@@ -1,0 +1,3 @@
+0x00548780 ?FindCrossings@Tree_00548780@@QBEXAAV?$FFastVector@UElem_0054f820@@$00$0CM@$0BA@UTempHeapAllocator_0050cdf0@@@@@Z
+0x00546770 ?Cross_00546770@@YA_NPBUVec2_005489f0@@000PAM1@Z
+0x00548550 ?push_back@?$FFastVector@UElem_0054f820@@$00$0CM@$0BA@UTempHeapAllocator_0050cdf0@@@@QAEIABUElem_0054f820@@@Z

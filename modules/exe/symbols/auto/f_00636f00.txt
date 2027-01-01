@@ -1,0 +1,2 @@
+0x00636f00 ?PickPoses_00636f00@Battle_00636f00@@QAEXAAUSide_00636f00@@@Z
+0x004fc750 ?FindPose@ItemData_00636f00@@QBEHH@Z

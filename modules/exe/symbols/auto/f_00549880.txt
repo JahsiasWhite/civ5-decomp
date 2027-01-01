@@ -1,0 +1,8 @@
+0x00549880 ?Build_00549880@Tree_00549880@@QAEXABUVec2_00549880@@0PBUMesh_00549880@@@Z
+0x00547140 ?SetSize@?$FFastVector@USide_00549880@@$00$0CM@$09UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00547140 ?SetSize@?$FFastVector@ULeaf_00549880@@$00$0CM@$09UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x005470b0 ?SetSize@?$FFastVector@UNode_00549880@@$00$0CM@$09UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00547cc0 ?GrowSize@?$FFastVector@USide_00549880@@$00$0CM@$09UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00547cc0 ?GrowSize@?$FFastVector@ULeaf_00549880@@$00$0CM@$09UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00547e80 ?GrowSize@?$FFastVector@ULink_00549880@@$00$0CM@$0L@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00549210 ?BuildNode@Tree_00549880@@AAEXIIABUVec2_00549880@@0II@Z

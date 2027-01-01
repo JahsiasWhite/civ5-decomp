@@ -1,0 +1,2 @@
+0x0063fd60 ?Face@Field_0063fd60@@QAEXPAUUnit_0063fd60@@ABUVec2_0063fd60@@@Z
+0x0063e7e0 ?SetHeading_0063e7e0@Field_0063fd60@@QAEXPAUUnit_0063fd60@@M@Z

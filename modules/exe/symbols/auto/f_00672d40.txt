@@ -1,0 +1,12 @@
+0x00672d40 ?AddPopupText_00672d40@@YGXHHPBDM@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x004c03f0 ?ToHex@MapGrid_004b68e0@@QBE?AUHexVector_004c0190@@UPosition_006d50c0@@@Z
+0x005105a0 ?Project@View_006c5c90@@QBEXPAUVector4_006c5c90@@PBU2@@Z
+0x00c16574 ?g_pkView_006c5c90@@3PBVView_006c5c90@@B
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUHandle_005d1de0@@XZ
+0x0066fb90 ?PushMessage81_0066fb90@MessageQueue_005d9d50@@QAEPAUMessageRecord_0066fb90@@ABU2@PBUCopyStruct_00490310@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x00939878 __imp__strncpy

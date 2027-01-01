@@ -1,0 +1,15 @@
+0x006414a0 ?Play@Effects_00641640@@AAEXHMHHH@Z
+0x00640ee0 ?AllocTrace_00640ee0@@YAPAXXZ
+0x00c2e9e0 ?g_iEnabled_00641640@@3HA
+0x005a60e0 ?Find@OwnerList_0064f2e0@@QAEPAUOwner_0064f2e0@@H@Z
+0x0059ca40 ?GetOwners@Scene_0064f2e0@@QBEPAVOwnerList_0064f2e0@@XZ
+0x00c2e918 ?g_kScene_00c2e918@@3VScene_0064f2e0@@A
+0x0064aa90 ?GetName@EffectNames_006414a0@@QAEPBDH@Z
+0x0064ab60 ?Has@View_0064ab60@@QAE_NH@Z
+0x00b1fb10 ?g_kEffectNames_006414a0@@3VEffectNames_006414a0@@A
+0x00626410 ?MakeUnitNames@EffectPaths_006414a0@@QAEHPBUReference_006414a0@@PBDH@Z
+0x006265e0 ?MakeNames@EffectPaths_006414a0@@QAEHPBUPlace_006414a0@@PBDH@Z
+0x006262c0 ?Load@EffectPaths_006414a0@@QAEHPBDH@Z
+0x02bf5140 ?g_kEffectPaths_006414a0@@3VEffectPaths_006414a0@@A
+0x00635fe0 ?GetUnit@Effects_00641640@@AAEPBUReference_006414a0@@H@Z
+0x00635fc0 ?GetPlace@Effects_00641640@@AAEPBUPlace_006414a0@@H@Z

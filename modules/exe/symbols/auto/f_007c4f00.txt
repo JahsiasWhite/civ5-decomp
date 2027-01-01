@@ -1,0 +1,10 @@
+0x007c4f00 ?ToText@NetGameInfo_007c4f00@@QBEXPADI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_007c4f00@@SAPAXXZ
+0x0045e5f0 ?Insert@String_007c4f00@@QAEXHHPBDH@Z
+0x0047db30 ?IdToString_007c4f00@@YAXABUId_007c4f00@@AAVString_007c4f00@@H@Z
+0x009bd280 ?g_szNewLine_009bd280@@3QBDB
+0x009bd284 ?g_szTrue_009bd284@@3QBDB
+0x009bd28c ?g_szFalse_009bd28c@@3QBDB
+0x009bd294 ??_C@_0CN@GINCALLA@NetGameInfo?5?3?5m_bDLCRequired?$DN?$CFs?0@
+0x00939604 __imp__sprintf_s

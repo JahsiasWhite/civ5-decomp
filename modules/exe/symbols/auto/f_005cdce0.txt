@@ -1,0 +1,12 @@
+0x005cdce0 ?SetSize_005cdce0@Picker_00c4fed0@@QAEXHH@Z
+0x006c7ea0 ?CreateGame_005cdce0@@YA?AU?$Handle_005cdce0@VGame_005cdce0@@@@XZ
+0x006c7f60 ?CreateMap_005cdce0@@YA?AU?$Handle_005cdce0@VMap_005cdce0@@@@XZ
+0x008483e0 ?GetFeatures_0055c5f0@@YAHXZ
+0x00c4fdd0 ?g_apfnRegister_00c4fdd0@@3PAP6AXPAVPicker_00c4fed0@@@ZA
+0x01890304 ?g_uiReset_005d30b0@@3IA
+0x00a2da88 ?g_kTerrainNames_00a2da88@@3VStringPool_004c61e0@@A
+0x00a2daac ?g_kFeatureNames_00a2daac@@3VStringPool_004c61e0@@A
+0x00c4fc90 ?g_kIcons_00c4fc90_005cdce0@@3VIcons_005cdce0@@A
+0x00c4fc9c ?g_kIcons_00c4fc9c_005cdce0@@3VIcons_005cdce0@@A
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x005cdb20 ?find@?$_Tree@V?$_Tmap_traits@HUMapValue_005cdb20@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUMapValue_005cdb20@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABH@Z

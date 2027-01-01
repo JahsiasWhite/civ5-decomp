@@ -1,0 +1,5 @@
+0x0065a880 ?TransformBones@Renderer_0065aa40@@QAEXPAVUnk_00653e50@@PBUD3DXMATRIX_0065a880@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e742 _D3DXVec4Transform@12
+0x0062a090 ?IsCovered_0062a090@Overlay_0059c230@@QAE_NABUVec2_0059c230@@H@Z
+0x00a348ec ?g_kOverlay_004de220@@3VOverlay_004de220@@A

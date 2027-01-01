@@ -1,0 +1,9 @@
+0x005fd500 ?PlaceGridModels@Grids_005fc010@@QAEXH@Z
+0x0050d520 ?GetHeight@Ground_00637530@@QAEMPBUVec2_006416a0@@@Z
+0x004e0910 ?CloseItem@Owner_004e0910@@QAEXABI0@Z
+0x004e1140 ?AddModel@Owner_004e0910@@QAEXABIABUModel_004e1140@@@Z
+0x00b562f8 ?g_kOwner_00b562f8@@3VOwner_004e0910@@A
+0x00a1bc50 __real@3f800000
+0x005fc4e0 ?GetModelPlace@Grids_005fc010@@QBE?AUCornerPlace_005fc360@@UHex_005fd500@@HPBUGrid_005f9460@@@Z
+0x005fba00 ?GetBounds_005fba00@@YA?AURect_005fd500@@UHex_005fd500@@@Z
+0x00a2ed64 ?g_pkGrids_00a2ed64@@3PAUGrid_005f9460@@A
