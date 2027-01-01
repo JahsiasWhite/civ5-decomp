@@ -2,57 +2,35 @@
 // c5d-review: the exported caller at the end stands in for the undecompiled one, so that LTCG picks the calling convention.
 // Sets up a Granny file writer: its functions, after a check that each of them is there.
 
+#define WIN32_LEAN_AND_MEAN
+#include "Writer_00907510.h"
+
 // src: GUESS (confidence: low) [0x00915270]
 void Report_00915270(int iLevel, int iArea, const char* szFile, int iLine, const char* szFormat, ...);
 
-// src: GUESS (confidence: low)
-struct Writer_00907510;
-// src: GUESS (confidence: low)
-typedef void (*Function_00907510)(Writer_00907510*);
-// src: GUESS (confidence: low)
-struct Writer_00907510
-{
-    Function_00907510 m_pfnDeleteFileWriter;  // src: GUESS (confidence: low)
-    Function_00907510 m_pfnSeekWriter;  // src: GUESS (confidence: low)
-    Function_00907510 m_pfnWrite;  // src: GUESS (confidence: low)
-    Function_00907510 m_pfnBeginCRC;  // src: GUESS (confidence: low)
-    Function_00907510 m_pfnEndCRC;  // src: GUESS (confidence: low)
-    bool m_bCRC;                 // src: GUESS (confidence: low)
-    int m_iCRC;                  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: low) [0x00903710]
-void DeleteFileWriter_00903710(Writer_00907510* pWriter);
 // src: GUESS (confidence: low) [0x00a07558]
 extern const char g_szNotNull_00a07558[];
 // src: GUESS (confidence: low) [0x00a07578]
 extern const char g_szFile_00a07578[];
-// src: GUESS (confidence: low) [0x00903750]
-void SeekWriter_00903750(Writer_00907510* pWriter);
 // src: GUESS (confidence: low) [0x00a075a8]
 extern const char g_szNotNull_00a075a8[];
 // src: GUESS (confidence: low) [0x00a075c8]
 extern const char g_szFile_00a075c8[];
-// src: GUESS (confidence: low) [0x00903680]
-void Write_00903680(Writer_00907510* pWriter);
 // src: GUESS (confidence: low) [0x00a075f4]
 extern const char g_szNotNull_00a075f4[];
 // src: GUESS (confidence: low) [0x00a07614]
 extern const char g_szFile_00a07614[];
-// src: GUESS (confidence: low) [0x00903670]
-void BeginCRC_00903670(Writer_00907510* pWriter);
 // src: GUESS (confidence: low) [0x00a07644]
 extern const char g_szNotNull_00a07644[];
 // src: GUESS (confidence: low) [0x00a07664]
 extern const char g_szFile_00a07664[];
-// src: GUESS (confidence: low) [0x00903650]
-void EndCRC_00903650(Writer_00907510* pWriter);
 // src: GUESS (confidence: low) [0x00a07690]
 extern const char g_szNotNull_00a07690[];
 // src: GUESS (confidence: low) [0x00a076b0]
 extern const char g_szFile_00a076b0[];
 
 // src: GUESS (confidence: low) [0x00907510]
-bool InitializeWriter_00907510(Function_00907510 pDeleteFileWriter, Function_00907510 pSeekWriter, Function_00907510 pWrite,
+bool InitializeWriter_00907510(Function_00907510 pDeleteFileWriter, Seek_00907510 pSeekWriter, Function_00907510 pWrite,
                                Function_00907510 pBeginCRC, Function_00907510 pEndCRC, Writer_00907510& kWriter)
 {
     if (!pDeleteFileWriter)

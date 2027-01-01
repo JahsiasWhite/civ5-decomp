@@ -1,0 +1,2 @@
+0x0091c510 ?SetConstant_0091c510@@YAXABUVariant_0091c540@@HHPBM1@Z
+0x00889ce8 _memcpy

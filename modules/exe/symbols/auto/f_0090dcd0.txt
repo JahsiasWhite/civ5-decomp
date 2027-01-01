@@ -1,0 +1,2 @@
+0x0090dcd0 ?Quadratic9_0090dcd0@@YAXPBM0MPAM@Z
+0x00a1bc50 __real@3f800000

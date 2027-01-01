@@ -3,8 +3,7 @@
 // it asks for.
 // Unpacks knots and rotations from a curve that keeps one byte for a knot and three bytes for a rotation.
 
-extern "C" double __cdecl sqrt(double);
-#pragma intrinsic(sqrt)
+#include "RotationSamples_008fc1b0.h"
 
 // src: GUESS (confidence: medium)
 struct CurveData_008fc1b0
@@ -22,25 +21,6 @@ struct Curve_008fc1b0
     void* m_pType;
     CurveData_008fc1b0* m_pkData;
 };
-// src: GUESS (confidence: medium)
-struct ScaleOffset_008fc1b0
-{
-    float m_fScale;
-    float m_fOffset;
-};
-// src: GUESS (confidence: medium) [0x009fccb0]
-extern const ScaleOffset_008fc1b0 g_akScaleOffsets_008fc1b0[];
-// The numbers 0 to 255 as floats.
-// src: GUESS (confidence: medium) [0x00b428b0]
-extern float g_afByteToFloat_00b428b0[256];
-
-// src: GUESS (confidence: medium)
-static __forceinline float Sqrt_008fc1b0(float f)
-{
-    __declspec(align(8)) double d = sqrt((double)f);
-    return (float)d;
-}
-
 // Three parts are stored in seven bits each; the largest one is left out and follows from the unit length. The three top bits
 // hold its sign and its place.
 // src: GUESS (confidence: medium)

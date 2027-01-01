@@ -25,7 +25,7 @@ template <class T, int Channels = 3> struct PackedCurve_0091a420
 {
     unsigned char m_ucFormat;  // src: GUESS (confidence: low)
     unsigned char m_ucDegree;  // src: GUESS (confidence: low)
-    unsigned short m_usOneOverKnotScale;  // the upper half of the float
+    unsigned short m_usOneOverKnotScale;  // upper half of the scale, unused for float samples
     float m_afScales[Channels];      // src: GUESS (confidence: medium)
     float m_afOffsets[Channels];     // src: GUESS (confidence: medium)
     int m_iKnotControlCount;  // src: GUESS (confidence: medium)
@@ -147,7 +147,8 @@ template <class T, int Channels = 3> struct PackedCurve_0091a420
     // src: GUESS (confidence: medium)
     void CopyFrom(const PackedCurve_0091a420& kSource)
     {
-        m_usOneOverKnotScale = kSource.m_usOneOverKnotScale;
+        if (sizeof(T) != sizeof(float))
+            m_usOneOverKnotScale = kSource.m_usOneOverKnotScale;
         if (Channels == 1)
         {
             m_afScales[0] = kSource.m_afScales[0];
@@ -159,6 +160,15 @@ template <class T, int Channels = 3> struct PackedCurve_0091a420
             memcpy(m_afOffsets, kSource.m_afOffsets, sizeof(m_afOffsets));
         }
         memcpy(m_pKnotsControls, kSource.m_pKnotsControls, m_iKnotControlCount * sizeof(T));
+    }
+
+    // D3I1 stores one scalar per control and expands it along a line.
+    // src: GUESS (confidence: medium)
+    __forceinline void DecodeLine(T sample, float* pfControls) const
+    {
+        pfControls[0] = sample * m_afScales[0] + m_afOffsets[0];
+        pfControls[1] = sample * m_afScales[1] + m_afOffsets[1];
+        pfControls[2] = sample * m_afScales[2] + m_afOffsets[2];
     }
 
     // D3 selects channels 0, 1 and 2. D9I3 uses the diagonal at 0, 4 and 8.
@@ -288,4 +298,11 @@ template <class T> struct UniformVariant_00919890
 {
     void* m_pType;  // src: GUESS (confidence: low)
     PackedCurve_0091a420<T, 1>* m_pkCurve;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: medium)
+struct LineVariant_00919240
+{
+    void* m_pType;  // src: GUESS (confidence: low)
+    PackedCurve_0091a420<float>* m_pkCurve;  // src: GUESS (confidence: medium)
 };

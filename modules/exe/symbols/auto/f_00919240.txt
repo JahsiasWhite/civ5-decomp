@@ -1,0 +1,2 @@
+0x00919240 ?CopyLine_00919240@@YAXABULineVariant_00919240@@0@Z
+0x00889ce8 _memcpy

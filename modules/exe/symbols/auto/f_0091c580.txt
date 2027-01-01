@@ -1,0 +1,2 @@
+0x0091c580 ?ReadIdentity_0091c580@@YAXABUVariant_0091c580@@HHPAM1PBM@Z
+0x00889ce8 _memcpy
