@@ -1,0 +1,13 @@
+0x006bd200 ?FillBuffers@Panel_006bf2a0@@QAEXAAV?$vector@UVertices_006bf2a0@@V?$allocator@UVertices_006bf2a0@@@std@@@std@@@Z
+0x005606b0 ?GetStyle@Font_006bf2a0@@QAEPAUStyle_006bf2a0@@H@Z
+0x02c62140 ?g_akStyleVertices_02c62140@@3PAY02V?$FastVector_006bf2a0@UVertex_006bf2a0@@@@A
+0x02c62218 ?g_akLayerVertices_02c62218@@3PAV?$FastVector_006bf2a0@UVertex_006bf2a0@@@@A
+0x005606c0 ?GetTexture@Font_006bf2a0@@QBEHH@Z
+0x005606f0 ?GetSampler@Font_006bf2a0@@QBEHH@Z
+0x004d75f0 ?GetPicture@SystemFont_006bf2a0@@QBEHH@Z
+0x0067cc10 ?AllocVertices@UIManager_006bd200@@QAE_NPAPAXPAII@Z
+0x0082a0e0 ?ReleaseMesh@Renderer_006bd200@@QAEXH@Z
+0x0082ca50 ?CreateMesh@Renderer_006bd200@@QAEXPAPAUMesh_006bd200@@PAHH@Z
+0x00644cc0 ?_Insert_n@?$vector@UFirst_006bd200@@V?$allocator@UFirst_006bd200@@@std@@@std@@IAEXV?$_Vector_const_iterator@UFirst_006bd200@@V?$allocator@UFirst_006bd200@@@std@@@2@IABUFirst_006bd200@@@Z
+0x02ea1430 ?g_pkRenderer_006bd200@@3PAVRenderer_006bd200@@A
+0x02c5941c ?g_pkUIManager_006bd200@@3PAVUIManager_006bd200@@A
