@@ -1,5 +1,5 @@
-0x008508a0 ??1Base_008508a0@@QAE@XZ
-0x00a1b844 ??_7Unk_0047ee40@@6B@
+0x008508a0 ??1Base_008508a0@@UAE@XZ
+0x00a1b844 ??_7First_0084f660@@6B@
 0x00a1b5ac ??_7InterfaceB_0048c7e0@@6B@
 0x009ca87c ??_7Third_0084f6b0@@6B@
 0x009ca938 ??_7Base_008508a0@@6B@
