@@ -1,0 +1,10 @@
+0x008507b0 ??0Base_008508a0@@QAE@PAXH@Z
+0x0084fda0 ??0?$_Hash@V?$_Hmap_traits@HUValue_0084fda0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0084fda0@@@std@@$0A@$0CC@$0A@@@$0A@@stdext@@@stdext@@QAE@ABV?$hash_compare@HU?$less@H@std@@@1@ABV?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0084fda0@@@std@@$0A@$0CC@$0A@@@@Z
+0x008675a0 ?reserve@?$vector@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@std@@QAEXI@Z
+0x00848cd0 ?SetIdentity_008e2c40@@YAXPAUMatrix4_008e2c40@@@Z
+0x009ca938 ??_7Base_008508a0@@6B@
+0x00a1b5ac ??_7InterfaceB_0048c7e0@@6B@
+0x009ca87c ??_7Third_0084f6b0@@6B@
+0x009ca8f0 ??_7Object_0084f660@@6BFirst_0084f660@@@
+0x009ca8e0 ??_7Object_0084f660@@6BInterfaceB_0048c7e0@@@
+0x009ca8cc ??_7Object_0084f660@@6BThird_0084f6b0@@@
