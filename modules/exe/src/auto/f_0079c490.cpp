@@ -1,15 +1,7 @@
 // c5d-cflags: -/arch:SSE2 +/arch:SSE -/EHsc -/GL +/GS-
 // Turns a thing about the given place: tilts it about its own first axis and turns it about the upright one.
-// src: GUESS (confidence: low)
-struct Vector3_0079c490
-{
-    // src: GUESS (confidence: low)
-    __forceinline Vector3_0079c490(float fX, float fY, float fZ) : m_fX(fX), m_fY(fY), m_fZ(fZ) {}
+#include "Thing_0079c490.h"
 
-    float m_fX;
-    float m_fY;
-    float m_fZ;
-};
 // src: GUESS (confidence: low)
 struct Vector4_0079c490
 {
@@ -21,14 +13,6 @@ struct Vector4_0079c490
     float m_fZ;
     float m_fW;
 };
-// src: GUESS (confidence: low)
-struct Matrix_0079c490
-{
-    // src: GUESS (confidence: low)
-    __forceinline Matrix_0079c490() {}
-
-    float m_aaf[4][4];
-};
 extern "C" Matrix_0079c490* __stdcall D3DXMatrixMultiply(Matrix_0079c490* pOut, const Matrix_0079c490* p1, const Matrix_0079c490* p2);
 extern "C" Matrix_0079c490* __stdcall D3DXMatrixInverse(Matrix_0079c490* pOut, float* pfDeterminant, const Matrix_0079c490* pM);
 extern "C" Matrix_0079c490* __stdcall D3DXMatrixRotationX(Matrix_0079c490* pOut, float fAngle);
@@ -38,17 +22,6 @@ extern "C" Vector4_0079c490* __stdcall D3DXVec3Transform(Vector4_0079c490* pOut,
 extern Matrix_0079c490 g_kWorld_0079c490;
 // src: GUESS (confidence: low) [0x00b27808]
 extern Matrix_0079c490 g_kIdentity_0079c490;
-// src: GUESS (confidence: low)
-class Thing_0079c490
-{
-public:
-    // src: GUESS (confidence: low) [0x0079c490]
-    void TurnAbout(float fTilt, float fTurn, const Vector3_0079c490& kCenter);
-
-    int m_ai00[12];
-    Matrix_0079c490 m_kToWorld;  // +0x30
-};
-
 void Thing_0079c490::TurnAbout(float fTilt, float fTurn, const Vector3_0079c490& kCenter)
 {
     Matrix_0079c490 kFrame;
