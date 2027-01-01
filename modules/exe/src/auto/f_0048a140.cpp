@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS-
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: __declspec(noinline) and __forceinline say which steps of the vectors the original calls and which it has
 // in line. #pragma comment keeps the outer function, so that the vectors' code is only reached by calls.
 // Adds a file and its handler to a context of files that are loaded in the background.
@@ -253,4 +254,21 @@ __forceinline void PutAt_0048a140(std::vector<T>& akValues, unsigned int uiIndex
 // src: GUESS (confidence: low) [0x0048a140]
 bool __stdcall Insert_0048a140(Registry_00489c70* pkRegistry, int iFile, Entry_00489c70* pkEntry,
     unsigned int uiIndex, const char* pcContext, Handler_00489c70* pkHandler, int iCheck);
+// src: GUESS (confidence: low)
+bool __stdcall Draft_0048a140(Registry_00489c70* pkRegistry, int iFile, Entry_00489c70* pkEntry,
+    unsigned int uiIndex, const char* pcContext, Handler_00489c70* pkHandler, int iCheck)
+{
+    const char* const szFile = (const char*)iFile;
+    char* const szCopy = (char*)Allocate_0048a140(strlen(szFile) + 1);
+    strcpy(szCopy, szFile);
+    PutAt_0048a140(pkEntry->m_aszFiles, uiIndex, (FileName_0048a140*)szCopy);
+    if (pkHandler)
+        PutAt_0048a140(pkEntry->m_apkHandlers, uiIndex, pkHandler);
+    Log_00489900(2, "Adding file (context=%x, index=%d, filename=%s)", pcContext, uiIndex, szFile);
+    LeaveCriticalSection(&pkEntry->m_kLock);
+    if ((char)iCheck)
+        return ((Source_00880820*)pkRegistry)->Check((int)pcContext);
+    return true;
+}
+#pragma comment(linker, "/include:?Draft_0048a140@@YG_NPAVRegistry_00489c70@@HPAUEntry_00489c70@@IPBDPAVHandler_00489c70@@H@Z")
 #pragma comment(linker, "/include:?Insert_0048a140@@YG_NPAVRegistry_00489c70@@HPAUEntry_00489c70@@IPBDPAVHandler_00489c70@@H@Z")

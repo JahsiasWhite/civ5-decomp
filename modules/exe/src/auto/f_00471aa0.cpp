@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS-
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: #pragma comment keeps 2 functions, which only other files call.
 // Writes what the memory tracker knows into a text file, or to the debugger's window without one: every allocation
 // with its call stacks, or only the sums for each call stack.
@@ -757,6 +758,8 @@ class FMemTracker
 public:
     // src: GUESS (confidence: medium) [0x00471aa0]
     void Dump(Writer_00795430* pWriter, int iFlags, int iKind);
+    // src: GUESS (confidence: low)
+    void Draft_00471aa0(Writer_00795430* pWriter, int iFlags, int iKind);
 
     int m_i00;                           // src: GUESS (confidence: low)
     bool m_bStarted;                     // src: GUESS (confidence: low)
@@ -796,3 +799,114 @@ static __declspec(noinline) void PrintItem_004719c0(const void* pBlock, const It
     PrintLine_00471aa0(pkFile, szLine);
 }
 
+void FMemTracker::Draft_00471aa0(Writer_00795430* pWriter, int iFlags, int iKind)
+{
+    if (!m_bStarted || !m_bActive)
+        return;
+    m_bActive = false;
+    const char* szFile = (const char*)iKind;
+    File_0045a220* pkFile = 0;
+    if (szFile)
+    {
+        pkFile = new File_0045a220(szFile, 2, 0, 0);
+        if (!pkFile->IsOpen())
+        {
+            delete pkFile;
+            pkFile = 0;
+        }
+    }
+    char szLine[1024];
+    if ((char)iFlags == 0)
+    {
+        unsigned int uiItems = 0;
+        for (ItemNode_00471aa0* pk = m_kItems.m_pkHead->m_pkNext; pk != m_kItems.m_pkHead; pk = pk->m_pkNext)
+        {
+            if (pWriter->WantsItem(pk->m_kItem))
+                ++uiItems;
+        }
+        for (ItemNode_00471aa0* pk = m_kFreedItems.m_pkHead->m_pkNext; pk != m_kFreedItems.m_pkHead;
+            pk = pk->m_pkNext)
+        {
+            if (pWriter->WantsFreedItem(pk->m_kItem))
+                ++uiItems;
+        }
+        sprintf(szLine, "AllocationCount: %u", uiItems);
+        PrintLine_00471aa0(pkFile, szLine);
+        sprintf(szLine, "CallstackCount: %u", m_uiStacks);
+        PrintLine_00471aa0(pkFile, szLine);
+        for (ItemNode_00471aa0* pk = m_kItems.m_pkHead->m_pkNext; pk != m_kItems.m_pkHead; pk = pk->m_pkNext)
+        {
+            if (pWriter->WantsItem(pk->m_kItem))
+                PrintItem_004719c0(pk->m_pBlock, pk->m_kItem, pkFile);
+        }
+        for (ItemNode_00471aa0* pk = m_kFreedItems.m_pkHead->m_pkNext; pk != m_kFreedItems.m_pkHead;
+            pk = pk->m_pkNext)
+        {
+            if (pWriter->WantsFreedItem(pk->m_kItem))
+                PrintItem_004719c0(pk->m_pBlock, pk->m_kItem, pkFile);
+        }
+        for (StackNode_00471aa0* pk = m_pkStacks->m_pkLeft; pk != m_pkStacks; Step_00471aa0(pk))
+        {
+            const CallStack_00471aa0* pkStack = pk->m_kValue.m_pkValue;
+            sprintf(szLine, "CallStackID: 0x%08x", pkStack);
+            PrintLine_00471aa0(pkFile, szLine);
+            PrintCallStack_00471720(pkStack, pkFile);
+        }
+        for (TreeNode_00471aa0<char>* pk = g_kTree_00473010.Head()->m_pkLeft; pk != g_kTree_00473010.Head();
+            Step_00471aa0(pk))
+        {
+            char* szName = pk->m_kValue.m_pkValue;
+            FireFree_00471aa0(szName);
+        }
+        g_kTree_00473010.Clear();
+        for (unsigned int ui = 0; ui < (unsigned int)(m_pszLastMarker - m_pszFirstMarker); ++ui)
+        {
+            sprintf(szLine, "Marker: %d %s", ui, m_pszFirstMarker[ui]);
+            PrintLine_00471aa0(pkFile, szLine);
+        }
+        for (PoolName_00471aa0* pkPool = m_pkPools->m_pkNext; pkPool != m_pkPools; pkPool = pkPool->m_pkNext)
+        {
+            sprintf(szLine, "Pool: %d %s", pkPool->m_iPool, pkPool->m_szName);
+            PrintLine_00471aa0(pkFile, szLine);
+            for (TagName_00471aa0* pkTag = pkPool->m_pkTags->m_pkNext; pkTag != pkPool->m_pkTags;
+                pkTag = pkTag->m_pkNext)
+            {
+                sprintf(szLine, "PoolTag: %d %s", pkTag->m_iTag, pkTag->m_szName);
+                PrintLine_00471aa0(pkFile, szLine);
+            }
+        }
+    }
+    else
+    {
+        for (StackNode_00471aa0* pk = m_pkStacks->m_pkLeft; pk != m_pkStacks; StepStack_00471aa0(&pk))
+        {
+            const CallStack_00471aa0* pkStack = pk->m_kValue.m_pkValue;
+            unsigned int uiCount = 0;
+            unsigned int uiTotal = 0;
+            void* pBlock = 0;
+            for (ItemNode_00471aa0* pkNode = m_kItems.m_pkHead->m_pkNext; pkNode != m_kItems.m_pkHead;
+                pkNode = pkNode->m_pkNext)
+            {
+                if (pkNode->m_kItem.m_pkStack == pkStack && pWriter->WantsItem(pkNode->m_kItem))
+                {
+                    pBlock = pkNode->m_pBlock;
+                    ++uiCount;
+                    uiTotal += pkNode->m_kItem.m_iSize;
+                }
+            }
+            if (uiCount != 0 && uiTotal != 0)
+            {
+                unsigned int uiAverage = uiTotal / uiCount;
+                if (uiAverage * uiCount != uiTotal)
+                    ++uiAverage;
+                sprintf(szLine, "Group: %8x, count %d, avgSize %d, total %d", pBlock, uiCount, uiAverage, uiTotal);
+                PrintLine_00471aa0(pkFile, szLine);
+                PrintCallStack_00471720(pkStack, pkFile);
+            }
+        }
+    }
+    if (pkFile)
+        delete pkFile;
+    m_bActive = true;
+}
+#pragma comment(linker, "/include:?Draft_00471aa0@FMemTracker@@QAEXPAVWriter_00795430@@HH@Z")

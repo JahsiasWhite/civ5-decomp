@@ -1,5 +1,5 @@
 // c5d-cflags: -/EHsc +/GS-
-// c5d-review: #pragma comment keeps a function, which only other files call.
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // The memory tracker's part for new memory: keeps a record of every block, with the call stack that asked for it, and the
 // sums for each frame and for each place of the source code.
 // c5d-review: some of std::list's, std::vector's and std::map's functions have copies here, to make them
@@ -377,7 +377,25 @@ public:
 struct Usage_00470c00
 {
     // src: GUESS (confidence: low) [0x004701f0]
-    __declspec(noinline) Usage_00470c00(unsigned int uiSize, unsigned __int64 uiKey, int iPool, int iTag);
+    __declspec(noinline) Usage_00470c00(unsigned int uiSize, unsigned __int64 uiKey, int iPool, int iTag)
+    {
+        m_uiTotalAllocations = 1;
+        m_ui04 = 1;
+        m_uiTotalBytes = uiSize;
+        m_ui0c = uiSize;
+        m_uiActiveBytes = uiSize;
+        m_uiActiveAllocations = 1;
+        m_i18 = 0;
+        m_ui1c = uiSize;
+        m_ui20 = uiSize;
+        m_ui24 = uiSize;
+        m_ui28 = uiSize;
+        m_szFile = (char*)(unsigned int)(uiKey >> 32);
+        m_iLine = (int)uiKey;
+        m_iPool = iPool;
+        m_iTag = iTag;
+        m_bOwnsFile = false;
+    }
     // src: GUESS (confidence: low) [0x00470240]
     __declspec(noinline) void Add(unsigned int uiSize)
     {
@@ -460,6 +478,7 @@ struct pair<const unsigned __int64, Usage_00470c00>
 typedef stdext::hash_map<unsigned __int64, Usage_00470c00,
     stdext::hash_compare<unsigned __int64, std::less<unsigned __int64> >,
     PoolAllocator_00470c00<std::pair<const unsigned __int64, Usage_00470c00>, 1> > UsageMap_00470c00;
+
 
 // Windows' functions used here.
 // src: SDK
@@ -548,10 +567,48 @@ struct Item_00470c00
 {
     // src: GUESS (confidence: low) [0x004700f0]
     __declspec(noinline) Item_00470c00(int iSize, int iMarker, int iAlignment, const char* szSource, int iLine, int iPool,
-        int iTag, int iHeap);
+        int iTag, int iHeap)
+    {
+        m_iSize = iSize;
+        m_i08 = 0;
+        m_iAllocMarker = iMarker;
+        m_iFreeMarker = -1;
+        m_iAlignment = iAlignment;
+        m_iPool = iPool;
+        m_iTag = iTag;
+        m_iHeap = iHeap;
+        m_iFreeFrame = -1;
+        m_szSource = (char*)szSource;
+        m_iLine = iLine;
+        m_i38 = 0;
+        m_i3c = 0;
+        m_bOwnsSource = false;
+        m_pkStack = 0;
+        m_iAllocFrame = g_iFrame_060274fc;
+        m_iId = InterlockedIncrement(&g_lNextId_06027500);
+    }
     // src: GUESS (confidence: low) [0x00470160]
     __declspec(noinline) Item_00470c00(int iSize, int iMarker, int iAlignment, const char* szSource, int iLine, int iPool,
-        int iTag, int iHeap, CallStack_00470c00* pkStack);
+        int iTag, int iHeap, CallStack_00470c00* pkStack)
+    {
+        m_iSize = iSize;
+        m_i08 = 0;
+        m_iAllocMarker = iMarker;
+        m_iFreeMarker = -1;
+        m_iAlignment = iAlignment;
+        m_iPool = iPool;
+        m_iTag = iTag;
+        m_iHeap = iHeap;
+        m_iFreeFrame = -1;
+        m_szSource = (char*)szSource;
+        m_iLine = iLine;
+        m_i38 = 0;
+        m_i3c = 0;
+        m_bOwnsSource = false;
+        m_pkStack = pkStack;
+        m_iAllocFrame = g_iFrame_060274fc;
+        m_iId = InterlockedIncrement(&g_lNextId_06027500);
+    }
     // src: GUESS (confidence: low)
     __forceinline ~Item_00470c00()
     {
@@ -1064,20 +1121,30 @@ public:
 
     CRITICAL_SECTION m_kSection;  // src: GUESS (confidence: low)
 };
-// A FireWorks string, as the tracker's list of markers has it.
+// A FireWorks string's own functions.
 // src: GUESS (confidence: low)
 class String_0040a570
 {
 public:
     String_0040a570(const String_0040a570& kOther);  // src: GUESS (confidence: low) [0x0040a570]
+    void Reserve(int iLength);  // src: GUESS (confidence: low) [0x00460580]
+};
+// A FireWorks string, as the tracker's list of markers has it.
+// src: GUESS (confidence: low)
+class Marker_00470c00
+{
+public:
     // src: GUESS (confidence: low)
-    __forceinline ~String_0040a570() { ((FStringRef_0040a6b0*)this)->Release(); }
-    // src: GUESS (confidence: low) [0x00460580]
-    void Reserve(int iLength);
+    __forceinline Marker_00470c00(const Marker_00470c00& kOther)
+    {
+        ((String_0040a570*)this)->String_0040a570::String_0040a570((const String_0040a570&)kOther);
+    }
+    // src: GUESS (confidence: low)
+    __forceinline ~Marker_00470c00() { ((FStringRef_0040a6b0*)this)->Release(); }
     // src: GUESS (confidence: low)
     __forceinline int GetLength() const { return ((const int*)m_pszText)[-2]; }
     // src: GUESS (confidence: low)
-    __forceinline String_0040a570& operator=(const String_0040a570& kOther)
+    __forceinline Marker_00470c00& operator=(const Marker_00470c00& kOther)
     {
         const char* const pszText = kOther.m_pszText;
         const int iLength = kOther.GetLength();
@@ -1085,7 +1152,7 @@ public:
         {
             if (iLength != 0 && pszText != 0)
             {
-                Reserve(iLength);
+                ((String_0040a570*)this)->Reserve(iLength);
                 memmove(m_pszText, pszText, iLength);
                 m_pszText[GetLength()] = 0;
             }
@@ -1107,17 +1174,17 @@ namespace std
 {
 // src: LIB [0x00465a00]
 template <>
-void fill<String_0040a570*, String_0040a570>(String_0040a570* _First, String_0040a570* _Last, const String_0040a570& _Val);
+void fill<Marker_00470c00*, Marker_00470c00>(Marker_00470c00* _First, Marker_00470c00* _Last, const Marker_00470c00& _Val);
 }  // namespace std
 namespace stdext
 {
 // src: LIB [0x00465940]
 template <>
-String_0040a570* _Unchecked_move_backward<String_0040a570*, String_0040a570*>(
-    String_0040a570* _First, String_0040a570* _Last, String_0040a570* _Dest);
+Marker_00470c00* _Unchecked_move_backward<Marker_00470c00*, Marker_00470c00*>(
+    Marker_00470c00* _First, Marker_00470c00* _Last, Marker_00470c00* _Dest);
 }  // namespace stdext
 // src: GUESS (confidence: low)
-typedef std::vector<String_0040a570, MallocAllocator_00470c00<String_0040a570> > Markers_00470c00;
+typedef std::vector<Marker_00470c00, MallocAllocator_00470c00<Marker_00470c00> > Markers_00470c00;
 // src: GUESS (confidence: medium) [0x004168f0]
 static __declspec(noinline) void FreeBlock_00474880(void* pBlock)
 {
@@ -1125,16 +1192,16 @@ static __declspec(noinline) void FreeBlock_00474880(void* pBlock)
         free(pBlock);
 }
 // src: GUESS (confidence: low) [0x00473f50]
-String_0040a570* __stdcall FillNames_00473f50(String_0040a570* pkFirst, unsigned int uiCount, const String_0040a570& kName)
+Marker_00470c00* __stdcall FillNames_00473f50(Marker_00470c00* pkFirst, unsigned int uiCount, const Marker_00470c00& kName)
 {
     unsigned int i = uiCount;
-    String_0040a570* pkDest = pkFirst;
+    Marker_00470c00* pkDest = pkFirst;
     for (; i > 0; --i, ++pkDest)
-        ::new ((void*)pkDest) String_0040a570(kName);
+        ::new ((void*)pkDest) Marker_00470c00(kName);
     return pkFirst + uiCount;
 }
 // src: GUESS (confidence: low) [0x00473ed0]
-static __declspec(noinline) void DestroyNames_00473ed0(String_0040a570* pkFirst, String_0040a570* pkLast)
+static __declspec(noinline) void DestroyNames_00473ed0(Marker_00470c00* pkFirst, Marker_00470c00* pkLast)
 {
     for (; pkFirst != pkLast; ++pkFirst)
         ((FStringRef_0040a6b0*)pkFirst)->Release();
@@ -1144,30 +1211,30 @@ namespace std
 {
 // src: LIB
 template <class _InIt>
-__forceinline String_0040a570* _Uninit_copy(_InIt _First, _InIt _Last, String_0040a570* _Dest,
-    MallocAllocator_00470c00<String_0040a570>& _Al, _Nonscalar_ptr_iterator_tag, _Range_checked_iterator_tag)
+__forceinline Marker_00470c00* _Uninit_copy(_InIt _First, _InIt _Last, Marker_00470c00* _Dest,
+    MallocAllocator_00470c00<Marker_00470c00>& _Al, _Nonscalar_ptr_iterator_tag, _Range_checked_iterator_tag)
 {
     for (; _First != _Last; ++_Dest, ++_First)
         _Al.construct(_Dest, *_First);
     return _Dest;
 }
 // src: LIB
-__forceinline void _Destroy_range(String_0040a570* _First, String_0040a570* _Last,
-    MallocAllocator_00470c00<String_0040a570>& _Al, _Nonscalar_ptr_iterator_tag)
+__forceinline void _Destroy_range(Marker_00470c00* _First, Marker_00470c00* _Last,
+    MallocAllocator_00470c00<Marker_00470c00>& _Al, _Nonscalar_ptr_iterator_tag)
 {
     for (; _First != _Last; ++_First)
         _Al.destroy(_First);
 }
 // src: LIB
-__forceinline void _Uninit_fill_n(String_0040a570* _First, size_t _Count, const String_0040a570& _Val,
-    MallocAllocator_00470c00<String_0040a570>& _Al, _Nonscalar_ptr_iterator_tag, _Range_checked_iterator_tag)
+__forceinline void _Uninit_fill_n(Marker_00470c00* _First, size_t _Count, const Marker_00470c00& _Val,
+    MallocAllocator_00470c00<Marker_00470c00>& _Al, _Nonscalar_ptr_iterator_tag, _Range_checked_iterator_tag)
 {
     for (; 0 < _Count; --_Count, ++_First)
         _Al.construct(_First, _Val);
 }
 // src: LIB
 template <>
-__forceinline void Markers_00470c00::_Destroy(String_0040a570* _First, String_0040a570* _Last)
+__forceinline void Markers_00470c00::_Destroy(Marker_00470c00* _First, Marker_00470c00* _Last)
 {
     _Destroy_range(_First, _Last, _Alval, _Nonscalar_ptr_iterator_tag());
 }
@@ -1178,11 +1245,9 @@ class OpenMarkers_00474880 : public Markers_00470c00
 {
 public:
     // src: GUESS (confidence: low) [0x00474880]
-    static void __stdcall Insert_00474880(OpenMarkers_00474880* pkThis, iterator kWhere, const String_0040a570& kName);
-    // src: GUESS (confidence: low)
-    static void __stdcall Draft_00474880(OpenMarkers_00474880* pkThis, iterator kWhere, const String_0040a570& kName);
+    static void __stdcall Insert_00474880(OpenMarkers_00474880* pkThis, iterator kWhere, const Marker_00470c00& kName);
     // src: LIB
-    static __forceinline void Push_00474880(OpenMarkers_00474880* pkThis, const String_0040a570& kName)
+    static __forceinline void Push_00474880(OpenMarkers_00474880* pkThis, const Marker_00470c00& kName)
     {
         if (pkThis->size() < pkThis->capacity())
         {
@@ -1194,9 +1259,52 @@ public:
             Insert_00474880(pkThis, pkThis->end(), kName);
     }
 };
+void __stdcall OpenMarkers_00474880::Insert_00474880(OpenMarkers_00474880* pkThis, iterator kWhere, const Marker_00470c00& kName)
+{
+    size_t uiNew = 1;
+    size_t uiCapacity = pkThis->capacity();
+    if (pkThis->max_size() - pkThis->size() < uiNew)
+        pkThis->_Xlen();
+    else if (uiCapacity < pkThis->size() + uiNew)
+    {
+        uiCapacity = pkThis->max_size() - uiCapacity / 2 < uiCapacity ? 0 : uiCapacity + uiCapacity / 2;
+        if (uiCapacity < pkThis->size() + uiNew)
+            uiCapacity = pkThis->size() + uiNew;
+        pointer pkNew = pkThis->_Alval.allocate(uiCapacity);
+        size_t uiOffset = kWhere._Myptr - pkThis->_Myfirst;
+        FillNames_00473f50(pkNew + uiOffset, uiNew, kName);
+        pkThis->_Umove(pkThis->_Myfirst, kWhere._Myptr, pkNew);
+        pkThis->_Umove(kWhere._Myptr, pkThis->_Mylast, pkNew + (uiOffset + uiNew));
+        uiNew += pkThis->size();
+        if (pkThis->_Myfirst != 0)
+        {
+            DestroyNames_00473ed0(pkThis->_Myfirst, pkThis->_Mylast);
+            FreeBlock_00474880(pkThis->_Myfirst);
+        }
+        pkThis->_Myend = pkNew + uiCapacity;
+        pkThis->_Mylast = pkNew + uiNew;
+        pkThis->_Myfirst = pkNew;
+    }
+    else if ((size_t)(pkThis->_Mylast - kWhere._Myptr) < uiNew)
+    {
+        Marker_00470c00 kCopy = kName;
+        pkThis->_Umove(kWhere._Myptr, pkThis->_Mylast, kWhere._Myptr + uiNew);
+        FillNames_00473f50(pkThis->_Mylast, uiNew - (pkThis->_Mylast - kWhere._Myptr), kCopy);
+        pkThis->_Mylast += uiNew;
+        std::fill(kWhere._Myptr, pkThis->_Mylast - uiNew, kCopy);
+    }
+    else
+    {
+        Marker_00470c00 kCopy = kName;
+        pointer pkOldEnd = pkThis->_Mylast;
+        pkThis->_Mylast = pkThis->_Umove(pkOldEnd - uiNew, pkOldEnd, pkThis->_Mylast);
+        stdext::_Unchecked_move_backward(kWhere._Myptr, pkOldEnd - uiNew, pkOldEnd);
+        std::fill(kWhere._Myptr, kWhere._Myptr + uiNew, kCopy);
+    }
+}
 // The library's push_back for one name.
 // src: LIB
-__forceinline void PushName_00470c00(Markers_00470c00* pkList, const String_0040a570& kName)
+__forceinline void PushName_00470c00(Markers_00470c00* pkList, const Marker_00470c00& kName)
 {
     OpenMarkers_00474880::Push_00474880((OpenMarkers_00474880*)pkList, kName);
 }
@@ -1204,7 +1312,17 @@ namespace std
 {
 // src: LIB [0x00472fc0]
 template <>
-__declspec(noinline) void Markers_00470c00::push_back(const String_0040a570& _Val);
+__declspec(noinline) void Markers_00470c00::push_back(const Marker_00470c00& _Val)
+{
+    if (size() < capacity())
+    {
+        pointer _Ptr = _Mylast;
+        _Alval.construct(_Ptr, _Val);
+        _Mylast = ++_Ptr;
+    }
+    else
+        OpenMarkers_00474880::Insert_00474880((OpenMarkers_00474880*)this, end(), _Val);
+}
 }  // namespace std
 // The names of the pools and of the kinds of memory.
 // src: GUESS (confidence: low)
@@ -1282,6 +1400,10 @@ public:
     virtual bool Pause() = 0;                                          // src: GUESS (confidence: low)
     virtual void Resume(bool bActive) = 0;                             // src: GUESS (confidence: low)
 };
+// This file has its own copies of these three names.
+extern const char g_szName_009f86f4[];  // "Granny"     src: GUESS (confidence: low)
+extern const char g_szName_009f874c[];  // "Game"       src: GUESS (confidence: low)
+extern const char g_szName_009f8838[];  // "DebugMenu"  src: GUESS (confidence: low)
 // src: EXE
 class FMemTracker : public TrackerBase_00470320
 {
@@ -1312,8 +1434,13 @@ public:
     // Starts a new marker, and returns its number.
     // src: GUESS (confidence: low) [0x004721f0]
     int Mark(const char* szName);
+    // src: GUESS (confidence: low)
+    int Draft_004721f0(const char* szName);
     // src: GUESS (confidence: low) [0x00470de0]
     static __declspec(noinline) void __stdcall Add_00470de0(FMemTracker* pkThis, void* pBlock, unsigned int uiSize,
+        int iAlignment, const char* szSource, int iLine, int iPool, int iTag, int iHeap);
+    // src: GUESS (confidence: low)
+    static __declspec(noinline) void __stdcall Draft_00470de0(FMemTracker* pkThis, void* pBlock, unsigned int uiSize,
         int iAlignment, const char* szSource, int iLine, int iPool, int iTag, int iHeap);
     // Whether the blocks of a pool are recorded.
     // src: GUESS (confidence: low)
@@ -1368,7 +1495,7 @@ public:
 typedef char CheckHelper_00470c00[offsetof(FMemTracker, m_pkHelper) == 0x1d8 ? 1 : -1];
 typedef char CheckStacks_00470c00[offsetof(FMemTracker, m_kStacks) == 0xa4 ? 1 : -1];
 
-void __stdcall FMemTracker::Add_00470de0(FMemTracker* pkThis, void* pBlock, unsigned int uiSize, int iAlignment,
+void __stdcall FMemTracker::Draft_00470de0(FMemTracker* pkThis, void* pBlock, unsigned int uiSize, int iAlignment,
     const char* szSource, int iLine, int iPool, int iTag, int iHeap)
 {
     EnterCriticalSection(&pkThis->m_kLock.m_kSection);
@@ -1448,6 +1575,7 @@ void __stdcall FMemTracker::Add_00470de0(FMemTracker* pkThis, void* pBlock, unsi
     }
     LeaveCriticalSection(&pkThis->m_kLock.m_kSection);
 }
+#pragma comment(linker, "/include:?Draft_00470de0@FMemTracker@@SGXPAV1@PAXIHPBDHHHH@Z")
 
 __declspec(noinline) void __stdcall FMemTracker::Remove_00471360(FMemTracker* pkThis, void* pBlock)
 {
@@ -1539,14 +1667,14 @@ public:
     // src: GUESS (confidence: low)
     __forceinline MarkerName_00470320() {}
     // src: GUESS (confidence: low)
-    __forceinline const String_0040a570& Make(const char* szText)
+    __forceinline const Marker_00470c00& Make(const char* szText)
     {
         MarkerName_00470320* pkName;
         if (szText)
             pkName = new (this) MarkerName_00470320(szText);
         else
             pkName = new (this) MarkerName_00470320("");
-        return *(const String_0040a570*)pkName;
+        return *(const Marker_00470c00*)pkName;
     }
     // src: GUESS (confidence: low)
     __forceinline ~MarkerName_00470320()
@@ -1558,6 +1686,58 @@ public:
 
     char* m_pszText;  // src: GUESS (confidence: low)
 };
+FMemTracker::FMemTracker()
+    : m_bStarted(false), m_bActive(false), m_bCallStacks(false), m_b07(false), m_iEvents(3), m_iSums(15), m_iWorkingSet(0),
+      m_i14(0), m_ie8(4), m_bec(false), m_if0(60), m_iMarker(0), m_bOnlyFilter(false), m_iFilters(0), m_i1d4(0),
+      m_pkHelper(0)
+{
+    __declspec(align(8)) int iUnused = 0;
+    m_iWorkingSet = GetWorkingSetSize_00471590();
+    m_bStarted = true;
+    m_kMarkers.reserve(32);
+    PushName_00470c00(&m_kMarkers, (const Marker_00470c00&)MarkerName_00470320("Startup"));
+    MemoryNames_00473f90* const pkNames = (MemoryNames_00473f90*)this;
+    pkNames->SetName(0, "Container");
+    pkNames->SetName(1, "SBA");
+    pkNames->SetName(2, "FireWorks");
+    pkNames->SetName(3, "FString");
+    pkNames->SetName(4, "FStringPalette");
+    pkNames->SetName(5, "FStringHashPalette");
+    pkNames->SetName(6, "TinyXML");
+    pkNames->SetName(7, "XML");
+    pkNames->SetName(8, "FFileIO");
+    pkNames->SetName(9, "FireGrafix");
+    pkNames->SetName(10, "Textures");
+    pkNames->SetName(11, g_szName_009f86f4);
+    pkNames->SetName(12, "FireSound");
+    pkNames->SetName(13, "Samples");
+    pkNames->SetName(14, "FireTune");
+    pkNames->SetName(15, "FireWire");
+    pkNames->SetName(16, "FireEngine");
+    pkNames->SetName(17, "JobManager");
+    pkNames->SetName(18, "GFC");
+    pkNames->SetName(19, "XXX");
+    pkNames->SetName(20, "Lua");
+    pkNames->SetName(21, g_szName_009f874c);
+    pkNames->SetName(22, "Gamebryo");
+    pkNames->SetName(23, "Physics");
+    pkNames->SetName(24, "ForkParticles");
+    pkNames->SetName(25, "STL");
+    pkNames->SetName(26, "Tool");
+    pkNames->SetName(27, "GrannyAsset");
+    pkNames->SetName(28, "GrannyAssetInstance");
+    pkNames->SetName(29, "FGXModelTemplate");
+    pkNames->SetName(30, "FGXModelInstance");
+    pkNames->SetName(31, "EventSys");
+    pkNames->SetName(32, "InstructionCache");
+    pkNames->SetName(33, "ResourceManager");
+    pkNames->SetName(34, "TriggerSystem");
+    pkNames->SetName(35, "FileManager");
+    pkNames->SetName(36, "StateMachine");
+    pkNames->SetName(37, "FloatVarList");
+    pkNames->SetName(38, g_szName_009f8838);
+    pkNames->SetDefaultNames();
+}
 FMemTracker::~FMemTracker()
 {
     Clear_00470980(this);
@@ -1585,6 +1765,16 @@ void FMemTracker::AddUnknown(unsigned int uiBlock, int iValue)
 {
     m_kUnknown.insert(BlockMap_00470c00::value_type(uiBlock, iValue));
 }
+int FMemTracker::Draft_004721f0(const char* szName)
+{
+    __declspec(align(8)) int iUnused = 0;
+    const bool bActive = Pause();
+    ++m_iMarker;
+    m_kMarkers.push_back(MarkerName_00470320().Make(szName));
+    Resume(bActive);
+    return m_iMarker;
+}
+#pragma comment(linker, "/include:?Draft_004721f0@FMemTracker@@QAEHPBD@Z")
 // Set while the game's own allocator must not be made.
 // src: GUESS (confidence: low) [0x060273d7]
 extern "C" bool s_bPreventCreation;
@@ -1593,60 +1783,30 @@ extern "C" bool s_bPreventCreation;
 extern FMemTracker* g_pkMemTracker_06027a50;
 // src: EXE [0x004715e0]
 FMemTracker* GetMemTracker();
+// src: GUESS (confidence: low)
+FMemTracker* Draft_004715e0()
+{
+    if ((unsigned int)g_pkMemTracker_06027a50 > 1)
+        return g_pkMemTracker_06027a50;
+    if (g_pkMemTracker_06027a50)
+        return 0;
+    const bool bPrevent = s_bPreventCreation;
+    const int iCounting = g_iCounting_060274b8;
+    s_bPreventCreation = true;
+    g_pkMemTracker_06027a50 = (FMemTracker*)1;
+    g_iCounting_060274b8 = 0;
+    FMemTracker* pkTracker = new FMemTracker;
+    g_iCounting_060274b8 = iCounting;
+    g_pkMemTracker_06027a50 = pkTracker;
+    s_bPreventCreation = bPrevent;
+    return pkTracker;
+}
+#pragma comment(linker, "/include:?Draft_004715e0@@YAPAVFMemTracker@@XZ")
 
 // c5d-review: keeps this function in the link from the start, so that the functions it uses are reached through it and not
 // asked for by name (then their arguments wouldn't be in the original's registers).
 #pragma comment(linker, "/include:?OnMemory_00470c00@FMemTracker@@UAEXPAX0IHPBDHHHH@Z")
 #pragma comment(linker, "/include:?Remove_00471360@FMemTracker@@SGXPAV1@PAX@Z")
 #pragma comment(linker, "/include:?SetName@MemoryNames_00473f90@@QAEXHPBD@Z")
-#pragma comment(linker, "/include:?FillNames_00473f50@@YGPAVString_0040a570@@PAV1@IABV1@@Z")
+#pragma comment(linker, "/include:?FillNames_00473f50@@YGPAVMarker_00470c00@@PAV1@IABV1@@Z")
 #pragma comment(linker, "/include:?Clear_00470980@FMemTracker@@SGXPAV1@@Z")
-
-#pragma comment(linker, "/include:?Add_00470de0@FMemTracker@@SGXPAV1@PAXIHPBDHHHH@Z")
-
-// Not finished: Insert_00474880 (0x00474880). It is only here because it calls functions of this file.
-// src: GUESS (confidence: low)
-void __stdcall OpenMarkers_00474880::Draft_00474880(OpenMarkers_00474880* pkThis, iterator kWhere, const String_0040a570& kName)
-{
-    size_t uiNew = 1;
-    size_t uiCapacity = pkThis->capacity();
-    if (pkThis->max_size() - pkThis->size() < uiNew)
-        pkThis->_Xlen();
-    else if (uiCapacity < pkThis->size() + uiNew)
-    {
-        uiCapacity = pkThis->max_size() - uiCapacity / 2 < uiCapacity ? 0 : uiCapacity + uiCapacity / 2;
-        if (uiCapacity < pkThis->size() + uiNew)
-            uiCapacity = pkThis->size() + uiNew;
-        pointer pkNew = pkThis->_Alval.allocate(uiCapacity);
-        size_t uiOffset = kWhere._Myptr - pkThis->_Myfirst;
-        FillNames_00473f50(pkNew + uiOffset, uiNew, kName);
-        pkThis->_Umove(pkThis->_Myfirst, kWhere._Myptr, pkNew);
-        pkThis->_Umove(kWhere._Myptr, pkThis->_Mylast, pkNew + (uiOffset + uiNew));
-        uiNew += pkThis->size();
-        if (pkThis->_Myfirst != 0)
-        {
-            DestroyNames_00473ed0(pkThis->_Myfirst, pkThis->_Mylast);
-            FreeBlock_00474880(pkThis->_Myfirst);
-        }
-        pkThis->_Myend = pkNew + uiCapacity;
-        pkThis->_Mylast = pkNew + uiNew;
-        pkThis->_Myfirst = pkNew;
-    }
-    else if ((size_t)(pkThis->_Mylast - kWhere._Myptr) < uiNew)
-    {
-        String_0040a570 kCopy = kName;
-        pkThis->_Umove(kWhere._Myptr, pkThis->_Mylast, kWhere._Myptr + uiNew);
-        FillNames_00473f50(pkThis->_Mylast, uiNew - (pkThis->_Mylast - kWhere._Myptr), kCopy);
-        pkThis->_Mylast += uiNew;
-        std::fill(kWhere._Myptr, pkThis->_Mylast - uiNew, kCopy);
-    }
-    else
-    {
-        String_0040a570 kCopy = kName;
-        pointer pkOldEnd = pkThis->_Mylast;
-        pkThis->_Mylast = pkThis->_Umove(pkOldEnd - uiNew, pkOldEnd, pkThis->_Mylast);
-        stdext::_Unchecked_move_backward(kWhere._Myptr, pkOldEnd - uiNew, pkOldEnd);
-        std::fill(kWhere._Myptr, kWhere._Myptr + uiNew, kCopy);
-    }
-}
-#pragma comment(linker, "/include:?Draft_00474880@OpenMarkers_00474880@@SGXPAV1@V?$_Vector_iterator@VString_0040a570@@V?$MallocAllocator_00470c00@VString_0040a570@@@@@std@@ABVString_0040a570@@@Z")

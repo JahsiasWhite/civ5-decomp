@@ -1,5 +1,8 @@
 // c5d-cflags: -/EHsc +/Oy- +/GS-   (this area of the exe keeps frame pointers and has no exception or buffer checks)
-// c5d-review: #pragma comment keeps 3 functions, which only other files call.
+// c5d-review: UseNumbers only makes the compiler count more temporaries, which decides the order of operands.
+// c5d-review: The inline assembly is an atomic addition like in TBB's header. __declspec(noinline) marks what the original
+// c5d-review: calls instead of taking it in line.
+// c5d-review: #pragma comment keeps 2 functions, which only other files call.
 // The LZMA and LZMA2 decoders of the archive reader, with the two loops that unpack one packed
 // stream into a buffer.
 #include <string.h>
@@ -14,6 +17,24 @@
 #include "FSmallObjectFree_0045dc20.h"
 #include "Database/Connection.h"
 #include "Database/Results.h"
+
+// Only names for the compiler to number: it orders the operands of an address by these numbers, and the original's accessors,
+// which are in line there, use up more of them than the ones in this file.
+// src: GUESS (confidence: low)
+__forceinline void UseNumbers_0041b340(int i)
+{
+    const int i0 = i, i1 = i0, i2 = i1, i3 = i2, i4 = i3, i5 = i4, i6 = i5, i7 = i6, i8 = i7, i9 = i8;
+    const int j0 = i9, j1 = j0, j2 = j1, j3 = j2, j4 = j3, j5 = j4, j6 = j5, j7 = j6, j8 = j7, j9 = j8;
+}
+// src: GUESS (confidence: low)
+__forceinline void UseManyNumbers_0041b340(int i)
+{
+    UseNumbers_0041b340(i);
+    UseNumbers_0041b340(i);
+    UseNumbers_0041b340(i);
+    UseNumbers_0041b340(i);
+    UseNumbers_0041b340(i);
+}
 
 // src: LIB (LZMA SDK)
 typedef unsigned char Byte;
@@ -3770,6 +3791,12 @@ static void FindFiles(FoundFiles_00417600* pkFound, const wchar_t* szFolder, con
 // src: GUESS (confidence: low) [0x00417110]
 static bool ClearFolder(const wchar_t* szFolder)
 {
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
     {
         FoundFiles_00417600 kFiles;
         FindFiles(&kFiles, szFolder, g_szAll_00a17228, 2);
@@ -4460,7 +4487,7 @@ static __declspec(noinline) void __stdcall DestroyInfo(ModInfo_00418c60* pkInfo)
 }
 
 // src: GUESS (confidence: medium) [0x00412330]
-static void __stdcall FreeWideTexts(std::wstring* pkTexts, unsigned int uiCount)
+__declspec(noinline) void __stdcall FreeWideTexts(std::wstring* pkTexts, unsigned int uiCount)
 {
     unsigned int i = uiCount;
     if (i > 0)
@@ -5255,6 +5282,12 @@ public:
 // src: GUESS (confidence: medium) [0x00417c00]
 static void __stdcall InstallAll(ModInstaller_00418160* p)
 {
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
+    UseManyNumbers_0041b340(0);
     if (p->m_kJob.m_pfnStart)
         p->m_kJob.m_pfnStart(p->m_kJob.m_pvUser);
     bool bOK = true;
@@ -5379,5 +5412,4 @@ DWORD WINAPI InstallThread_00413360(void* pvInstaller)
     return 0;
 }
 #pragma comment(linker, "/include:?InstallThread_00413360@@YGKPAX@Z")
-#pragma comment(linker, "/include:?Erase@Tree_00419dc0@@QAG?AUIterator_00419dc0@@U2@@Z")
 #pragma comment(linker, "/include:?FreeNodes@FileTree_00419620@@QAEXPAUFileNode_00419620@@@Z")

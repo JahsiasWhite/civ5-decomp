@@ -5,6 +5,15 @@
 #pragma once
 #include "FSmallObjectAllocator.h"
 
+// The linker keeps one copy of an in-line function for all files, and the compiler can't put a copy that was built with
+// exception handling in line in a file built without it. So the files with exception handling have their own names here.
+#ifdef _CPPUNWIND
+#define Lock_0045dc20 LockUnwind_0045dc20
+#define GetBlockSize GetBlockSizeUnwind_0045dc20
+#define TryFreeInline_0045dc20 TryFreeInlineUnwind_0045dc20
+#define TryFreeForced_0045dc20 TryFreeForcedUnwind_0045dc20
+#endif
+
 // src: GUESS (confidence: medium)
 class Lock_0045dc20
 {

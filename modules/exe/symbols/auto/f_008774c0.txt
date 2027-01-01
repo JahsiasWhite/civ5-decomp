@@ -1,0 +1,15 @@
+0x008774c0 ?Write_008774c0@@YA_NPAUInput_008791f0@@PBVRecords_008791f0@@PAUOutput_008791f0@@@Z
+0x008769b0 ?RemoveTable_008769b0@@YAXAAV?$map@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@@std@@H@Z
+0x00788c50 ?insert@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@_N@2@ABU?$pair@$$CBIH@2@@Z
+0x00680680 ?erase@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x0086cba0 ?FindTable@Input_008791f0@@QAEPAUTable_008774c0@@I@Z
+0x00873d40 ?GetTable@Input_008791f0@@QAEPAUTable_008774c0@@H@Z
+0x0086c980 ?Clear@Table_008774c0@@QAEXXZ
+0x009d0338 ?g_szFile_009d0338@@3QBDB
+0x007839b0 ?resize@?$vector@UElem_0086f410@@V?$FSTL_Tagged_Allocator@UElem_0086f410@@$0A@$0M@$03@@@std@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x009d0310 ??_C@_0CH@IBEJCPAK@Reloading?5existing?53d?5soundscrip@

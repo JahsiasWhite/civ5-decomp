@@ -12,3 +12,4 @@
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
 0x00939678 __imp__free
 0x060274bc _s_kEmpty_0040a570
+0x004340c0 ?InsertNear@TextMap_004342f0@@QAE?AUIterator_00433f30@@U2@ABUPair_004342f0@@@Z

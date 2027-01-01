@@ -1,45 +1,44 @@
 // c5d-cflags: -/EHsc +/GS- -/Oy +/Oy-
-// c5d-review: #pragma comment keeps a function, which only other files calls.
-// c5d-review: some helpers are __forceinline or __declspec(noinline), because the original has them in place or as calls.
-// std::map's or std::set's erase of one element (VC9), written out by hand because of its calling convention: takes the node out,
-// rebalances the tree and frees the node.
+// c5d-review: The Keep_ functions aren't in the game: they call the erases the way the map's users do, and the pragmas keep
+// c5d-review: them in the link, so that the functions above it get their argument registers. The unused aligned local in one
+// c5d-review: aligns the stack, as the real caller does. __declspec(noinline) keeps two of the library's functions as calls.
+// std::map's erase of one element, of a range and of a whole branch (VC9 <xtree>), for a map from a Workshop file's number to
+// its texts.
 #include <stdlib.h>
 #include <string>
-
-// Gives a block back to the small-block allocator; false if it isn't one of its blocks. The game's operator delete.
-// src: GUESS (confidence: medium) [0x0045dc20]
-bool TryFreeSmallObject_0045dc20(void* pBlock);
-
-// The library's out_of_range.
+#include "FSmallObjectFree_0045dc20.h"
+namespace std
+{
+// The library's out_of_range, with its constructor and destructor left as calls, like the game has them here.
 // src: GUESS (confidence: low)
-class Error_00416080
+class RangeError_00416080
 {
 public:
     // src: GUESS (confidence: low) [0x00406180]
-    Error_00416080(const std::string& kMessage);
+    RangeError_00416080(const string& kMessage);
     // src: GUESS (confidence: low) [0x004061a0]
-    virtual ~Error_00416080();
-    virtual const char* what() const;   // src: LIB
-    virtual void _Doraise() const;      // src: LIB
+    virtual ~RangeError_00416080();
+    virtual const char* what() const;  // src: LIB
+    virtual void _Doraise() const;     // src: LIB
     // src: LIB
-    __forceinline void _Raise() const
+    void _Raise() const
     {
-        if (std::_Raise_handler)
-            (*std::_Raise_handler)((const std::exception&)*this);
+        if (_Raise_handler)
+            (*_Raise_handler)((const exception&)*this);
         _Doraise();
-        std::_Throw((const std::exception&)*this);
+        _Throw((const exception&)*this);
     }
     int m_ai04[8];  // src: GUESS (confidence: low)
 };
-// src: GUESS (confidence: low)
-struct Value_00416080
-{
-    unsigned __int64 m_ulKey;  // src: GUESS (confidence: low)
-    int m_ai08[2];  // src: GUESS (confidence: low)
-    std::wstring m_kFirst;  // src: GUESS (confidence: low)
-    std::string m_kSecond;  // src: GUESS (confidence: low)
-    std::string m_kThird;  // src: GUESS (confidence: low)
-};
+}  // namespace std
+#include <functional>
+#include <memory>
+#include <stdexcept>
+#define out_of_range RangeError_00416080
+#include <xtree>
+#undef out_of_range
+#include <map>
+
 // src: GUESS (confidence: low)
 struct TreeNode_00416a30
 {
@@ -52,230 +51,114 @@ struct TreeNode_00416ab0
     // src: LIB [0x00416ab0]
     void _Rrotate(TreeNode_00416ab0** ppkTree);
 };
+// What the game keeps for a Workshop file.
 // src: GUESS (confidence: low)
-struct Node_00416080
+struct FileTexts_00416080
 {
-    Node_00416080* m_pkLeft;    // src: LIB
-    Node_00416080* m_pkParent;  // src: LIB
-    Node_00416080* m_pkRight;   // src: LIB
-    Value_00416080 m_kValue;  // src: GUESS (confidence: low)
-    char m_cColor;               // src: LIB
-    char m_cIsNil;               // src: LIB
+    int m_ai00[2];        // src: GUESS (confidence: low)
+    std::wstring m_kFirst;  // src: GUESS (confidence: low)
+    std::string m_kSecond;  // src: GUESS (confidence: low)
+    std::string m_kThird;   // src: GUESS (confidence: low)
 };
+// Gives blocks back to the small-object allocator, with its code in place.
 // src: GUESS (confidence: low)
-struct Iterator_00416080
-{
-    // src: LIB
-    __forceinline Iterator_00416080(Node_00416080* pkNode) : m_pkNode(pkNode) {}
-
-    Node_00416080* m_pkNode;  // src: LIB
-};
-
-// src: GUESS (confidence: low)
-class Tree_00416080
+template <typename T>
+class Allocator_00416080 : public std::allocator<T>
 {
 public:
-    // src: LIB [0x00416080]
-    Iterator_00416080 __stdcall Erase(Iterator_00416080 kWhere);
-
-private:
-    // Goes to the next node in order.
-    // src: LIB [0x00416910]
-    static __declspec(noinline) void Step(Node_00416080** ppkNode)
+    // src: LIB
+    template <typename U> struct rebind { typedef Allocator_00416080<U> other; };
+    // src: LIB
+    Allocator_00416080() {}
+    // src: LIB
+    template <typename U> Allocator_00416080(const Allocator_00416080<U>&) {}
+    // src: GUESS (confidence: low)
+    __forceinline void deallocate(T* pkBlock, size_t)
     {
-        if ((*ppkNode)->m_cIsNil)
-            return;
-        if (!(*ppkNode)->m_pkRight->m_cIsNil)
-            *ppkNode = First((*ppkNode)->m_pkRight);
-        else
-        {
-            Node_00416080* pkParent;
-            while (!(pkParent = (*ppkNode)->m_pkParent)->m_cIsNil && *ppkNode == pkParent->m_pkRight)
-                *ppkNode = pkParent;
-            *ppkNode = pkParent;
-        }
+        if (!TryFreeForced_0045dc20(pkBlock))
+            free(pkBlock);
     }
-    // The leftmost node under a node.
-    // src: LIB
-    static __forceinline Node_00416080* First(Node_00416080* pkNode)
-    {
-        while (!pkNode->m_pkLeft->m_cIsNil)
-            pkNode = pkNode->m_pkLeft;
-        return pkNode;
-    }
-    // The rightmost node under a node.
-    // src: LIB [0x00416a90]
-    static __declspec(noinline) Node_00416080* Last(Node_00416080* pkNode)
-    {
-        while (!pkNode->m_pkRight->m_cIsNil)
-            pkNode = pkNode->m_pkRight;
-        return pkNode;
-    }
-    // src: LIB
-    __forceinline Node_00416080*& Root() { return m_pkHead->m_pkParent; }
-    // src: LIB
-    __forceinline Node_00416080*& Leftmost() { return m_pkHead->m_pkLeft; }
-    // src: LIB
-    __forceinline Node_00416080*& Rightmost() { return m_pkHead->m_pkRight; }
-    // src: LIB
-    static __forceinline void Swap(char& cA, char& cB)
-    {
-        if (&cA != &cB)
-        {
-            char cOld = cA;
-            cA = cB;
-            cB = cOld;
-        }
-    }
-
-    int m_i00;              // src: GUESS (confidence: low)
-    Node_00416080* m_pkHead;  // src: LIB
-    unsigned int m_uiSize;  // src: LIB
 };
-
-Iterator_00416080 __stdcall Tree_00416080::Erase(Iterator_00416080 kWhere)
+// src: GUESS (confidence: low)
+typedef std::_Tmap_traits<unsigned __int64, FileTexts_00416080, std::less<unsigned __int64>,
+                          Allocator_00416080<std::pair<const unsigned __int64, FileTexts_00416080> >, false> FileTraits_00416080;
+// src: LIB
+template <>
+__forceinline void std::_Tree<FileTraits_00416080>::_Lrotate(_Nodeptr pkNode)
 {
-    if (kWhere.m_pkNode->m_cIsNil)
-        Error_00416080("invalid map/set<T> iterator")._Raise();
-    Node_00416080* pkErased = kWhere.m_pkNode;
-    Step(&kWhere.m_pkNode);
-
-    // The node that goes up in place of the one that leaves, and the one above it.
-    Node_00416080* pkFix;
-    Node_00416080* pkFixParent;
-    Node_00416080* pkNode = pkErased;
-    if (pkNode->m_pkLeft->m_cIsNil)
-        pkFix = pkNode->m_pkRight;
-    else if (pkNode->m_pkRight->m_cIsNil)
-        pkFix = pkNode->m_pkLeft;
-    else
-    {
-        pkNode = kWhere.m_pkNode;
-        pkFix = pkNode->m_pkRight;
-    }
-
-    if (pkNode == pkErased)
-    {
-        pkFixParent = pkErased->m_pkParent;
-        if (!pkFix->m_cIsNil)
-            pkFix->m_pkParent = pkFixParent;
-        if (Root() == pkErased)
-            Root() = pkFix;
-        else if (pkFixParent->m_pkLeft == pkErased)
-            pkFixParent->m_pkLeft = pkFix;
-        else
-            pkFixParent->m_pkRight = pkFix;
-        if (Leftmost() == pkErased)
-            Leftmost() = pkFix->m_cIsNil ? pkFixParent : First(pkFix);
-        if (Rightmost() == pkErased)
-            Rightmost() = pkFix->m_cIsNil ? pkFixParent : Last(pkFix);
-    }
-    else
-    {
-        // Two branches: the next node takes the place of the one that leaves.
-        pkErased->m_pkLeft->m_pkParent = pkNode;
-        pkNode->m_pkLeft = pkErased->m_pkLeft;
-        if (pkNode == pkErased->m_pkRight)
-            pkFixParent = pkNode;
-        else
-        {
-            pkFixParent = pkNode->m_pkParent;
-            if (!pkFix->m_cIsNil)
-                pkFix->m_pkParent = pkFixParent;
-            pkFixParent->m_pkLeft = pkFix;
-            pkNode->m_pkRight = pkErased->m_pkRight;
-            pkErased->m_pkRight->m_pkParent = pkNode;
-        }
-        if (Root() == pkErased)
-            Root() = pkNode;
-        else if (pkErased->m_pkParent->m_pkLeft == pkErased)
-            pkErased->m_pkParent->m_pkLeft = pkNode;
-        else
-            pkErased->m_pkParent->m_pkRight = pkNode;
-        pkNode->m_pkParent = pkErased->m_pkParent;
-        Swap(pkNode->m_cColor, pkErased->m_cColor);
-    }
-
-    // A black node is gone, so the colors have to be put right. 0 is red and 1 is black.
-    if (pkErased->m_cColor == 1)
-    {
-        for (; pkFix != Root() && pkFix->m_cColor == 1; pkFixParent = pkFix->m_pkParent)
-        {
-            if (pkFix == pkFixParent->m_pkLeft)
-            {
-                pkNode = pkFixParent->m_pkRight;
-                if (pkNode->m_cColor == 0)
-                {
-                    pkNode->m_cColor = 1;
-                    pkFixParent->m_cColor = 0;
-                    ((TreeNode_00416a30*)pkFixParent)->_Lrotate((TreeNode_00416a30**)this);
-                    pkNode = pkFixParent->m_pkRight;
-                }
-                if (pkNode->m_cIsNil)
-                    pkFix = pkFixParent;
-                else if (pkNode->m_pkLeft->m_cColor == 1 && pkNode->m_pkRight->m_cColor == 1)
-                {
-                    pkNode->m_cColor = 0;
-                    pkFix = pkFixParent;
-                }
-                else
-                {
-                    if (pkNode->m_pkRight->m_cColor == 1)
-                    {
-                        pkNode->m_pkLeft->m_cColor = 1;
-                        pkNode->m_cColor = 0;
-                        ((TreeNode_00416ab0*)pkNode)->_Rrotate((TreeNode_00416ab0**)this);
-                        pkNode = pkFixParent->m_pkRight;
-                    }
-                    pkNode->m_cColor = pkFixParent->m_cColor;
-                    pkFixParent->m_cColor = 1;
-                    pkNode->m_pkRight->m_cColor = 1;
-                    ((TreeNode_00416a30*)pkFixParent)->_Lrotate((TreeNode_00416a30**)this);
-                    break;
-                }
-            }
-            else
-            {
-                pkNode = pkFixParent->m_pkLeft;
-                if (pkNode->m_cColor == 0)
-                {
-                    pkNode->m_cColor = 1;
-                    pkFixParent->m_cColor = 0;
-                    ((TreeNode_00416ab0*)pkFixParent)->_Rrotate((TreeNode_00416ab0**)this);
-                    pkNode = pkFixParent->m_pkLeft;
-                }
-                if (pkNode->m_cIsNil)
-                    pkFix = pkFixParent;
-                else if (pkNode->m_pkRight->m_cColor == 1 && pkNode->m_pkLeft->m_cColor == 1)
-                {
-                    pkNode->m_cColor = 0;
-                    pkFix = pkFixParent;
-                }
-                else
-                {
-                    if (pkNode->m_pkLeft->m_cColor == 1)
-                    {
-                        pkNode->m_pkRight->m_cColor = 1;
-                        pkNode->m_cColor = 0;
-                        ((TreeNode_00416a30*)pkNode)->_Lrotate((TreeNode_00416a30**)this);
-                        pkNode = pkFixParent->m_pkLeft;
-                    }
-                    pkNode->m_cColor = pkFixParent->m_cColor;
-                    pkFixParent->m_cColor = 1;
-                    pkNode->m_pkLeft->m_cColor = 1;
-                    ((TreeNode_00416ab0*)pkFixParent)->_Rrotate((TreeNode_00416ab0**)this);
-                    break;
-                }
-            }
-        }
-        pkFix->m_cColor = 1;
-    }
-
-    pkErased->m_kValue.~Value_00416080();
-    if (!TryFreeSmallObject_0045dc20(pkErased))
-        free(pkErased);
-    if (0 < m_uiSize)
-        --m_uiSize;
-    return kWhere;
+    ((TreeNode_00416a30*)pkNode)->_Lrotate((TreeNode_00416a30**)this);
 }
-#pragma comment(linker, "/include:?Erase@Tree_00416080@@QAG?AUIterator_00416080@@U2@@Z")
+// src: LIB
+template <>
+__forceinline void std::_Tree<FileTraits_00416080>::_Rrotate(_Nodeptr pkNode)
+{
+    ((TreeNode_00416ab0*)pkNode)->_Rrotate((TreeNode_00416ab0**)this);
+}
+// src: GUESS (confidence: low)
+typedef std::_Tree<FileTraits_00416080> FileMap_00416080;
+// src: LIB [0x00416910]
+template <>
+__declspec(noinline) void FileMap_00416080::const_iterator::_Inc()
+{
+    if (_Isnil(_Ptr))
+        ;
+    else if (!_Isnil(_Right(_Ptr)))
+        _Ptr = _Min(_Right(_Ptr));
+    else
+    {
+        _Nodeptr pkNode;
+        while (!_Isnil(pkNode = _Parent(_Ptr)) && _Ptr == _Right(pkNode))
+            _Ptr = pkNode;
+        _Ptr = pkNode;
+    }
+}
+// src: LIB [0x00416a90]
+template <>
+__declspec(noinline) FileMap_00416080::_Nodeptr FileMap_00416080::_Max(_Nodeptr pkNode)
+{
+    while (!_Isnil(_Right(pkNode)))
+        pkNode = _Right(pkNode);
+    return pkNode;
+}
+// src: LIB [0x00415c70]
+template <>
+FileMap_00416080::iterator FileMap_00416080::erase(const_iterator kFirst, const_iterator kLast)
+{
+    if (kFirst == begin() && kLast == end())
+    {
+        clear();
+        return begin();
+    }
+    while (kFirst != kLast)
+    {
+        // kFirst++, with the library's step in place.
+        const_iterator kWhere = kFirst;
+        if (_Isnil(kFirst._Ptr))
+            ;
+        else if (!_Isnil(_Right(kFirst._Ptr)))
+            kFirst._Ptr = _Min(_Right(kFirst._Ptr));
+        else
+        {
+            _Nodeptr pkNode;
+            while (!_Isnil(pkNode = _Parent(kFirst._Ptr)) && kFirst._Ptr == _Right(pkNode))
+                kFirst._Ptr = pkNode;
+            kFirst._Ptr = pkNode;
+        }
+        erase(kWhere);
+    }
+    return iterator(kFirst._Mynode());
+}
+// src: GUESS (confidence: low)
+void Keep_00415c70(FileMap_00416080* pkMap)
+{
+    __declspec(align(8)) int iUnused = 0;
+    pkMap->erase(pkMap->begin(), pkMap->end());
+}
+// Empties the map without the range erase, so that the branch erase aligns its own stack.
+// src: GUESS (confidence: low)
+void Keep_00416960(FileMap_00416080* pkMap)
+{
+    pkMap->clear();
+}
+#pragma comment(linker, "/include:?Keep_00415c70@@YAXPAV?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@@Z")
+#pragma comment(linker, "/include:?Keep_00416960@@YAXPAV?$_Tree@V?$_Tmap_traits@_KUFileTexts_00416080@@U?$less@_K@std@@V?$Allocator_00416080@U?$pair@$$CB_KUFileTexts_00416080@@@std@@@@$0A@@std@@@std@@@Z")

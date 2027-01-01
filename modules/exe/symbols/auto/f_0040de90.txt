@@ -1,7 +1,7 @@
 0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
 0x0045e0a0 ??2@YAPAXI@Z
 0x00409a60 ?Clear@ModList_0040de90@@QAEXXZ
-0x0040d860 ?Insert@ModList_0040de90@@QAEXPAUNode@1@ABUModId_0040de90@@@Z
+0x0040d860 ?Insert@ModList_0040de90@@QAEXUPlace@1@ABUModId_0040de90@@@Z
 0x0040d000 ??0ListCopy_0040de90@@QAE@ABVModList_0040de90@@@Z
 0x00409860 ??1ListCopy_0040de90@@QAE@XZ
 0x0040e460 ??$_Allocate@VModList_0040de90@@@std@@YAPAVModList_0040de90@@IPAV1@@Z
@@ -20,3 +20,6 @@
 0x00939310 __imp__LeaveCriticalSection@4
 0x00939678 __imp__free
 0x0093967c __imp__malloc
+0x0040ead0 ?MoveNew_0040ead0@@YAPAVModList_0040de90@@V?$_Vector_iterator@VModList_0040de90@@V?$allocator@VModList_0040de90@@@std@@@std@@0PAV1@U_Swap_move_tag@3@U_Range_checked_iterator_tag@3@@Z
+0x0040e2c0 ?_Incsize@List_0040e2c0@@QAEXI@Z
+0x00939878 __imp__strncpy

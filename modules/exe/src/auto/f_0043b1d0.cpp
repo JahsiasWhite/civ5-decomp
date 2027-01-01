@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS- -/arch:SSE2
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: #pragma comment keeps the functions below that nothing else here calls. That way the maps' code is only
 // reached by calls and takes its arguments in registers, as in the original.
 // c5d-review: The Keep_ functions are not in the game: they call the functions above them the way their callers do.
@@ -766,7 +767,7 @@ public:
     // src: GUESS (confidence: low) [0x004499d0]
     Packets_00449070 TakePackets();
     // src: GUESS (confidence: low) [0x00449a60]
-    void Send(const void* pData, unsigned int uiSize, SteamId_0043b1d0 kSteamId);
+    void __stdcall Send(const void* pData, unsigned int uiSize, SteamId_0043b1d0 kSteamId);
     // src: GUESS (confidence: low) [0x00449b40]
     void AddPeer(SteamId_0043b1d0 kSteamId);
     // src: GUESS (confidence: low) [0x00449bc0]
@@ -842,6 +843,8 @@ public:
     void Close(int iId);
     // src: GUESS (confidence: low) [0x00440f70]
     void __stdcall Disconnect(int iId, bool bRefused);
+    // src: GUESS (confidence: low)
+    void __stdcall Draft_00440f70(int iId, bool bRefused);
     // src: GUESS (confidence: low) [0x00441ef0]
     SteamId_0043b1d0 GetSteamId(int iId) const;
     // src: GUESS (confidence: low)
@@ -874,6 +877,8 @@ public:
     // Handles everything that has arrived.
     // src: GUESS (confidence: low) [0x004412f0]
     void __stdcall Update();
+    // src: GUESS (confidence: low)
+    void __stdcall Draft_004412f0();
     // src: GUESS (confidence: low) [0x00441d70]
     String_00422650 GetAddressText() const;
     // src: GUESS (confidence: low) [0x00442000]
@@ -1599,7 +1604,7 @@ void Keep_00440e80(Connection_00441f40* pkConnection, int iId, const void* pData
     pkConnection->Send(iId, pData, uiSize, bReliable);
 }
 #pragma comment(linker, "/include:?Keep_00440e80@@YAXPAVConnection_00441f40@@HPBXI_N@Z")
-void Connection_00441f40::Disconnect(int iId, bool bNow)
+void Connection_00441f40::Draft_00440f70(int iId, bool bNow)
 {
     if (m_iKind == CONNECTION_STEAM)
     {
@@ -1634,6 +1639,7 @@ void Connection_00441f40::Disconnect(int iId, bool bNow)
         }
     }
 }
+#pragma comment(linker, "/include:?Draft_00440f70@Connection_00441f40@@QAGXH_N@Z")
 
 // FindPeer, in line.
 // src: GUESS (confidence: low)
@@ -1738,12 +1744,22 @@ static __forceinline void ForgetInline_00449bc0(FSteamTransportThread* pkTranspo
     EraseInline_0044a1a0(pkTransport->m_kPings, kSteamId);
 }
 // src: GUESS (confidence: low)
+struct Header_004412f0
+{
+    unsigned int m_uiKind;  // src: GUESS (confidence: low)
+    unsigned int m_uiMark;  // src: GUESS (confidence: low)
+    // src: GUESS (confidence: low)
+    __forceinline bool Is(unsigned int uiKind) const { return m_uiKind == uiKind && m_uiMark == 'Fire'; }
+};
+// src: GUESS (confidence: low)
 static __forceinline bool IsKnown_004412f0(int iId)
 {
-    return g_pkHost_0042d3d0->m_kLinks.Find(iId) != 0;
+    const bool bKnown = g_pkHost_0042d3d0->m_kLinks.Find(iId) != 0;
+    const bool& rbKnown = bKnown;
+    return rbKnown;
 }
 
-void Connection_00441f40::Update()
+void Connection_00441f40::Draft_004412f0()
 {
     if (m_iKind == CONNECTION_STEAM)
     {
@@ -1768,9 +1784,8 @@ void Connection_00441f40::Update()
                     {
                         if (uiSize >= 8)
                         {
-                            const unsigned int uiFirst = ((const unsigned int*)pucData)[0];
-                            const unsigned int uiSecond = ((const unsigned int*)pucData)[1];
-                            if (uiFirst == 'CONN' && uiSecond == 'Fire')
+                            const Header_004412f0 kHeader = *(const Header_004412f0*)pucData;
+                                                        if (kHeader.Is('CONN'))
                             {
                                 if (pkLog)
                                     pkLog->Write("Connection request received from (%s [%u:%u:%u]), but a connection already exists.  Closing old connection: Size = 0x%X",
@@ -1781,7 +1796,7 @@ void Connection_00441f40::Update()
                                 Disconnect(iId, true);
                                 continue;
                             }
-                            else if (uiFirst == 'RFUS' && uiSecond == 'Fire')
+                            else if (kHeader.Is('RFUS'))
                             {
                                 if (pkLog)
                                     pkLog->Write("Connection refuse received from (%s [%u:%u:%u]), but a connection already exists.  Closing old connection: Size = 0x%X",
@@ -1791,7 +1806,7 @@ void Connection_00441f40::Update()
                                 Disconnect(iId, true);
                                 continue;
                             }
-                            else if (uiFirst == 'RPLY' && uiSecond == 'Fire')
+                            else if (kHeader.Is('RPLY'))
                             {
                                 if (pkLog)
                                     pkLog->Write("Connection reply received from (%s [%u:%u:%u]), but a connection already exists.",
@@ -1809,9 +1824,8 @@ void Connection_00441f40::Update()
                         m_pkTransport->AddPeer(kPacket->m_kSteamId);
                         if (uiSize >= 8)
                         {
-                            const unsigned int uiFirst = ((const unsigned int*)pucData)[0];
-                            const unsigned int uiSecond = ((const unsigned int*)pucData)[1];
-                            if (uiFirst == 'CONN' && uiSecond == 'Fire')
+                            const Header_004412f0 kHeader = *(const Header_004412f0*)pucData;
+                                                        if (kHeader.Is('CONN'))
                             {
                                 if (pkLog)
                                     pkLog->Write("Connection request received from (%s [%u:%u:%u]): Size = 0x%X",
@@ -1824,7 +1838,7 @@ void Connection_00441f40::Update()
                                     pucRest = pucData + 8;
                                 OnData(GetId(kSteamId), pucRest, uiRest, true);
                             }
-                            else if (uiFirst == 'RPLY' && uiSecond == 'Fire')
+                            else if (kHeader.Is('RPLY'))
                             {
                                 const unsigned char* pucRest = 0;
                                 const unsigned int uiRest = uiSize - 8;
@@ -1837,7 +1851,7 @@ void Connection_00441f40::Update()
                                                  kSteamId.m_uiType, uiSize);
                                 OnData(GetId(kSteamId), pucRest, uiRest, false);
                             }
-                            else if (uiFirst == 'RFUS' && uiSecond == 'Fire')
+                            else if (kHeader.Is('RFUS'))
                             {
                                 if (pkLog)
                                     pkLog->Write("Connection refuse received from (%s [%u:%u:%u]): Size = 0x%X",
@@ -1927,7 +1941,7 @@ void Connection_00441f40::Update()
                     g_pkLogFiles_06028930 = GetLogFileMgr_0042f320();
                 }
                 g_pkLogFiles_06028930->GetLog("net_message_debug.log", 0, 0)->Write("*** ENET_EVENT_TYPE_DISCONNECT");
-                Close(iId);
+                Close(kEvent.m_uiData);
                 break;
             }
             if (pkPacket)
@@ -1956,6 +1970,7 @@ void Connection_00441f40::Update()
         }
     }
 }
+#pragma comment(linker, "/include:?Draft_004412f0@Connection_00441f40@@QAGXXZ")
 
 void Connection_00441f40::OnPacket(int iId, const Packet_004309d0* pkPacket)
 {
@@ -2011,6 +2026,17 @@ bool Base_004224e0::IsNone() const
     return bSame;
 }
 
+// A part of a string, which is given back with a call.
+// src: GUESS (confidence: low)
+class Part_00422720
+{
+public:
+    __forceinline Part_00422720(const String_0045e860& kText, int iStart, int iCount) : m_kText(kText.Mid(iStart, iCount)) {}
+    __forceinline Part_00422720(const String_0045e860& kText, int iCount) : m_kText(kText.Right(iCount)) {}
+    __forceinline ~Part_00422720() { ((FStringRef_0040a6b0*)this)->Release(); }
+
+    String_0045e860 m_kText;  // src: GUESS (confidence: low)
+};
 void Base_004224e0::SetText(const String_0045e860& kText)
 {
     m_kText.Clear();
@@ -2019,17 +2045,13 @@ void Base_004224e0::SetText(const String_0045e860& kText)
         SetHost(htonl(0));
         return;
     }
-    String_0045e860 kHost;
+    TempString_0045e860 kHost;
     unsigned int uiPort = 0;
     const int iColon = kText.Find(':');
     if (iColon >= 0)
     {
-        const String_0045e860& kLeft = kText.Left(iColon);
-        *(String_00422d30*)&kHost = (const String_00422d30&)kLeft;
-        ((FStringRef_0040a6b0*)&kLeft)->Release();
-        const String_0045e860& kRight = kText.Right(kText.GetLength() - iColon - 1);
-        uiPort = (unsigned short)atoi(kRight.m_pszData);
-        ((FStringRef_0040a6b0*)&kRight)->Release();
+        *(String_00422d30*)&kHost = (const String_00422d30&)Part_00422720(kText, 0, iColon);
+        uiPort = (unsigned short)atoi(Part_00422720(kText, kText.GetLength() - iColon - 1).m_kText.m_pszData);
     }
     else
         *(String_00422d30*)&kHost = *(const String_00422d30*)&kText;
@@ -2038,20 +2060,19 @@ void Base_004224e0::SetText(const String_0045e860& kText)
     {
         SetHost(uiHost);
         m_pkAddress->m_usPort = htons((unsigned short)uiPort);
-        kHost.Free();
         return;
     }
     const hostent* pkFound = gethostbyname(kHost.m_pszData);
     if (pkFound == 0)
     {
         SetHost(htonl(0));
-        kHost.Free();
         return;
     }
     m_uiCount = 0;
     for (char** ppcAddress = pkFound->h_addr_list; *ppcAddress; ++ppcAddress)
         ++m_uiCount;
-    delete[] m_pkAddress;
+    if (m_pkAddress)
+        FreeBlock_0043b1d0(m_pkAddress);
     m_pkAddress = new SockAddr_0043b1d0[m_uiCount];
     char** ppcAddress = pkFound->h_addr_list;
     for (unsigned int i = 0; i < m_uiCount; ++i)
@@ -2060,7 +2081,6 @@ void Base_004224e0::SetText(const String_0045e860& kText)
         m_pkAddress[i].m_uiHost = *(unsigned int*)ppcAddress[i];
         m_pkAddress[i].m_usPort = htons((unsigned short)uiPort);
     }
-    kHost.Free();
 }
 
 String_00422650 Connection_00441f40::GetAddressText() const
@@ -2454,6 +2474,8 @@ struct Session_00437510
 {
     // src: GUESS (confidence: low) [0x00436040]
     void RemoveFrom_00436040(Clients_00437510& kClients);
+    // src: GUESS (confidence: low)
+    void Draft_00436040(Clients_00437510& kClients);
 };
 
 // src: GUESS (confidence: low)
@@ -2466,6 +2488,8 @@ public:
     // Steam has checked a player's ticket.
     // src: GUESS (confidence: low) [0x00436f30]
     void OnValidateAuthTicket(ValidateAuthTicketResponse_t* pkResponse);
+    // src: GUESS (confidence: low)
+    void Draft_00436f30(ValidateAuthTicketResponse_t* pkResponse);
 
     int m_ai00[3];                // src: GUESS (confidence: low)
     int m_iHost;                  // +0x0c, src: GUESS (confidence: low)
@@ -2514,6 +2538,21 @@ Client_00437510* __stdcall FindClient_00436190(Clients_00437510& kClients, Steam
     return 0;
 }
 
+void Session_00437510::Draft_00436040(Clients_00437510& kClients)
+{
+    Clients_00437510::iterator kClient;
+    for (kClient = kClients.begin(); kClient != kClients.end(); ++kClient)
+    {
+        if ((*kClient)->m_pSession == this)
+        {
+            delete *kClient;
+            if (kClient != kClients.end())
+                kClients.erase(kClient);
+            return;
+        }
+    }
+}
+#pragma comment(linker, "/include:?Draft_00436040@Session_00437510@@QAEXAAV?$list@PAUClient_00437510@@V?$allocator@PAUClient_00437510@@@std@@@std@@@Z")
 // Forgets the player with a Steam id.
 // src: GUESS (confidence: low) [0x004360e0]
 void __stdcall RemoveClient_004360e0(Clients_00437510& kClients, SteamId_0043b1d0 kUser)
@@ -2539,7 +2578,7 @@ bool NetSteamServer_00436ac0::Start()
                                            m_aucIp[3], m_aucIp[2], m_aucIp[1], m_aucIp[0], m_uiSteamPort, m_uiGamePort,
                                            m_uiQueryPort, m_uiMode, m_szVersion);
         m_bRunning = SteamGameServer_Init(m_uiIp, (unsigned short)m_uiSteamPort, (unsigned short)m_uiGamePort,
-                                          (unsigned short)m_uiQueryPort, m_bNoLogin ? 1 : 3, m_szVersion);
+                                          (unsigned short)m_uiQueryPort, (m_bNoLogin == 0) * 2 + 1, m_szVersion);
         if (m_bRunning)
         {
             if (GetLogInline_00429a50())
@@ -2567,9 +2606,37 @@ bool NetSteamServer_00436ac0::Start()
 
 // A player sent a ticket to log in with. The first two parameters are the server and the session.
 // src: GUESS (confidence: low) [0x00436d30]
-void __stdcall Send_00435db0(int iServer, int iSession, void* pTicket, int iSize);
+void __stdcall Send_00435db0(int iServer, int iSession, void* pTicket, int iSize)
+{
+    __declspec(align(8)) int iUnused = 0;  // see Base_004224e0::SetHost
+    NetSteamServer_00436ac0* pkServer = (NetSteamServer_00436ac0*)iServer;
+    Session_00437510* pkSession = (Session_00437510*)iSession;
+    Client_00437510* pkClient = FindClient_00437510(pkServer->m_kClients, pkSession);
+    if (pkClient)
+    {
+        if (GetLogInline_00429a50())
+            GetLogInline_00429a50()->Write("STEAM: Server received authentication request from SteamID = %u:%u:%u",
+                                           pkClient->m_kUser.m_uiAccount, pkClient->m_kUser.m_uiInstance,
+                                               pkClient->m_kUser.m_uiType);
+        const int iResult = SteamGameServer()->BeginAuthSession(pTicket, iSize, pkClient->m_kUser);
+        if (iResult)
+        {
+            if (GetLogInline_00429a50())
+                GetLog_007ecc20()->Write("STEAM: Server authentication session with SteamID = %u:%u:%u failed (%u)",
+                                         pkClient->m_kUser.m_uiAccount, pkClient->m_kUser.m_uiInstance,
+                                             pkClient->m_kUser.m_uiType, iResult);
+            LoginMessage_00436d30 kMessage(iResult);
+            ((SteamServer_004358b0*)pkServer)->GetHostItem()->Send(&kMessage, (int)pkClient->m_pSession, 1);
+            const int iId = (int)pkClient->m_pSession;
+            Connection_00441f40* pkConnection = FindConnection_0043d9d0(iId);
+            if (pkConnection)
+                pkConnection->Disconnect(iId, false);
+            pkSession->RemoveFrom_00436040(pkServer->m_kClients);
+        }
+    }
+}
 
-void NetSteamServer_00436ac0::OnValidateAuthTicket(ValidateAuthTicketResponse_t* pkResponse)
+void NetSteamServer_00436ac0::Draft_00436f30(ValidateAuthTicketResponse_t* pkResponse)
 {
     if (pkResponse->m_eAuthSessionResponse == 0)
     {
@@ -2610,6 +2677,7 @@ void NetSteamServer_00436ac0::OnValidateAuthTicket(ValidateAuthTicketResponse_t*
         }
     }
 }
+#pragma comment(linker, "/include:?Draft_00436f30@NetSteamServer_00436ac0@@QAEXPAUValidateAuthTicketResponse_t@@@Z")
 
 // Not in the game: these call the functions above the way their callers do.
 // src: GUESS (confidence: low)
@@ -2659,4 +2727,3 @@ void Keep_00422720(Base_004224e0* pkAddress, const String_0045e860* pkText)
 #pragma comment(linker, "/include:?Disconnect@Connection_00441f40@@QAGXH_N@Z")
 #pragma comment(linker, "/include:?Send_00435db0@@YGXHHPAXH@Z")
 #pragma comment(linker, "/include:?OnValidateAuthTicket@NetSteamServer_00436ac0@@QAEXPAUValidateAuthTicketResponse_t@@@Z")
-#pragma comment(linker, "/include:?Keep_00436670@@YA_NPAVNetSteamServer_00436ac0@@@Z")

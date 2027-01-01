@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS- -/arch:SSE2
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // Network layer: the statically linked reliable-UDP library, changed by Firaxis (packets with the connection request, a
 // log file, a limit on time-outs). Hosts, peers, packets and the exchange of commands between them.
 // c5d-review: The Keep_ functions are not in the game: they call the functions above the way their callers do, and the pragma
@@ -1924,7 +1925,33 @@ void DisconnectNow_0043e340(Peer_004309d0* pkPeer, unsigned int uiData)
     }
     Reset_0043e250(pkPeer);
 }
-
+// src: GUESS (confidence: low) [0x0043e3c0]
+void Disconnect_004309d0(Peer_004309d0* pkPeer, unsigned int uiData);
+// src: GUESS (confidence: low)
+void Draft_0043e3c0(Peer_004309d0* pkPeer, unsigned int uiData)
+{
+    __declspec(align(8)) int iUnused = 0;
+    AnyCommand_004309d0 kCommand;
+    if (pkPeer->m_eState == PEER_DISCONNECTING || pkPeer->m_eState == PEER_DISCONNECTED || pkPeer->m_eState == PEER_ZOMBIE)
+        return;
+    ResetQueues_0043e180(pkPeer);
+    kCommand.m_kCommand.m_ucKind = 4;
+    kCommand.m_kCommand.m_ucChannel = 0xff;
+    kCommand.m_kDisconnect.m_uiData = htonl(uiData);
+    if (pkPeer->m_eState == PEER_CONNECTED || pkPeer->m_eState == PEER_DISCONNECT_LATER)
+        kCommand.m_kCommand.m_ucKind |= 0x80;
+    else
+        kCommand.m_kCommand.m_ucKind |= 0x40;
+    QueueOutgoing_0043e4f0(pkPeer, &kCommand, 0, 0, 0);
+    if (pkPeer->m_eState == PEER_CONNECTED || pkPeer->m_eState == PEER_DISCONNECT_LATER)
+        pkPeer->m_eState = PEER_DISCONNECTING;
+    else
+    {
+        Flush_00431330(pkPeer->m_pkHost);
+        Reset_0043e250(pkPeer);
+    }
+}
+#pragma comment(linker, "/include:?Draft_0043e3c0@@YAXPAUPeer_004309d0@@I@Z")
 // src: GUESS (confidence: low) [0x0043e450]
 Acknowledgement_004309d0* QueueAcknowledgement_0043e450(Peer_004309d0* pkPeer, const AnyCommand_004309d0* pkCommand,
                                                         unsigned short usSentTime)

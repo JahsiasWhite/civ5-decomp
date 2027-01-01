@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS- -/arch:SSE2
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: __declspec(noinline) and __forceinline say which steps of the table the original calls and which it has
 // in line. #pragma comment keeps the functions that nothing here calls.
 // The messages of a network game as they arrive: makes them from the received bytes, and keeps the ones of which only
@@ -452,6 +453,12 @@ inline MessageFactory_00425510* GetFactory_00422ff0() { return g_pkFactory_00425
 // Forgets all pieces.
 // src: GUESS (confidence: low) [0x00423640]
 void Reset_00423640();
+// src: GUESS (confidence: low)
+void Draft_00423640()
+{
+    g_kPieces_06027580.clear();
+}
+#pragma comment(linker, "/include:?Draft_00423640@@YAXXZ")
 
 // Reads the start of a message: whether it is long enough, and into how many pieces it was cut.
 // src: GUESS (confidence: low) [0x00423500]

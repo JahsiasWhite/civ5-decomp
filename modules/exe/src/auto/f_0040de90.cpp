@@ -1,4 +1,5 @@
 // c5d-cflags: +/Oy- +/GS- -/EHsc
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: #pragma comment keeps 4 functions, which only other files call.
 // c5d-review: the library's push_back, insert and _Allocate have copies here with __declspec(noinline), because the original calls
 // them; the other helpers of the vector are functions of this file, so that the linker can build the count of one into _Insert_n
@@ -31,8 +32,23 @@ __forceinline void* Allocate_0040de90(size_t uiSize)
 // src: GUESS (confidence: medium)
 struct ModId_0040de90
 {
+    // src: GUESS (confidence: low)
+    __forceinline ModId_0040de90(const ModId_0040de90& o)
+    {
+        strncpy(m_szName, o.m_szName, sizeof(m_szName));
+        m_iVersion = o.m_iVersion;
+    }
+
     char m_szName[0x40];  // src: GUESS (confidence: low)
     int m_iVersion;       // src: GUESS (confidence: low)
+};
+// The library's _Incsize for a list of these.
+// src: GUESS (confidence: low)
+class List_0040e2c0
+{
+public:
+    // src: GUESS (confidence: low) [0x0040e2c0]
+    void _Incsize(unsigned int uiCount);
 };
 // The library's std::list for mods, with the parts that the vector uses.
 // src: LIB
@@ -56,7 +72,7 @@ public:
         InsertAll(pkWhere, pkEnd->m_pkNext, pkEnd);
     }
     // src: LIB
-    ~ModList_0040de90()
+    __forceinline void Tidy()
     {
         Clear();
         Node* pkHead = m_pkHead;
@@ -65,7 +81,10 @@ public:
         m_pkHead = 0;
     }
     // src: LIB
-    ModList_0040de90& operator=(const ModList_0040de90& o)
+    __forceinline ~ModList_0040de90() { Tidy(); }
+    // The assignment in line.
+    // src: LIB
+    __forceinline ModList_0040de90& Assign(const ModList_0040de90& o)
     {
         if (this != &o)
         {
@@ -76,6 +95,8 @@ public:
         }
         return *this;
     }
+    // src: LIB
+    ModList_0040de90& operator=(const ModList_0040de90& o) { return Assign(o); }
     // src: LIB
     void swap(ModList_0040de90& o)
     {
@@ -104,13 +125,76 @@ public:
     }
     // src: LIB [0x00409a60]
     void Clear();
+    // src: LIB
+    static __forceinline Node*& Next(Node* pkNode) { return (Node*&)pkNode->m_pkNext; }
+    // src: LIB
+    static __forceinline Node*& Previous(Node* pkNode) { return (Node*&)pkNode->m_pkPrevious; }
+    // src: LIB
+    static __forceinline Node* NewNodes(size_t uiCount)
+    {
+        if (uiCount <= 0)
+            uiCount = 0;
+        else if (((size_t)(-1) / uiCount) < sizeof(Node))
+            _THROW_NCEE(std::bad_alloc, NULL);
+        return (Node*)::operator new(uiCount * sizeof(Node));
+    }
+    // src: LIB
+    static __forceinline Node* MakeNode(Node* pkNext, Node* pkPrevious, const ModId_0040de90& kValue)
+    {
+        Node* pkNode = NewNodes(1);
+        Construct(&Next(pkNode), pkNext);
+        Construct(&Previous(pkNode), pkPrevious);
+        ::new ((void*)&pkNode->m_kValue) ModId_0040de90(kValue);
+        return pkNode;
+    }
+    // A place in the list.
+    // src: LIB
+    struct Place
+    {
+        // src: LIB
+        __forceinline Node* GetNode() const { return m_pkNode; }
+
+        Node* m_pkNode;  // src: LIB
+    };
     // src: LIB [0x0040d860]
-    void Insert(Node* pkWhere, const ModId_0040de90& kValue);
+    void Insert(Place kWhere, const ModId_0040de90& kValue);
+    // src: GUESS (confidence: low)
+    void Draft_0040d860(Place kWhere, const ModId_0040de90& kValue);
+    // src: LIB
+    __forceinline void Insert(Node* pkWhere, const ModId_0040de90& kValue)
+    {
+        Place kWhere = {pkWhere};
+        Insert(kWhere, kValue);
+    }
 
     int m_i00;        // src: LIB
     Node* m_pkHead;   // src: LIB
     size_t m_uiSize;  // src: LIB
 };
+// src: LIB [0x00409a60]
+__declspec(noinline) void ModList_0040de90::Clear()
+{
+    Node* pkNode = m_pkHead->m_pkNext;
+    m_pkHead->m_pkNext = m_pkHead;
+    m_pkHead->m_pkPrevious = m_pkHead;
+    m_uiSize = 0;
+    for (Node* pkNext; pkNode != m_pkHead; pkNode = pkNext)
+    {
+        pkNext = pkNode->m_pkNext;
+        if (!TryFreeForced_0045dc20(pkNode))
+            free(pkNode);
+    }
+}
+// src: LIB [0x0040d860]
+__declspec(noinline) void ModList_0040de90::Draft_0040d860(Place kWhere, const ModId_0040de90& kValue)
+{
+    Node* pkNode = kWhere.GetNode();
+    Node* pkNew = MakeNode(pkNode, Previous(pkNode), kValue);
+    ((List_0040e2c0*)this)->_Incsize(1);
+    Previous(pkNode) = pkNew;
+    Next(Previous(pkNew)) = pkNew;
+}
+#pragma comment(linker, "/include:?Draft_0040d860@ModList_0040de90@@QAEXUPlace@1@ABUModId_0040de90@@@Z")
 // src: LIB
 template <> class std::_Move_operation_category<ModList_0040de90>
 {
@@ -170,11 +254,23 @@ __declspec(noinline) ModList_0040de90* __cdecl MoveNew_0040ed30(ModList_0040de90
     }
     return pkTo;
 }
+// The same with the vector's own iterators.
+// src: LIB [0x0040ead0]
+__declspec(noinline) ModList_0040de90* __cdecl MoveNew_0040ead0(std::vector<ModList_0040de90>::iterator itFirst, std::vector<ModList_0040de90>::iterator itLast, ModList_0040de90* pkTo, std::_Swap_move_tag, std::_Range_checked_iterator_tag)
+{
+    ModList_0040de90 kEmpty;
+    for (; itFirst != itLast; ++pkTo, ++itFirst)
+    {
+        ::new ((void*)pkTo) ModList_0040de90(kEmpty);
+        Swap_0040de90(*pkTo, *itFirst);
+    }
+    return pkTo;
+}
 // src: LIB [0x0040e810]
 __declspec(noinline) void __cdecl DestroyRange_0040e810(ModList_0040de90* pkFirst, ModList_0040de90* pkLast, std::_Nonscalar_ptr_iterator_tag)
 {
     for (; pkFirst != pkLast; ++pkFirst)
-        pkFirst->~ModList_0040de90();
+        pkFirst->Tidy();
 }
 // src: LIB [0x0040e680]
 static __declspec(noinline) ModList_0040de90* __stdcall MoveNewCall_0040e680(ModList_0040de90* pkFirst, ModList_0040de90* pkLast, ModList_0040de90* pkTo)
@@ -191,7 +287,7 @@ static __declspec(noinline) ModList_0040de90* FillEnd_0040d7a0(ModList_0040de90*
 static __declspec(noinline) void Fill_0040e9d0(ModList_0040de90* pkFirst, ModList_0040de90* pkLast, const ModList_0040de90& kValue)
 {
     for (; pkFirst != pkLast; ++pkFirst)
-        *pkFirst = kValue;
+        pkFirst->Assign(kValue);
 }
 // The library's backward move, which swaps the lists.
 // src: LIB [0x0040ea30]
@@ -263,6 +359,28 @@ static void __stdcall InsertN_0040de90(Vector_0040de90* pkThis, std::vector<ModL
         Fill_0040e9d0(itWhere._Myptr, itWhere._Myptr + uiCount, kCopy);
     }
 }
+// src: LIB [0x0040d2e0]
+static __declspec(noinline) void __stdcall Reserve_0040d2e0(Vector_0040de90* pkThis, size_t uiCount)
+{
+    if (pkThis->max_size() < uiCount)
+        Vector_0040de90::_Xlen();
+    else if (pkThis->capacity() < uiCount)
+    {
+        ModList_0040de90* pkNew = pkThis->_Alval.allocate(uiCount);
+        MoveNew_0040ead0(pkThis->begin(), pkThis->end(), pkNew, std::_Move_cat(pkNew), std::_Range_checked_iterator_tag());
+        const size_t uiSize = pkThis->size();
+        if (pkThis->_Myfirst != 0)
+        {
+            DestroyRange_0040e810(pkThis->_Myfirst, pkThis->_Mylast, std::_Ptr_cat(pkThis->_Myfirst, pkThis->_Myfirst));
+            void* pBlock = pkThis->_Myfirst;
+            if (!TryFreeSmallObject_0045dc20(pBlock))
+                free(pBlock);
+        }
+        pkThis->_Myend = pkNew + uiCount;
+        pkThis->_Mylast = pkNew + uiSize;
+        pkThis->_Myfirst = pkNew;
+    }
+}
 // src: LIB [0x0040d6e0]
 template <> __declspec(noinline) std::vector<ModList_0040de90>::iterator std::vector<ModList_0040de90>::insert(const_iterator _Where, const ModList_0040de90& _Val)
 {
@@ -291,15 +409,18 @@ int UseMods_0040abc0(std::vector<ModList_0040de90>* pkMods);
 
 // Only a stand-in so far.
 // src: GUESS (confidence: low) [0x0040abc0]
-int FindModLists_0040abc0()
+int FindModLists_0040abc0();
+// src: GUESS (confidence: low)
+int Draft_0040abc0()
 {
     std::vector<ModList_0040de90> kMods;
+    Reserve_0040d2e0((Vector_0040de90*)&kMods, UseMods_0040abc0(0));
     ModList_0040de90 kMod;
     while (NextMods_0040abc0(&kMod))
         kMods.push_back(kMod);
     return UseMods_0040abc0(&kMods);
 }
-#pragma comment(linker, "/include:?FindModLists_0040abc0@@YAHXZ")
-#pragma comment(linker, "/include:?DestroyRange_0040e810@@YAXPAVModList_0040de90@@0U_Nonscalar_ptr_iterator_tag@std@@@Z")
-#pragma comment(linker, "/include:?MoveNew_0040ed30@@YAPAVModList_0040de90@@PAV1@00U_Swap_move_tag@std@@U_Range_checked_iterator_tag@3@@Z")
+#pragma comment(linker, "/include:?Draft_0040abc0@@YAHXZ")
 #pragma comment(linker, "/include:?FillNew_0040e8b0@@YAXPAVModList_0040de90@@IABV1@U_Nonscalar_ptr_iterator_tag@std@@U_Range_checked_iterator_tag@3@@Z")
+#pragma comment(linker, "/include:?Clear@ModList_0040de90@@QAEXXZ")
+#pragma comment(linker, "/include:?Insert@ModList_0040de90@@QAEXUPlace@1@ABUModId_0040de90@@@Z")

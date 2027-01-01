@@ -1,0 +1,6 @@
+0x006203c0 ?OnEvent_006203c0@HandlerSet_00620b60@@QAEXH@Z
+0x0061dc80 ?Add@CommandBuffer_0061dc80@@QAEXABUBlock_0061dc80@@ABUVector4_0061dc80@@H@Z
+0x0061d5b0 ?FindNear@HandlerSet_00620b60@@QAE?AUHandle_0061ab10@@ABUVec2_005105a0@@@Z
+0x00619bb0 ?FindHandle@HandlerSet_00620b60@@QAEPAUHandle_0061ab10@@PAUHandlePlace_0061e950@@HH@Z
+0x0061ff20 ?StartPath@HandlerSet_00620b60@@AAEXPAUBody_006203c0@@HMMMMMMMPBUVec3_006203c0@@H_NH@Z
+0x02bf4b78 ?g_kObject_02bf4b78@@3VScreen_0061d580@@A

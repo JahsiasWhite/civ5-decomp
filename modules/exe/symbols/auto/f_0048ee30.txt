@@ -1,0 +1,4 @@
+0x0048ee30 ?Reserve@RankedList_0048ee30@@QAEXI@Z
+0x0048f090 ?Reserve@?$Array_00464370@PAUUnk_0046f570@@@@QAEXI@Z
+0x00464730 ?_Insert_n@?$vector@PAUUnk_0046f570@@V?$Allocator_00464370@PAUUnk_0046f570@@@@@std@@IAEXV?$_Vector_const_iterator@PAUUnk_0046f570@@V?$Allocator_00464370@PAUUnk_0046f570@@@@@2@IABQAUUnk_0046f570@@@Z
+0x00939800 __imp__memmove_s

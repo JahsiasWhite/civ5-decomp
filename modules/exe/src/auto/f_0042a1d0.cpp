@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS-
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: #pragma comment keeps 5 functions, which only other files call.
 // c5d-review: ~Server_0042ca80 has a local that is never read. The original has an 8-byte aligned frame here with
 // nothing in it that needs one, so its code has some aligned local that the compiler dropped; this stands for it.
@@ -430,7 +431,9 @@ struct Request_0042a1d0
 class Base_0042a1d0
 {
 public:
-    void Destroy();                                       // src: GUESS (confidence: low) [0x0042a1d0]
+    void Destroy();
+    // src: GUESS (confidence: low)
+    void Draft_0042a1d0();                                       // src: GUESS (confidence: low) [0x0042a1d0]
     void Cancel();                                        // src: GUESS (confidence: low) [0x0042a540]
     void StopList();                                      // src: GUESS (confidence: low) [0x0042a6b0]
     static void __stdcall ReleaseAll(Base_0042a1d0* pkThis);  // src: GUESS (confidence: low) [0x0042a740]
@@ -489,6 +492,26 @@ private:
     CallResult_0042a1d0 m_kResult188;      // src: GUESS (confidence: low)
     Callback_0042a1d0 m_kCallback1a8;      // src: GUESS (confidence: low)
 };
+
+void Base_0042a1d0::Draft_0042a1d0()
+{
+    m_ppfnVtable = g_apfnVtable_00a184c0;
+    Cancel();
+    m_kCallback1a8.Destroy(g_apfnVtable_00a1860c);
+    m_kResult188.Destroy(g_apfnVtable_00a18600);
+    m_kResult168.Destroy(g_apfnVtable_00a185f4);
+    m_kResult148.Destroy(g_apfnVtable_00a185e8);
+    m_kQueried.~List_004391c0();
+    m_kOtherServers.Destroy();
+    m_kServers.Destroy();
+    m_kSettings.~List_0042da40();
+    m_kText038.~String_0042a1d0();
+    m_kList024.~List_0042d730();
+    m_kList018.~List_0042d730();
+    m_ppfnVtable = g_apfnVtable_00a18ae0;
+    delete m_pkOwned;
+}
+#pragma comment(linker, "/include:?Draft_0042a1d0@Base_0042a1d0@@QAEXXZ")
 
 void Base_0042a1d0::Cancel()
 {

@@ -1,0 +1,9 @@
+0x00441d10 ?IsReady@Connection_00441f40@@QBE_NXZ
+0x00441ef0 ?GetSteamId@Connection_00441f40@@QBE?AUSteamId_0043b1d0@@H@Z
+0x00442410 ?StopServer@Connection_00441f40@@QAEXXZ
+0x00446f20 ?IsReady@FNetSession_004455a0@@QBE_NXZ
+0x004478d0 ?GetSteamId@FNetSession_004455a0@@QBE?AUSteamId_0043b1d0@@H@Z
+0x00448910 ?StopServer@FNetSession_004455a0@@QAEXXZ
+0x00422d30 ??4String_00422d30@@QAEAAV0@ABV0@@Z
+0x00939e14 __imp__SteamGameServer
+0x00939e38 __imp__SteamUser

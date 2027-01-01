@@ -144,7 +144,7 @@ public:
     const char* GetText(const char* szKey) const;
     // Adds an entry, near a place where it probably belongs.
     // src: LIB [0x004340c0]
-    Iterator_00433f30 InsertNear(Node_004342f0* pkWhere, const Pair_004342f0& kValue);
+    Iterator_00433f30 InsertNear(Iterator_00433f30 kPlace, const Pair_004342f0& kValue);
     // The entry's text; adds an empty one if there is none yet.
     // src: LIB [0x00433e90]
     String_0040a570& operator[](const String_0040a570& kKey);
@@ -197,49 +197,51 @@ const char* TextMap_004342f0::GetText(const char* szKey) const
 String_0040a570& TextMap_004342f0::operator[](const String_0040a570& kKey)
 {
     Node_004342f0* pkWhere = LowerBound((const char* const&)kKey);
-    if (pkWhere == m_pkHead || strcmp((const char* const&)kKey, pkWhere->Key()) < 0)
+    if (pkWhere != m_pkHead && strcmp((const char* const&)kKey, pkWhere->Key()) >= 0)
+        return pkWhere->m_kValue.second;
+    Node_004342f0* pkNew;
+    String_0040a570 kEmpty;
     {
-        String_0040a570 kEmpty;
-        {
-            Names_00434040 kEntry(kKey, kEmpty);
-            pkWhere = InsertNear(pkWhere, (const Pair_004342f0&)kEntry).m_pkNode;
-        }
-        String_0040a570 kUnused;
-        kUnused.m_pszData = (char*)&s_kEmpty_0040a570 + 12;
-        kUnused.Release();
+        Names_00434040 kEntry(kKey, kEmpty);
+        pkNew = InsertNear(Iterator_00433f30(pkWhere), (const Pair_004342f0&)kEntry).m_pkNode;
     }
-    return pkWhere->m_kValue.second;
+    String_0040a570 kUnused;
+    kUnused.m_pszData = (char*)&s_kEmpty_0040a570 + 12;
+    kUnused.Release();
+    return pkNew->m_kValue.second;
 }
 
-Iterator_00433f30 TextMap_004342f0::InsertNear(Node_004342f0* pkWhere, const Pair_004342f0& kValue)
+Iterator_00433f30 TextMap_004342f0::InsertNear(Iterator_00433f30 kPlace, const Pair_004342f0& kValue)
 {
     Node_004342f0* pkNext;
     if (m_uiSize == 0)
         return InsertAt(true, m_pkHead, kValue);
-    if (pkWhere == m_pkHead->m_pkLeft)
+    if (kPlace.m_pkNode == m_pkHead->m_pkLeft)
     {
-        if (m_kLess((const char* const&)kValue.first, pkWhere->Key()))
-            return InsertAt(true, pkWhere, kValue);
+        if (m_kLess((const char* const&)kValue.first, kPlace.m_pkNode->Key()))
+            return InsertAt(true, kPlace.m_pkNode, kValue);
     }
-    else if (pkWhere == m_pkHead)
+    else if (kPlace.m_pkNode == m_pkHead)
     {
         if (m_kLess(m_pkHead->m_pkRight->Key(), (const char* const&)kValue.first))
             return InsertAt(false, m_pkHead->m_pkRight, kValue);
     }
-    else if (m_kLess((const char* const&)kValue.first, pkWhere->Key()) &&
-             (StepBack(&(pkNext = pkWhere)), m_kLess(pkNext->Key(), (const char* const&)kValue.first)))
+    else if (m_kLess((const char* const&)kValue.first, kPlace.m_pkNode->Key()) &&
+             (StepBack(&(pkNext = kPlace.m_pkNode)), m_kLess(pkNext->Key(), (const char* const&)kValue.first)))
     {
         if (pkNext->m_pkRight->m_cIsNil)
             return InsertAt(false, pkNext, kValue);
-        return InsertAt(true, pkWhere, kValue);
+        return InsertAt(true, kPlace.m_pkNode, kValue);
     }
-    else if (m_kLess(pkWhere->Key(), (const char* const&)kValue.first) &&
-             (((Step_004345b0&)(pkNext = pkWhere)).Next(),
+    else if (m_kLess(kPlace.m_pkNode->Key(), (const char* const&)kValue.first) &&
+             (((Step_004345b0&)(pkNext = kPlace.m_pkNode)).Next(),
               pkNext == m_pkHead || m_kLess((const char* const&)kValue.first, pkNext->Key())))
     {
-        if (pkWhere->m_pkRight->m_cIsNil)
-            return InsertAt(false, pkWhere, kValue);
+        if (kPlace.m_pkNode->m_pkRight->m_cIsNil)
+            return InsertAt(false, kPlace.m_pkNode, kValue);
         return InsertAt(true, pkNext, kValue);
     }
     return Insert(kValue).first;
 }
+
+#pragma comment(linker, "/include:??RStringLess_004218a0@@QBE_NABQBD0@Z")

@@ -1,4 +1,6 @@
 // c5d-cflags: +/Oy- +/GS- -/EHsc
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
+// c5d-review: the atomic addition is inline assembly with volatile, as in TBB's 32-bit Windows header.
 // c5d-review: the library's push_back, insert, _Insert_n, _Allocate, _Copy_backward_opt and _Destroy_range have copies here for the two
 // element types: __declspec(noinline), because the original calls them, and _Insert_n as a static function, so that the linker can
 // build the count of one into it. SharedPath_0040ef80 is the library's shared_ptr with a static function for its odd registers.
@@ -848,10 +850,14 @@ class ModFolders_0040f2b0
 public:
     // src: GUESS (confidence: low)
     int FindMods();
+    // src: GUESS (confidence: low)
+    int Draft_0040f2b0();
 
     // Adds a folder that is not in the list yet.
     // src: GUESS (confidence: low) [0x0040f110]
     bool Add(const wchar_t* szPath, bool bFirst);
+    // src: GUESS (confidence: low)
+    bool Draft_0040f110(const wchar_t* szPath, bool bFirst);
     // src: GUESS (confidence: low) [0x0040f200]
     bool Remove(const wchar_t* szPath);
 
@@ -875,13 +881,13 @@ static void __stdcall DropChanged_00410240(ModFolders_0040f2b0* pkThis, FoundFil
 // src: GUESS (confidence: low)
 static bool __stdcall AddMod_004105e0(ModFolders_0040f2b0* pkThis, char* szText, const wchar_t* szPath, unsigned int uiLength);
 // src: GUESS (confidence: low)
-static bool IsUnchanged_004101c0(Database::Results& kQuery, const wchar_t* szPath, unsigned int uiLength);
+__declspec(noinline) bool IsUnchanged_004101c0(Database::Results& kQuery, const wchar_t* szPath, unsigned int uiLength);
 // src: GUESS (confidence: low)
 static bool __stdcall ReadFile_00411b60(const wchar_t* szPath, char** ppBuffer, unsigned int* puiSize);
 
 // Not matched yet; it is here because the functions below take their arguments the way this caller passes them.
 // src: GUESS (confidence: low) [0x0040f2b0]
-int ModFolders_0040f2b0::FindMods()
+int ModFolders_0040f2b0::Draft_0040f2b0()
 {
     FoundFiles_0040f2b0 kInfos;
     FoundFiles_0040f2b0 kPackages;
@@ -946,10 +952,11 @@ int ModFolders_0040f2b0::FindMods()
     }
     return 0;
 }
+#pragma comment(linker, "/include:?Draft_0040f2b0@ModFolders_0040f2b0@@QAEHXZ")
 
 // Whether the database knows the file with the date that it has now.
 // src: GUESS (confidence: low) [0x004101c0]
-static bool IsUnchanged_004101c0(Database::Results& kQuery, const wchar_t* szPath, unsigned int uiLength)
+__declspec(noinline) bool IsUnchanged_004101c0(Database::Results& kQuery, const wchar_t* szPath, unsigned int uiLength)
 {
     bool bSame = false;
     WIN32_FILE_ATTRIBUTE_DATA kData;
@@ -1881,7 +1888,7 @@ Folder_0040f2b0::Folder_0040f2b0(const wchar_t* szPath, bool bFirst) : m_bFirst(
     m_spPath = SharedPath_0040ef80(szCopy, free);
 }
 
-bool ModFolders_0040f2b0::Add(const wchar_t* szPath, bool bFirst)
+bool ModFolders_0040f2b0::Draft_0040f110(const wchar_t* szPath, bool bFirst)
 {
     for (Folders_0040f110::iterator it = m_kFolders.begin(); it != m_kFolders.end(); ++it)
     {
@@ -1892,6 +1899,7 @@ bool ModFolders_0040f2b0::Add(const wchar_t* szPath, bool bFirst)
     m_kFolders.push_back(Folder_0040f2b0(szPath, bFirst));
     return true;
 }
+#pragma comment(linker, "/include:?Draft_0040f110@ModFolders_0040f2b0@@QAE_NPB_W_N@Z")
 
 bool ModFolders_0040f2b0::Remove(const wchar_t* szPath)
 {
@@ -1907,5 +1915,4 @@ bool ModFolders_0040f2b0::Remove(const wchar_t* szPath)
     return false;
 }
 #pragma comment(linker, "/include:?Add@ModFolders_0040f2b0@@QAE_NPB_W_N@Z")
-#pragma comment(linker, "/include:?FindMods@ModFolders_0040f2b0@@QAEHXZ")
 #pragma comment(linker, "/include:?ReadAttribute@XmlFlag_004105e0@@QBE_NPA_NPBDI@Z")

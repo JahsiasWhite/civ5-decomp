@@ -1,0 +1,17 @@
+0x0083dac0 ?IsTextureExtension_0083dac0@@YA_NABVString_0083dac0@@@Z
+0x0083e790 ?Less_0083e790@@YA_NABUEntry_0083fc50@@0@Z
+0x0083db10 ?IsModelExtension_0083dac0@@YA_NABVString_0083dac0@@@Z
+0x0093982c __imp___stricmp
+0x009c8e20 ?g_szDds_009c8e20@@3QBDB
+0x009c8e28 ??_C@_04LJDDIHIK@?4bmp?$AA@
+0x009c8e30 ??_C@_04JCAPCJAP@?4tga?$AA@
+0x009c8e48 ?g_szFile_009c8e48@@3QBDB
+0x009c8e50 ?g_szFile_009c8e50@@3QBDB
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x0045ecf0 ?GetExtension@FStringRef_0045ecf0@@QBEXPAV1@D@Z
+0x0045da80 ??0FixedBuffer_0045da80@@QAE@AAVText_0045da80@@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004e2b70 ?GetAttribute@XmlNode_004e53a0@@QBE_NAAVString_004e53a0@@PBDI@Z
+0x009c8e38 ?g_szGr2_009c8e38@@3QBDB
+0x009c8e40 ?g_szDge_0083db10@@3QBDB

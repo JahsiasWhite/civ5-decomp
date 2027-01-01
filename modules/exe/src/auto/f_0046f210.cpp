@@ -1,4 +1,5 @@
 // c5d-cflags: -/EHsc +/GS-
+// c5d-review: the functions named Draft_ are not finished and have no row; they stay because they call functions of this file.
 // c5d-review: the 8-byte aligned number gives the original's aligned frame. __declspec(noinline) and __forceinline say
 // which helpers the original calls and which it has in line. #pragma comment keeps functions called from other files.
 // Lists the names of all files of a package that match a pattern (or every name without one) and returns how many there
@@ -310,9 +311,13 @@ struct Owner_00463410
 {
     // src: GUESS (confidence: low) [0x0046f3c0]
     int FindFiles(void* pkFiles, const char* szPattern);
+    // src: GUESS (confidence: low)
+    int Draft_0046f3c0(void* pkFiles, const char* szPattern);
     // The same with the files' entries instead of their names.
     // src: GUESS (confidence: low) [0x0046f210]
     int FindFiles2(void* pkFiles, const char* szPattern);
+    // src: GUESS (confidence: low)
+    int Draft_0046f210(void* pkFiles, const char* szPattern);
 
     // src: GUESS (confidence: low)
     int m_i00;
@@ -324,6 +329,44 @@ struct Owner_00463410
     Node_0046f3c0** m_apkBuckets;
 };
 
+// src: GUESS (confidence: low)
+int Owner_00463410::Draft_0046f3c0(void* pkFiles, const char* szPattern)
+{
+    __declspec(align(8)) int iUnused = 0;
+    int iCount = 0;
+    Iterator_0046f3c0<Owner_00463410> it(this);
+    String_004650c0 strName;
+    Buffer_0046f3c0 kBuffer(strName);
+    while (!it.IsDone())
+    {
+        (Text_00422de0&)strName = g_kNames_00b48c64.Find(it.GetNext()->m_uiName);
+        if (!(0 == szPattern || ((String_006277e0&)strName).Equals(szPattern, false)))
+            continue;
+        ((List_0046f3c0*)pkFiles)->m_kNames.AddName(strName);
+        iCount++;
+    }
+    return iCount;
+}
+#pragma comment(linker, "/include:?Draft_0046f3c0@Owner_00463410@@QAEHPAXPBD@Z")
+int Owner_00463410::Draft_0046f210(void* pkFiles, const char* szPattern)
+{
+    __declspec(align(8)) int iUnused = 0;
+    int iCount = 0;
+    Iterator_0046f3c0<Owner_00463410> it(this);
+    String_004650c0 strName;
+    Buffer_0046f3c0 kBuffer(strName);
+    while (!it.IsDone())
+    {
+        Entry_0046f3c0* pkEntry = it.GetNext();
+        (Text_00422de0&)strName = g_kNames_00b48c64.Find(pkEntry->m_uiName);
+        if (!(0 == szPattern || ((String_006277e0&)strName).Equals(szPattern, false)))
+            continue;
+        ((EntryVector_0046f210*)pkFiles)->push_back(pkEntry);
+        iCount++;
+    }
+    return iCount;
+}
+#pragma comment(linker, "/include:?Draft_0046f210@Owner_00463410@@QAEHPAXPBD@Z")
 #pragma comment(linker, "/include:?allocate@?$AlignedAllocator_0046f210@PAUEntry_0046f3c0@@@@QAEPAPAUEntry_0046f3c0@@I@Z")
 #pragma comment(linker, "/include:?deallocate@?$AlignedAllocator_0046f210@PAUEntry_0046f3c0@@@@QAEXPAPAUEntry_0046f3c0@@I@Z")
 #pragma comment(linker, "/include:?FindFiles@Owner_00463410@@QAEHPAXPBD@Z")
