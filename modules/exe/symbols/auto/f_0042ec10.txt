@@ -1,0 +1,4 @@
+0x0042ec10 ?Send@Writer_0042ec10@@QAEIPBDI@Z
+0x00939a94 __imp__select@20
+0x00939a50 __imp__send@16
+0x0080e70c ___WSAFDIsSet@8
