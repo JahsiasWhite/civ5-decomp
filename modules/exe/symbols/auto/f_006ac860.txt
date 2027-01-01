@@ -1,0 +1,2 @@
+0x006ac860 ?SetPercents@MeterControl@@QAEXMM@Z
+0x006ac440 ?UpdateRotations@Sweep_006ac440@@QAEXXZ
