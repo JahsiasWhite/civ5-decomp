@@ -1,0 +1,14 @@
+0x00584460 ?DrawTargetEffects@Renderer_005845b0@@QAEXHPAUScene_005845b0@@HH_N11@Z
+0x00c2e140 ?g_kTextures_00c2e140@@3VTextures_0058f3f0@@A
+0x0058b4b0 ?GetStandIn@Textures_0058f3f0@@QAEPAXXZ
+0x00583660 ?DrawScene@Renderer_005845b0@@QAEXHHPAUScene_005845b0@@HH@Z
+0x00580a70 ?DrawPostDepth@Renderer_005845b0@@QAEXPAUScene_005845b0@@HH@Z
+0x00833d30 ?Add@UnkEntryList_00833cd0@@QAEHHHH@Z
+0x00580b50 ?DrawDistortion@Renderer_005845b0@@QAEXPAUScene_005845b0@@HHH@Z
+0x00580ae0 ?DrawBlurWidth@Renderer_005845b0@@QAEXPAUScene_005845b0@@HH@Z
+0x0057bc20 ?DrawUsingState@Renderer_005845b0@@QAEXHHH@Z
+0x0057bd10 ?MakeGlow@Renderer_005845b0@@QAEHPAUScene_005845b0@@H@Z
+0x0057c1f0 ?DrawGlow@Renderer_005845b0@@QAEXHHHH@Z
+0x0057c310 ?DrawGamma@Renderer_005845b0@@QAEXHHH@Z
+0x0057ba00 ?DrawBlur@Renderer_005845b0@@QAEXHHH@Z
+0x0057bb10 ?DrawBlurGamma@Renderer_005845b0@@QAEXHHHH@Z
