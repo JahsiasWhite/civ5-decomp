@@ -61,6 +61,7 @@ typedef bool (*StyleHandler_100c5b20)(const ParameterArgument& kArgument, const 
                                       const std::string& strOptions, std::string& strResult);
 // src: GUESS (confidence: medium)
 typedef stdext::hash_map<std::string, StyleHandler_100c5b20, StringCompare_100054b0> StyleHandlers_100c5b20;
+// VC9 emits the _Hash destructor for this map at 0x10003e40.
 // src: GUESS (confidence: medium) [0x100c5b20]
 StyleHandlers_100c5b20 g_StyleHandlers_100c5b20((StringCompare_100054b0()));
 
