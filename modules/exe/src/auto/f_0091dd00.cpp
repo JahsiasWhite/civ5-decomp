@@ -5,22 +5,8 @@
 // Packs an animation curve of rotations: 16-bit knots, and per knot the three smaller parts of the unit quaternion in 15 bits
 // each. The three spare bits say which part was left out and what its sign was.
 
-// src: GUESS (confidence: medium)
-struct Curve_0091dd00
-{
-    unsigned char m_ucFormat;
-    unsigned char m_ucDegree;
-    unsigned short m_usScaleOffsetEntries;  // four bits for each part
-    float m_fOneOverKnotScale;
-    int m_iKnotControlCount;
-    unsigned short* m_pKnotsControls;  // the knots, then the controls
-};
-// src: GUESS (confidence: medium)
-struct Variant_0091dd00
-{
-    void* m_pType;
-    Curve_0091dd00* m_pkCurve;
-};
+#include "RotationCurve_0091d810.h"
+
 // src: GUESS (confidence: medium)
 struct ScaleOffset_0091dd00
 {
