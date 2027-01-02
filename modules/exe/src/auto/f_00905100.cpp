@@ -1,5 +1,5 @@
 // c5d-cflags: +/GL +/GS-
-// c5d-review: most callees are static functions of this file, some of them repeated from f_0090f8d0.cpp, f_0090f930.cpp, f_00911e70.cpp,
+// c5d-review: most callees are static functions of this file, some of them repeated from f_0090f930.cpp, f_00911e70.cpp,
 // c5d-review: f_00911fa0.cpp, f_009120f0.cpp, f_00912160.cpp and f_00912190.cpp, because the linker picks their calling conventions.
 // c5d-review: the exported caller only stands in for other callers of 0x008f9e10, so the compiler keeps its parameters.
 // c5d-review: RemoveFirst_00912500 has room for 33 links and its twin for 32: only the size of the original's stack frame says so.
