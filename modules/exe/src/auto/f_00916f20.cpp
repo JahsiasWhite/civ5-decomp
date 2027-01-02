@@ -4,8 +4,6 @@
 struct Node_0091f6b0;
 // src: GUESS (confidence: medium) [0x00915270]
 void Report_00915270(int iLevel, int iSource, const char* szFile, int iLine, const char* szFormat, ...);
-// src: GUESS (confidence: medium) [0x00903b40]
-void ReleaseAllPoses_00903b40(Cache_00903b70* pkCache);
 // src: GUESS (confidence: medium) [0x009169a0]
 Pose_00903ab0* EvaluateNode_009169a0(bool* pbFlag, Node_0091f6b0* pkNode, int iBones,
                                      float fError, int iFlags, Cache_00903b70* pkCache);

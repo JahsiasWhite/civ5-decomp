@@ -1,6 +1,5 @@
 #pragma once
 
-struct CacheEntry_00903ab0;
 // src: GUESS (confidence: medium)
 struct Pose_00903ab0;
 // Comes right before its pose in memory.
@@ -23,6 +22,8 @@ struct Cache_00903b70
 // Gives one pose back. f_00903ab0.cpp has its body.
 // src: GUESS (confidence: medium) [0x00903ab0]
 void __fastcall ReleaseOnePose_00903b40(Pose_00903ab0* pkPose, Cache_00903b70* pkCache);
+// src: GUESS (confidence: medium) [0x00903b40]
+void ReleaseAllPoses_00903b40(Cache_00903b70* pkCache);
 
 // src: GUESS (confidence: medium)
 inline void ReturnUsedPoses_00903b70(Cache_00903b70* pkCache)

@@ -1,5 +1,6 @@
 // c5d-cflags: +/GL
-// c5d-review: Like f_008ff460.cpp, use the x87 rounding mode and leave a spare word below the result.
+// c5d-review: Use the active x87 rounding mode as in f_008ff460.cpp. An integer cast would truncate.
+// c5d-review: The original frame has a spare word below the converted integer.
 // c5d-review: The stand-in caller provides an aligned stack for the double, as in f_00903ab0.cpp.
 
 // src: GUESS (confidence: medium) [0x008ff1a0]
