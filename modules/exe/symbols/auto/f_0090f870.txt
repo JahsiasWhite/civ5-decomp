@@ -1,0 +1,2 @@
+0x0090f870 ?GetTypeFlags_0090f870@@YAIPBUNode_0090f8d0@@@Z
+0x00b44e6c ?g_akKinds_00b44e6c@@3QBUKind_00905100@@B

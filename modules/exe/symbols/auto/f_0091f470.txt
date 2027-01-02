@@ -1,0 +1,2 @@
+0x0091f470 ?FindVectorTrack_0056c820@@YA_NPBUTrackGroup_0056c820@@PBDPAH@Z
+0x009101c0 ?FindVectorTrack_009101c0@@YA_NPBUTrackGroup_0056c820@@PBDPAH@Z

@@ -1,0 +1,5 @@
+0x00917a20 ?ReleaseBlend_00917a20@@YAXPAUBlend_00917a20@@@Z
+0x008fb670 ?ReturnUnit_008fb670@@YAXPAUAllocator_008fb5d0@@PAX@Z
+0x00b4756c ?g_kBlendAllocator_00b4756c@@3UAllocator_008fb5d0@@A
+0x00900bb0 ?FreeBinding_00900bb0@@YAXPAUBinding_00900bb0@@@Z
+0x00b4371c ?g_kBindingAllocator_00b4371c@@3UAllocator_008fb5d0@@A

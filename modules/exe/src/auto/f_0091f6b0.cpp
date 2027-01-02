@@ -1,12 +1,7 @@
 // src: GUESS (confidence: low) [0x00915270]
 void Report_0091f6b0(int iLevel, int iArea, const char* szFile, int iLine, const char* szFormat, ...);
 
-// src: GUESS (confidence: low)
-struct Node_0091f6b0 {
-    int m_ai0[6];  // src: GUESS (confidence: low)
-    int m_iType;  // src: GUESS (confidence: low)
-    int m_iBlend;  // src: GUESS (confidence: low)
-};
+#include "Node_0091f6b0.h"
 
 // src: GUESS (confidence: low) [0x0091f6b0]
 int GetBlend_0091f6b0(const Node_0091f6b0* pkNode)

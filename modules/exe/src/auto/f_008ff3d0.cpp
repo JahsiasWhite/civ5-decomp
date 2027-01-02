@@ -1,8 +1,9 @@
-// c5d-review: the exported caller only stands in for the real ones (0x009101c0 is one), so the compiler picks the calling convention.
+// c5d-cflags: +/GL
+// c5d-review: the exported caller only stands in for other callers, so the compiler picks the calling convention.
 // Tells whether two strings are the same; null pointers are allowed.
 
 // src: GUESS (confidence: medium) [0x008ff3d0]
-static bool StringsAreEqual_008ff3d0(const char* szA, const char* szB)
+bool StringsAreEqual_008ff3d0(const char* szA, const char* szB)
 {
     if (szA && szB)
     {

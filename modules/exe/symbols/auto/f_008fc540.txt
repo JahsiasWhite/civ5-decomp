@@ -1,0 +1,2 @@
+0x008fc540 ?BoxFilter_008fc540@@YAMM@Z
+0x00a07900 ?g_fHalf_00a07900@@3MB

@@ -1,0 +1,2 @@
+0x008ff430 ?ParseInteger_008ff430@@YAHPBD@Z
+0x008ff1a0 ?ParseNumber_008ff1a0@@YANPBD_N@Z
