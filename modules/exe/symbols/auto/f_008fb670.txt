@@ -1,0 +1,7 @@
+0x008fb670 ?ReturnUnit_008fb670@@YAXPAUAllocator_008fb5d0@@PAX@Z
+0x008fb5d0 ?FindBlock_008fb5d0@@YAPAUBlock_008fb5d0@@PAUAllocator_008fb5d0@@PBX@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00b44854 ?g_pfnFree_0091f2e0@@3P6AXPBDHPAX@ZA
+0x009fcb68 ?g_szFile_009fcb68@@3QBDB
+0x009fcbd0 ?g_szWrongAllocator_009fcbd0@@3QBDB
+0x009fcc08 ?g_szFile_009fcc08@@3QBDB
