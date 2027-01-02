@@ -1,0 +1,2 @@
+0x00672a20 ?OnEvent_00672a20@UnitPanel_00672f10@@QAEXPBX@Z
+0x00670aa0 ?CloseMessage@UnitPanel_00672f10@@QAEXH@Z

@@ -1,0 +1,2 @@
+0x0091f970 ?GetFileRoot_0091f970@@YAXPBUFile_00920bb0@@PAUVariant_00920bb0@@@Z
+0x00920bb0 ?ReadRoot_0091f970@@YIXPBUFile_00920bb0@@PAUVariant_00920bb0@@@Z

@@ -1,0 +1,2 @@
+0x0090ba40 ?BuildFull_0090ba40@@YAXHHHPBUTransform_00906bb0@@PBMPAM@Z
+0x00b42498 ?g_pfnBuildFull_00906bb0@@3P6AXPBUTransform_00906bb0@@PBMPAM@ZA

@@ -1,0 +1,2 @@
+0x0090ba80 ?BuildSame_0090ba80@@YAXHHHPBUTransform_00906bb0@@PBMPAM@Z
+0x00b4248c ?g_pfnBuildSame_00906bb0@@3P6AXPBMPAM@ZA

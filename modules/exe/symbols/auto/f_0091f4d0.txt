@@ -1,0 +1,2 @@
+0x0091f4d0 ?FindSection_0091f4d0@@YAHPBUFile_00920c90@@I@Z
+0x00920b40 ?FindSection_00920b40@@YAHPBUFile_00920c90@@I@Z

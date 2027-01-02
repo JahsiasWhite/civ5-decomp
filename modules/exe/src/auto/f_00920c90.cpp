@@ -44,35 +44,7 @@ struct PointerFixup_009063f0
 // src: GUESS (confidence: medium) [0x009063f0]
 void FixUpPointers_009063f0(unsigned int uiCount, const PointerFixup_009063f0* pkFixups, char* const* ppcSections, char* pcSection);
 
-// What the file says about one of its sections.
-// src: GUESS (confidence: medium)
-struct Section_00920c90
-{
-    int m_ai00[8];                  // src: GUESS (confidence: low)
-    unsigned int m_uiFixups;        // +0x20, src: GUESS (confidence: medium)
-    int m_ai24[2];                  // src: GUESS (confidence: low)
-};
-// src: GUESS (confidence: medium)
-struct Header_00920c90
-{
-    int m_ai00[3];           // src: GUESS (confidence: low)
-    int m_iSectionsOffset;   // +0x0c, from the header's start, src: GUESS (confidence: medium)
-};
-// src: GUESS (confidence: medium)
-struct File_00920c90
-{
-    int m_i00;                    // src: GUESS (confidence: low)
-    Header_00920c90* m_pkHeader;  // src: GUESS (confidence: medium)
-    int m_i08;                    // src: GUESS (confidence: low)
-    int m_iSections;              // src: GUESS (confidence: medium)
-    char** m_ppcSections;         // +0x10, src: GUESS (confidence: medium)
-};
-
-// src: GUESS (confidence: medium)
-static __forceinline Section_00920c90* GetSections_00920c90(Header_00920c90* pkHeader)
-{
-    return (Section_00920c90*)((char*)pkHeader + pkHeader->m_iSectionsOffset);
-}
+#include "File_00920c90.h"
 
 // src: GUESS (confidence: medium) [0x00920c90]
 void FixUpSection_00920c90(File_00920c90* pkFile, int iSection, const PointerFixup_009063f0* pkFixups)
