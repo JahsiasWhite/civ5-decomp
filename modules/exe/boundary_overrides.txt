@@ -7279,3 +7279,5 @@
 0x0043e9c0 0x0043ea40  # cut short before its switch cases
 0x006b6270 0x006b675c  # cut short before its switch cases
 0x008e9100 0x008e9388  # cut short before its switch cases
+0x00916000 0x00916065  # ends in a jump to 0x009157c0, a function of its own
+0x00739340 0x007393de  # cut short after lua_newuserdata, which returns

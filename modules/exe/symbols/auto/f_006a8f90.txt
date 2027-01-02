@@ -1,0 +1,2 @@
+0x006a8f90 ?Resize@ImageControl@@QAEXMM@Z
+0x006c38e0 ?UpdateScales@Scaler_006c38e0@@QAEXXZ

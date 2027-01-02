@@ -1,0 +1,6 @@
+0x00739340 ?SetupCallbackThread_00739340@@YAXPAUlua_State@@H@Z
+0x006e8910 ?PushEventTable_006e8910@@YAXPAUlua_State@@H@Z
+0x0072cfd0 ?CloseHandle_0072cfd0@@YAHPAUlua_State@@@Z
+0x0098d05c ?g_szGc_0098d05c@@3QBDB
+0x0098d03c ??_C@_0BA@MMFEFGFP@callback_thread?$AA@
+0x0098d04c ??_C@_0N@FHDEFDIN@event_handle?$AA@

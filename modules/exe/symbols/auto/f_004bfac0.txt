@@ -1,0 +1,1 @@
+0x004bfac0 ?GetDirectionAngle_004bfac0@@YAMI@Z

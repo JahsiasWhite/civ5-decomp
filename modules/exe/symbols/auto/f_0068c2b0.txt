@@ -1,0 +1,3 @@
+0x0068c2b0 ?SetProgress@SlideAnim_0068c2b0@@QAEXM@Z
+0x00699f50 ?SetOffset@ControlBase@@QAEXUVector2@@@Z
+0x00a1bc50 __real@3f800000

@@ -1,0 +1,1 @@
+0x00570cc0 ?WriteTriangles_00570cc0@@YAXPAGABUIndices_00570cc0@@PBUTriangle_00570cc0@@@Z
