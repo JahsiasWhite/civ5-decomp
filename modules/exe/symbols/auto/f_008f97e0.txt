@@ -1,0 +1,2 @@
+0x008f97e0 ?ReadValue_008f97e0@@YAIPAUDecoder_008f96d0@@I@Z
+0x008f96d0 ?Refill_008f96d0@@YAXPAUDecoder_008f96d0@@@Z

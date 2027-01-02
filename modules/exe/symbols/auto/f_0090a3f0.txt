@@ -1,0 +1,6 @@
+0x0090a3f0 ?ResetTrackGroupWeight_0090a3f0@@YAXPAUBuilder_0090a3f0@@H@Z
+0x00a0a5dc ?g_szTrackGroupIndex_00a0a5dc@@3QBDB
+0x00a0a5ec ?g_szRangeFormat_00a0a5ec@@3QBDB
+0x00a0a60c ?g_szFile_00a0a60c@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00a1bc50 __real@3f800000

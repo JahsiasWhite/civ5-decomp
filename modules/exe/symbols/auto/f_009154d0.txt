@@ -1,0 +1,7 @@
+0x009154d0 ?UnbindDagInstanceData_009154d0@@YA_NPAUInstance_009154d0@@@Z
+0x00a11668 ?g_szInstanceData_00a11668@@3QBDB
+0x00a11680 ?g_szNullFormat_00a11680@@3QBDB
+0x00a116a0 ?g_szFile_00a116a0@@3QBDB
+0x00a116c4 ?g_szUnbind_00a116c4@@3QBDB
+0x00a116e4 ?g_szFile_00a116e4@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ

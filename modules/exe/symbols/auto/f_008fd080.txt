@@ -1,0 +1,5 @@
+0x008fd080 ?HalfToFloat_008fd080@@YAXGPAM@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x009fe78c ?g_szOutput_009fe78c@@3QBDB
+0x009fe794 ?g_szNullFormat_009fe794@@3QBDB
+0x009fe7b4 ?g_szFile_009fe7b4@@3QBDB

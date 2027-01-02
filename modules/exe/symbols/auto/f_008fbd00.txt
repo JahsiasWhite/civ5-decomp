@@ -1,0 +1,2 @@
+0x008fbd00 ?AddPointedArray_008fbd00@@YAHPAUPlan_008fbd00@@HHHHH@Z
+0x008fbb90 ?AddArrayPart_008fbb90@@YAHPAUPlan_008fbd00@@HHHH@Z

@@ -1,0 +1,8 @@
+0x00904060 ?GetOutputValue_00904060@@YAMPAUInstance_00904060@@PAUNode_00904060@@H@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00a04b64 ?g_szInstanceData_00a04b64@@3QBDB
+0x00a04b7c ?g_szNullFormat_00a04b7c@@3QBDB
+0x00a04b9c ?g_szFile_00a04b9c@@3QBDB
+0x00a04bbc ?g_szOnOutput_00a04bbc@@3QBDB
+0x00a04bc8 ?g_szRangeFormat_00a04bc8@@3QBDB
+0x00a04be8 ?g_szFile_00a04be8@@3QBDB

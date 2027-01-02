@@ -1,0 +1,6 @@
+0x0048adf0 ??0System_0048adf0@@QAE@XZ
+0x0048aeb0 ?AddCurves@CurveTable_0048aeb0@@QAEXXZ
+0x0048b4b0 ?DeleteSystem_0048b4b0@@YAXXZ
+0x00889d93 _atexit
+0x00a1b718 ??_7System_0048adf0@@6B@
+0x06027b54 ?g_pkSystem_0048adf0@@3PAVSystem_0048adf0@@A
