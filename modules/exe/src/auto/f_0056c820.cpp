@@ -5,26 +5,8 @@
 #include <math.h>
 #include <string.h>
 
-// src: GUESS (confidence: low)
-struct Curve_0056c820
-{
-    int m_ai00[2];
-};
-// src: GUESS (confidence: low)
-struct VectorTrack_0056c820
-{
-    const char* m_szName;
-    int m_i04;
-    int m_iDimension;           // +0x08
-    Curve_0056c820 m_kCurve;
-};
-// src: GUESS (confidence: low)
-struct TrackGroup_0056c820
-{
-    const char* m_szName;
-    int m_iVectorTracks;
-    VectorTrack_0056c820* m_pVectorTracks; // +0x08
-};
+#include "TrackGroup_0056c820.h"
+
 // src: GUESS (confidence: low)
 struct Animation_0056c820
 {

@@ -1,0 +1,3 @@
+0x0090fc10 ?GetMemberTypeSize_0090fc10@@YAHPBUNode_0090f8d0@@@Z
+0x0090fb50 ?GetMemberSize_0090fb50@@YAHPBUNode_0090f8d0@@@Z
+0x0090fa80 ?GetArrayWidth_0090fa80@@YAHPBUNode_0090f8d0@@@Z

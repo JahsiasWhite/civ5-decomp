@@ -1,11 +1,12 @@
 // c5d-cflags: +/GL +/GS-
-// c5d-review: the callees are static functions of this file, some of them repeated from f_0090f8d0.cpp, f_0090f930.cpp, f_00911e70.cpp,
+// c5d-review: most callees are static functions of this file, some of them repeated from f_0090f8d0.cpp, f_0090f930.cpp, f_00911e70.cpp,
 // c5d-review: f_00911fa0.cpp, f_009120f0.cpp, f_00912160.cpp and f_00912190.cpp, because the linker picks their calling conventions.
-// c5d-review: an 8-byte aligned local that is never read in GetMemberSize_0090fb50 and GetTotalSize_0090fe60, for the original's aligned stack.
 // c5d-review: the exported caller only stands in for other callers of 0x008f9e10, so the compiler keeps its parameters.
 // c5d-review: RemoveFirst_00912500 has room for 33 links and its twin for 32: only the size of the original's stack frame says so.
 // Granny walks through an object and everything that it refers to: each address is taken once, and a reference whose target
 // has a new address in the second map is set to that one.
+
+#include "Node_0090f8d0.h"
 
 // src: GUESS (confidence: medium) [0x00915270]
 void Report_00915270(int iLevel, int iKind, const char* szFile, int iLine, const char* szFormat, ...);
@@ -18,16 +19,6 @@ extern const char g_szFile_009fc8cc[];          // src: EXE [0x009fc8cc]
 extern const char g_szNoArray_009fc898[];       // src: EXE [0x009fc898]
 extern const char g_szFile_009fc878[];          // src: EXE [0x009fc878]
 extern const char g_szNoMember_009fc844[];      // src: EXE [0x009fc844]
-
-// One member of a type. The members of a type end at one of kind 0.
-// src: GUESS (confidence: low)
-struct Node_0090f8d0
-{
-    int m_iType;                 // src: GUESS (confidence: low)
-    int m_i04;                   // src: GUESS (confidence: low)
-    Node_0090f8d0* m_pChildren;  // src: GUESS (confidence: low)
-    int m_ai0c[5];               // src: GUESS (confidence: low)
-};
 
 // A node of a map from addresses to addresses (a balanced tree).
 // src: GUESS (confidence: medium)
@@ -84,87 +75,6 @@ struct Walk_008f9c80
     int m_i34;                  // src: GUESS (confidence: low)
 };
 
-// What Granny knows about each kind of member.
-// src: GUESS (confidence: medium)
-struct Kind_00905100
-{
-    int m_iSize;             // src: GUESS (confidence: medium)
-    int m_ai04[2];           // src: GUESS (confidence: low)
-    const char* m_aszNames[2];  // src: GUESS (confidence: low)
-};
-extern const Kind_00905100 g_akKinds_00b44e6c[];  // src: GUESS (confidence: medium) [0x00b44e6c]
-extern const char g_szDefinitionFile_00a0bb28[];  // src: EXE [0x00a0bb28]
-extern const char g_szNotTrue_00a0bb18[];         // src: EXE [0x00a0bb18]
-extern const char g_szNoWidth_00a0bb00[];         // src: EXE [0x00a0bb00]
-extern const char g_szDefinitionFile_00a0ba84[];  // src: EXE [0x00a0ba84]
-extern const char g_szNotNull_00a0ba64[];         // src: EXE [0x00a0ba64]
-extern const char g_szReferenceType_00a0ba4c[];   // src: EXE [0x00a0ba4c]
-
-// How many elements the member has in place. A member that refers to something else can't be an array.
-// src: GUESS (confidence: medium) [0x0090fa80]
-static __declspec(noinline) int GetArrayWidth_0090fa80(const Node_0090f8d0* pkType)
-{
-    switch (pkType->m_iType)
-    {
-    case 2:
-    case 3:
-    case 4:
-    case 5:
-    case 7:
-    case 8:
-    case 22:
-        if (pkType->m_ai0c[0] != 0)
-            Report_00915270(3, 33, g_szDefinitionFile_00a0bb28, 408, g_szNotTrue_00a0bb18, g_szNoWidth_00a0bb00);
-        return 1;
-    default:
-        return pkType->m_ai0c[0] ? pkType->m_ai0c[0] : 1;
-    }
-}
-static int GetTotalSize_0090fe60(const Node_0090f8d0* pkType);
-// src: GUESS (confidence: medium)
-static __forceinline int GetMemberSizeHere_00905100(const Node_0090f8d0* pkType)
-{
-    switch (pkType->m_iType)
-    {
-    case 1:
-        if (!pkType->m_pChildren)
-        {
-            Report_00915270(3, 33, g_szDefinitionFile_00a0ba84, 122, g_szNotNull_00a0ba64, g_szReferenceType_00a0ba4c);
-            return 0;
-        }
-        return GetTotalSize_0090fe60(pkType->m_pChildren);
-    default:
-        return g_akKinds_00b44e6c[pkType->m_iType].m_iSize;
-    }
-}
-// src: GUESS (confidence: medium) [0x0090fb50]
-static __declspec(noinline) int GetMemberSize_0090fb50(const Node_0090f8d0* pkType)
-{
-    // (see the review notes at the top) never read. The original aligns the stack here and in GetTotalSize_0090fe60, for no reason that shows.
-    __declspec(align(8)) int iUnused = 0;
-    switch (pkType->m_iType)
-    {
-    case 1:
-        if (!pkType->m_pChildren)
-        {
-            Report_00915270(3, 33, g_szDefinitionFile_00a0ba84, 122, g_szNotNull_00a0ba64, g_szReferenceType_00a0ba4c);
-            return 0;
-        }
-        return GetTotalSize_0090fe60(pkType->m_pChildren);
-    default:
-        return g_akKinds_00b44e6c[pkType->m_iType].m_iSize;
-    }
-}
-// src: GUESS (confidence: medium) [0x0090fe60]
-static __declspec(noinline) int GetTotalSize_0090fe60(const Node_0090f8d0* pkType)
-{
-    // (see the review notes at the top) never read, as in GetMemberSize_0090fb50.
-    __declspec(align(8)) int iUnused = 0;
-    int iSize = 0;
-    for (; pkType && pkType->m_iType; ++pkType)
-        iSize += GetMemberSizeHere_00905100(pkType) * GetArrayWidth_0090fa80(pkType);
-    return iSize;
-}
 // src: GUESS (confidence: medium) [0x00912220]
 void Link_00912220(ItemPool_009120f0* pkMap, Item_009120f0* pkItem);
 // A node of the tree.

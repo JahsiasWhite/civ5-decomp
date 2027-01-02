@@ -1,11 +1,4 @@
-// src: GUESS (confidence: low)
-struct Node_0090f8d0
-{
-    int m_iType;               // src: GUESS (confidence: low)
-    int m_i04;                 // src: GUESS (confidence: low)
-    Node_0090f8d0* m_pChildren;  // src: GUESS (confidence: low)
-    int m_ai0c[5];             // src: GUESS (confidence: low)
-};
+#include "Node_0090f8d0.h"
 
 // Does the node lead to something? A group (type 1) does when any of its children does; the
 // children end at one of type 0.

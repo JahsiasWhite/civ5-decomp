@@ -1,0 +1,12 @@
+0x0091fde0 ?GrannyGetMemberTypeSize@@YAHPBUNode_0090f8d0@@@Z
+0x0090fa80 ?GetArrayWidth_0090fa80@@YAHPBUNode_0090f8d0@@@Z
+0x0090fb50 ?GetMemberSize_0090fb50@@YAHPBUNode_0090f8d0@@@Z
+0x0090fe60 ?GetTotalSize_0090fe60@@YAHPBUNode_0090f8d0@@@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00a0ba4c ?g_szReferenceType_00a0ba4c@@3QBDB
+0x00a0ba64 ?g_szNotNull_00a0ba64@@3QBDB
+0x00a0ba84 ?g_szDefinitionFile_00a0ba84@@3QBDB
+0x00a0bb00 ?g_szNoWidth_00a0bb00@@3QBDB
+0x00a0bb18 ?g_szNotTrue_00a0bb18@@3QBDB
+0x00a0bb28 ?g_szDefinitionFile_00a0bb28@@3QBDB
+0x00b44e6c ?g_akKinds_00b44e6c@@3QBUKind_00905100@@B
