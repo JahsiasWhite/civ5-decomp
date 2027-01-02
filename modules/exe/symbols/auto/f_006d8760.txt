@@ -1,0 +1,9 @@
+0x006d8760 ?GameplayPlotIconStateChange@CvEngineUtilityImpl@@QAEXPAVPlot_006d8760@@HHH@Z
+0x006c7f30 ?GetGame_006d8760@@YA?AULentGame_006d8760@@XZ
+0x00c166e0 ?g_kTransform_006d8760@@3VTransform_006d8760@@A
+0x004c03f0 ?FromPosition@Transform_006d8760@@QBE?AUHex_006d8760@@UPosition_006d8760@@@Z
+0x006c8fb0 ?GetAreaSize_006d8760@@YAHH@Z
+0x006d21b0 ?Post@IconGone_006d8760@@QAEJPBUCopyStruct_00490310@@@Z
+0x006d21f0 ?Post@IconShown_006d8760@@QAEJPBUCopyStruct_00490310@@@Z
+0x006d2230 ?Post@AreaGone_006d8760@@QAEJPBUCopyStruct_00490310@@@Z
+0x006d2270 ?Post@AreaShown_006d8760@@QAEJPBUCopyStruct_00490310@@@Z

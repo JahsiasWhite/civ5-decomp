@@ -1,0 +1,5 @@
+0x007ce000 ??0SettingsMessage_007ce000@@QAE@H@Z
+0x006c7ec0 ?GetPreGame_007ce000@@YA?AV?$Lent_007ce000@VPreGame_007ce000@@@@XZ
+0x009bfe38 ?g_kExtrasId_007cfbf0@@3UInterfaceId_007cbdc0@@B
+0x00495980 ?_Tidy@?$list@UListItem_007b0750@@V?$allocator@UListItem_007b0750@@@std@@@std@@IAEXXZ
+0x009c0938 ??_7SettingsMessage_007ce000@@6B@

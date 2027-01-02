@@ -1,0 +1,10 @@
+0x006bbaf0 ?AddDots@Panel_006bbaf0@@QAEXIIPBDABUPiece_006bbaf0@@@Z
+0x006badc0 ?GrowSize@?$FastVector_006bbaf0@UVertex_006bbaf0@@@@QAEXI@Z
+0x005606b0 ?GetStyle@Font_006bbaf0@@QAEPAUStyle_006bbaf0@@H@Z
+0x00560c00 ?GetGlyph@Font_006bbaf0@@QBEPBUGlyph_006bbaf0@@I@Z
+0x00560c90 ?HasGlyph@Font_006bbaf0@@QBE_NI@Z
+0x00885320 ?HasGlyph@SystemFont_006bbaf0@@QBE_NI@Z
+0x004d7cd0 ?GetGlyph@SystemFont_006bbaf0@@QAEPBUGlyph_006bbaf0@@I@Z
+0x0045d550 ?DecodeUtf8_0045d550@@YAEPBDHPAI@Z
+0x02c62140 ?g_akStyleVertices_02c62140@@3PAY02V?$FastVector_006bbaf0@UVertex_006bbaf0@@@@A
+0x02c62218 ?g_akLayerVertices_02c62218@@3PAV?$FastVector_006bbaf0@UVertex_006bbaf0@@@@A

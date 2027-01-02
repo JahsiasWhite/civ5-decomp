@@ -1,0 +1,12 @@
+0x007a8260 ?SendPieces@Sender_007a8260@@QAEXII@Z
+0x006a4750 ?GrowSize@StringArray_007a8260@@QAEXI@Z
+0x006a4750 ?GrowSize@IndexArray_007a8260@@QAEXI@Z
+0x004220a0 ??0PacketWriter_007a8260@@QAE@PAUBuffer_007a8260@@G@Z
+0x009a905c ??_C@_0BB@MLMOAELB@UpdatePiecesList?$AA@
+0x00420b70 ?WriteString@PacketWriter_007a8260@@QAE_NPBD@Z
+0x007a0010 ?WriteStringArray_007a8260@@YA_NABVStringArray_007a8260@@PAVPacketWriter_007a8260@@@Z
+0x004220e0 ?Flush@PacketWriter_007a8260@@QAEXXZ
+0x009a9070 ??_C@_0BB@LCHIIPAF@SetPieceSelected?$AA@
+0x009a9084 ?g_szSetPiecePublished_009a9084@@3QBDB
+0x009a9098 ?g_szSetPieceModified_009a9098@@3QBDB
+0x00a16da8 ?g_szFile_007a8260@@3QBDB
