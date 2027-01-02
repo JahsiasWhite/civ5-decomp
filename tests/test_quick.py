@@ -41,3 +41,20 @@ def test_unknown_address():
     assert c5d.connected_files(FILES, SYMS, {99}) == FILES
     with pytest.raises(SystemExit):
         c5d.connected_files(FILES, SYMS, {99}, hops=1)
+
+
+def test_legacy_copies(monkeypatch):
+    # old/x defines c's address under another name and calls y; old/z is unrelated
+    calls = {**CALLS, "x": {"y"}, "y": set(), "z": set()}
+    syms = {n: i for i, n in enumerate(calls, 1)} | {"x": SYMS["c"]}
+    old = Path("old")
+    files = FILES + [(old / "x.cpp", None), (Path("y.cpp"), None), (old / "z.cpp", None)]
+    users = {n: {i for i, m in enumerate(calls) if n == m or n in calls[m]} for n in calls}
+    monkeypatch.setattr(c5d, "_symbol_graph",
+                        lambda per_file, syms: ([{n} for n in calls], list(calls.values()), users))
+
+    def around(copies_in):
+        kept = c5d.connected_files(files, syms, set(), seeds=["a.cpp"], copies_in=copies_in)
+        return "".join(p.stem for p, _ in kept)
+    assert around(None) == "abcd"
+    assert around(old) == "abcdxy"

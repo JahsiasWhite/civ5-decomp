@@ -566,7 +566,7 @@ def compile_all(sources, flags):
     return [(src, LazyCoffObject(obj)) for src, obj in zip(sources, objs)]
 
 
-def connected_files(per_file, syms, addrs, seeds=(), hops=None):
+def connected_files(per_file, syms, addrs, seeds=(), hops=None, copies_in=None):
     """The files the LTCG result for `addrs` can depend on: the files defining them plus
     everything connected to those through game symbols (a name in the symbol files) that
     one file references and another defines. Callers count as well as callees, because
@@ -574,7 +574,10 @@ def connected_files(per_file, syms, addrs, seeds=(), hops=None):
     share no game symbol with the target can't change its code, so they're left out of
     the build. Compiler constants and library code don't connect files (they aren't
     game symbols). Falls back to every file when no file defines an address.
-    `hops` stops that many steps out (1: only direct callers and callees)."""
+    `hops` stops that many steps out (1: only direct callers and callees).
+    `copies_in`: a folder whose files also join when they define an address a kept file
+    defines under another name. A legacy build's own version can be the one that matches,
+    so without it the shared file's result looks like a lost match."""
     by_addr = {}
     for n, a in syms.items():
         by_addr.setdefault(a, set()).add(n)
@@ -587,12 +590,19 @@ def connected_files(per_file, syms, addrs, seeds=(), hops=None):
         if hops is not None:
             sys.exit("--quick: no file defines this address (is it claimed by another --worker?)")
         return per_file
+    copies = {}                                 # address -> the files in copies_in defining it
+    if copies_in is not None:
+        for i, d in enumerate(defines):
+            if copies_in in per_file[i][0].parents:
+                for n in d:
+                    copies.setdefault(syms[n], set()).add(i)
     keep = set(todo)
     while todo and hops != 0:
         nbrs = set()
         for i in todo:
             for n in defines[i]:                # its callers and other copies (COMDATs)
                 nbrs |= users[n]
+                nbrs |= copies.get(syms[n], set())
             for n in refs[i]:                   # the files defining what it uses
                 nbrs |= {j for j in users[n] if n in defines[j]}
         todo = nbrs - keep
@@ -859,7 +869,8 @@ def _match(args):
         per_file = connected_files(per_file, syms, set(args.addr), hops=1 if quick else None)
     elif around:
         # every function in the files connected to these (not only theirs) is compared
-        per_file = connected_files(per_file, syms, set(), seeds=around)
+        per_file = connected_files(per_file, syms, set(), seeds=around,
+                                   copies_in=M.legacy_src if M.legacy else None)
     linked = {}                         # index in per_file -> (test_img, lmap) of its link
     if not args.obj:
         import ltcg
